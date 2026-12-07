@@ -4,7 +4,7 @@ import { combustion, ppmToMgNm3, wetToDry, dryToWet, MOLAR_MASS, REF_NORMAL, REF
 
 const { lesson, text } = load('L30');
 const F = 96485.33212; // CODATA 2018
-const P_SAT_4C = 0.8135, P_SAT_40C = 7.385; // kPa, IAPWS-IF97
+const P_SAT_4C = 0.8135, P_SAT_40C = 7.385; // kPa, IAPWS-95 (NIST WebBook)
 const k = (M: number) => ppmToMgNm3(1, M);
 
 describe('L30 배기 측정 — 숫자 검산', () => {
@@ -14,6 +14,12 @@ describe('L30 배기 측정 — 숫자 검산', () => {
     expect(fmt(k(MOLAR_MASS.NO2), 3)).toBe('2.053');
     expect(fmt(k(MOLAR_MASS.SO2), 3)).toBe('2.858');
     for (const s of ['**1.250 mg/Nm³**', '**1.339 mg/Nm³**', '**2.053 mg/Nm³**', '**2.858 mg/Nm³**']) shows(text, s);
+    // 본문 몰질량은 IUPAC 2021 원자량(C 12.011, N 14.007, O 15.999, S 32.06)으로 직접 합한 값 — 계수는 엔진 값과 같다
+    const C = 12.011, N = 14.007, O = 15.999, S = 32.06;
+    expect(fmt(C + O, 3)).toBe('28.010'); expect(fmt(N + O, 3)).toBe('30.006');
+    expect(fmt(N + 2 * O, 3)).toBe('46.005'); expect(fmt(S + 2 * O, 2)).toBe('64.06');
+    expect(fmt(k(N + 2 * O), 3)).toBe('2.053'); expect(fmt(k(S + 2 * O), 3)).toBe('2.858');
+    for (const s of ['NO2(46.005)', 'SO2(64.06)', 'NO2 46.005 g/mol']) shows(text, s);
   });
 
   it('습·건 그림: 메탄 10·CDA 110 → 습 120 · 건 100 LPM, CO2 8.33/10.0 %, O2 2.58/3.10 %, 수분 16.7 %', () => {
@@ -90,7 +96,8 @@ describe('L30 배기 측정 — 숫자 검산', () => {
   it('전문: 지르코니아 습 2.58 vs 자기식 건 3.10 · 네른스트 750 °C RT/4F ≈ 22.0 mV, 3 % → 42.8 mV · CO 2,000 ppm → 0.10 %p', () => {
     const rt4f = R * 1023.15 / (4 * F) * 1000;
     expect(fmt(rt4f, 1)).toBe('22.0');
-    expect(fmt(rt4f * Math.log(20.9 / 3), 1)).toBe('42.8');
+    expect(fmt(rt4f * Math.log(20.95 / 3), 1)).toBe('42.8');
+    shows(text, '기준 공기(O2 20.95 %)');
     shows(text, 'E ≈ **42.8 mV**');
     expect(fmt(2000 / 2 / 1e4, 2)).toBe('0.10');
     shows(text, '**0.10 %p**');

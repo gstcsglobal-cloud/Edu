@@ -60,13 +60,13 @@
       "kind": "example",
       "level": "deep",
       "title": "풀이 ① — 표준산소 보정과 mg/Sm³ 환산",
-      "body": "스크러버 배기에서 NOx 40 ppm, O2 15 %(건가스)를 측정했다. 표준산소농도 4 %로 보정한 농도(ppm)와, 이를 NO2로 환산한 mg/Sm³(0 °C, 1 atm)를 구하라. (NO2 몰질량 46.006 g/mol, 몰부피 22.414 L/mol)",
+      "body": "스크러버 배기에서 NOx 40 ppm, O2 15 %(건가스)를 측정했다. 표준산소농도 4 %로 보정한 농도(ppm)와, 이를 NO2로 환산한 mg/Sm³(0 °C, 1 atm)를 구하라. (NO2 몰질량 46.005 g/mol, 몰부피 22.414 L/mol)",
       "steps": [
         "C = Ca × (21 − Os) ÷ (21 − Oa)",
         "C = 40 ppm × (21 − 4) ÷ (21 − 15) = 40 × 17 ÷ 6",
         "C = 113.3 ppm (O2 4 % 기준)",
-        "1 ppm(NO2) = 46.006 ÷ 22.414 = 2.0526 mg/Sm³",
-        "113.3 ppm × 2.0526 mg/Sm³·ppm = 232.6 mg/Sm³"
+        "1 ppm(NO2) = 46.005 ÷ 22.414 = 2.0525 mg/Sm³",
+        "113.33 ppm × 2.0525 mg/Sm³·ppm = 232.6 mg/Sm³ (반올림 전 113.33 으로 곱한다)"
       ],
       "answer": "약 113 ppm, NO2 환산 약 233 mg/Sm³(O2 4 %) — 측정 숫자(40 ppm)보다 약 2.8배. 공기 중 O2를 20.9로 쓰면 114.6 ppm."
     },
@@ -325,7 +325,7 @@
     "젤도비치 k1 = 1.8×10¹¹ exp(−38,370/T) m³/kmol·s, 확장 젤도비치·페니모어·N2O 경로: Turns, An Introduction to Combustion(3rd ed.) 5장(Hanson & Salimian 1984 값)",
     "열적 NOx 약 1,800 K 위 급증, 화염 NOx 대부분 NO: Turns 15장; Bowman, Prog. Energy Combust. Sci. 1 (1975)",
     "SNCR 약 870~1,150 °C(1,600~2,100 °F), SCR 약 250~430 °C(480~800 °F): US EPA Air Pollution Control Cost Manual 7th ed., Sec. 4 Ch. 1–2",
-    "몰질량 NO2 46.006 g/mol, 몰부피 22.414 L/mol(0 °C, 1 atm): IUPAC 2021 원자량, src/engine/units.ts",
+    "몰질량 NO2 46.005 g/mol, 몰부피 22.414 L/mol(0 °C, 1 atm): IUPAC 2021 원자량, src/engine/units.ts",
     "보정값(113.3·114.6·255·267 ppm), 232.6 mg/Sm³, 3.07·8.43배: src/content/checks/L27.test.ts 에서 재계산"
   ]
 }

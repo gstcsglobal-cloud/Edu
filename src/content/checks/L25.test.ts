@@ -94,4 +94,9 @@ describe('L25 연소 한계 — 숫자 검산', () => {
     expect(T).toBeLessThan(1600);
     shows(text, '약 1,484 K');
   });
+
+  it('메탄 자연발화온도 표기 규약: 약 537 °C(NFPA; 문헌에 따라 600 °C 안팎까지) — 옛 «540~600 °C» 없음', () => {
+    shows(text, '약 537 °C(NFPA; 문헌에 따라 600 °C 안팎까지)');
+    expect(text).not.toContain('540~600');
+  });
 });

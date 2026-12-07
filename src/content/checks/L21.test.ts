@@ -85,12 +85,12 @@ describe('L21 공기비·당량비 — 숫자 검산', () => {
     expect(fmt(100 / (1 + 0.79 * theoreticalAir()), 1)).toBe('11.7');
   });
 
-  it('화염 온도(엔진, 해리 무시): λ 1.0 ≈ 2,326 · 1.2 ≈ 2,070 · 1.5 ≈ 1,790 K', () => {
+  it('화염 온도(엔진, 해리 무시): λ 1.0 ≈ 2,326 · 1.2 ≈ 2,069 · 1.5 ≈ 1,789 K', () => {
     const T = (L: number) => adiabaticFlame({ fuel: 1, cda: 2 * L / 0.21 }).T;
     expect(Math.abs(T(1.0) - 2326)).toBeLessThan(1);
-    expect(Math.abs(T(1.2) - 2070)).toBeLessThan(5);
-    expect(Math.abs(T(1.5) - 1790)).toBeLessThan(5);
-    for (const s of ['**2,326 K**', '**2,070 K**', '**1,790 K**']) shows(text, s);
+    expect(fmt(T(1.2), 0, true)).toBe('2,069');
+    expect(fmt(T(1.5), 0, true)).toBe('1,789');
+    for (const s of ['**2,326 K**', '**2,069 K**', '**1,789 K**']) shows(text, s);
   });
 
   it('계산기 카드: CH4 10·CDA 110 → λ 1.155, O2 3.1 % · N2 200 더하면 1.0 %', () => {

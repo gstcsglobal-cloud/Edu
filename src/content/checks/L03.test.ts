@@ -39,4 +39,14 @@ describe('L03 숫자', () => {
   it('부탄 이성질체 끓는점 차 ≈ 11 °C', () => {
     expect(Math.round(-0.5 - -11.7)).toBe(11);
   });
+
+  it('탄화수소 이름 규약: 에탄·프로판·부탄 — IUPAC(에테인·프로페인·뷰테인)은 L03 첫 등장 안내에만', () => {
+    const t = text(card(L, '화학식의 네 가지'));
+    for (const n of ['«에테인»', '«프로페인»', '«뷰테인»']) expect(t).toContain(n);
+    const ids = Array.from({ length: 28 }, (_, i) => `L${String(i + 1).padStart(2, '0')}`);
+    for (const id of ids) {
+      const raw = JSON.stringify(load(id)).replace(/«(에테인|프로페인|뷰테인)»/g, '');
+      expect(raw, id).not.toMatch(/에테인|프로페인|뷰테인/);
+    }
+  });
 });

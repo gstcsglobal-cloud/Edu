@@ -48,7 +48,7 @@ export function convertLpm(lpm: number, from: RefCondition, to: RefCondition): n
 }
 
 /** 몰질량 [g/mol] — 배출 농도 환산에 쓰는 것만. */
-export const MOLAR_MASS = { CO: 28.010, NO: 30.006, NO2: 46.006, SO2: 64.066, CH4: 16.043 } as const;
+export const MOLAR_MASS = { CO: 28.010, NO: 30.006, NO2: 46.005, SO2: 64.06, CH4: 16.043 } as const;
 
 /** ppm(부피) → mg/Nm3. 규제 단위는 0 °C 기준이라 기본 몰부피 22.414. */
 export function ppmToMgNm3(ppm: number, molarMass: number, vm: number = REF_NORMAL.vm): number {

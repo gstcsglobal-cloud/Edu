@@ -46,6 +46,13 @@ describe('L35 보고서 — L32 사례 숫자 검산', () => {
     shows(text, 'O2 6 % 보정 751 ppm, N2 뺀 기준 4,636 ppm');
   });
 
+  it('공기 전용 식 λ ≈ 21 ÷ (21 − O2)를 N2 희석 배기에 쓰면 1.05 — 실제 1.26 과 다르다', () => {
+    const o2calc = (o2Left / dry) * 100;
+    expect(fmt(21 / (21 - Number(o2calc.toFixed(2))), 2)).toBe('1.05');
+    expect(fmt(o2In / (2 * FUEL), 2)).toBe('1.26');
+    shows(text, '실제 1.26이 아니라 약 1.05');
+  });
+
   it('혼합 후 단열 화염 온도 약 795 K(엔진, 해리 무시)', () => {
     const T = adiabaticFlame({ fuel: FUEL, cda: CDA, n2: N2P }).T;
     expect(fmt(T, 0)).toBe('795');

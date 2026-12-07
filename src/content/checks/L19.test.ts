@@ -34,7 +34,7 @@ describe('L19 발열량·LNG 조성 — 숫자 검산', () => {
       shows(text, `${fmt(lhv(k), 1, true)} / ${fmt(hhv(k), 1, true)}`);
     }
     shows(text, `CH4: ${fmt(lhv('CH4'), 1)} / ${fmt(hhv('CH4'), 1)}`);
-    const tbl: [string, string][] = [['CH4', '메탄 CH4'], ['C2H6', '에테인 C2H6'], ['C3H8', '프로페인 C3H8'], ['C4H10', '뷰테인 C4H10']];
+    const tbl: [string, string][] = [['CH4', '메탄 CH4'], ['C2H6', '에탄 C2H6'], ['C3H8', '프로판 C3H8'], ['C4H10', '부탄 C4H10']];
     for (const [k] of tbl) {
       shows(text, `**${fmt(lhv(k) / VM, 1)} MJ/Nm³** · ${fmt(lhv(k) / mm(k), 1)} MJ/kg`);
     }
@@ -46,12 +46,12 @@ describe('L19 발열량·LNG 조성 — 숫자 검산', () => {
     for (const k of Object.keys(HF)) expect(hhv(k) - lhv(k)).toBeCloseTo((HF[k][1] / 2) * 44.0, 9);
   });
 
-  it('예제 1·q4: 프로페인 2,043.17 / 2,219.17 kJ/mol · 91.16 / 99.01 MJ/Nm³ · 44.097 · 46.33 / 50.32 MJ/kg', () => {
+  it('예제 1·q4: 프로판 2,043.17 / 2,219.17 kJ/mol · 91.16 / 99.01 MJ/Nm³ · 44.097 · 46.33 / 50.32 MJ/kg', () => {
     const L = lhv('C3H8'), H = hhv('C3H8'), M = mm('C3H8');
     for (const s of [fmt(L, 2, true), fmt(H, 2, true), fmt(3 * 393.51, 2, true), fmt(4 * 241.83, 2), fmt(4 * 44.0, 1),
-      fmt(L / VM, 2), fmt(H / VM, 2), fmt(M, 3), fmt(L / M, 2), fmt(H / M, 2)]) exampleHas(lesson, '프로페인의 발열량', s);
-    exampleHas(lesson, '프로페인의 발열량', `${fmt(L / VM, 1)} MJ/Nm³ = ${fmt(L / M, 1)} MJ/kg`);
-    exampleHas(lesson, '프로페인의 발열량', `${fmt(H / VM, 1)} MJ/Nm³ = ${fmt(H / M, 1)} MJ/kg`);
+      fmt(L / VM, 2), fmt(H / VM, 2), fmt(M, 3), fmt(L / M, 2), fmt(H / M, 2)]) exampleHas(lesson, '프로판의 발열량', s);
+    exampleHas(lesson, '프로판의 발열량', `${fmt(L / VM, 1)} MJ/Nm³ = ${fmt(L / M, 1)} MJ/kg`);
+    exampleHas(lesson, '프로판의 발열량', `${fmt(H / VM, 1)} MJ/Nm³ = ${fmt(H / M, 1)} MJ/kg`);
     answerHas(lesson, 'L19-q4', fmt(L / VM, 1));
     optionHas(lesson, 'L19-q4', 0, fmt(H / VM, 1));
     optionHas(lesson, 'L19-q4', 1, fmt(L / REF_25C.vm, 1));
@@ -81,7 +81,7 @@ describe('L19 발열량·LNG 조성 — 숫자 검산', () => {
     shows(text, `0.900 × ${fmt(lhv('CH4') / VM, 2)} + 0.060 × ${fmt(lhv('C2H6') / VM, 2)} + 0.025 × ${fmt(lhv('C3H8') / VM, 2)} + 0.010 × ${fmt(lhv('C4H10') / VM, 2)}`);
   });
 
-  it('q3: 메탄 90 · 프로페인 10 → 41.3 (오답 63.5·85.6·35.8)', () => {
+  it('q3: 메탄 90 · 프로판 10 → 41.3 (오답 63.5·85.6·35.8)', () => {
     answerHas(lesson, 'L19-q3', fmt(0.9 * 35.8 + 0.1 * 91.2, 1));
     optionHas(lesson, 'L19-q3', 1, fmt((35.8 + 91.2) / 2, 1));
     optionHas(lesson, 'L19-q3', 2, fmt(0.1 * 35.8 + 0.9 * 91.2, 1));

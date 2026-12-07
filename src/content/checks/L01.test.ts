@@ -17,6 +17,11 @@ describe('L01 숫자', () => {
     expect(shows(t, 0.21 * 32 + 0.79 * 28, 2)).toBe(true); // 28.84
     const wO2 = (AIR_DRY.o2 * O2) / M;
     expect(t).toContain(`${(wO2 * 100).toFixed(1)} wt%`); // 23.1
+    // 앱 표기 규약: 공기 몰질량 28.96 g/mol(표준대기 28.9644) · O2 질량분율 23.1 %(시험 관례 23.2 %는 «관례»로만)
+    expect(Math.abs(M - 28.96)).toBeLessThan(0.01);
+    expect(t).toContain('**28.96**');
+    expect(t).toContain('약 28.96 (이 앱 표기');
+    expect(quiz(L, 'L01-q6').options.map((o) => o.text)).toContain((wO2 * 100).toFixed(1));
   });
 
   it('q6 어림 평균 분자량 28.84', () => {

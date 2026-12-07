@@ -85,6 +85,7 @@ describe('L29 MFC와 단위 — 숫자 검산', () => {
   });
 
   it('현장: FS 50 ±1 % → ±0.5, 메탄 9.5~10.5 → λ 1.22~1.10 (CDA 110)', () => {
+    expect(fmt(110 * 0.21, 1)).toBe('23.1'); shows(text, '110 × 0.21 = 23.1 SLM');
     expect(fmt(lambda(9.5, 110 * 0.21), 2)).toBe('1.22');
     expect(fmt(lambda(10.5, 110 * 0.21), 2)).toBe('1.10');
     expect(fmt(lambda(10, 110 * 0.21), 3)).toBe('1.155');

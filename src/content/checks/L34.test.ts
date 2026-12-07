@@ -63,6 +63,8 @@ describe('L34 안전 — 숫자 검산', () => {
     for (const s of ['401.3 kPa', '397.3 kPa', '400.01 kPa', '1.29 kPa', '2.7 kPa', '0.004369', '0.236 L', '0.47 L/h', '7.9 mL/min']) exampleHas(lesson, '리크 테스트의 온도 보정', s);
     // 온도계 ±0.5 K 가 보정 압력에 주는 흔들림(본문에는 쓰지 않지만 1.29 kPa 가 그보다 큰지 확인)
     expect(P2 * 0.5 / T2).toBeLessThan(drop);
+    expect(fmt(P2 * 0.5 / T2, 2)).toBe('0.68');
+    exampleHas(lesson, '리크 테스트의 온도 보정', '±0.68 kPa');
   });
 
   it('풀이 ② 퍼지 타이머: 96 s, e^-4 = 1.8 %LEL, 200 L/min이면 2.67 부피·약 7 %LEL', () => {

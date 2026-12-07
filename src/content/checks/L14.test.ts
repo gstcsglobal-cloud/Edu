@@ -48,4 +48,9 @@ describe('L14 반응 속도 — 숫자 검산', () => {
     expect(fmt(70 * 4.184 / 1000, 1)).toBe('0.3');
     shows(text, '71 kJ/mol'); shows(text, '0.3 kJ/mol');
   });
+
+  it('메탄 자연발화온도 표기 규약: 약 537 °C(NFPA; 문헌에 따라 600 °C 안팎까지) — 옛 «540~600 °C» 없음', () => {
+    shows(text, '약 537 °C(NFPA; 문헌에 따라 600 °C 안팎까지)');
+    expect(text).not.toContain('540~600');
+  });
 });

@@ -19,10 +19,10 @@ describe('L27 NOx — 숫자 검산', () => {
     expect(fmt(c, 1)).toBe('113.3');
     expect(fmt(o2Correct(40, 15, 4), 1)).toBe('114.6');
     expect(fmt(o2Correct(40, 15, 4, O2_AIR_PCT_KR), 1)).toBe(fmt(c, 1)); // 엔진에 21 을 넘기면 법령식과 같다
-    expect(MOLAR_MASS.NO2).toBe(46.006);
+    expect(MOLAR_MASS.NO2).toBe(46.005);
     expect(REF_NORMAL.vm).toBe(22.414);
-    expect(fmt(ppmToMgNm3(1, MOLAR_MASS.NO2), 4)).toBe('2.0526');
-    expect(fmt(ppmToMgNm3(113.3, MOLAR_MASS.NO2), 1)).toBe('232.6');
+    expect(fmt(ppmToMgNm3(1, MOLAR_MASS.NO2), 4)).toBe('2.0525');
+    expect(fmt(ppmToMgNm3(c, MOLAR_MASS.NO2), 1)).toBe('232.6'); // 반올림 전 113.33 으로 곱한다(113.3 × 2.0525 = 232.55 는 경계)
     expect(fmt(c / 40, 1)).toBe('2.8');
     exampleHas(lesson, '표준산소 보정과', '113.3 ppm');
     exampleHas(lesson, '표준산소 보정과', '232.6');

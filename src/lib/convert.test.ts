@@ -12,7 +12,7 @@ describe('convert — 단위', () => {
   it('NO2 1 ppm ≈ 2.05 mg/Nm³ — 22.414 로 2.053, 시험 관례 22.4 로 2.054', () => {
     const r = convert({ ...base, gas: 'NO2', value: 1 });
     expect(r.mgDry).toBeCloseTo(2.054, 2);
-    expect(r.mgDry.toFixed(4)).toBe('2.0526');
+    expect(r.mgDry.toFixed(4)).toBe('2.0525');
     expect(ppmToMgNm3(1, MOLAR_MASS.NO2, 22.4).toFixed(3)).toBe('2.054');
   });
   it('mg 입력은 같은 기준 온도의 몰부피로 ppm 이 된다(왕복 일치)', () => {

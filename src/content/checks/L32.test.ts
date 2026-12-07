@@ -1,7 +1,7 @@
 // L32 사례 연구 ① — N2 200 LPM·저화력·CO 1,000 ppm. 레슨의 숫자를 엔진으로 다시 계산해 JSON 글자와 대조한다.
 import { describe, it, expect } from 'vitest';
 import { load, card, quiz, correct, text, shows } from './_lesson';
-import { combustion, firingKW, ppmToMgNm3, MOLAR_MASS, REF_NORMAL, LHV_CH4_KJ_MOL, REF_25C } from '../../engine';
+import { combustion, firingKW, ppmToMgNm3, MOLAR_MASS, REF_NORMAL, LHV_CH4_KJ_MOL, REF_25C, adiabaticFlame, solveFlame, h } from '../../engine';
 
 const L = load('L32');
 const run = (fuel: number, o2: number, cda: number, n2: number, tIn?: number) => combustion({ fuelLpm: fuel, o2Lpm: o2, cdaLpm: cda, n2Lpm: n2, tIn });
@@ -115,6 +115,19 @@ describe('L32 숫자 검산', () => {
     expect(K(run(10, 0, 120, 200))).toBeLessThan(1123);
     expect(K(run(5, 0, 60, 200, 573.15))).toBeLessThan(1123);
     expect((850 + 273.15).toFixed(0)).toBe('1123');
+  });
+
+  it('N2 를 화염 뒤로 돌려도 하류에서 다 섞이면 끝 온도는 다시 약 795 K(에너지 보존)', () => {
+    // 화염 영역: CH4 5 / CDA 60 / N2 100 → 약 1,065 K. 그 생성물에 298.15 K 의 N2 100 을 섞는다.
+    const zone = adiabaticFlame({ fuel: 5, cda: 60, n2: 100 });
+    const p = zone.products!;
+    const hZone = (['CO2', 'H2O', 'O2', 'N2'] as const).reduce((s, k) => s + p[k] * h(k, zone.T), 0);
+    const pAll = { ...p, N2: p.N2 + 100 };
+    const fin = solveFlame(pAll, hZone + 100 * h('N2', 298.15), zone.lambda, false);
+    expect(Math.round(zone.T)).toBe(1065);
+    expect(Math.round(fin.T)).toBe(795);
+    expect(text(card(L, '조치와 확인'))).toContain('다시 약 795 K');
+    expect(text(card(L, '풀이 ③'))).toContain('다시 약 795 K');
   });
 
   it('퀴즈 정답·오답 숫자', () => {

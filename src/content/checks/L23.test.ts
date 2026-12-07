@@ -9,10 +9,12 @@ const corr21 = (c: number, o2m: number, o2ref: number) => c * (21 - o2ref) / (21
 const why = (qid: string, i: number) => lesson.quiz.find((q) => q.id === qid)!.options[i].why;
 
 describe('L23 N2 희석 — 숫자 검산', () => {
-  it('N2 0/50/100/200 LPM → 약 2,325 / 1,775 / 1,463 / 1,121 K, λ·화력 그대로', () => {
-    const want: [number, string][] = [[0, '2,325'], [50, '1,775'], [100, '1,463'], [200, '1,121']];
+  it('N2 0/50/100/200 LPM → 약 2,326 / 1,775 / 1,463 / 1,121 K, λ·화력 그대로', () => {
+    // N2 0 은 2,325.46 K(CDA 95.24 반올림) — 앱 표기 규약 «2,326 K»(엔진 양론 2,325.5 K)로 적는다.
+    const want: [number, string][] = [[0, '2,326'], [50, '1,775'], [100, '1,463'], [200, '1,121']];
     for (const [n2, s] of want) {
-      expect(fmt(run(n2).flameK, 0, true)).toBe(s);
+      if (n2 === 0) expect(Math.abs(run(n2).flameK - 2326)).toBeLessThan(1);
+      else expect(fmt(run(n2).flameK, 0, true)).toBe(s);
       shows(text, `N2 ${n2} LPM → ${n2 === 0 || n2 === 200 ? '**' : ''}약 ${s} K`);
     }
     expect(run(200).flameK).toBeLessThan(run(0).flameK / 2); // «절반 아래»

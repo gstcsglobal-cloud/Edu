@@ -60,17 +60,22 @@ describe('L20 이론 산소량·이론 공기량 — 숫자 검산', () => {
     expect(fmt(simple, 3)).toBe('0.233');
     expect(fmt(dry * 100, 1)).toBe('23.1');
     shows(text, '약 23.1 %');
+    // 앱 값 0.231 로 한 메탄 kg 공기량과 시험 관례(0.232)와의 차
+    expect(fmt(4 / 0.231, 2)).toBe('17.32');
+    shows(text, '4 ÷ 0.231 = **17.32 kg**');
+    expect(fmt((4 / 0.231) / (4 / 0.232) * 100 - 100, 1)).toBe('0.4');
+    shows(text, '약 0.4 % 차이');
   });
 
-  it('예제 1·q4: 프로페인 1 Sm³ 23.81 · 1 kg 22.73 mol · 2.545 → 12.12 Sm³ · 3.636 → 15.67 kg', () => {
-    exampleHas(lesson, '프로페인의 이론 공기량', fmt(5 / 0.21, 2));
-    exampleHas(lesson, '프로페인의 이론 공기량', fmt(1000 / 44, 2));
+  it('예제 1·q4: 프로판 1 Sm³ 23.81 · 1 kg 22.73 mol · 2.545 → 12.12 Sm³ · 3.636 → 15.67 kg', () => {
+    exampleHas(lesson, '프로판의 이론 공기량', fmt(5 / 0.21, 2));
+    exampleHas(lesson, '프로판의 이론 공기량', fmt(1000 / 44, 2));
     const ov = 5 * 22.4 / 44, om = 5 * 32 / 44;
-    exampleHas(lesson, '프로페인의 이론 공기량', fmt(ov, 3));
-    exampleHas(lesson, '프로페인의 이론 공기량', fmt(ov / 0.21, 2));
-    exampleHas(lesson, '프로페인의 이론 공기량', fmt(om, 3));
-    exampleHas(lesson, '프로페인의 이론 공기량', fmt(om / 0.232, 2));
-    exampleHas(lesson, '프로페인의 이론 공기량', `약 ${fmt(ov / 0.21, 1)} Sm³ = 약 ${fmt(om / 0.232, 1)} kg`);
+    exampleHas(lesson, '프로판의 이론 공기량', fmt(ov, 3));
+    exampleHas(lesson, '프로판의 이론 공기량', fmt(ov / 0.21, 2));
+    exampleHas(lesson, '프로판의 이론 공기량', fmt(om, 3));
+    exampleHas(lesson, '프로판의 이론 공기량', fmt(om / 0.232, 2));
+    exampleHas(lesson, '프로판의 이론 공기량', `약 ${fmt(ov / 0.21, 1)} Sm³ = 약 ${fmt(om / 0.232, 1)} kg`);
     answerHas(lesson, 'L20-q4', fmt(5 / 0.21, 1));
     optionHas(lesson, 'L20-q4', 1, fmt(ov / 0.21, 1));
     optionHas(lesson, 'L20-q4', 3, fmt(5 / 0.232, 1));
