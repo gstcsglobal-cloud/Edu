@@ -41,3 +41,11 @@ describe('units — 기준상태·환산', () => {
     expect(() => o2Correct(10, 20.9, 3)).toThrow();
   });
 });
+
+describe('o2Correct — 한국 규제식(21)', () => {
+  it('40 ppm @ O2 15 % → 4 % 기준: 21 이면 113.3, 20.9 면 114.6 (L27 예제와 같은 값)', async () => {
+    const { o2Correct, O2_AIR_PCT_KR } = await import('./units');
+    expect(o2Correct(40, 15, 4, O2_AIR_PCT_KR)).toBeCloseTo(113.33, 2);
+    expect(o2Correct(40, 15, 4)).toBeCloseTo(114.58, 2);
+  });
+});

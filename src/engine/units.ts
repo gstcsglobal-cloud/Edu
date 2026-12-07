@@ -75,14 +75,17 @@ export function dryToWet(cDry: number, h2oFrac: number): number {
   return cDry * (1 - h2oFrac);
 }
 
-/** 산소 기준 보정에 쓰는 «공기 중 O2 %» — 규제식 관례가 20.9 다(21 이 아니다). */
+/** 산소 기준 보정의 «공기 중 O2 %» — 규제마다 다르다: 미국 EPA Method 19 는 20.9,
+ *  한국 대기환경보전법 시행규칙(별표 8 비고)·EU 는 21. 기본값은 옛 호출과 맞추려 20.9 로 두고,
+ *  한국 보고서와 비교할 때는 O2_AIR_PCT_KR(21)을 넘긴다(L27 참고). */
 export const O2_AIR_PCT = 20.9;
+export const O2_AIR_PCT_KR = 21;
 
 /**
- * 표준산소 보정: C_ref = C_meas × (20.9 − O2_ref)/(20.9 − O2_meas).
+ * 표준산소 보정: C_ref = C_meas × (A − O2_ref)/(A − O2_meas), A = 공기 중 O2 % (20.9 또는 21).
  * 희석 공기를 많이 넣어 농도를 낮춰 보이게 하는 것을 막으려는 규제식이다. 건가스 기준 % 를 넣는다.
  */
-export function o2Correct(cMeas: number, o2MeasPct: number, o2RefPct: number): number {
-  if (o2MeasPct >= O2_AIR_PCT) throw new Error('측정 O2 가 20.9 % 이상이면 보정식이 발산한다');
-  return cMeas * (O2_AIR_PCT - o2RefPct) / (O2_AIR_PCT - o2MeasPct);
+export function o2Correct(cMeas: number, o2MeasPct: number, o2RefPct: number, airPct: number = O2_AIR_PCT): number {
+  if (o2MeasPct >= airPct) throw new Error(`측정 O2 가 ${airPct} % 이상이면 보정식이 발산한다`);
+  return cMeas * (airPct - o2RefPct) / (airPct - o2MeasPct);
 }

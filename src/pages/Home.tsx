@@ -39,8 +39,9 @@ export function Home() {
           복습 {due.length}개
         </a>
         <a className="btn btn-wide" href="#/game">반응식 맞추기 게임</a>
-        <a className="btn btn-wide" href="#/calc">연소 계산기</a>
         <a className="btn btn-wide" href="#/cert">자격증 연습</a>
+        <a className="btn btn-wide" href="#/calc">연소 계산기</a>
+        <a className="btn btn-wide" href="#/sim">화염 온도 시뮬레이터</a>
       </div>
 
       {CURRICULUM.map((part) => (
@@ -80,6 +81,13 @@ export function Home() {
             <a className="tool-row" href="#/calc">
               <span className="tool-ico" aria-hidden="true">∑</span>
               <span className="l-title">연소 계산기<span className="l-min">{autoChem('CH4 · O2 · CDA · N2 LPM → λ · kW · 배기 · 화염 온도')}</span></span>
+              <span className="chev" aria-hidden="true">›</span>
+            </a>
+          )}
+          {part.part === 3 && (
+            <a className="tool-row" href="#/sim">
+              <span className="tool-ico" aria-hidden="true">~</span>
+              <span className="l-title">화염 온도 시뮬레이터<span className="l-min">{autoChem('N2 · CH4 · CDA 유량을 밀며 단열 화염 온도·λ 그래프')}</span></span>
               <span className="chev" aria-hidden="true">›</span>
             </a>
           )}

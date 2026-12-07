@@ -16,6 +16,17 @@ import { Equilibrium } from './visuals/Equilibrium';
 import { Redox } from './visuals/Redox';
 import { PhScale } from './visuals/PhScale';
 import { Calculator } from './Calculator';
+import { FlameSim } from './FlameSim';
+import { FireTriangle } from './visuals/FireTriangle';
+import { LngComposition } from './visuals/LngComposition';
+import { AirRequirement } from './visuals/AirRequirement';
+import { LambdaScale } from './visuals/LambdaScale';
+import { Dilution } from './visuals/Dilution';
+import { CoQuench } from './visuals/CoQuench';
+import { Flammability } from './visuals/Flammability';
+import { Mechanism } from './visuals/Mechanism';
+import { NoxPaths } from './visuals/NoxPaths';
+import { PfcDestruction } from './visuals/PfcDestruction';
 
 export function Visual({ id }: { id: VisualId | string }) {
   switch (id) {
@@ -36,6 +47,17 @@ export function Visual({ id }: { id: VisualId | string }) {
     case 'redox': return <Redox />;
     case 'ph-scale': return <PhScale />;
     case 'calculator': return <Calculator compact />;
+    case 'fire-triangle': return <FireTriangle />;
+    case 'lng-composition': return <LngComposition />;
+    case 'air-requirement': return <AirRequirement />;
+    case 'lambda-scale': return <LambdaScale />;
+    case 'flame-sim': return <FlameSim compact />;
+    case 'dilution': return <Dilution />;
+    case 'co-quench': return <CoQuench />;
+    case 'flammability': return <Flammability />;
+    case 'mechanism': return <Mechanism />;
+    case 'nox-paths': return <NoxPaths />;
+    case 'pfc-destruction': return <PfcDestruction />;
     default: return null; // 모르는 그림 id — 본문만 보인다(검사 validate.test.ts 가 잡는다)
   }
 }

@@ -26,17 +26,17 @@ export function Arrhenius() {
         ))}
       </div>
       <svg viewBox="0 0 320 222" width="320" role="img" aria-label={`Ea ${Ea} kJ/mol 일 때 온도에 따른 반응 속도 곡선. 300 K 에서 310 K 로 올리면 ${r10.toFixed(1)}배`}>
-        <line x1="44" y1="20" x2="44" y2="186" stroke="#64748b" />
-        <line x1="44" y1="186" x2="308" y2="186" stroke="#64748b" />
+        <line x1="44" y1="20" x2="44" y2="186" stroke="#6b7280" />
+        <line x1="44" y1="186" x2="308" y2="186" stroke="#6b7280" />
         {[0, 0.5, 1].map((v) => (
-          <g key={v}><line x1="40" y1={y(v)} x2="44" y2={y(v)} stroke="#64748b" /><text x="36" y={y(v) + 4} fontSize="12" fill="#94a3b8" textAnchor="end">{v}</text></g>
+          <g key={v}><line x1="40" y1={y(v)} x2="44" y2={y(v)} stroke="#64748b" /><text x="36" y={y(v) + 4} fontSize="12" fill="#4b5563" textAnchor="end">{v}</text></g>
         ))}
         {[300, 400, 500, 600].map((T) => (
-          <g key={T}><line x1={x(T)} y1="186" x2={x(T)} y2="190" stroke="#64748b" /><text x={x(T)} y="203" fontSize="12" fill="#94a3b8" textAnchor="middle">{T}</text></g>
+          <g key={T}><line x1={x(T)} y1="186" x2={x(T)} y2="190" stroke="#64748b" /><text x={x(T)} y="203" fontSize="12" fill="#4b5563" textAnchor="middle">{T}</text></g>
         ))}
         <polyline points={pts.join(' ')} fill="none" stroke="#f97316" strokeWidth="3" />
-        <text x="176" y="218" fontSize="12.5" fill="#e2e8f0" textAnchor="middle">온도 T (K)</text>
-        <text x="50" y="14" fontSize="12.5" fill="#e2e8f0">상대 속도 k / k(600 K)</text>
+        <text x="176" y="218" fontSize="12.5" fill="#1f2937" textAnchor="middle">온도 T (K)</text>
+        <text x="50" y="14" fontSize="12.5" fill="#1f2937">상대 속도 k / k(600 K)</text>
       </svg>
       <p className="small viz-cap">300 K → 310 K (10 K 올림): 속도 <b>×{r10.toFixed(1)}</b>. Ea 가 클수록 온도에 더 민감하다.</p>
     </div>

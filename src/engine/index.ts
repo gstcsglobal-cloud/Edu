@@ -5,3 +5,6 @@ export * from './stoich';
 export * from './heat';
 export * from './flame';
 export * from './calc';
+export * from './fuel';
+export * from './flammability';
+export * from './mixFlame';

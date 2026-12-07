@@ -13,7 +13,7 @@ import { productsComplete, productsRich, reactants, lambda as lam, type FeedInpu
 export const DISSOCIATION_NOTE =
   '이 화염온도는 해리(CO2→CO+O, H2O→OH+H 등)를 무시한 완전연소 에너지 수지 값입니다. ' +
   '해리는 열을 흡수하므로 실제(평형) 온도는 더 낮고, 양론 부근에서 약 100 K 과대평가합니다 ' +
-  '(예: 메탄-공기 평형 약 2,226 K 대비 이 값 약 2,330 K). 순산소 연소처럼 고온일수록 차이가 커져 수백~수천 K 에 이릅니다.';
+  '(예: 메탄-공기 평형 약 2,226 K 대비 이 값 약 2,326 K). 순산소 연소처럼 고온일수록 차이가 커져 수백~수천 K 에 이릅니다.';
 
 export interface FlameResult {
   /** 단열화염온도 [K]. 모델 범위 밖이면 NaN. */
@@ -60,6 +60,17 @@ export function adiabaticFlame(inp: FeedInput, tIn: number = 298.15): FlameResul
   if (richApprox) notes.push('λ<1: 단순 농후 근사(H→H2O 우선, C→CO, 남은 O 로 CO→CO2). 평형 계산이 아닙니다.');
 
   const Hr = r.CH4 * h('CH4', tIn) + r.O2 * h('O2', tIn) + r.N2 * h('N2', tIn) + r.Ar * h('Ar', tIn) + r.CO2 * h('CO2', tIn);
+  return solveFlame(p, Hr, L, richApprox, notes);
+}
+
+/**
+ * 에너지 수지 풀이부 — 생성물 조성과 반응물 엔탈피 합만 받는다.
+ *
+ * 왜 따로 뺐나: 혼합 연료(mixFlame.ts)도 «같은» 탐색 범위·반복 횟수·경고문으로 풀어야
+ * 순수 CH4 혼합이 adiabaticFlame 과 비트 단위로 같은 값을 낸다. 사본을 만들면 한쪽만 고쳐져 숫자가 갈린다.
+ * notes 는 앞서 붙인 안내(농후 근사 등)를 받아 그 뒤에 덧붙인다.
+ */
+export function solveFlame(p: Products, Hr: number, L: number, richApprox: boolean, notes: string[] = []): FlameResult {
   const f = (T: number) => prodH(p, T) - Hr;
 
   let lo = T_MIN;

@@ -11,7 +11,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       manifest: {
         name: '연소 화학 교실', short_name: '연소화학', lang: 'ko',
-        theme_color: '#0f172a', background_color: '#0f172a', display: 'standalone',
+        theme_color: '#f7f8fa', background_color: '#f7f8fa', display: 'standalone',
         icons: [{ src: 'icon.svg', sizes: 'any', type: 'image/svg+xml' }]
       },
       workbox: { globPatterns: ['**/*.{js,css,html,svg,json}'] }

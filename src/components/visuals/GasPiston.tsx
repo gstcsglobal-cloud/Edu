@@ -27,20 +27,20 @@ export function GasPiston() {
     <div className="viz" data-noswipe>
       <svg viewBox="0 0 320 250" width="320" role="img" aria-label={`온도 ${T} K, 부피 ${V.toFixed(1)} L 일 때 압력 ${P.toFixed(1)} kPa`}>
         {/* 실린더 */}
-        <path d="M40 20 V230 H170 V20" fill="none" stroke="#94a3b8" strokeWidth="3" />
-        <rect x="43" y={top} width="124" height={gh} fill="rgba(56,189,248,0.08)" />
+        <path d="M40 20 V230 H170 V20" fill="none" stroke="#6b7280" strokeWidth="3" />
+        <rect x="43" y={top} width="124" height={gh} fill="rgba(14,165,233,0.10)" />
         {DOTS.map((d, i) => (
           <circle key={i} cx={50 + d.x * 108} cy={top + 8 + d.y * (gh - 16)} r="4.5" fill={dotColor} />
         ))}
         {/* 피스톤 */}
-        <rect x="43" y={top - 14} width="124" height="14" rx="3" fill="#64748b" />
-        <rect x="100" y="8" width="10" height={Math.max(0, top - 22)} fill="#475569" />
+        <rect x="43" y={top - 14} width="124" height="14" rx="3" fill="#6b7280" />
+        <rect x="100" y="8" width="10" height={Math.max(0, top - 22)} fill="#9ca3af" />
         {/* 압력 게이지 */}
-        <text x="250" y="36" textAnchor="middle" fontSize="13" fill="#94a3b8">압력 P</text>
-        <rect x="232" y="46" width="36" height="150" rx="6" fill="#0b1222" stroke="#334155" />
+        <text x="250" y="36" textAnchor="middle" fontSize="13" fill="#4b5563">압력 P</text>
+        <rect x="232" y="46" width="36" height="150" rx="6" fill="#f8fafc" stroke="#d1d5db" />
         <rect x="232" y={46 + 150 * (1 - gauge)} width="36" height={150 * gauge} rx="6" fill="#f97316" />
-        <text x="250" y="216" textAnchor="middle" fontSize="16" fontWeight="800" fill="#e2e8f0">{P.toFixed(1)} kPa</text>
-        <text x="250" y="236" textAnchor="middle" fontSize="12.5" fill="#94a3b8">= {atm.toFixed(2)} atm</text>
+        <text x="250" y="216" textAnchor="middle" fontSize="16" fontWeight="800" fill="#1f2937">{P.toFixed(1)} kPa</text>
+        <text x="250" y="236" textAnchor="middle" fontSize="12.5" fill="#4b5563">= {atm.toFixed(2)} atm</text>
       </svg>
       <div className="sliders">
         <label><span>온도 T <b>{T} K</b> <span className="muted">({T - 273} °C)</span></span>

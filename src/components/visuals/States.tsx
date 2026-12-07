@@ -8,10 +8,10 @@ const GAS = [[18, 24], [70, 30], [44, 52], [20, 80], [78, 76], [52, 92]].map(([x
 function Panel({ title, sub, pts, ox }: { title: string; sub: string; pts: { x: number; y: number }[]; ox: number }) {
   return (
     <g transform={`translate(${ox} 0)`}>
-      <rect x="4" y="10" width="92" height="96" rx="8" fill="#1e293b" stroke="#334155" />
-      {pts.map((p, i) => <circle key={i} cx={p.x + 4} cy={p.y + 6} r="7.5" fill="#38bdf8" stroke="#0f172a" />)}
-      <text x="50" y="126" textAnchor="middle" fontSize="13" fill="#e2e8f0" fontWeight="700">{title}</text>
-      <text x="50" y="142" textAnchor="middle" fontSize="10" fill="#94a3b8">{sub}</text>
+      <rect x="4" y="10" width="92" height="96" rx="8" fill="#f1f5f9" stroke="#d1d5db" />
+      {pts.map((p, i) => <circle key={i} cx={p.x + 4} cy={p.y + 6} r="7.5" fill="#0ea5e9" stroke="#374151" />)}
+      <text x="50" y="126" textAnchor="middle" fontSize="13" fill="#1f2937" fontWeight="700">{title}</text>
+      <text x="50" y="142" textAnchor="middle" fontSize="10" fill="#4b5563">{sub}</text>
     </g>
   );
 }

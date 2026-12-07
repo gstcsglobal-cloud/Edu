@@ -26,8 +26,8 @@ export function AirPie() {
             return el;
           })}
         </g>
-        <text x="100" y="96" textAnchor="middle" fontSize="15" fill="#e2e8f0" fontWeight="700">공기</text>
-        <text x="100" y="116" textAnchor="middle" fontSize="11" fill="#94a3b8">부피 %</text>
+        <text x="100" y="96" textAnchor="middle" fontSize="15" fill="#1f2937" fontWeight="700">공기</text>
+        <text x="100" y="116" textAnchor="middle" fontSize="11" fill="#4b5563">부피 %</text>
       </svg>
       <ul className="legend">
         {PARTS.map((p) => (
