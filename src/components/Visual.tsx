@@ -27,6 +27,12 @@ import { Flammability } from './visuals/Flammability';
 import { Mechanism } from './visuals/Mechanism';
 import { NoxPaths } from './visuals/NoxPaths';
 import { PfcDestruction } from './visuals/PfcDestruction';
+import { MfcUnits } from './visuals/MfcUnits';
+import { WetDry } from './visuals/WetDry';
+import { Converter } from './Converter';
+import { CaseTimeline } from './visuals/CaseTimeline';
+import { LelMeter } from './visuals/LelMeter';
+import { ReportTemplate } from './visuals/ReportTemplate';
 
 export function Visual({ id }: { id: VisualId | string }) {
   switch (id) {
@@ -58,6 +64,12 @@ export function Visual({ id }: { id: VisualId | string }) {
     case 'mechanism': return <Mechanism />;
     case 'nox-paths': return <NoxPaths />;
     case 'pfc-destruction': return <PfcDestruction />;
+    case 'mfc-units': return <MfcUnits />;
+    case 'wet-dry': return <WetDry />;
+    case 'converter': return <Converter compact />;
+    case 'case-timeline': return <CaseTimeline />;
+    case 'lel-meter': return <LelMeter />;
+    case 'report-template': return <ReportTemplate />;
     default: return null; // 모르는 그림 id — 본문만 보인다(검사 validate.test.ts 가 잡는다)
   }
 }

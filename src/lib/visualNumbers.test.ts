@@ -80,3 +80,33 @@ describe('visual numbers — Part 3', () => {
     expect(1 / 0.5).toBe(2);
   });
 });
+
+// Part 4 그림 숫자
+import { MFC_CASES, MFC_SLM } from '../components/visuals/MfcUnits';
+import { WET_DRY } from '../components/visuals/WetDry';
+import { LFL_CH4, LFL_CH4_IEC, lelToVol, LEL_ALARMS_EXAMPLE } from '../components/visuals/LelMeter';
+import { CASE_STEPS } from '../components/visuals/CaseTimeline';
+import { REPORT_SECTIONS } from '../components/visuals/ReportTemplate';
+
+describe('visual numbers — Part 4', () => {
+  it('mfc-units: 10 SLM @0/20/25 °C = 10.00 / 9.32 / 9.16 NLPM (몰부피 비)', () => {
+    expect(MFC_SLM).toBe(10);
+    expect(MFC_CASES.map((c) => c.nlpm.toFixed(2))).toEqual(['10.00', '9.32', '9.16']);
+    expect(10 * 22.414 / 24.055).toBeCloseTo(MFC_CASES[1].nlpm, 12);
+  });
+  it('wet-dry: 50 ppm wet @ H2O 18 % = 61.0 ppm dry', () => {
+    expect(WET_DRY.dry.toFixed(1)).toBe('61.0');
+  });
+  it('lel-meter: 100 %LEL = 5.0 vol% (IEC 4.4), 20 %LEL = 1.0 vol% = 10,000 ppm', () => {
+    expect(LFL_CH4).toBe(5);
+    expect(LFL_CH4_IEC).toBe(4.4);
+    expect(lelToVol(100)).toBe(5);
+    expect(lelToVol(20) * 10000).toBeCloseTo(10000, 9);
+    expect(lelToVol(10, LFL_CH4_IEC)).toBeCloseTo(0.44, 12);
+    expect([...LEL_ALARMS_EXAMPLE]).toEqual([10, 25]);
+  });
+  it('case-timeline · report-template 순서', () => {
+    expect(CASE_STEPS.map((s) => s.k)).toEqual(['증상', '데이터', '가설', '판별 측정', '원인', '조치', '검증']);
+    expect(REPORT_SECTIONS.map((s) => s.h)).toEqual(['요약', '현상', '데이터(기준 명시)', '가설·판별', '근본 원인', '조치', '검증', '재발 방지']);
+  });
+});

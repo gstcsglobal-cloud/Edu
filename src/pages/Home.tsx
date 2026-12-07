@@ -3,6 +3,17 @@ import { autoChem } from '../components/Formula';
 import { setLevel, useProgress } from '../lib/storage';
 import { LEVELS, LEVEL_SETTING_LABEL } from '../lib/level';
 import { dueQuestions } from '../lib/srs';
+import { hasSummary } from '../lib/summaries';
+
+// 도구는 한 묶음(2열 × 3줄) — 레슨 목록보다 위에서 자리를 덜 차지하게.
+const TOOLS: { href: string; name: string; ico: string }[] = [
+  { href: '#/calc', name: '연소 계산기', ico: '∑' },
+  { href: '#/sim', name: '화염 시뮬레이터', ico: '~' },
+  { href: '#/convert', name: '배기 변환기', ico: '⇄' },
+  { href: '#/glossary', name: '용어집', ico: '가' },
+  { href: '#/cert', name: '자격증 연습', ico: '✎' },
+  { href: '#/game', name: '반응식 게임', ico: '⚖' },
+];
 
 export function Home() {
   const progress = useProgress();
@@ -34,19 +45,30 @@ export function Home() {
         </p>
       </section>
 
-      <div className="home-actions">
-        <a className={`btn btn-wide ${due.length ? 'btn-primary' : ''}`} href="#/review" aria-disabled={due.length === 0}>
-          복습 {due.length}개
-        </a>
-        <a className="btn btn-wide" href="#/game">반응식 맞추기 게임</a>
-        <a className="btn btn-wide" href="#/cert">자격증 연습</a>
-        <a className="btn btn-wide" href="#/calc">연소 계산기</a>
-        <a className="btn btn-wide" href="#/sim">화염 온도 시뮬레이터</a>
-      </div>
+      <a className={`btn btn-wide review-btn ${due.length ? 'btn-primary' : ''}`} href="#/review" aria-disabled={due.length === 0}>
+        복습 {due.length}개
+      </a>
+
+      <nav className="tools" aria-label="도구">
+        <div className="tools-head">도구</div>
+        <div className="tool-grid">
+          {TOOLS.map((t) => (
+            <a key={t.href} className="tool-tile" href={t.href}>
+              <span className="tool-ico" aria-hidden="true">{t.ico}</span>
+              <span className="tool-name">{t.name}</span>
+            </a>
+          ))}
+        </div>
+      </nav>
 
       {CURRICULUM.map((part) => (
         <section key={part.part} className="part">
-          <h2 className="part-title"><span className="part-no">Part {part.part}</span> {part.title}</h2>
+          <div className="part-head">
+            <h2 className="part-title"><span className="part-no">Part {part.part}</span> {part.title}</h2>
+            <a className="sum-link" href={`#/summary/${part.part}`}>
+              한 장 요약{!hasSummary(part.part) && <span className="sum-link-sub"> · 준비 중</span>}
+            </a>
+          </div>
           <ol className="lesson-list">
             {part.items.map((it) => {
               const lesson = getLessonByNo(it.no);
@@ -88,6 +110,13 @@ export function Home() {
             <a className="tool-row" href="#/sim">
               <span className="tool-ico" aria-hidden="true">~</span>
               <span className="l-title">화염 온도 시뮬레이터<span className="l-min">{autoChem('N2 · CH4 · CDA 유량을 밀며 단열 화염 온도·λ 그래프')}</span></span>
+              <span className="chev" aria-hidden="true">›</span>
+            </a>
+          )}
+          {part.part === 4 && (
+            <a className="tool-row" href="#/convert">
+              <span className="tool-ico" aria-hidden="true">⇄</span>
+              <span className="l-title">배기 농도 변환기<span className="l-min">{autoChem('ppm ↔ mg/Nm³ ↔ g/h · wet/dry · O2 보정')}</span></span>
               <span className="chev" aria-hidden="true">›</span>
             </a>
           )}

@@ -17,6 +17,7 @@ export const VISUAL_IDS: readonly VisualId[] = [
   'air-pie', 'atom-lego', 'molecule-gallery', 'states', 'change-compare', 'mass-balance', 'balance-game',
   'mol-bridge', 'gas-piston', 'volume-ratio', 'energy-diagram', 'heat-vs-temp', 'arrhenius', 'equilibrium', 'redox', 'ph-scale', 'calculator',
   'fire-triangle', 'lng-composition', 'air-requirement', 'lambda-scale', 'flame-sim', 'dilution', 'co-quench', 'flammability', 'mechanism', 'nox-paths', 'pfc-destruction',
+  'mfc-units', 'wet-dry', 'converter', 'case-timeline', 'lel-meter', 'report-template',
 ];
 
 export function isCardKind(v: unknown): v is CardKind {

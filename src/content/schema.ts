@@ -54,7 +54,14 @@ export type VisualId =
   | 'flammability'     // 농도 축 위 LFL–UFL 범위(메탄 5–15 vol%), LOC
   | 'mechanism'        // 소수 반응식 → 수백 개 반응망(GRI-Mech 53종·325반응) 그림
   | 'nox-paths'        // 열적(Zeldovich)·즉발(Fenimore)·연료 NOx 경로
-  | 'pfc-destruction'; // CF4·NF3 분해 온도·생성물(HF) → 습식 스크러버
+  | 'pfc-destruction'  // CF4·NF3 분해 온도·생성물(HF) → 습식 스크러버
+  // Part 4
+  | 'mfc-units'        // MFC 표시값 → 기준상태(0/20/25 °C) 환산 · 가스 보정 계수 · 영점 이동
+  | 'wet-dry'          // 같은 배기를 습가스/건가스로 잰 농도 차이(수분 빼기)
+  | 'converter'        // ppm ↔ mg/Nm³ ↔ 절대량(g/h) · wet/dry · 표준산소 보정 변환기를 카드 안에 띄움
+  | 'case-timeline'    // 사례 연구: 증상 → 측정값 → 가설 → 확인 → 조치 흐름
+  | 'lel-meter'        // %LEL 눈금(0–100 %LEL = 0–LFL), 경보 단계, 리크 테스트 압력 강하
+  | 'report-template'; // 트러블슈팅 보고서 뼈대(현상·데이터·원인·조치·재발 방지)
 
 export interface QuizOption {
   text: string;
@@ -93,4 +100,22 @@ export interface GlossaryEntry {
   term: string;            // [[term]] 과 정확히 같은 글자
   plain: string;           // 쉬운 말 한두 문장
   lesson?: string;         // 처음 나온 레슨 id
+}
+
+/** 파트별 한 장 요약: src/content/summaries/P1.json … P4.json. 레슨을 다 본 뒤 «한눈에» 다시 훑는 화면. */
+export interface PartSummary {
+  part: 1 | 2 | 3 | 4;
+  title: string;
+  /** 이 파트를 한 문장으로 */
+  oneLine: string;
+  /** 레슨마다 핵심 2~4줄. 본문 규칙은 Card.body 와 같다([[용어]] 가능). */
+  lessons: { id: string; title: string; points: string[] }[];
+  /** 외워 둘 식 — formula 한 줄 + 뜻 한 줄 */
+  formulas: { formula: string; meaning: string }[];
+  /** 꼭 알아 둘 숫자 — 값·단위·조건·출처 */
+  numbers: { label: string; value: string; note?: string }[];
+  /** 자주 틀리는 함정 */
+  pitfalls: string[];
+  /** 자격증 연결: 라벨(CERTS 목록 글자) → 이 파트의 어느 레슨 */
+  exam: { cert: string; lessons: string[] }[];
 }
