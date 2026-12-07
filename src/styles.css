@@ -453,3 +453,26 @@ a.lesson-row:active { background: var(--panel-2); }
   .sum-chip { background: none; border: 1px solid #999; color: #000; min-height: 0; }
   a { color: inherit; text-decoration: none; }
 }
+
+/* PFC 처리 계산기 — 표는 390px 폭에 7칸이 들어가게 촘촘히(가로 넘침 없음). 넘치면 표 안에서만 밀린다. */
+.pfc { display: grid; gap: 12px; }
+.pfc > .topbar { margin-bottom: -4px; }
+.pfc-ref { color: var(--expert); font-weight: 600; }
+.pfc-eq { margin: 2px 0 0; font-weight: 800; font-size: 1rem; line-height: 1.5; }
+.pfc-stoich .calc-notes { padding-left: 1.1em; }
+.pfc-table-wrap { width: 100%; overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.pfc-table { width: 100%; border-collapse: collapse; font-size: 0.78rem; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.pfc-table caption { caption-side: top; text-align: left; padding: 8px 8px 4px; }
+.pfc-table th, .pfc-table td { padding: 6px 3px; text-align: right; border-top: 1px solid var(--line); white-space: nowrap; }
+.pfc-table thead th { font-size: 0.72rem; color: var(--muted); font-weight: 700; vertical-align: bottom; border-top: 0; }
+.pfc-table tbody th { font-weight: 800; padding-left: 8px; text-align: left; }
+.pfc-table td:last-child, .pfc-table th:last-child { padding-right: 8px; }
+.pfc-table .pfc-key { font-weight: 800; color: var(--flame); }
+.pfc-sub { display: block; font-size: 0.66rem; color: var(--muted); }
+.pfc-bad { text-align: center; color: var(--muted); }
+.pfc-chart { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 6px 6px 8px; }
+.pfc-chart svg { display: block; height: auto; }
+.pfc-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; padding: 0 6px; }
+.pfc-swatch { display: inline-block; width: 14px; height: 3px; border-radius: 2px; vertical-align: middle; }
+.pfc-notes h2 { margin-bottom: 4px; }
+.pfc-notes .calc-notes { display: grid; gap: 4px; }

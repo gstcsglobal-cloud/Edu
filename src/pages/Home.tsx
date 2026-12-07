@@ -5,11 +5,12 @@ import { LEVELS, LEVEL_SETTING_LABEL } from '../lib/level';
 import { dueQuestions } from '../lib/srs';
 import { hasSummary } from '../lib/summaries';
 
-// 도구는 한 묶음(2열 × 3줄) — 레슨 목록보다 위에서 자리를 덜 차지하게.
+// 도구는 한 묶음(2열 × 4줄) — 레슨 목록보다 위에서 자리를 덜 차지하게.
 const TOOLS: { href: string; name: string; ico: string }[] = [
   { href: '#/calc', name: '연소 계산기', ico: '∑' },
   { href: '#/sim', name: '화염 시뮬레이터', ico: '~' },
   { href: '#/convert', name: '배기 변환기', ico: '⇄' },
+  { href: '#/pfc', name: 'PFC 처리 계산기', ico: 'F' },
   { href: '#/glossary', name: '용어집', ico: '가' },
   { href: '#/cert', name: '자격증 연습', ico: '✎' },
   { href: '#/game', name: '반응식 게임', ico: '⚖' },
@@ -110,6 +111,13 @@ export function Home() {
             <a className="tool-row" href="#/sim">
               <span className="tool-ico" aria-hidden="true">~</span>
               <span className="l-title">화염 온도 시뮬레이터<span className="l-min">{autoChem('N2 · CH4 · CDA 유량을 밀며 단열 화염 온도·λ 그래프')}</span></span>
+              <span className="chev" aria-hidden="true">›</span>
+            </a>
+          )}
+          {part.part === 3 && (
+            <a className="tool-row" href="#/pfc">
+              <span className="tool-ico" aria-hidden="true">F</span>
+              <span className="l-title">PFC 처리 계산기<span className="l-min">{autoChem('CF4 등 PFC ppm · N2 유량별 필요 CH4 · CDA/O2 · HF 부하')}</span></span>
               <span className="chev" aria-hidden="true">›</span>
             </a>
           )}
