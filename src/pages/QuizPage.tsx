@@ -1,0 +1,67 @@
+import { useState } from 'react';
+import { getLesson, nextLesson } from '../content/load';
+import { QuestionView } from '../components/QuestionView';
+import { TopBar } from '../components/TopBar';
+import { markCompleted, updateProgress } from '../lib/storage';
+import { recordWrong } from '../lib/srs';
+
+export function QuizPage({ id }: { id: string }) {
+  const lesson = getLesson(id);
+  const [qi, setQi] = useState(0);
+  const [score, setScore] = useState(0);
+  const [done, setDone] = useState(false);
+
+  if (!lesson || lesson.quiz.length === 0) {
+    return (
+      <main className="page">
+        <TopBar title="퀴즈" />
+        <p className="empty">이 레슨의 퀴즈는 아직 준비 중이에요.</p>
+        <a className="btn btn-wide" href="#/">목록으로</a>
+      </main>
+    );
+  }
+
+  const total = lesson.quiz.length;
+  const quiz = lesson.quiz[qi];
+
+  const onAnswer = (correct: boolean) => {
+    if (correct) setScore((s) => s + 1);
+    else updateProgress((p) => ({ ...p, srs: recordWrong(p.srs, quiz.id, Date.now()) }));
+  };
+  const onNext = () => {
+    if (qi + 1 < total) { setQi(qi + 1); window.scrollTo(0, 0); return; }
+    markCompleted(lesson.id, score, total);
+    setDone(true);
+  };
+
+  if (done) {
+    const next = nextLesson(lesson.id);
+    const wrong = total - score;
+    return (
+      <main className="page">
+        <TopBar title={`${lesson.no}. ${lesson.title}`} />
+        <section className="result">
+          <div className="result-score">{score} / {total}</div>
+          <p>{score === total ? '모두 맞혔어요. 레슨 완료!' : `레슨 완료. 틀린 ${wrong}문항은 복습 목록에 넣었어요.`}</p>
+          <div className="stack">
+            {wrong > 0 && <a className="btn btn-primary btn-wide" href="#/review">지금 복습하기</a>}
+            {next && <a className={`btn btn-wide${wrong === 0 ? ' btn-primary' : ''}`} href={`#/lesson/${next.id}`}>다음 레슨: {next.title}</a>}
+            <button type="button" className="btn btn-wide" onClick={() => { setQi(0); setScore(0); setDone(false); }}>다시 풀기</button>
+            <a className="btn btn-wide" href="#/">목록으로</a>
+          </div>
+        </section>
+      </main>
+    );
+  }
+
+  return (
+    <main className="page">
+      <TopBar title={`${lesson.no}. ${lesson.title} 퀴즈`} back={`#/lesson/${lesson.id}`} backLabel="레슨" />
+      <div className="q-progress">
+        <span>문제 {qi + 1} / {total}</span>
+        <div className="bar"><div className="bar-fill" style={{ width: `${(qi / total) * 100}%` }} /></div>
+      </div>
+      <QuestionView key={quiz.id} quiz={quiz} onAnswer={onAnswer} onNext={onNext} nextLabel={qi + 1 < total ? '다음 문제' : '결과 보기'} />
+    </main>
+  );
+}
