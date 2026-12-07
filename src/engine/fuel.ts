@@ -33,7 +33,7 @@ export const CXHY: Readonly<Record<Combustible, { c: number; h: number }>> = {
 };
 
 /**
- * 몰질량 [g/mol] — IUPAC 2013 표준원자량(C 12.011, H 1.008, N 14.007, O 15.999)으로 합산.
+ * 몰질량 [g/mol] — C 12.011·N 14.007·O 15.999, H 는 1.00794(옛 IUPAC 값)로 합산한 값이다 — H 1.008 로 합하면 0.005 % 미만 크다(레슨 표기 44.097 등과의 차이는 이것).
  * units.MOLAR_MASS.CH4(16.043)와 같은 값이다.
  */
 export const FUEL_MOLAR_MASS: Readonly<Record<FuelComponent, number>> = {

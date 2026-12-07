@@ -1,10 +1,10 @@
 import { describe, it, expect } from 'vitest';
 import { load, fmt, shows, answerHas, optionHas, exampleHas } from './_p2b';
-import { R, o2Correct, ppmToMgNm3, MOLAR_MASS, REF_NORMAL } from '../../engine';
+import { R, o2Correct, O2_AIR_PCT_KR, ppmToMgNm3, MOLAR_MASS, REF_NORMAL } from '../../engine';
 import { balanced } from './_p3c';
 
 const { lesson, text } = load('L27');
-/** 국내 법령식(공기 O2 = 21). 엔진 o2Correct 는 20.9(EPA 관례). */
+/** 국내 법령식(공기 O2 = 21). 엔진 o2Correct 기본값은 20.9(EPA 관례), airPct 로 21 을 넘길 수 있다. */
 const corr21 = (c: number, oa: number, os: number) => (c * (21 - os)) / (21 - oa);
 const zel = (T1: number, T2: number) => Math.exp(38370 * (1 / T1 - 1 / T2));
 
@@ -18,6 +18,7 @@ describe('L27 NOx — 숫자 검산', () => {
     const c = corr21(40, 15, 4);
     expect(fmt(c, 1)).toBe('113.3');
     expect(fmt(o2Correct(40, 15, 4), 1)).toBe('114.6');
+    expect(fmt(o2Correct(40, 15, 4, O2_AIR_PCT_KR), 1)).toBe(fmt(c, 1)); // 엔진에 21 을 넘기면 법령식과 같다
     expect(MOLAR_MASS.NO2).toBe(46.006);
     expect(REF_NORMAL.vm).toBe(22.414);
     expect(fmt(ppmToMgNm3(1, MOLAR_MASS.NO2), 4)).toBe('2.0526');
@@ -28,7 +29,7 @@ describe('L27 NOx — 숫자 검산', () => {
     exampleHas(lesson, '표준산소 보정과', '114.6');
     answerHas(lesson, 'L27-q4', '113');
     optionHas(lesson, 'L27-q4', 0, fmt((40 * 6) / 17, 1)); // 14.1 (거꾸로)
-    optionHas(lesson, 'L27-q4', 2, String(Math.round((40 * 16) / 6))); // 107 (20 사용)
+    optionHas(lesson, 'L27-q4', 2, String(Math.round((40 * 16) / 5))); // 128 (21 대신 20 사용)
     optionHas(lesson, 'L27-q4', 3, String(Math.round((40 * 21) / 15))); // 56
   });
 
