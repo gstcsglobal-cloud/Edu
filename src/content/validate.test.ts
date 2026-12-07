@@ -2,6 +2,12 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { CARD_KINDS, VISUAL_IDS } from '../lib/kinds';
+
+// CONTENT_GUIDE.md §3 의 목록과 같은 글자 — 시험 이름이 제각각 적히면 «자격증별 모아 보기»가 갈라진다.
+const CERTS = [
+  '위험물산업기사 · 일반화학', '가스산업기사 · 연소공학', '가스기사 · 연소공학', '에너지관리기사 · 연소공학',
+  '대기환경기사 · 연소공학', '화공기사 · 공업합성/반응공학', '산업안전기사 · 화학설비 안전',
+];
 import { normalizeGlossary, termsIn } from '../lib/glossary';
 import type { Lesson } from './schema';
 
@@ -13,9 +19,22 @@ const lessons: { file: string; data: Lesson }[] = files.map((file) => ({
   file,
   data: JSON.parse(readFileSync(new URL(file, LESSON_DIR), 'utf8')) as Lesson,
 }));
-const glossaryTerms = new Set(
-  existsSync(GLOSSARY) ? normalizeGlossary(JSON.parse(readFileSync(GLOSSARY, 'utf8'))).map((g) => g.term) : [],
-);
+// 용어집 = glossary.json + glossary-parts/*.json (여러 작성자가 한 파일을 동시에 고쳐 서로 덮어쓰지 않게 나눠 쓴다)
+const PARTS_DIR = new URL('./glossary-parts/', import.meta.url);
+const glossarySources = [
+  ...(existsSync(GLOSSARY) ? [GLOSSARY] : []),
+  ...(existsSync(PARTS_DIR) ? readdirSync(PARTS_DIR).filter((f) => f.endsWith('.json')).sort().map((f) => new URL(f, PARTS_DIR)) : []),
+];
+const glossaryAll = glossarySources.flatMap((u) => normalizeGlossary(JSON.parse(readFileSync(u, 'utf8'))));
+const glossaryTerms = new Set(glossaryAll.map((g) => g.term));
+
+describe('glossary', () => {
+  it('no term is defined twice across glossary files', () => {
+    const seen = new Map<string, number>();
+    for (const g of glossaryAll) seen.set(g.term, (seen.get(g.term) ?? 0) + 1);
+    expect([...seen].filter(([, n]) => n > 1).map(([t]) => t), '중복 용어').toEqual([]);
+  });
+});
 
 describe('lesson content', () => {
   it('finds lesson files (0 is allowed while content is arriving)', () => {
@@ -47,9 +66,9 @@ describe('lesson content', () => {
         expect(Array.isArray(data.newTerms)).toBe(true);
       });
 
-      it('quiz has 3–5 questions, 3–4 options, answer in range, every why filled', () => {
+      it('quiz has 3–8 questions, 3–4 options, answer in range, every why filled', () => {
         expect(data.quiz.length).toBeGreaterThanOrEqual(3);
-        expect(data.quiz.length).toBeLessThanOrEqual(5);
+        expect(data.quiz.length).toBeLessThanOrEqual(8);
         for (const q of data.quiz) {
           expect(q.options.length, q.id).toBeGreaterThanOrEqual(3);
           expect(q.options.length, q.id).toBeLessThanOrEqual(4);
@@ -67,8 +86,30 @@ describe('lesson content', () => {
         }
       });
 
+      it('levels, worked examples and cert labels follow CONTENT_GUIDE', () => {
+        const LV = ['basic', 'deep', 'expert'];
+        for (const c of data.cards) {
+          if (c.level !== undefined) expect(LV, c.title).toContain(c.level);
+          if (c.kind === 'example') {
+            expect(Array.isArray(c.steps) && c.steps.length > 0, `${c.title}: steps`).toBe(true);
+            expect(typeof c.answer === 'string' && c.answer.trim().length > 0, `${c.title}: answer`).toBe(true);
+          }
+        }
+        for (const q of data.quiz) {
+          if (q.level !== undefined) expect(LV, q.id).toContain(q.level);
+          for (const c of q.cert ?? []) expect(CERTS, q.id).toContain(c);
+        }
+        // 심화·전문 층이 있는 레슨(Part 2부터)은 퀴즈도 층마다 있어야 한다 — 계단이 끊기지 않게.
+        if (data.cards.some((c) => c.level === 'deep' || c.level === 'expert')) {
+          const n = (l: string) => data.quiz.filter((q) => (q.level ?? 'basic') === l).length;
+          expect(n('basic'), 'basic 퀴즈').toBeGreaterThanOrEqual(3);
+          expect(n('deep'), 'deep 퀴즈').toBeGreaterThanOrEqual(2);
+          expect(n('expert'), 'expert 퀴즈').toBeGreaterThanOrEqual(1);
+        }
+      });
+
       it('every [[term]] in bodies exists in glossary.json', () => {
-        const missing = data.cards.flatMap((c) => termsIn(c.body)).filter((t) => !glossaryTerms.has(t));
+        const missing = data.cards.flatMap((c) => [c.body, ...(c.steps ?? [])].flatMap(termsIn)).filter((t) => !glossaryTerms.has(t));
         expect([...new Set(missing)], `용어집에 없는 용어`).toEqual([]);
       });
     });

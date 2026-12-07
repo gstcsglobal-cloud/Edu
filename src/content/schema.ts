@@ -1,8 +1,13 @@
 // 레슨 데이터 형식 — 콘텐츠(JSON)와 화면 코드가 서로 약속하는 단 한 곳.
-// 레슨 파일: src/content/lessons/LNN.json (NN = 01..34). 코드를 고치지 않고 내용만 바꿀 수 있게 한다.
+// 레슨 파일: src/content/lessons/LNN.json (NN = 01..35). 코드를 고치지 않고 내용만 바꿀 수 있게 한다.
 
 /** 카드 한 장 = 화면 한 장. 레슨은 «비유 → 시각 → 개념 → 수식 → 현장 적용» 순서로 카드를 늘어놓는다. */
-export type CardKind = 'analogy' | 'visual' | 'concept' | 'formula' | 'field' | 'summary';
+export type CardKind = 'analogy' | 'visual' | 'concept' | 'formula' | 'field' | 'summary' | 'example';
+
+/** 깊이 — 초등학생부터 박사·자격증까지 한 레슨 안에서 «계단»으로 올라간다.
+ *  basic: 아무 지식 없이 읽힌다(초·중학생) · deep: 고교~대학 일반화학, 자격증 필기 수준 ·
+ *  expert: 대학원·실무 전문가 수준(유도·한계·예외·현장 판단). 없으면 basic. 화면은 «기초만 / 심화까지 / 전문까지» 로 거른다. */
+export type Level = 'basic' | 'deep' | 'expert';
 
 export interface Card {
   kind: CardKind;
@@ -13,6 +18,10 @@ export interface Card {
   visual?: VisualId;
   /** kind='formula' 일 때 강조해 보일 식 한 줄(예: "CH4 + 2 O2 → CO2 + 2 H2O"). 아래첨자는 숫자를 자동으로 내린다. */
   formula?: string;
+  level?: Level;
+  /** kind='example'(풀이 예제): 문제(body) → 단계별 풀이(steps) → 답(answer). 숫자는 엔진·테스트로 검증된 값만. */
+  steps?: string[];
+  answer?: string;
 }
 
 export type VisualId =
@@ -22,7 +31,18 @@ export type VisualId =
   | 'states'           // 고체·액체·기체 입자 배치
   | 'change-compare'   // 물리 변화 vs 화학 변화
   | 'mass-balance'     // 반응 전후 저울
-  | 'balance-game';    // 반응식 맞추기 게임을 카드 안에 띄움
+  | 'balance-game'     // 반응식 맞추기 게임을 카드 안에 띄움
+  // Part 2
+  | 'mol-bridge'       // 낱개 ↔ 몰 ↔ 질량 ↔ 기체 부피 다리 그림
+  | 'gas-piston'       // 피스톤: 압력·부피·온도 (보일·샤를) — 슬라이더로 움직인다
+  | 'volume-ratio'     // CH4 1칸 + O2 2칸 → CO2 1칸 + H2O 2칸 (부피비 = 분자수비, LPM)
+  | 'energy-diagram'   // 반응 전후 에너지 언덕: 활성화 에너지·ΔH
+  | 'heat-vs-temp'     // 같은 열을 받아도 물·쇠의 온도 상승이 다르다 (비열)
+  | 'arrhenius'        // 온도에 따른 반응 속도 곡선 (지수)
+  | 'equilibrium'      // 시소/양방향 화살표: 정반응·역반응 속도가 같아진 상태, 고온 해리
+  | 'redox'            // 전자 주고받기·산화수 변화
+  | 'ph-scale'         // pH 0~14 막대, 현장 예(스크러버 세정수·HF·NaOH)
+  | 'calculator';      // 연소 계산기를 카드 안에 띄움
 
 export interface QuizOption {
   text: string;
@@ -36,14 +56,19 @@ export interface Quiz {
   question: string;
   options: QuizOption[];   // 3~4개
   answer: number;          // options 의 0-based 인덱스
+  level?: Level;
+  /** 계산 문제면 true — 화면이 «계산기 꺼내기»를 붙인다. */
+  calc?: boolean;
+  /** 관련 자격증 시험 범위(예: "가스기사 필기 · 연소공학", "대기환경기사 필기 · 연소공학"). 근거 있는 것만. */
+  cert?: string[];
 }
 
 export interface Lesson {
   id: string;              // "L01"
   part: 1 | 2 | 3 | 4;
-  no: number;              // 1..34
+  no: number;              // 1..35
   title: string;
-  minutes: number;         // 5~10
+  minutes: number;         // 기초 카드 기준 5~10분 (심화·전문 카드는 덧붙인다)
   /** 이 레슨이 처음 소개하는 용어 — 이전 레슨에서 배운 것만 써야 하므로 «새로 나온 말»을 밝혀 둔다. */
   newTerms: string[];
   cards: Card[];

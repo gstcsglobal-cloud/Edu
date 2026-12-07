@@ -1,7 +1,7 @@
 // 카드 종류·그림 id 의 «실행 시점» 목록 — schema.ts 는 타입만 있으므로 화면과 검사가 같은 목록을 쓰게 여기 둔다.
 import type { CardKind, VisualId } from '../content/schema';
 
-export const CARD_KINDS: readonly CardKind[] = ['analogy', 'visual', 'concept', 'formula', 'field', 'summary'];
+export const CARD_KINDS: readonly CardKind[] = ['analogy', 'visual', 'concept', 'formula', 'field', 'summary', 'example'];
 
 export const KIND_LABEL: Record<CardKind, string> = {
   analogy: '비유',
@@ -10,10 +10,12 @@ export const KIND_LABEL: Record<CardKind, string> = {
   formula: '수식',
   field: '현장',
   summary: '정리',
+  example: '풀이',
 };
 
 export const VISUAL_IDS: readonly VisualId[] = [
   'air-pie', 'atom-lego', 'molecule-gallery', 'states', 'change-compare', 'mass-balance', 'balance-game',
+  'mol-bridge', 'gas-piston', 'volume-ratio', 'energy-diagram', 'heat-vs-temp', 'arrhenius', 'equilibrium', 'redox', 'ph-scale', 'calculator',
 ];
 
 export function isCardKind(v: unknown): v is CardKind {

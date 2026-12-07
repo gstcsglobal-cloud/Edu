@@ -14,17 +14,17 @@ const TITLES: string[] = [
   // Part 2 (8–17)
   '몰', '기체 법칙과 22.4 L', '부피비=분자수비(LPM)', '화학량론', '발열 반응과 결합 에너지', '열과 온도(비열·발열량)',
   '반응 속도(아레니우스)', '평형과 해리', '산화·환원', '산과 염기',
-  // Part 3 (18–27)
+  // Part 3 (18–28)
   '연소 삼각형과 3T', '발열량 HHV/LHV와 LNG 조성', '이론 산소량·이론 공기량', '공기비 λ와 당량비 φ',
   '단열 화염 온도(공기 vs 순산소)', 'N2 희석', '불완전 연소와 CO', '연소 한계(LFL/UFL/LOC)',
   '반응 메커니즘(GRI-Mech·CHEMKIN)', 'NOx', 'PFC(CF4·NF3) 분해',
-  // Part 4 (28–34)
+  // Part 4 (29–35)
   'MFC와 단위(LPM·SLM·표준상태·영점)', '배기 측정(ppm·wet/dry·희석 보정)', '산소 기준 보정',
   '사례: N2 200 LPM·저화력·CO 1000 ppm', '사례: CDA 차단 시 CO 감소', '안전(LNG 누설·LEL·리크 테스트·인터록)', '트러블슈팅 보고서 쓰기',
 ];
 
-// ⚠ 요청 목록은 «34개»라 했지만 Part 3 에 제목이 11개라 실제로는 35개다. 제목을 버리지 않고 이어 번호를 매긴다
-// (Part 3 = 18–28, Part 4 = 29–35). 레슨 JSON 의 no 가 다르면 그 레슨 제목이 그 자리에 우선 보인다.
+// 35강 확정(사용자 결정 — 처음 목록은 «34»라 했지만 Part 3 제목이 11개라 버리지 않고 35강으로 간다).
+// Part 3 = 18–28, Part 4 = 29–35. 레슨 JSON 의 no 가 다르면 그 레슨 제목이 그 자리에 우선 보인다.
 const PART_SIZES = [7, 10, 11, 7];
 function partOf(no: number): 1 | 2 | 3 | 4 {
   let acc = 0;
@@ -66,8 +66,13 @@ export function nextLesson(id: string): Lesson | undefined {
   return i >= 0 ? lessons[i + 1] : undefined;
 }
 
-const glossaryMods = import.meta.glob('./glossary.json', { eager: true, import: 'default' }) as Record<string, unknown>;
-export const glossaryList: GlossaryEntry[] = normalizeGlossary(Object.values(glossaryMods)[0]);
+// 용어집은 glossary.json + glossary-parts/*.json 을 합친다(작성자별로 나눠 쓴 파일). 같은 용어는 먼저 나온 것이 이긴다.
+const glossaryMods = import.meta.glob(['./glossary.json', './glossary-parts/*.json'], { eager: true, import: 'default' }) as Record<string, unknown>;
+export const glossaryList: GlossaryEntry[] = (() => {
+  const keys = Object.keys(glossaryMods).sort((a, b) => (a === './glossary.json' ? -1 : b === './glossary.json' ? 1 : a.localeCompare(b)));
+  const seen = new Set<string>();
+  return keys.flatMap((k) => normalizeGlossary(glossaryMods[k])).filter((g) => (seen.has(g.term) ? false : (seen.add(g.term), true)));
+})();
 export const glossary: Map<string, GlossaryEntry> = new Map(glossaryList.map((g) => [g.term, g]));
 
 export interface QuizRef { quiz: Quiz; lesson: Lesson }
