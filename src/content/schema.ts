@@ -42,7 +42,19 @@ export type VisualId =
   | 'equilibrium'      // 시소/양방향 화살표: 정반응·역반응 속도가 같아진 상태, 고온 해리
   | 'redox'            // 전자 주고받기·산화수 변화
   | 'ph-scale'         // pH 0~14 막대, 현장 예(스크러버 세정수·HF·NaOH)
-  | 'calculator';      // 연소 계산기를 카드 안에 띄움
+  | 'calculator'       // 연소 계산기를 카드 안에 띄움
+  // Part 3
+  | 'fire-triangle'    // 연소 삼각형(연료·산소·점화원) + 3T(온도·시간·혼합)
+  | 'lng-composition'  // LNG 조성 막대(메탄·에탄·프로판·부탄·N2)와 HHV/LHV 비교
+  | 'air-requirement'  // 연료 1 → 산소 2 → 공기 9.52 상자 그림(이론 산소·공기량)
+  | 'lambda-scale'     // λ 눈금: 연료 과잉 ← 1 → 공기 과잉, φ = 1/λ, 배기 O2·CO 경향
+  | 'flame-sim'        // 슬라이더 시뮬레이터(N2·연료·CDA 유량 → 단열 화염 온도 그래프)를 카드 안에 띄움
+  | 'dilution'         // N2 가 열을 «나눠 가져» 온도가 내려가는 그림
+  | 'co-quench'        // 차가운 벽·희석으로 OH 가 사라져 CO → CO2 산화가 멈추는 그림
+  | 'flammability'     // 농도 축 위 LFL–UFL 범위(메탄 5–15 vol%), LOC
+  | 'mechanism'        // 소수 반응식 → 수백 개 반응망(GRI-Mech 53종·325반응) 그림
+  | 'nox-paths'        // 열적(Zeldovich)·즉발(Fenimore)·연료 NOx 경로
+  | 'pfc-destruction'; // CF4·NF3 분해 온도·생성물(HF) → 습식 스크러버
 
 export interface QuizOption {
   text: string;

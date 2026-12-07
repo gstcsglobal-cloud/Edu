@@ -18,6 +18,9 @@ describe('L09 기체 법칙 — 숫자 검산', () => {
     expect(fmt(1000 / REF_NORMAL.vm, 1)).toBe('44.6');
     expect(text).toContain('44.6 mol');
     expect(P_STD).toBe(101325);
+    // SATP(25 °C·1 bar = 100 kPa) 몰부피 24.790 — 101.325 kPa 값(24.465)과 구별
+    expect(fmt(molarVolume(298.15, 100000), 3)).toBe('24.790');
+    expect(text).toContain('24.790');
   });
 
   it('예제 1: 25 °C 100 L → 91.61 NL', () => {

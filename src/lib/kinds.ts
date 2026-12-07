@@ -16,6 +16,7 @@ export const KIND_LABEL: Record<CardKind, string> = {
 export const VISUAL_IDS: readonly VisualId[] = [
   'air-pie', 'atom-lego', 'molecule-gallery', 'states', 'change-compare', 'mass-balance', 'balance-game',
   'mol-bridge', 'gas-piston', 'volume-ratio', 'energy-diagram', 'heat-vs-temp', 'arrhenius', 'equilibrium', 'redox', 'ph-scale', 'calculator',
+  'fire-triangle', 'lng-composition', 'air-requirement', 'lambda-scale', 'flame-sim', 'dilution', 'co-quench', 'flammability', 'mechanism', 'nox-paths', 'pfc-destruction',
 ];
 
 export function isCardKind(v: unknown): v is CardKind {
