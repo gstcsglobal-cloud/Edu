@@ -2,7 +2,9 @@ import { useState } from 'react';
 import { getLesson, nextLesson } from '../content/load';
 import { QuestionView } from '../components/QuestionView';
 import { TopBar } from '../components/TopBar';
-import { markCompleted, updateProgress } from '../lib/storage';
+import { markCompleted, updateProgress, useProgress } from '../lib/storage';
+import { filterByLevel } from '../lib/level';
+import { lessonLevel } from '../lib/lessonLevel';
 import { recordWrong } from '../lib/srs';
 
 export function QuizPage({ id }: { id: string }) {
@@ -10,8 +12,15 @@ export function QuizPage({ id }: { id: string }) {
   const [qi, setQi] = useState(0);
   const [score, setScore] = useState(0);
   const [done, setDone] = useState(false);
+  const globalLevel = useProgress().prefs.level;
+  // 시작할 때 고른 깊이로 문항 목록을 고정한다(푸는 도중 설정이 바뀌어도 번호가 흔들리지 않게).
+  const [questions] = useState(() => {
+    const all = Array.isArray(lesson?.quiz) ? lesson.quiz : [];
+    const f = filterByLevel(all, lessonLevel(id, globalLevel));
+    return f.length ? f : all;
+  });
 
-  if (!lesson || lesson.quiz.length === 0) {
+  if (!lesson || questions.length === 0) {
     return (
       <main className="page">
         <TopBar title="퀴즈" />
@@ -21,8 +30,8 @@ export function QuizPage({ id }: { id: string }) {
     );
   }
 
-  const total = lesson.quiz.length;
-  const quiz = lesson.quiz[qi];
+  const total = questions.length;
+  const quiz = questions[qi];
 
   const onAnswer = (correct: boolean) => {
     if (correct) setScore((s) => s + 1);

@@ -2,6 +2,8 @@
 // 사생활 보호 모드·용량 초과·깨진 JSON 이어도 절대 던지지 않는다: 메모리 사본으로 계속 돌아간다.
 import { useSyncExternalStore } from 'react';
 import { sanitizeSrs, type SrsState } from './srs';
+import type { Level } from '../content/schema';
+import { isLevel } from './level';
 
 export const STORAGE_KEY = 'chemlab.v1';
 
@@ -14,10 +16,33 @@ export interface Progress {
   best: Record<string, BestScore>;
   /** 문항 id → 라이트너 상자 */
   srs: SrsState;
+  /** 화면 설정 — 깊이 계단·계산기 입력. 옛 저장본에는 없으므로 sanitize 가 기본값을 채운다. */
+  prefs: Prefs;
+}
+
+/** 계산기 입력(LPM, 0 °C·1 atm 기준). */
+export interface CalcInputs { fuel: number; o2: number; cda: number; n2: number }
+export interface Prefs { level: Level; calc: CalcInputs }
+
+export const DEFAULT_CALC: CalcInputs = { fuel: 10, o2: 0, cda: 95.24, n2: 0 };
+
+function sanitizePrefs(raw: unknown): Prefs {
+  const out: Prefs = { level: 'basic', calc: { ...DEFAULT_CALC } };
+  if (!raw || typeof raw !== 'object') return out;
+  const o = raw as Record<string, unknown>;
+  if (isLevel(o.level)) out.level = o.level;
+  if (o.calc && typeof o.calc === 'object') {
+    const c = o.calc as Record<string, unknown>;
+    for (const k of ['fuel', 'o2', 'cda', 'n2'] as const) {
+      const v = c[k];
+      if (typeof v === 'number' && Number.isFinite(v) && v >= 0) out.calc[k] = v;
+    }
+  }
+  return out;
 }
 
 export function emptyProgress(): Progress {
-  return { v: 1, completed: {}, best: {}, srs: {} };
+  return { v: 1, completed: {}, best: {}, srs: {}, prefs: sanitizePrefs(null) };
 }
 
 function sanitize(raw: unknown): Progress {
@@ -36,6 +61,7 @@ function sanitize(raw: unknown): Progress {
     }
   }
   p.srs = sanitizeSrs(o.srs);
+  p.prefs = sanitizePrefs(o.prefs);
   return p;
 }
 
@@ -99,6 +125,14 @@ export function markCompleted(lessonId: string, correct: number, total: number, 
       best: better && total > 0 ? { ...p.best, [lessonId]: { correct, total } } : p.best,
     };
   });
+}
+
+export function setLevel(level: Level): void {
+  updateProgress((p) => ({ ...p, prefs: { ...p.prefs, level } }));
+}
+
+export function setCalcInputs(calc: CalcInputs): void {
+  updateProgress((p) => ({ ...p, prefs: { ...p.prefs, calc: sanitizePrefs({ calc }).calc } }));
 }
 
 /** 시험용 — 메모리 사본을 버리고 저장소에서 다시 읽게 한다. */

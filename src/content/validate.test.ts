@@ -7,6 +7,7 @@ import { CARD_KINDS, VISUAL_IDS } from '../lib/kinds';
 const CERTS = [
   '위험물산업기사 · 일반화학', '가스산업기사 · 연소공학', '가스기사 · 연소공학', '에너지관리기사 · 연소공학',
   '대기환경기사 · 연소공학', '화공기사 · 공업합성/반응공학', '산업안전기사 · 화학설비 안전',
+  '대기관리기술사', '가스기술사', '화공안전기술사',
 ];
 import { normalizeGlossary, termsIn } from '../lib/glossary';
 import type { Lesson } from './schema';

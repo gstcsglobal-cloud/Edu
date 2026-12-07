@@ -1,7 +1,10 @@
 // 문항 하나 — 보기를 누르면 바로 정오와 그 보기의 해설, 틀렸으면 정답 해설까지.
-import { useState } from 'react';
+import { useCallback, useState } from 'react';
 import type { Quiz } from '../content/schema';
 import { InlineText } from './RichText';
+import { CertChips, LevelChip } from './Chips';
+import { Sheet } from './Sheet';
+import { Calculator } from './Calculator';
 
 export function QuestionView({ quiz, onAnswer, onNext, nextLabel = '다음' }: {
   quiz: Quiz;
@@ -10,6 +13,8 @@ export function QuestionView({ quiz, onAnswer, onNext, nextLabel = '다음' }: {
   nextLabel?: string;
 }) {
   const [picked, setPicked] = useState<number | null>(null);
+  const [calcOpen, setCalcOpen] = useState(false);
+  const closeCalc = useCallback(() => setCalcOpen(false), []);
   const answered = picked !== null;
   const correct = picked === quiz.answer;
 
@@ -21,7 +26,12 @@ export function QuestionView({ quiz, onAnswer, onNext, nextLabel = '다음' }: {
 
   return (
     <div className="question">
+      <LevelChip level={quiz.level} />
       <p className="q-text"><InlineText text={quiz.question} /></p>
+      <CertChips cert={quiz.cert} />
+      {quiz.calc === true && (
+        <button type="button" className="btn btn-calc" onClick={() => setCalcOpen(true)}>계산기 열기</button>
+      )}
       <div className="options">
         {quiz.options.map((o, i) => {
           let cls = 'option';
@@ -50,6 +60,7 @@ export function QuestionView({ quiz, onAnswer, onNext, nextLabel = '다음' }: {
           <button type="button" className="btn btn-primary btn-wide" onClick={onNext}>{nextLabel}</button>
         </div>
       )}
+      {calcOpen && <Sheet title="연소 계산기" onClose={closeCalc}><Calculator /></Sheet>}
     </div>
   );
 }

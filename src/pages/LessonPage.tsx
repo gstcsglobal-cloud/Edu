@@ -7,16 +7,27 @@ import { RichText } from '../components/RichText';
 import { Formula } from '../components/Formula';
 import { Visual } from '../components/Visual';
 import { TopBar } from '../components/TopBar';
-import { markCompleted } from '../lib/storage';
+import { markCompleted, useProgress } from '../lib/storage';
+import { filterByLevel, nextLevelReveal, LEVEL_CHIP } from '../lib/level';
+import { lessonLevel, raiseLessonLevel } from '../lib/lessonLevel';
+import { LevelChip } from '../components/Chips';
+import { WorkedExample } from '../components/WorkedExample';
+import type { Level } from '../content/schema';
 
 export function LessonPage({ id }: { id: string }) {
   const lesson = getLesson(id);
   const [idx, setIdx] = useState(0);
+  const globalLevel = useProgress().prefs.level;
+  const [, bumpLocal] = useState(0);
+  const level = lessonLevel(id, globalLevel);
   const start = useRef<{ x: number; y: number } | null>(null);
 
   useEffect(() => { window.scrollTo(0, 0); }, [idx]);
 
-  const total = lesson?.cards.length ?? 0;
+  const allCards = Array.isArray(lesson?.cards) ? lesson.cards : [];
+  const cards = filterByLevel(allCards, level);
+  const reveal = nextLevelReveal(allCards, level);
+  const total = cards.length;
   const go = (d: number) => setIdx((i) => Math.max(0, Math.min(total - 1, i + d)));
 
   useEffect(() => {
@@ -48,8 +59,21 @@ export function LessonPage({ id }: { id: string }) {
     );
   }
 
-  const card = lesson.cards[Math.min(idx, total - 1)];
-  const last = idx >= total - 1;
+  const cur = Math.min(idx, total - 1);
+  const card = cards[cur];
+  const last = cur >= total - 1;
+  // «기초 카드의 끝» = 마지막 기초 카드(대개 정리 카드). 거기서 숨은 심화·전문 카드를 열어 준다.
+  const lastBasicIdx = cards.reduce((acc, c, i) => ((c.level ?? 'basic') === 'basic' ? i : acc), -1);
+  const showReveal = reveal && (cur === lastBasicIdx || last);
+
+  const raise = (to: Level) => {
+    raiseLessonLevel(lesson.id, to);
+    const before = new Set(cards);
+    const after = filterByLevel(allCards, lessonLevel(lesson.id, globalLevel));
+    const first = after.findIndex((c) => !before.has(c));
+    bumpLocal((n) => n + 1);
+    setIdx(first >= 0 ? first : cur);
+  };
 
   const onDown = (e: RPointerEvent<HTMLElement>) => {
     const t = e.target as Element;
@@ -69,21 +93,30 @@ export function LessonPage({ id }: { id: string }) {
   return (
     <main className="page lesson">
       <TopBar title={`${lesson.no}. ${lesson.title}`} />
-      <div className="dots" role="progressbar" aria-valuemin={1} aria-valuemax={total} aria-valuenow={idx + 1} aria-label={`카드 ${idx + 1} / ${total}`}>
-        {lesson.cards.map((_, i) => (
-          <button key={i} type="button" className={`dot${i === idx ? ' on' : i < idx ? ' past' : ''}`} onClick={() => setIdx(i)} aria-label={`${i + 1}번 카드`} />
+      <div className="dots" role="progressbar" aria-valuemin={1} aria-valuemax={total} aria-valuenow={cur + 1} aria-label={`카드 ${cur + 1} / ${total}`}>
+        {cards.map((c, i) => (
+          <button key={i} type="button" className={`dot${i === cur ? ' on' : i < cur ? ' past' : ''}${c.level && c.level !== 'basic' ? ` dot-${c.level}` : ''}`} onClick={() => setIdx(i)} aria-label={`${i + 1}번 카드${c.level && c.level !== 'basic' ? ` (${LEVEL_CHIP[c.level as Level] ?? ''})` : ''}`} />
         ))}
       </div>
 
-      <article className="card" onPointerDown={onDown} onPointerUp={onUp} onPointerCancel={() => { start.current = null; }} key={idx}>
+      <article className="card" onPointerDown={onDown} onPointerUp={onUp} onPointerCancel={() => { start.current = null; }} key={`${cur}-${level}`}>
         <div className="card-head">
-          <span className={`kind kind-${card.kind}`}>{KIND_LABEL[card.kind] ?? card.kind}</span>
-          <span className="muted small">{idx + 1} / {total}</span>
+          <span className="chips-row">
+            <span className={`kind kind-${card.kind}`}>{KIND_LABEL[card.kind] ?? card.kind}</span>
+            <LevelChip level={card.level} />
+          </span>
+          <span className="muted small">{cur + 1} / {total}</span>
         </div>
         <h2 className="card-title">{card.title}</h2>
         {card.visual && <Visual id={card.visual} />}
         {card.formula && <div className="formula" aria-label={card.formula}><Formula text={card.formula} /></div>}
-        <RichText text={card.body} />
+        {card.kind === 'example' ? <WorkedExample card={card} /> : <RichText text={card.body ?? ''} />}
+
+        {showReveal && reveal && (
+          <button type="button" className={`btn btn-wide btn-deeper lvb-${reveal.level}`} onClick={() => raise(reveal.level)}>
+            {reveal.level === 'expert' ? '전문으로' : '심화로'} 더 들어가기 ({reveal.count}장)
+          </button>
+        )}
 
         {last && (
           <div className="card-end">
@@ -103,7 +136,7 @@ export function LessonPage({ id }: { id: string }) {
       </article>
 
       <nav className="pager">
-        <button type="button" className="btn" onClick={() => go(-1)} disabled={idx === 0}>‹ 이전</button>
+        <button type="button" className="btn" onClick={() => go(-1)} disabled={cur === 0}>‹ 이전</button>
         <button type="button" className="btn btn-primary" onClick={() => go(1)} disabled={last}>다음 ›</button>
       </nav>
     </main>

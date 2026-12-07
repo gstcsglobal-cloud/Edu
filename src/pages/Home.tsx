@@ -1,5 +1,7 @@
 import { CURRICULUM, CURRICULUM_COUNT, getLessonByNo, findQuiz, lessons } from '../content/load';
-import { useProgress } from '../lib/storage';
+import { autoChem } from '../components/Formula';
+import { setLevel, useProgress } from '../lib/storage';
+import { LEVELS, LEVEL_SETTING_LABEL } from '../lib/level';
 import { dueQuestions } from '../lib/srs';
 
 export function Home() {
@@ -15,11 +17,30 @@ export function Home() {
         <p className="muted small">완료 {doneCount} / {CURRICULUM_COUNT} 레슨</p>
       </header>
 
+      <section className="level-set" aria-label="공부 깊이">
+        <div className="level-set-head">공부 깊이</div>
+        <div className="seg" role="radiogroup" aria-label="공부 깊이">
+          {LEVELS.map((lv) => (
+            <button key={lv} type="button" role="radio" aria-checked={progress.prefs.level === lv}
+              className={`seg-btn seg-${lv}${progress.prefs.level === lv ? ' on' : ''}`} onClick={() => setLevel(lv)}>
+              {LEVEL_SETTING_LABEL[lv]}
+            </button>
+          ))}
+        </div>
+        <p className="muted small level-hint">
+          {progress.prefs.level === 'basic' ? '처음이라면 기초만. 레슨 끝에서 심화 카드를 펼칠 수 있어요.'
+            : progress.prefs.level === 'deep' ? '자격증 필기 수준의 풀이 예제와 함정까지 보여요.'
+            : '가정·한계·현장 판단까지 모두 보여요.'}
+        </p>
+      </section>
+
       <div className="home-actions">
         <a className={`btn btn-wide ${due.length ? 'btn-primary' : ''}`} href="#/review" aria-disabled={due.length === 0}>
           복습 {due.length}개
         </a>
         <a className="btn btn-wide" href="#/game">반응식 맞추기 게임</a>
+        <a className="btn btn-wide" href="#/calc">연소 계산기</a>
+        <a className="btn btn-wide" href="#/cert">자격증 연습</a>
       </div>
 
       {CURRICULUM.map((part) => (
@@ -55,6 +76,13 @@ export function Home() {
               );
             })}
           </ol>
+          {(part.part === 2 || part.part === 3) && (
+            <a className="tool-row" href="#/calc">
+              <span className="tool-ico" aria-hidden="true">∑</span>
+              <span className="l-title">연소 계산기<span className="l-min">{autoChem('CH4 · O2 · CDA · N2 LPM → λ · kW · 배기 · 화염 온도')}</span></span>
+              <span className="chev" aria-hidden="true">›</span>
+            </a>
+          )}
         </section>
       ))}
     </main>
