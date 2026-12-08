@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { AW, load, card, quiz, correct, text, shows } from './_lesson';
+import type { Card, Why } from '../schema';
 
 const L = load('L03');
 
@@ -48,5 +49,20 @@ describe('L03 숫자', () => {
       const raw = JSON.stringify(load(id)).replace(/«(에테인|프로페인|뷰테인)»/g, '');
       expect(raw, id).not.toMatch(/에테인|프로페인|뷰테인/);
     }
+  });
+});
+
+// «왜?» 꼬리물기 글자 — 카드 하나의 질문·답 전체(깊이 무관)
+const whyAll = (c: Card): string => {
+  const walk = (w: Why): string[] => [w.q, w.a, ...(w.more ?? []).flatMap(walk)];
+  return (c.whys ?? []).flatMap(walk).join('\n');
+};
+
+describe('L03 «왜?» 꼬리물기 숫자', () => {
+  it('에탄올 78.4 °C vs 다이메틸에터 −24.8 °C → 100 °C 넘게 차이', () => {
+    expect(78.4 - -24.8).toBeGreaterThan(100);
+    const t = whyAll(card(L, '이성질체'));
+    expect(t).toContain('100 °C 넘게');
+    expect(t).toContain('78.4 vs −24.8');
   });
 });

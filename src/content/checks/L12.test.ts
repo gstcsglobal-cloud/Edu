@@ -90,3 +90,24 @@ describe('L12 반응열·결합 에너지 — 숫자 검산', () => {
     expect(rel).toBeLessThan(5e-10);
   });
 });
+
+// «왜?» 꼬리물기 답에 새로 쓴 숫자 — 다시 계산해 답 글자와 대조한다
+describe('L12 «왜?» 답의 숫자', () => {
+  type W = { q: string; a: string; more?: W[] };
+  const whyText = (ws: W[] = []): string => ws.map((w) => w.q + '\n' + w.a + '\n' + whyText(w.more)).join('\n');
+  const wt = lesson.cards.map((c) => whyText(c.whys as W[] | undefined)).join('\n');
+
+  it('메탄 LHV ÷ O2 2 mol ≈ 401 kJ/mol-O2', () => {
+    expect(fmt(LHV_CH4_KJ_MOL / 2, 0)).toBe('401');
+    expect(wt).toContain('802.3 ÷ 2 ≈ 401 kJ');
+  });
+
+  it('물 응축열 88.0 ÷ 2 = 44.0 kJ/mol', () => {
+    expect(fmt((HHV_CH4_KJ_MOL - LHV_CH4_KJ_MOL) / 2, 1)).toBe('44.0');
+    expect(wt).toContain('44.0 kJ');
+  });
+
+  it('메탄 자연발화 약 537 °C (CONTENT_GUIDE §4 같은 글자)', () => {
+    expect(wt).toContain('약 537 °C');
+  });
+});

@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { load, fmt, shows, answerHas, optionHas, exampleHas } from './_p2b';
-import { adiabaticFlame, combustion, firingKW, LHV_CH4_KJ_MOL, REF_NORMAL } from '../../engine';
+import { R as RGAS, adiabaticFlame, combustion, firingKW, LHV_CH4_KJ_MOL, REF_NORMAL } from '../../engine';
 
 const { lesson, text } = load('L23');
 const run = (n2: number, cda = 95.24) => combustion({ fuelLpm: 10, o2Lpm: 0, cdaLpm: cda, n2Lpm: n2 });
@@ -90,5 +90,30 @@ describe('L23 N2 희석 — 숫자 검산', () => {
     shows(text, '엔진 약 1,484 K');
     expect(3.28).toBeLessThan(5);
     expect(6.55).toBeLessThan(12);
+  });
+});
+
+// «왜?» 꼬리물기에 새로 쓴 숫자 검산 (CONTENT_GUIDE §7)
+describe('L23 «왜?» 숫자', () => {
+  const W = JSON.stringify(lesson.cards.map((c) => c.whys ?? []));
+  it('상승분 약 2,027 K → 약 823 K (약 2.5분의 1) · 몰수 약 2.9배', () => {
+    const r0 = run(0), r2 = run(200);
+    const d0 = r0.flameK - 298.15, d2 = r2.flameK - 298.15;
+    expect(Math.round(d0)).toBe(2027);
+    expect(Math.round(d2)).toBe(823);
+    expect(fmt(d0 / d2, 1)).toBe('2.5');
+    expect(fmt(305.24 / 105.24, 1)).toBe('2.9');
+    for (const s of ['약 2,027 K', '약 823 K', '약 2.5분의 1', '약 2.9배']) shows(W, s);
+  });
+  it('아르곤 cp = 5/2 R ≈ 20.8 J/mol·K · N≡N 약 945 kJ/mol', () => {
+    expect(fmt(2.5 * RGAS, 1)).toBe('20.8');
+    for (const s of ['약 20.8 J/mol·K', '약 945 kJ/mol']) shows(W, s);
+  });
+  it('N2 희석 되돌리기: 10.6 ppm × 310 ÷ 110 ≈ 30 ppm', () => {
+    const co = 30 * 110 / 310;
+    expect(fmt(co, 1)).toBe('10.6');
+    expect(Math.round(co * 310 / 110)).toBe(30);
+    expect(Math.round(10.6 * 310 / 110)).toBe(30);
+    shows(W, '10.6 ppm × 310 ÷ 110 ≈ 30 ppm');
   });
 });

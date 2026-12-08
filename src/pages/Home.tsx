@@ -12,6 +12,7 @@ const TOOLS: { href: string; name: string; ico: string }[] = [
   { href: '#/convert', name: '배기 변환기', ico: '⇄' },
   { href: '#/pfc', name: 'PFC 처리 계산기', ico: 'F' },
   { href: '#/glossary', name: '용어집', ico: '가' },
+  { href: '#/whys', name: '왜? 모아 보기', ico: '?' },
   { href: '#/cert', name: '자격증 연습', ico: '✎' },
   { href: '#/game', name: '반응식 게임', ico: '⚖' },
 ];

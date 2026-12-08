@@ -145,3 +145,29 @@ describe('L19 발열량·LNG 조성 — 숫자 검산', () => {
     shows(text, `1.15 × 2.00 ÷ 2.20 ≈ **${fmt(1.15 * 2 / o0, 2)}**`);
   });
 });
+
+// «왜?» 꼬리물기에 새로 쓴 숫자 검산 (CONTENT_GUIDE §7)
+describe('L19 «왜?» 숫자', () => {
+  const W = JSON.stringify(lesson.cards.map((c) => c.whys ?? []));
+  it('메탄 HHV − LHV = 2 × 44.0 = 88.0 · HHV/LHV 약 11 %', () => {
+    expect(fmt(HHV_CH4_KJ_MOL - LHV_CH4_KJ_MOL, 1)).toBe('88.0');
+    expect(fmt(2 * (DHF.H2O_g - DHF.H2O_l), 1)).toBe('88.0');
+    expect(Math.round((HHV_CH4_KJ_MOL / LHV_CH4_KJ_MOL - 1) * 100)).toBe(11);
+    for (const s of ['2 × 44.0 = 88.0', '890.3 − 802.3 = 88.0', '약 11 %']) shows(W, s);
+  });
+  it('수소 LHV 241.8 kJ/mol · HHV 가 약 18 % 큼 · 약 120 MJ/kg · 약 10.8 MJ/Nm³ · 탄소 약 32.8 MJ/kg', () => {
+    const lhvH2 = -DHF.H2O_g, hhvH2 = -DHF.H2O_l;
+    expect(fmt(lhvH2, 1)).toBe('241.8');
+    expect(Math.round((hhvH2 / lhvH2 - 1) * 100)).toBe(18);
+    expect(Math.round(lhvH2 / (2 * AW.H))).toBe(120);
+    expect(fmt(lhvH2 / VM, 1)).toBe('10.8');
+    expect(fmt(-DHF.CO2 / AW.C, 1)).toBe('32.8');
+    for (const s of ['241.8 kJ/mol', '약 18 %', '약 120 MJ', '약 10.8 MJ', '약 32.8 MJ']) shows(W, s);
+  });
+  it('100 °C 물 1 g → 1기압 수증기 약 1.7 L', () => {
+    const molarMassH2O = 2 * AW.H + 15.999;
+    const L = (1 / molarMassH2O) * VM * (373.15 / 273.15);
+    expect(fmt(L, 1)).toBe('1.7');
+    shows(W, '약 1.7 L');
+  });
+});

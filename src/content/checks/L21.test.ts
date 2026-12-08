@@ -143,3 +143,21 @@ describe('L21 공기비·당량비 — 숫자 검산', () => {
     expect(fmt(combustion({ fuelLpm: 10, o2Lpm: 0, cdaLpm: 110, n2Lpm: 200 }).o2DryPct, 2)).toBe(fmt(pct, 2));
   });
 });
+
+// «왜?» 꼬리물기에 새로 쓴 숫자 검산 (CONTENT_GUIDE §7)
+describe('L21 «왜?» 숫자', () => {
+  const W = JSON.stringify(lesson.cards.map((c) => c.whys ?? []));
+  it('간이식 유도: O2 = 21(λ−1)/λ ⇔ λ = 21/(21 − O2)', () => {
+    for (const L of [1.05, 1.155, 1.5]) {
+      const o2 = (21 * (L - 1)) / L;
+      expect(21 / (21 - o2)).toBeCloseTo(L, 12);
+    }
+    shows(W, '21 × (λ − 1) ÷ λ');
+  });
+  it('0 °C/20 °C 몰수비 0.932 · (나) 21.8 ÷ 20 = 1.09 · 희석 후 간이식 1.05 · 습 2.50 %', () => {
+    expect(fmt(REF_NORMAL.vm / REF_20C.vm, 3)).toBe('0.932');
+    expect(fmt((5 + 80 * 0.21) / 20, 2)).toBe('1.09');
+    expect(fmt(21 / (21 - 1.03), 2)).toBe('1.05');
+    for (const s of ['22.414 ÷ 24.055 = 0.932', '21.8 ÷ 20 = 1.09', 'λ ≈ 1.05', '약 2.50 %', '1.155']) shows(W, s);
+  });
+});

@@ -73,3 +73,31 @@ describe('L15 평형과 해리 — 숫자 검산', () => {
     expect(Kdiss('CO2', 'CO', 3000)).toBeGreaterThan(Kdiss('CO2', 'CO', 2000));
   });
 });
+
+// «왜?» 꼬리물기(CONTENT_GUIDE §7)에 새로 쓴 숫자
+type WhyNode = { q: string; a: string; more?: WhyNode[] };
+const whyAll = (ws: WhyNode[] = []): string[] => ws.flatMap((w) => [w.q, w.a, ...whyAll(w.more)]);
+const whysOf = (l: typeof lesson) => l.cards.flatMap((c) => whyAll((c as { whys?: WhyNode[] }).whys)).join('\n');
+
+describe('L15 «왜?» 숫자 검산', () => {
+  const W = whysOf(lesson);
+  const has = (s: string) => expect(W.includes(s), `whys 에 «${s}» 없음`).toBe(true);
+  it('메탄 연소(H2O 기체) 298 K: ΔG° ≈ −800 kJ/mol, ln K > 300, K ≈ 10¹⁴⁰', () => {
+    const T = 298.15;
+    const dG = g('CO2', T) + 2 * g('H2O', T) - g('CH4', T) - 2 * g('O2', T);
+    expect(Math.abs(dG / 1000 + 800)).toBeLessThan(5);
+    const lnK = -dG / (R * T);
+    expect(lnK).toBeGreaterThan(300);
+    expect(Math.round(lnK / Math.LN10)).toBe(140);
+    has('약 **10¹⁴⁰**'); has('약 −800 kJ/mol'); has('ln K가 300을 넘어요');
+    has('802.3 kJ/mol'); // 본문(L13) LHV 인용
+  });
+  it('전체 압력 2배 → Q 가 √2 ≈ 1.41배', () => {
+    const Q = (P: number) => (P * 0.1) * Math.sqrt(P * 0.05) / (P * 0.85); // 조성 고정, 분압 = x·P
+    expect(fmt(Q(2) / Q(1), 2)).toBe(fmt(Math.SQRT2, 2));
+    has(`√2 ≈ ${fmt(Math.SQRT2, 2)}배`);
+  });
+  it('본문 값 인용: 약 3,050 K, 78 %', () => {
+    has('약 3,050 K'); has('약 78 %');
+  });
+});

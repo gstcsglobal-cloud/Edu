@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { load, fmt, shows, answerHas, optionHas, exampleHas } from './_p2b';
-import { cp, sensibleH, firingKW, lhvMJperM3, hhvMJperM3, LHV_CH4_KJ_MOL, HHV_CH4_KJ_MOL, DHF, adiabaticFlame, AIR_SIMPLE, AIR_DRY, R, REF_NORMAL, REF_20C } from '../../engine';
+import { cp, sensibleH, firingKW, lhvMJperM3, hhvMJperM3, LHV_CH4_KJ_MOL, HHV_CH4_KJ_MOL, LHV_KJ_MOL, HHV_KJ_MOL, DHF, adiabaticFlame, AIR_SIMPLE, AIR_DRY, R, REF_NORMAL, REF_20C } from '../../engine';
 
 const { lesson, text } = load('L13');
 const C_WATER = 4.18, C_IRON = 0.45;
@@ -109,5 +109,42 @@ describe('L13 열과 온도 — 숫자 검산', () => {
     shows(text, '2,481'); shows(text, '2,780'); shows(text, '2,326');
     const meanN2 = sensibleH('N2', 2300) / (2300 - 298.15);
     expect(fmt(meanN2, 1)).toBe('33.5');
+  });
+});
+
+// «왜?» 꼬리물기(CONTENT_GUIDE §7)에 새로 쓴 숫자 — 답(a) 글자 안에 실제로 있는지까지 본다.
+type WhyNode = { q: string; a: string; more?: WhyNode[] };
+const whyAll = (ws: WhyNode[] = []): string[] => ws.flatMap((w) => [w.q, w.a, ...whyAll(w.more)]);
+const whysOf = (l: typeof lesson) => l.cards.flatMap((c) => whyAll((c as { whys?: WhyNode[] }).whys)).join('\n');
+
+describe('L13 «왜?» 숫자 검산', () => {
+  const W = whysOf(lesson);
+  const has = (s: string) => expect(W.includes(s), `whys 에 «${s}» 없음`).toBe(true);
+  const M_FE = 55.845, M_H2O = 18.015; // IUPAC 2021
+
+  it('물 vs 쇠: 1 g당 입자 수 약 3.1배, 몰당 75.3 vs 25.1(약 3배), 3R ≈ 24.9', () => {
+    has(`약 ${fmt(M_FE / M_H2O, 1)}배`); // 3.1
+    has(fmt(C_WATER * M_H2O, 1)); // 75.3
+    has(fmt(C_IRON * M_FE, 1)); // 25.1
+    expect(Math.round((C_WATER * M_H2O) / (C_IRON * M_FE))).toBe(3);
+    has(`3R ≈ ${fmt(3 * R, 1)}`); // 24.9
+    // «둘을 곱하면 약 9배»: 입자 수 비 × 몰당 비 = 비열 비
+    expect(Math.round((M_FE / M_H2O) * (C_WATER * M_H2O) / (C_IRON * M_FE))).toBe(9);
+  });
+
+  it('메탄 LHV 50.0 MJ/kg, 1 LPM = 0.0007436 mol/s → 0.597 kW, 20 °C 기준 0.556 kW', () => {
+    has(`${fmt(LHV_CH4_KJ_MOL / 16.043, 1)} MJ/kg`); // 50.0
+    has(fmt(1 / 60 / 22.414, 7)); // 0.0007436
+    has(`${fmt(firingKW(1, REF_20C), 3)} kW`); // 0.556
+  });
+
+  it('HHV/LHV: 메탄 약 11 %, 프로판 약 9 %, 수소 약 18 %', () => {
+    has(`약 ${Math.round((HHV_CH4_KJ_MOL / LHV_CH4_KJ_MOL - 1) * 100)} %`);
+    has(`프로판: 약 ${Math.round((HHV_KJ_MOL.C3H8 / LHV_KJ_MOL.C3H8 - 1) * 100)} %`);
+    has(`약 **${Math.round((DHF.H2O_l / DHF.H2O_g - 1) * 100)} %**`); // H2: 생성물이 물뿐 → HHV/LHV = ΔHf(l)/ΔHf(g)
+  });
+
+  it('41.8 kJ → 물 1 kg 10 K, 쇠 1 kg 약 92.9 K (본문 값을 whys 에서 그대로 인용)', () => {
+    has('41.8 kJ'); has(`약 ${fmt(41800 / (1000 * C_IRON), 1)} K`);
   });
 });

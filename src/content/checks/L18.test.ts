@@ -63,3 +63,25 @@ describe('L18 연소 삼각형과 3T — 숫자 검산', () => {
     for (const s of ['850 °C 이상에서 2 s', '1,100 °C 이상에서 2 s', '1 %']) shows(text, s);
   });
 });
+
+// «왜?» 꼬리물기에 새로 쓴 숫자 검산 (CONTENT_GUIDE §7)
+describe('L18 «왜?» 숫자', () => {
+  const W = JSON.stringify(lesson.cards.map((c) => c.whys ?? []));
+  it('물 증발 2,257 J/g vs 0→100 °C 가열 418 J/g → 5배가 넘는다', () => {
+    const heat = 4.184 * 100; // J/g
+    expect(fmt(heat, 0)).toBe('418');
+    expect(2257 / heat).toBeGreaterThan(5);
+    expect(2257 / heat).toBeLessThan(6);
+    for (const s of ['약 2,257 J', '약 418 J', '5배가 넘어요']) shows(W, s);
+  });
+  it('0 °C → 1,000 °C 부피 4.66배 · 복사 2⁴ = 16배 · kτ 4.61 대 99', () => {
+    expect(fmt((1000 + K0) / K0, 2)).toBe('4.66');
+    expect(2 ** 4).toBe(16);
+    expect(fmt(Math.log(100), 2)).toBe('4.61');
+    expect(0.99 / (1 - 0.99)).toBeCloseTo(99, 9);
+    for (const s of ['약 4.66배', '2⁴ = 16배', '4.61 대 99']) shows(W, s);
+  });
+  it('상수 표기: 메탄 자연발화 약 537 °C · N≡N 약 945 kJ/mol', () => {
+    for (const s of ['약 537 °C', '약 945 kJ/mol']) shows(W, s);
+  });
+});

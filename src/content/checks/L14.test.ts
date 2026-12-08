@@ -54,3 +54,24 @@ describe('L14 반응 속도 — 숫자 검산', () => {
     expect(text).not.toContain('540~600');
   });
 });
+
+// «왜?» 꼬리물기(CONTENT_GUIDE §7)에 새로 쓴 숫자
+type WhyNode = { q: string; a: string; more?: WhyNode[] };
+const whyAll = (ws: WhyNode[] = []): string[] => ws.flatMap((w) => [w.q, w.a, ...whyAll(w.more)]);
+const whysOf = (l: typeof lesson) => l.cards.flatMap((c) => whyAll((c as { whys?: WhyNode[] }).whys)).join('\n');
+
+describe('L14 «왜?» 숫자 검산', () => {
+  const W = whysOf(lesson);
+  const has = (s: string) => expect(W.includes(s), `whys 에 «${s}» 없음`).toBe(true);
+  it('1/T 의 상대 변화: 300→310 K 약 3.2 %, 1,000→1,010 K 약 1 %', () => {
+    const rel = (T1: number, T2: number) => (1 / T1 - 1 / T2) / (1 / T1);
+    expect(fmt(rel(300, 310) * 100, 1)).toBe('3.2');
+    expect(Math.round(rel(1000, 1010) * 100)).toBe(1);
+    has('약 3.2 % 바뀌지만'); has('약 1 %만 바뀌어요');
+    // 같은 10 K 라도 고온에서 효과가 작다는 결론이 본문(1.92 vs 1.06)과 같은 방향인지
+    expect(ratio(50000, 300, 310)).toBeGreaterThan(ratio(50000, 1000, 1010));
+  });
+  it('본문 값 인용: 0.3 mJ, 537 °C', () => {
+    has('0.3 mJ'); has('537 °C');
+  });
+});

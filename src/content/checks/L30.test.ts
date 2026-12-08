@@ -1,6 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { load, fmt, shows, answerHas, optionHas, exampleHas } from './_p2b';
 import { combustion, ppmToMgNm3, wetToDry, dryToWet, MOLAR_MASS, REF_NORMAL, REF_20C, R } from '../../engine';
+import { readFileSync as readFileSyncW } from 'node:fs';
+import type { Lesson as LessonW, Why } from '../schema';
 
 const { lesson, text } = load('L30');
 const F = 96485.33212; // CODATA 2018
@@ -111,5 +113,44 @@ describe('L30 배기 측정 — 숫자 검산', () => {
     answerHas(lesson, 'L30-q8', '4.0 %'); answerHas(lesson, 'L30-q8', '47.5 ppm');
     optionHas(lesson, 'L30-q8', 1, fmt(50 * 1.05, 1));
     optionHas(lesson, 'L30-q8', 2, fmt(0.95 * 3.10, 1));
+  });
+});
+
+// ── «왜?» 꼬리물기(CONTENT_GUIDE §7) 답에 새로 적은 숫자 검산 — whys 글자만 모아 대조한다.
+const whyAll = (() => {
+  const l = JSON.parse(readFileSyncW(new URL('../lessons/L30.json', import.meta.url), 'utf8')) as LessonW;
+  const f = (w: Why): string[] => [w.q, w.a, ...(w.more ?? []).flatMap(f)];
+  return l.cards.flatMap((c) => (c.whys ?? []).flatMap(f)).join('\n');
+})();
+const why = (s: string) => expect(whyAll.includes(s), `«왜?»에 «${s}» 없음`).toBe(true);
+
+describe('L30 «왜?» — 새 숫자 검산', () => {
+  it('수분 16.7 % 배기의 이슬점 약 56 °C (IAPWS-IF97 포화 증기압식)', () => {
+    // IAPWS-IF97 4 영역(포화선) 식 — 온도 T[K] → 포화 증기압 [kPa]
+    const n = [0.11670521452767e4, -0.72421316703206e6, -0.17073846940092e2, 0.12020824702470e5, -0.32325550322333e7,
+      0.14915108613530e2, -0.48232657361591e4, 0.40511340542057e6, -0.23855557567849, 0.65017534844798e3];
+    const psat = (T: number) => {
+      const th = T + n[8] / (T - n[9]);
+      const A = th * th + n[0] * th + n[1], B = n[2] * th * th + n[3] * th + n[4], C = n[5] * th * th + n[6] * th + n[7];
+      return (2 * C / (-B + Math.sqrt(B * B - 4 * A * C))) ** 4 * 1000;
+    };
+    expect(psat(313.15)).toBeCloseTo(P_SAT_40C, 2); // 본문 상수와 같은 식인지 먼저 확인
+    const r = combustion({ fuelLpm: 10, o2Lpm: 0, cdaLpm: 110, n2Lpm: 0 });
+    const x = (r.exhaustLpm - r.exhaustDryLpm) / r.exhaustLpm;
+    expect((x * 100).toFixed(1)).toBe('16.7');
+    const p = 101.325 * x;
+    let lo = 300, hi = 360; for (let i = 0; i < 60; i++) { const m = (lo + hi) / 2; if (psat(m) < p) lo = m; else hi = m; }
+    expect(Math.round(lo - 273.15)).toBe(56);
+    why('이슬점이 약 **56 °C**');
+  });
+  it('교실 비유 5/30 = 16.7 %, 5/20 = 25 % · 수분 15 % → 1 ÷ 0.85 = 1.18배', () => {
+    expect(fmt(5 / 30 * 100, 1)).toBe('16.7'); expect(5 / 20 * 100).toBe(25);
+    expect(fmt(1 / 0.85, 2)).toBe('1.18');
+    why('5명이면 **16.7 %**'); why('20명 중 5명, **25 %**'); why('1 ÷ 0.85 = **1.18**배');
+  });
+  it('SO2(2.858) 는 CO(1.250) 의 2배 넘게 · NO2 46.005', () => {
+    expect(k(MOLAR_MASS.SO2) / k(MOLAR_MASS.CO)).toBeGreaterThan(2);
+    expect(MOLAR_MASS.NO2).toBe(46.005);
+    why('SO2(2.858)는 CO(1.250)보다 2배 넘게'); why('NO2 몰질량(46.005)');
   });
 });

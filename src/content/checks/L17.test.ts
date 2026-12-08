@@ -74,3 +74,26 @@ describe('L17 산과 염기 — 숫자 검산', () => {
     shows(text, '6.63');
   });
 });
+
+// «왜?» 꼬리물기(CONTENT_GUIDE §7)에 새로 쓴 숫자
+type WhyNode = { q: string; a: string; more?: WhyNode[] };
+const whyAll = (ws: WhyNode[] = []): string[] => ws.flatMap((w) => [w.q, w.a, ...whyAll(w.more)]);
+const whysOf = (l: typeof lesson) => l.cards.flatMap((c) => whyAll((c as { whys?: WhyNode[] }).whys)).join('\n');
+
+describe('L17 «왜?» 숫자 검산', () => {
+  const W = whysOf(lesson);
+  const has = (s: string) => expect(W.includes(s), `whys 에 «${s}» 없음`).toBe(true);
+  it('중성 물 1,000 L + NaOH 0.040 g(0.001 mol) → [OH⁻] 10⁻⁶ → pH ≈ 8 (물 자체 이온화 포함해도 8.00)', () => {
+    const mol = 0.001;
+    has(`**${fmt(mol * M_NaOH, 3)} g**`);
+    const c = mol / 1000; // mol/L
+    // 전하 균형 [Na⁺] + [H⁺] = [OH⁻], [H⁺][OH⁻] = 1e-14
+    const OH = (c + Math.sqrt(c * c + 4e-14)) / 2;
+    expect(fmt(14 + Math.log10(OH), 2)).toBe('8.00');
+    has('pH ≈ **8**'); has('10⁻⁶ mol/L');
+    has(`NaOH ${fmt(10 * M_NaOH, 1)} g`); // 풀이 ① 인용 400.0
+  });
+  it('본문 값 인용: Ka 6.8×10⁻⁴, 59.16 mV, 6.63, 13.26', () => {
+    has('6.8×10⁻⁴'); has('59.16 mV'); has('6.63'); has('13.26');
+  });
+});

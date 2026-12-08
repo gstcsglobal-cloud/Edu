@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { load, shows, answerHas, exampleHas } from './_p2b';
+import { HHV_KJ_MOL, CXHY, COMBUSTIBLES, DHF } from '../../engine';
 
 const { lesson, text } = load('L16');
 
@@ -75,5 +76,38 @@ describe('L16 산화·환원 — 검산', () => {
   it('CO 산화열 ≈ 283 kJ/mol (JANAF: CO −110.53, CO2 −393.51)', () => {
     expect(Math.round(-393.51 + 110.53)).toBe(-283);
     exampleHas(lesson, 'CO가 CO2가', '283');
+  });
+});
+
+// «왜?» 꼬리물기(CONTENT_GUIDE §7)에 새로 쓴 숫자
+type WhyNode = { q: string; a: string; more?: WhyNode[] };
+const whyAll = (ws: WhyNode[] = []): string[] => ws.flatMap((w) => [w.q, w.a, ...whyAll(w.more)]);
+const whysOf = (l: typeof lesson) => l.cards.flatMap((c) => whyAll((c as { whys?: WhyNode[] }).whys)).join('\n');
+
+describe('L16 «왜?» 숫자 검산', () => {
+  const W = whysOf(lesson);
+  const has = (s: string) => expect(W.includes(s), `whys 에 «${s}» 없음`).toBe(true);
+  it('메탄 HHV 890.3 ÷ 전자 8 mol ≈ 111 kJ; 탄화수소 O2 1 mol당 HHV 440~450 kJ(메탄 약 445)', () => {
+    expect(Math.round(HHV_KJ_MOL.CH4 / 8)).toBe(111);
+    has('890.3 kJ ÷ 전자 8 mol ≈ **111 kJ**');
+    for (const f of COMBUSTIBLES) {
+      const o2 = CXHY[f].c + CXHY[f].h / 4;
+      const per = HHV_KJ_MOL[f] / o2;
+      expect(per, f).toBeGreaterThanOrEqual(440);
+      expect(per, f).toBeLessThanOrEqual(450);
+      // 전자 장부: 연료 1 mol이 잃는 전자 = O2 몰수 × 4 (C 는 CO2 의 +4 까지, H 는 그대로 +1)
+      expect((4 - ox(f, 'C')) * CXHY[f].c).toBe(o2 * 4);
+    }
+    expect(Math.round(HHV_KJ_MOL.CH4 / 2)).toBe(445);
+    has('약 445 kJ(HHV)'); has('약 440~450 kJ');
+    // 수소: H2 + ½O2 → H2O(l), O2 1 mol당 = 2 × 285.83
+    expect(Math.round(-DHF.H2O_l * 2)).toBe(572);
+    has('약 572 kJ(HHV)');
+  });
+  it('메탄이 잃는 전자 8 = O2 2 mol × 4; 에탄 C −3 → 에틸렌 C −2', () => {
+    expect(ox('CO2', 'C') - ox('CH4', 'C')).toBe(8);
+    expect(ox('C2H6', 'C')).toBe(-3);
+    expect(ox('C2H4', 'C')).toBe(-2);
+    has('C2H6의 C는 −3'); has('C2H4의 C는 −2');
   });
 });

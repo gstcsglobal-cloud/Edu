@@ -134,3 +134,25 @@ describe('L20 이론 산소량·이론 공기량 — 숫자 검산', () => {
     for (const s of ['산화제 6.67, 질소 **4.67**', '산화제 9.52, 질소 **7.52**', '산화제 2, 질소 **0**']) shows(text, s);
   });
 });
+
+// «왜?» 꼬리물기에 새로 쓴 숫자 검산 (CONTENT_GUIDE §7)
+describe('L20 «왜?» 숫자', () => {
+  const W = JSON.stringify(lesson.cards.map((c) => c.whys ?? []));
+  it('건조 공기 조성 78.08 / 0.93 / 0.04 % (엔진 AIR_DRY)', () => {
+    expect(fmt(AIR_DRY.n2 * 100, 2)).toBe('78.08');
+    expect(fmt(AIR_DRY.ar * 100, 2)).toBe('0.93');
+    expect(fmt(AIR_DRY.co2 * 100, 2)).toBe('0.04');
+    for (const s of ['질소 78.08 %', '아르곤 0.93 %', '이산화탄소 0.04 %']) shows(W, s);
+  });
+  it('끓는점 N2 −195.8 °C · O2 −183.0 °C (77.36 K · 90.19 K, L04 와 같은 글자)', () => {
+    expect(fmt(77.36 - 273.15, 1)).toBe('-195.8');
+    expect(fmt(90.19 - 273.15, 1)).toBe('-183.0');
+    for (const s of ['−195.8 °C', '−183.0 °C']) shows(W, s);
+  });
+  it('연료 속 산소: 22.4 ÷ 32 = 0.7 = 5.6 ÷ 8 · 순산소는 공기보다 약 5배 진함', () => {
+    expect(22.4 / 32).toBeCloseTo(0.7, 12);
+    expect(5.6 / 8).toBeCloseTo(0.7, 12);
+    expect(Math.round(1 / 0.21)).toBe(5);
+    for (const s of ['22.4 ÷ 32 = 0.7', '5.6 ÷ 8 = 0.7', '5.6H − 0.7O', '약 5배']) shows(W, s);
+  });
+});

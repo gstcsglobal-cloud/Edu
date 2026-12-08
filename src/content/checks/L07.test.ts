@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { load, card, quiz, correct, text } from './_lesson';
-import { o2PerFuelCxHy } from '../../engine';
+import { o2PerFuelCxHy, DHF, LHV_CH4_KJ_MOL } from '../../engine';
+import type { Card, Why } from '../schema';
 
 const L = load('L07');
 
@@ -74,5 +75,32 @@ describe('L07 숫자', () => {
     expect((2 - x / 2).toFixed(4)).toBe('1.9945');
     expect((1 - x).toFixed(4)).toBe('0.9890');
     expect((x * 100).toFixed(1)).toBe('1.1');
+  });
+});
+
+// «왜?» 꼬리물기 글자 — 카드 하나의 질문·답 전체(깊이 무관)
+const whyAll = (c: Card): string => {
+  const walk = (w: Why): string[] => [w.q, w.a, ...(w.more ?? []).flatMap(walk)];
+  return (c.whys ?? []).flatMap(walk).join('\n');
+};
+
+describe('L07 «왜?» 꼬리물기 숫자', () => {
+  it('CO 로 멈추면: 산소 1.5/2 = 75 %, 열은 메탄 LHV 의 약 2/3', () => {
+    expect((1.5 / 2) * 100).toBe(75);
+    // CH4 + 1.5 O2 → CO + 2 H2O(g): 생성엔탈피(NIST-JANAF) CO −110.53
+    const dH = -110.53 + 2 * DHF.H2O_g - DHF.CH4;
+    const frac = -dH / LHV_CH4_KJ_MOL;
+    expect(frac).toBeGreaterThan(0.6);
+    expect(frac).toBeLessThan(0.7);
+    const t = whyAll(card(L, '산소가 모자라면'));
+    expect(t).toContain('75%');
+    expect(t).toContain('3분의 2');
+  });
+  it('슬레이터 어림: 같은 껍질 가림 0.35 → 유효 핵전하 +0.65씩', () => {
+    expect((1 - 0.35).toFixed(2)).toBe('0.65');
+    expect(whyAll(card(L, '산화수법 — 전자'))).toContain('+0.65');
+  });
+  it('일반식 x + y/4: 메탄 2', () => {
+    expect(1 + 4 / 4).toBe(2);
   });
 });

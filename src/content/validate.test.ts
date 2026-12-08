@@ -11,7 +11,7 @@ const CERTS = [
   '대기관리기술사', '가스기술사', '화공안전기술사',
 ];
 import { normalizeGlossary, termsIn } from '../lib/glossary';
-import type { Lesson } from './schema';
+import type { Lesson, Why } from './schema';
 
 const LESSON_DIR = new URL('./lessons/', import.meta.url);
 const GLOSSARY = new URL('./glossary.json', import.meta.url);
@@ -110,8 +110,26 @@ describe('lesson content', () => {
         }
       });
 
+      it('«왜?» 꼬리물기: 형식·깊이·분량 (CONTENT_GUIDE §7)', () => {
+        const LV = ['basic', 'deep', 'expert'];
+        let nodes = 0, deepest = 0;
+        const walk = (w: Why, d: number, where: string) => {
+          nodes++; deepest = Math.max(deepest, d);
+          expect(typeof w.q === 'string' && w.q.trim().endsWith('?'), `${where}: q 는 «?»로 끝난다 — ${w.q}`).toBe(true);
+          expect(typeof w.a === 'string' && w.a.trim().length >= 20, `${where}: a 가 비었거나 너무 짧다 — ${w.q}`).toBe(true);
+          if (w.level !== undefined) expect(LV, w.q).toContain(w.level);
+          expect(d, `${where}: 깊이 5 초과 — ${w.q}`).toBeLessThanOrEqual(5);
+          for (const m of w.more ?? []) walk(m, d + 1, where);
+        };
+        for (const c of data.cards) for (const w of c.whys ?? []) walk(w, 1, c.title);
+        // 레슨마다 «왜?»가 충분히 있고, 적어도 한 줄은 세 단계 이상 꼬리를 문다
+        expect(nodes, '«왜?» 질문 수(레슨당 12개 이상)').toBeGreaterThanOrEqual(12);
+        expect(deepest, '가장 깊은 꼬리물기(3단계 이상)').toBeGreaterThanOrEqual(3);
+      });
+
       it('every [[term]] in bodies exists in glossary.json', () => {
-        const missing = data.cards.flatMap((c) => [c.body, ...(c.steps ?? [])].flatMap(termsIn)).filter((t) => !glossaryTerms.has(t));
+        const whyText = (w: Why): string[] => [w.q, w.a, ...(w.more ?? []).flatMap(whyText)];
+        const missing = data.cards.flatMap((c) => [c.body, ...(c.steps ?? []), ...(c.whys ?? []).flatMap(whyText)].flatMap(termsIn)).filter((t) => !glossaryTerms.has(t));
         expect([...new Set(missing)], `용어집에 없는 용어`).toEqual([]);
       });
     });

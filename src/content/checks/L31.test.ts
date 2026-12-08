@@ -1,6 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { load, fmt, shows, answerHas, optionHas, exampleHas } from './_p2b';
 import { o2Correct, O2_AIR_PCT, O2_AIR_PCT_KR, wetToDry, ppmToMgNm3, molarVolume, combustion, lambda, MOLAR_MASS, REF_20C } from '../../engine';
+import { readFileSync as readFileSyncW } from 'node:fs';
+import type { Lesson as LessonW, Why } from '../schema';
 
 const { lesson, text } = load('L31');
 const KR = O2_AIR_PCT_KR;
@@ -131,5 +133,50 @@ describe('L31 산소 기준 보정 — 숫자 검산', () => {
     const inst = (corr(30, 18) + corr(30, 20)) / 2, avg = corr(30, 19);
     expect(inst).toBeCloseTo(300, 9); expect(avg).toBeCloseTo(225, 9);
     shows(text, '= **300 ppm**'); shows(text, '= **225 ppm**');
+  });
+});
+
+// ── «왜?» 꼬리물기(CONTENT_GUIDE §7) 답에 새로 적은 숫자 검산 — whys 글자만 모아 대조한다.
+const whyAll = (() => {
+  const l = JSON.parse(readFileSyncW(new URL('../lessons/L31.json', import.meta.url), 'utf8')) as LessonW;
+  const f = (w: Why): string[] => [w.q, w.a, ...(w.more ?? []).flatMap(f)];
+  return l.cards.flatMap((c) => (c.whys ?? []).flatMap(f)).join('\n');
+})();
+const why = (s: string) => expect(whyAll.includes(s), `«왜?»에 «${s}» 없음`).toBe(true);
+
+describe('L31 «왜?» — 새 숫자 검산', () => {
+  it('Os ÷ Oa 오해: 6 ÷ 12 = 0.5 vs 15 ÷ 9 = 1.67', () => {
+    expect(6 / 12).toBe(0.5); expect(fmt(corr(1, 12), 2)).toBe('1.67');
+    why('6 ÷ 12 = 0.5배'); why('15 ÷ 9 = 1.67배');
+  });
+  it('섞은 뒤 21 − O2 = f × (21 − Oa) (공기 몫 1 − f)', () => {
+    for (const [f, oa] of [[0.5, 3.1], [0.3, 12], [0.9, 1.0]]) {
+      const mix = f * oa + (1 - f) * 21;
+      expect(21 - mix).toBeCloseTo(f * (21 - oa), 12);
+    }
+    why('**21 − O2섞은뒤 = f × (21 − Oa)**');
+  });
+  it('공기의 N2/O2 = 79 ÷ 21 = 3.76 · 순산소 배기 O2 4 ÷ 14 = 28.6 %', () => {
+    expect(fmt(79 / 21, 2)).toBe('3.76'); expect(fmt(4 / 14 * 100, 1)).toBe('28.6');
+    why('약 **3.76**개(79 ÷ 21)'); why('28.6 %');
+  });
+  it('불확도: 단순 합 2 + 1.12 = 3.12 % vs 제곱합 루트 2.3 %', () => {
+    const u = 0.2 / (21 - 3.1) * 100;
+    expect(fmt(u, 2)).toBe('1.12');
+    expect(fmt(2 + Number(fmt(u, 2)), 2)).toBe('3.12');
+    expect(fmt(Math.hypot(2, u), 1)).toBe('2.3');
+    why('2 % + 1.12 % = **3.12 %**'); why('제곱합 루트는 2.3 %');
+  });
+  it('볼록성: 배율 18 % 5 · 19 % 7.5 · 20 % 15 → 평균 10배 vs 7.5배 (300 · 225 ppm)', () => {
+    const m = (o: number) => corr(1, o);
+    expect([m(18), m(19), m(20)]).toEqual([5, 7.5, 15]);
+    expect((m(18) + m(20)) / 2).toBe(10);
+    expect(30 * (m(18) + m(20)) / 2).toBe(300); expect(30 * m(19)).toBe(225);
+    why('5배(−2.5)'); why('15배(+7.5)'); why('평균(**10**배)'); why('300 대 225 ppm');
+  });
+  it('20.9 와 21 의 차이 19 %에서 약 5 % · N2 뺀 기준 4,636 ppm (L32 값)', () => {
+    expect(Math.round((o2Correct(1, 19, 6, O2_AIR_PCT) / corr(1, 19) - 1) * 100)).toBe(5);
+    expect(Math.round(1000 * 255 / 55)).toBe(4636);
+    why('19 %에서 약 5 %'); why('약 4,636 ppm');
   });
 });

@@ -2,6 +2,8 @@
 import { describe, it, expect } from 'vitest';
 import { load, card, quiz, correct, text } from './_lesson';
 import { combustion, adiabaticFlame, flameCurve, MOLAR_MASS, REF_NORMAL } from '../../engine';
+import { readFileSync as readFileSyncW } from 'node:fs';
+import type { Lesson as LessonW, Why } from '../schema';
 
 const L = load('L33');
 const run = (o2: number, cda: number) => combustion({ fuelLpm: 10, o2Lpm: o2, cdaLpm: cda, n2Lpm: 100 });
@@ -132,5 +134,55 @@ describe('L33 숫자 검산', () => {
     expect(n('expert')).toBeGreaterThanOrEqual(1);
     for (const id of ['L33-q4', 'L33-q5', 'L33-q6']) expect(quiz(L, id).calc).toBe(true);
     expect(L.cards.filter((c) => c.kind === 'example').length).toBeGreaterThanOrEqual(2);
+  });
+});
+
+// ── «왜?» 꼬리물기(CONTENT_GUIDE §7) 답에 새로 적은 숫자 검산 — whys 글자만 모아 대조한다.
+const whyAll = (() => {
+  const l = JSON.parse(readFileSyncW(new URL('../lessons/L33.json', import.meta.url), 'utf8')) as LessonW;
+  const f = (w: Why): string[] => [w.q, w.a, ...(w.more ?? []).flatMap(f)];
+  return l.cards.flatMap((c) => (c.whys ?? []).flatMap(f)).join('\n');
+})();
+const why = (s: string) => expect(whyAll.includes(s), `«왜?»에 «${s}» 없음`).toBe(true);
+
+describe('L33 «왜?» — 새 숫자 검산', () => {
+  it('공기의 N2/O2 = 79 ÷ 21 = 3.76', () => {
+    expect((79 / 21).toFixed(2)).toBe('3.76');
+    why('약 **3.76**개(79 ÷ 21)');
+  });
+  it('O2 14.92 % 를 공기 전용 식 21 ÷ (21 − O2) 에 넣으면 3.45 (실제 λ 3.35)', () => {
+    expect(on.o2DryPct.toFixed(2)).toBe('14.92');
+    expect((21 / (21 - 14.92)).toFixed(2)).toBe('3.45');
+    expect(lam2(on.lambda)).toBe('3.35');
+    why('21 ÷ (21 − 14.92) ≈ **3.45**');
+  });
+  it('체류 시간: 습배기 335 → 135 (2.48배) · 온도 비 1,953 ÷ 1,049 = 1.86 · 2.48 ÷ 1.86 ≈ 1.33', () => {
+    expect(on.exhaustLpm).toBeCloseTo(335, 9); expect(off.exhaustLpm).toBeCloseTo(135, 9);
+    expect((on.exhaustLpm / off.exhaustLpm).toFixed(2)).toBe('2.48');
+    expect((off.flameK / on.flameK).toFixed(2)).toBe('1.86');
+    expect((on.exhaustLpm * on.flameK / (off.exhaustLpm * off.flameK)).toFixed(2)).toBe('1.33');
+    why('**2.48**배'); why('**1.86**배'); why('2.48 ÷ 1.86 ≈ 1.33배');
+  });
+  it('보정값 비 740 ÷ 36 = 20.5 = 양(g/h) 비 20.5 — 공기만 바뀌면 보정이 정확히 되돌린다', () => {
+    const c1 = corr21(300, on.o2DryPct, 6), c2 = corr21(40, off.o2DryPct, 6);
+    expect(Math.round(c1)).toBe(740); expect(Math.round(c2)).toBe(36);
+    const massRatio = gph(300, on.exhaustDryLpm) / gph(40, off.exhaustDryLpm);
+    expect((c1 / c2).toFixed(1)).toBe('20.5'); expect(massRatio.toFixed(1)).toBe('20.5');
+    expect(c1 / c2).toBeCloseTo(massRatio, 9);
+    why('740 ÷ 36 ≈ **20.5**배');
+  });
+  it('λ 0.90 산소 장부: O2 18 − 10(물) = 8 → − 5(C→CO) = 3 → CO 6 개를 CO2 로 → CO2 6 · CO 4', () => {
+    const o2 = 18, h2o = 10 * 4 / 2, o2ForH = h2o / 2;
+    expect(o2ForH).toBe(10); expect(o2 - o2ForH).toBe(8);
+    const left = o2 - o2ForH - 10 / 2;
+    expect(left).toBe(3);
+    const co2 = 2 * left, co = 10 - co2;
+    expect([co2, co]).toEqual([6, 4]);
+    why('O2 10을 써요 → 18 − 10 = 8 남음'); why('O2 5 → 3 남음'); why('CO 6을 CO2로'); why('CO2 6, CO 4');
+  });
+  it('1 mol 당 O2: 메탄 2 · 에탄 3.5 · 프로판 5 (x + y/4)', () => {
+    const o = (x: number, y: number) => x + y / 4;
+    expect([o(1, 4), o(2, 6), o(3, 8)]).toEqual([2, 3.5, 5]);
+    why('에탄은 **3.5** mol'); why('프로판은 **5** mol');
   });
 });

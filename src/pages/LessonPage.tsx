@@ -13,6 +13,8 @@ import { lessonLevel, raiseLessonLevel } from '../lib/lessonLevel';
 import { LevelChip } from '../components/Chips';
 import { WorkedExample } from '../components/WorkedExample';
 import type { Level } from '../content/schema';
+import { WhyChain } from '../components/WhyChain';
+import { sanitizeWhys } from '../lib/whys';
 
 export function LessonPage({ id }: { id: string }) {
   const lesson = getLesson(id);
@@ -64,6 +66,7 @@ export function LessonPage({ id }: { id: string }) {
   const last = cur >= total - 1;
   // «기초 카드의 끝» = 마지막 기초 카드(대개 정리 카드). 거기서 숨은 심화·전문 카드를 열어 준다.
   const lastBasicIdx = cards.reduce((acc, c, i) => ((c.level ?? 'basic') === 'basic' ? i : acc), -1);
+  const whys = sanitizeWhys(card.whys);
   const showReveal = reveal && (cur === lastBasicIdx || last);
 
   const raise = (to: Level) => {
@@ -111,6 +114,7 @@ export function LessonPage({ id }: { id: string }) {
         {card.visual && <Visual id={card.visual} />}
         {card.formula && <div className="formula" aria-label={card.formula}><Formula text={card.formula} /></div>}
         {card.kind === 'example' ? <WorkedExample card={card} /> : <RichText text={card.body ?? ''} />}
+        {whys.length > 0 && <WhyChain whys={whys} level={level} lessonId={lesson.id} />}
 
         {showReveal && reveal && (
           <button type="button" className={`btn btn-wide btn-deeper lvb-${reveal.level}`} onClick={() => raise(reveal.level)}>

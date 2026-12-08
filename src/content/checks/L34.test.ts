@@ -1,6 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { load, fmt, shows, answerHas, optionHas, exampleHas } from './_p2b';
 import { FLAMMABILITY, FLAMMABILITY_IEC, percentLEL, relativeDensity, O2_AIR_PCT, M_AIR, FUEL_MOLAR_MASS } from '../../engine';
+import { readFileSync as readFileSyncW } from 'node:fs';
+import type { Lesson as LessonW, Why } from '../schema';
 
 const { lesson, text } = load('L34');
 const ZERO_C = 273.15;
@@ -122,5 +124,46 @@ describe('L34 안전 — 숫자 검산', () => {
     expect(fmt(T, 0)).toBe('162');
     expect(fmt(T - ZERO_C, 0)).toBe('-111');
     shows(text, '**162 K(약 −111 °C)**');
+  });
+});
+
+// ── «왜?» 꼬리물기(CONTENT_GUIDE §7) 답에 새로 적은 숫자 검산 — whys 글자만 모아 대조한다.
+const whyAll = (() => {
+  const l = JSON.parse(readFileSyncW(new URL('../lessons/L34.json', import.meta.url), 'utf8')) as LessonW;
+  const f = (w: Why): string[] => [w.q, w.a, ...(w.more ?? []).flatMap(f)];
+  return l.cards.flatMap((c) => (c.whys ?? []).flatMap(f)).join('\n');
+})();
+const why = (s: string) => expect(whyAll.includes(s), `«왜?»에 «${s}» 없음`).toBe(true);
+
+describe('L34 «왜?» — 새 숫자 검산', () => {
+  it('메탄/공기 = 16.043 ÷ 28.96 = 0.554 · 공기 평균 몰질량 28.96 (조성 가중 평균)', () => {
+    expect(FUEL_MOLAR_MASS.CH4).toBeCloseTo(16.043, 3);
+    expect((16.043 / 28.96).toFixed(3)).toBe('0.554');
+    const mAir = 0.7808 * 28.014 + 0.2095 * 31.998 + 0.0093 * 39.95 + 0.0004 * 44.009;
+    expect(Math.abs(mAir - 28.96)).toBeLessThan(0.01);
+    why('16.043 ÷ 28.96 = **0.554**'); why('가중 평균하면 28.96');
+  });
+  it('0.5 vol% 는 메탄 10 %LEL · 프로판(LFL 2.1) 약 24 %LEL', () => {
+    expect(percentLEL(0.5, FLAMMABILITY.CH4.lfl)).toBeCloseTo(10, 9);
+    expect(FLAMMABILITY.C3H8.lfl).toBe(2.1);
+    expect(Math.round(percentLEL(0.5, FLAMMABILITY.C3H8.lfl))).toBe(24);
+    why('약 2.1 vol%인 프로판은 약 **24 %LEL**');
+  });
+  it('완전 혼합 퍼지: 1 부피마다 e⁻¹ ≈ 37 % · 4 부피 e⁻⁴ ≈ 1.8 %', () => {
+    expect(Math.round(Math.exp(-1) * 100)).toBe(37);
+    expect((Math.exp(-4) * 100).toFixed(1)).toBe('1.8');
+    why('e⁻¹ ≈ **37 %**'); why('e⁻⁴ ≈ 1.8 %');
+  });
+  it('직렬 밸브 0.01 × 0.01 = 0.0001 · PFDavg ≈ r·T/2 = 10⁻⁶ × 8,760 ÷ 2 = 4.4 × 10⁻³ (SIL 2: 10⁻³~10⁻²)', () => {
+    expect(0.01 * 0.01).toBeCloseTo(1e-4, 15);
+    const pfd = 1e-6 * 8760 / 2;
+    expect((pfd * 1e3).toFixed(1)).toBe('4.4');
+    expect(pfd >= 1e-3 && pfd < 1e-2).toBe(true);
+    why('0.01 × 0.01 = **0.0001**'); why('약 **4.4 × 10⁻³** — SIL 2 범위'); why('1년(8,760 h)');
+  });
+  it('리크 테스트: 절대 401.3 kPa ≈ 대기압의 4배 · 300 K → 297 K 는 1 %, 400 → 396 kPa', () => {
+    expect(Math.round(401.3 / 101.325)).toBe(4);
+    expect(3 / 300).toBeCloseTo(0.01, 12); expect(400 * 297 / 300).toBe(396);
+    why('절대 401.3 kPa ≈ 대기압의 **4배**'); why('400 → 396 kPa');
   });
 });

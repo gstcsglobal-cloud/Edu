@@ -1,6 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { load, fmt, shows, answerHas, optionHas, exampleHas } from './_p2b';
 import { adiabaticFlame, o2Correct, O2_AIR_PCT_KR, REF_NORMAL } from '../../engine';
+import { readFileSync as readFileSyncW } from 'node:fs';
+import type { Lesson as LessonW, Why } from '../schema';
 
 const { lesson, text } = load('L35');
 // L32 사례의 예시 데이터(LPM, 0 °C 기준) — CDA 는 O2 21 %·N2 79 % 로 둔다(L32 와 같은 단순 공기).
@@ -70,5 +72,42 @@ describe('L35 보고서 — L32 사례 숫자 검산', () => {
     answerHas(lesson, 'L35-q6', '±40 ppm(읽은 값의 약 ±100 %)');
     expect(fmt(40 * 0.02, 1)).toBe('0.8');
     optionHas(lesson, 'L35-q6', 0, '±0.8 ppm');
+  });
+});
+
+// ── «왜?» 꼬리물기(CONTENT_GUIDE §7) 답에 새로 적은 숫자 검산 — whys 글자만 모아 대조한다.
+const whyAll = (() => {
+  const l = JSON.parse(readFileSyncW(new URL('../lessons/L35.json', import.meta.url), 'utf8')) as LessonW;
+  const f = (w: Why): string[] => [w.q, w.a, ...(w.more ?? []).flatMap(f)];
+  return l.cards.flatMap((c) => (c.whys ?? []).flatMap(f)).join('\n');
+})();
+const why = (s: string) => expect(whyAll.includes(s), `«왜?»에 «${s}» 없음`).toBe(true);
+
+describe('L35 «왜?» — 새 숫자 검산', () => {
+  it('민감도: 공정 N2 100 LPM 만 섞이면 약 1,065 K (1,000 K 문턱 위)', () => {
+    const t = adiabaticFlame({ fuel: FUEL, o2: 0, cda: CDA, n2: 100, air: { o2: 0.21, n2: 0.79, ar: 0, co2: 0 } }).T;
+    expect(Math.round(t)).toBe(1065); expect(t).toBeGreaterThan(1000);
+    why('약 **1,065 K**');
+  });
+  it('같은 배기, 다른 숫자: 습 41.67 · 건 50 · O2 6 % 보정 41.9 ppm (메탄 10 · CDA 110)', () => {
+    const x = 20 / 120; // 습배기 120 중 물 20
+    expect((50 * (1 - x)).toFixed(2)).toBe('41.67');
+    expect(o2Correct(50, 3.10, 6, O2_AIR_PCT_KR).toFixed(1)).toBe('41.9');
+    why('습가스로 **41.67** ppm'); why('건가스로 **50** ppm'); why('**41.9** ppm');
+  });
+  it('y축 950 부터: 960 · 1,000 → 높이 10 대 50 (5배), 실제 약 4 % 차이', () => {
+    expect((1000 - 950) / (960 - 950)).toBe(5);
+    expect(Math.round((1000 / 960 - 1) * 100)).toBe(4);
+    why('10 대 50, **5배**'); why('약 **4 %** 차이');
+  });
+  it('공기 전용식에 O2 1.02 % → 약 1.05 · O2/CO2 로는 1 + 0.52 ÷ 2 = 1.26', () => {
+    const o2Left = CDA * 0.21 - 2 * FUEL, dry = FUEL + CDA * 0.79 + N2P + o2Left;
+    const o2 = o2Left / dry * 100, co2 = FUEL / dry * 100;
+    expect(o2.toFixed(2)).toBe('1.02'); expect(co2.toFixed(2)).toBe('1.96');
+    expect((21 / (21 - 1.02)).toFixed(2)).toBe('1.05');
+    expect((o2 / co2).toFixed(2)).toBe('0.52');
+    expect((1 + (o2 / co2) / 2).toFixed(2)).toBe('1.26');
+    expect(1 + (o2 / co2) / 2).toBeCloseTo(CDA * 0.21 / (2 * FUEL), 12);
+    why('약 1.05'); why('O2 1.02 %, CO2 1.96 % → 1 + 0.52 ÷ 2 = **1.26**');
   });
 });

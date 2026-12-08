@@ -100,3 +100,34 @@ describe('L25 연소 한계 — 숫자 검산', () => {
     expect(text).not.toContain('540~600');
   });
 });
+
+// «왜?» 꼬리물기에 새로 쓴 숫자 검산
+import { cp } from '../../engine';
+import type { Why } from '../schema';
+const whyAll = (() => {
+  const out: string[] = [];
+  const walk = (w: Why) => { out.push(w.q, w.a); (w.more ?? []).forEach(walk); };
+  for (const c of lesson.cards) (c.whys ?? []).forEach(walk);
+  return out.join('\n');
+})();
+const inWhy = (s: string) => expect(whyAll.includes(s), `«왜?»에 «${s}» 없음`).toBe(true);
+const AW25 = { H: 1.008, C: 12.011 }; // IUPAC 2021
+
+describe('L25 «왜?» 꼬리물기 — 숫자 검산', () => {
+  it('고이는 곳: 공기 28.96 · 메탄 16.04 · 프로판 44.10 g/mol', () => {
+    expect(fmt(AW25.C + 4 * AW25.H, 2)).toBe('16.04');
+    expect(fmt(3 * AW25.C + 8 * AW25.H, 2)).toBe('44.10');
+    inWhy('**28.96 g/mol**'); inWhy('**16.04**'); inWhy('**44.10**');
+  });
+  it('몰 열용량(298 K): Ar 약 20.8 < N2 약 29.1 < CO2', () => {
+    expect(fmt(cp('Ar', 298.15), 1)).toBe('20.8');
+    expect(fmt(cp('N2', 298.15), 1)).toBe('29.1');
+    expect(cp('CO2', 298.15)).toBeGreaterThan(cp('N2', 298.15));
+    inWhy('약 **20.8 J/mol·K**'); inWhy('약 **29.1**');
+  });
+  it('하한 혼합물 화염 온도 약 1,484 K · 어림 LOC 2 × 5.0 = 10 % (본문과 같은 글자)', () => {
+    shows(text, '약 1,484 K'); inWhy('약 1,484 K');
+    expect(2 * LFL.CH4).toBe(10);
+    inWhy('2 × 5.0 = 10 %');
+  });
+});

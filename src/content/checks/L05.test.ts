@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { AW, load, card, quiz, correct, text, shows } from './_lesson';
 import { LHV_CH4_KJ_MOL, HHV_CH4_KJ_MOL } from '../../engine';
+import type { Card, Why } from '../schema';
 
 const L = load('L05');
 const MW_H2O = 2 * AW.H + AW.O;
@@ -49,5 +50,31 @@ describe('L05 숫자', () => {
     const T = 1435.264 / (4.6543 - Math.log10(pBar)) + 64.848 - 273.15;
     expect(Math.round(T)).toBe(59);
     expect(card(L, '연소가 «일어났는지»').body).toContain('**59 °C**');
+  });
+});
+
+// «왜?» 꼬리물기 글자 — 카드 하나의 질문·답 전체(깊이 무관)
+const whyAll = (c: Card): string => {
+  const walk = (w: Why): string[] => [w.q, w.a, ...(w.more ?? []).flatMap(walk)];
+  return (c.whys ?? []).flatMap(walk).join('\n');
+};
+
+describe('L05 «왜?» 꼬리물기 숫자', () => {
+  it('N≡N 945 ÷ O=O 498 ≈ 1.9 → «거의 2배»', () => {
+    const r = 945 / 498;
+    expect(r).toBeGreaterThan(1.8);
+    expect(r).toBeLessThan(2);
+  });
+  it('이론 공기 메탄 배기: 수증기 2/10.52 ≈ 19 % → 약 19 kPa → 이슬점 약 59 °C', () => {
+    const y = 2 / (1 + 2 + 2 * 3.76);
+    expect(Math.round(y * 100)).toBe(19);
+    const p = y * 101.325;
+    expect(Math.round(p)).toBe(19);
+    // Antoine 식을 거꾸로 풀어 이슬점
+    const mmHg = p / 0.133322;
+    const tDew = 1730.63 / (8.07131 - Math.log10(mmHg)) - 233.426;
+    expect(Math.round(tDew)).toBe(59);
+    const t = whyAll(card(L, '연소가 «일어났는지»'));
+    for (const s of ['10.52개 중 2개', '약 19%', '약 19 kPa', '약 59 °C']) expect(t).toContain(s);
   });
 });

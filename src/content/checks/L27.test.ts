@@ -78,3 +78,34 @@ describe('L27 NOx — 숫자 검산', () => {
     shows(text, '870~1,150 °C'); shows(text, '250~430 °C');
   });
 });
+
+// «왜?» 꼬리물기에 새로 쓴 숫자 검산
+import type { Why } from '../schema';
+const whyAll = (() => {
+  const out: string[] = [];
+  const walk = (w: Why) => { out.push(w.q, w.a); (w.more ?? []).forEach(walk); };
+  for (const c of lesson.cards) (c.whys ?? []).forEach(walk);
+  return out.join('\n');
+})();
+const inWhy = (s: string) => expect(whyAll.includes(s), `«왜?»에 «${s}» 없음`).toBe(true);
+// JANAF 원자 생성 엔탈피(298.15 K, kJ/mol): 2배 = 이원자 분자 결합 해리 엔탈피
+const HfAtom = { N: 472.68, O: 249.18 };
+
+describe('L27 «왜?» 꼬리물기 — 숫자 검산', () => {
+  it('N≡N 약 945 kJ/mol, O=O 약 498 kJ/mol (두 배 가까이)', () => {
+    expect(fmt(2 * HfAtom.N, 0)).toBe('945');
+    expect(fmt(2 * HfAtom.O, 0)).toBe('498');
+    expect((2 * HfAtom.N) / (2 * HfAtom.O)).toBeGreaterThan(1.8);
+    inWhy('약 **945 kJ/mol**'); inWhy('약 **498 kJ/mol**');
+  });
+  it('보정식 유도: 배기(O2 0 %)에 공기를 섞으면 부피 = 21 ÷ (21 − O2) 배 → C ÷ (21 − O2) 일정', () => {
+    const V0 = 1, n = 100e-6; // 연소 배기 1, 오염물 몰
+    for (const Va of [0, 0.5, 2, 9]) {
+      const V = V0 + Va, o2 = (21 * Va) / V, C = n / V;
+      expect(V).toBeCloseTo(21 / (21 - o2), 9);
+      expect(C / (21 - o2)).toBeCloseTo(n / (21 * V0), 12);
+    }
+    inWhy('**21 ÷ (21 − O2)**'); inWhy('«농도 ÷ (21 − O2)»');
+  });
+  it('건조 공기 O2 20.95 % (L01 과 같은 글자)', () => { inWhy('**20.95 %**'); });
+});

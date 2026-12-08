@@ -62,3 +62,36 @@ describe('L08 몰 — 숫자 검산', () => {
     expect(text).toContain('16.043 kg = 1 kmol');
   });
 });
+
+// «왜?» 꼬리물기 답에 새로 쓴 숫자 — 다시 계산해 답 글자와 대조한다
+describe('L08 «왜?» 답의 숫자', () => {
+  type W = { q: string; a: string; more?: W[] };
+  const whyText = (ws: W[] = []): string => ws.map((w) => w.q + '\n' + w.a + '\n' + whyText(w.more)).join('\n');
+  const wt = lesson.cards.map((c) => whyText(c.whys as W[] | undefined)).join('\n');
+
+  it('수소 원자 하나의 질량 1.67 × 10⁻²⁴ g', () => {
+    const g = AW.H / NA;
+    expect((g / 1e-24).toFixed(2)).toBe('1.67');
+    expect(wt).toContain('1.67 × 10⁻²⁴ g');
+  });
+
+  it('¹H 원자 질량 약 1.0078 (AME 1.00782503 u)', () => {
+    expect((1.00782503).toFixed(4)).toBe('1.0078');
+    expect(wt).toContain('1.0078');
+  });
+
+  it('메탄 연소열 802.3 kJ 의 질량 환산 ≈ 반응물 질량의 10⁻¹⁰', () => {
+    const c = 299792458;
+    const dmG = (802.3e3 / c ** 2) * 1000; // g
+    const ratio = dmG / (M.CH4 + 2 * M.O2);
+    expect(ratio).toBeGreaterThan(0.5e-10);
+    expect(ratio).toBeLessThan(2e-10);
+    expect(wt).toContain('10⁻¹⁰(100억분의 1)');
+  });
+
+  it('메탄 1 kg 에 산소 124.7 mol ≈ 4 kg', () => {
+    const o2kg = (2 * 1000 / M.CH4) * M.O2 / 1000;
+    expect(Math.round(o2kg)).toBe(4);
+    expect(wt).toContain('약 **4 kg**');
+  });
+});

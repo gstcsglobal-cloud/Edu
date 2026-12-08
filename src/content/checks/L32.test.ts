@@ -2,6 +2,8 @@
 import { describe, it, expect } from 'vitest';
 import { load, card, quiz, correct, text, shows } from './_lesson';
 import { combustion, firingKW, ppmToMgNm3, MOLAR_MASS, REF_NORMAL, LHV_CH4_KJ_MOL, REF_25C, adiabaticFlame, solveFlame, h } from '../../engine';
+import { readFileSync as readFileSyncW } from 'node:fs';
+import type { Lesson as LessonW, Why } from '../schema';
 
 const L = load('L32');
 const run = (fuel: number, o2: number, cda: number, n2: number, tIn?: number) => combustion({ fuelLpm: fuel, o2Lpm: o2, cdaLpm: cda, n2Lpm: n2, tIn });
@@ -167,5 +169,55 @@ describe('L32 숫자 검산', () => {
     expect(n('expert')).toBeGreaterThanOrEqual(1);
     for (const id of ['L32-q1', 'L32-q4', 'L32-q5', 'L32-q6']) expect(quiz(L, id).calc).toBe(true);
     expect(L.cards.filter((c) => c.kind === 'example').length).toBeGreaterThanOrEqual(2);
+  });
+});
+
+// ── «왜?» 꼬리물기(CONTENT_GUIDE §7) 답에 새로 적은 숫자 검산 — whys 글자만 모아 대조한다.
+const whyAll = (() => {
+  const l = JSON.parse(readFileSyncW(new URL('../lessons/L32.json', import.meta.url), 'utf8')) as LessonW;
+  const f = (w: Why): string[] => [w.q, w.a, ...(w.more ?? []).flatMap(f)];
+  return l.cards.flatMap((c) => (c.whys ?? []).flatMap(f)).join('\n');
+})();
+const why = (s: string) => expect(whyAll.includes(s), `«왜?»에 «${s}» 없음`).toBe(true);
+
+describe('L32 «왜?» — 새 숫자 검산', () => {
+  it('습배기 65 → 265 LPM(4.08배, «4배 넘게») · 올라간 몫 약 1,707 K · 단순 나눗셈 약 717 K < 엔진 약 795 K', () => {
+    expect(noN2.exhaustLpm).toBeCloseTo(65, 9); expect(base.exhaustLpm).toBeCloseTo(265, 9);
+    const ratio = base.exhaustLpm / noN2.exhaustLpm;
+    expect(ratio.toFixed(2)).toBe('4.08'); expect(ratio).toBeGreaterThan(4);
+    const rise = noN2.flameK - 298.15;
+    expect(Math.round(rise)).toBe(1707);
+    const naive = 298.15 + rise / ratio;
+    expect(Math.round(naive)).toBe(717);
+    expect(naive).toBeLessThan(base.flameK);
+    expect(Math.round(base.flameK)).toBe(795); expect(Math.round(noN2.flameK)).toBe(2005);
+    why('**4배 넘게**'); why('2,005 − 298 = 약 **1,707 K**'); why('4.08로 나누면 약 **717 K**'); why('약 795 K로 더 높아요');
+  });
+  it('CO → CO2 열 282.98 ÷ 메탄 802.3 = 약 35 % · 5.1 % × 0.35 ≈ 1.8 % · 메탄 → CO 단계 약 519 kJ/mol', () => {
+    expect(CO_HEAT.toFixed(2)).toBe('282.98');
+    expect(LHV_CH4_KJ_MOL.toFixed(1)).toBe('802.3');
+    expect(Math.round(CO_HEAT / LHV_CH4_KJ_MOL * 100)).toBe(35);
+    expect((0.051 * CO_HEAT / LHV_CH4_KJ_MOL * 100).toFixed(1)).toBe('1.8');
+    expect(Math.round(LHV_CH4_KJ_MOL - CO_HEAT)).toBe(519);
+    why('약 **35 %**'); why('5.1 % × 0.35 ≈ 1.8 %'); why('802.3 − 282.98 = 약 **519** kJ/mol');
+  });
+  it('연료 10 % 과다(5.5 LPM): 남는 O2 2.6 → 1.6 LPM · N2 없이 4.73 → 2.94 %(약 1.8 %p) · N2 200 에서 1.02 → 0.63 %(약 0.4 %p)', () => {
+    const rich0 = run(5.5, 0, 60, 0), rich = run(5.5, 0, 60, 200);
+    expect((12.6 - 11).toFixed(1)).toBe('1.6');
+    expect(noN2.o2DryPct.toFixed(2)).toBe('4.73'); expect(rich0.o2DryPct.toFixed(2)).toBe('2.94');
+    expect(base.o2DryPct.toFixed(2)).toBe('1.02'); expect(rich.o2DryPct.toFixed(2)).toBe('0.63');
+    expect((noN2.o2DryPct - rich0.o2DryPct).toFixed(1)).toBe('1.8');
+    expect((base.o2DryPct - rich.o2DryPct).toFixed(1)).toBe('0.4');
+    why('2.6 → 1.6 LPM'); why('4.73 → 2.94 %로 약 **1.8 %p**'); why('1.02 → 0.63 %로 약 **0.4 %p**');
+  });
+  it('2,005 K 가스는 0 °C 기준보다 7배 넘게 부푼다 (2,005 ÷ 273.15 = 7.34)', () => {
+    const x = noN2.flameK / 273.15;
+    expect(x.toFixed(2)).toBe('7.34'); expect(x).toBeGreaterThan(7);
+    why('**7배 넘게**(2,005 ÷ 273.15)');
+  });
+  it('예열 573 K → 약 1,043 K · CDA 에 딸린 N2 47.4 LPM · N2 100 → 약 1,065 K (본문 값 재사용)', () => {
+    expect(Math.round(run(5, 0, 60, 200, 573.15).flameK)).toBe(1043);
+    expect((60 * 0.79).toFixed(1)).toBe('47.4');
+    why('795 → 약 1,043 K'); why('47.4 LPM뿐');
   });
 });

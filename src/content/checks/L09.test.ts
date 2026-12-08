@@ -72,3 +72,47 @@ describe('L09 기체 법칙 — 숫자 검산', () => {
     expect(text).toContain('22.37');
   });
 });
+
+// «왜?» 꼬리물기 답에 새로 쓴 숫자 — 다시 계산해 답 글자와 대조한다
+describe('L09 «왜?» 답의 숫자', () => {
+  type W = { q: string; a: string; more?: W[] };
+  const whyText = (ws: W[] = []): string => ws.map((w) => w.q + '\n' + w.a + '\n' + whyText(w.more)).join('\n');
+  const wt = lesson.cards.map((c) => whyText(c.whys as W[] | undefined)).join('\n');
+
+  it('25 °C 질소 평균 속력 √(8RT/πM) ≈ 475 m/s · 음속 ≈ 346 m/s', () => {
+    const v = Math.sqrt((8 * R * 298.15) / (Math.PI * (2 * 14.007e-3)));
+    expect(fmt(v, 0)).toBe('475');
+    expect(wt).toContain('약 475 m/s');
+    // 이상기체 음속 √(γRT/M), 공기 γ 1.4 · M 28.96 g/mol
+    const a = Math.sqrt((1.4 * R * 298.15) / 28.96e-3);
+    expect(fmt(a, 0)).toBe('346');
+    expect(wt).toContain('약 346 m/s');
+  });
+
+  it('1 atm = 1 cm² 당 약 1.03 kgf', () => {
+    expect(fmt(101325 / 9.80665 / 1e4, 2)).toBe('1.03');
+    expect(wt).toContain('약 1.03 kg');
+  });
+
+  it('R = NA × k = 8.314462618', () => {
+    expect(fmt(6.02214076e23 * 1.380649e-23, 9)).toBe('8.314462618');
+    expect(wt).toContain('1.380649 × 10⁻²³');
+    expect(wt).toContain('8.314462618');
+  });
+
+  it('제2 비리얼 계수로 본 0 °C·1 atm 몰부피 차: CO2 약 0.7 % · 메탄 약 0.2 % · 수소 0.1 % 미만', () => {
+    // B(273.15 K) [L/mol] — Dymond 외 비리얼 계수 표의 대략값. Z = 1 + B·P/(RT) ≈ 1 + B/Vm
+    const z = (B: number) => 1 + B / 22.414;
+    expect(fmt((1 - z(-0.150)) * 100, 1)).toBe('0.7');
+    expect(fmt((1 - z(-0.053)) * 100, 1)).toBe('0.2');
+    expect((z(0.0137) - 1) * 100).toBeLessThan(0.1);
+    expect(wt).toContain('약 0.7 % 작고');
+    expect(wt).toContain('약 0.2 % 작고');
+    expect(wt).toContain('0.1 % 미만');
+  });
+
+  it('1 Nm³ ≈ 44.6 mol', () => {
+    expect(fmt(1000 / 22.414, 1)).toBe('44.6');
+    expect(wt).toContain('44.6 mol');
+  });
+});

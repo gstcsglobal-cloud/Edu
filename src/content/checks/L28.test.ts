@@ -86,3 +86,31 @@ describe('L28 PFC 분해 — 숫자 검산', () => {
     optionHas(lesson, 'L28-q5', 3, fmt(GWP.CF4 / 1000, 2));
   });
 });
+
+// «왜?» 꼬리물기에 새로 쓴 숫자 검산
+import type { Why } from '../schema';
+const whyAll = (() => {
+  const out: string[] = [];
+  const walk = (w: Why) => { out.push(w.q, w.a); (w.more ?? []).forEach(walk); };
+  for (const c of lesson.cards) (c.whys ?? []).forEach(walk);
+  return out.join('\n');
+})();
+const inWhy = (s: string) => expect(whyAll.includes(s), `«왜?»에 «${s}» 없음`).toBe(true);
+
+describe('L28 «왜?» 꼬리물기 — 숫자 검산', () => {
+  it('H–F 약 571 kJ/mol > C–F 평균 약 492 · F–F 약 159 kJ/mol', () => {
+    expect(fmt(H.Hat + H.F - H.HF, 0)).toBe('571');
+    expect(fmt((H.C + 4 * H.F - H.CF4) / 4, 0)).toBe('492');
+    expect(fmt(2 * H.F, 0)).toBe('159');
+    inWhy('약 **571 kJ/mol**'); inWhy('약 159 kJ/mol');
+  });
+  it('DRE 95 %: CF4 1 kg 중 50 g → CO2 약 369 kg · 95 vs 99 % 남는 양 5배', () => {
+    expect(fmt(0.050 * GWP.CF4, 0)).toBe('369');
+    expect(Math.round((1 - 0.95) / (1 - 0.99))).toBe(5);
+    inWhy('약 **369 kg**'); inWhy('50 g × 7,380'); inWhy('**5배**');
+  });
+  it('1년 = 525,600 분(약 52만 분) · 본문 20.6 kg · 152 t', () => {
+    expect(365 * 24 * 60).toBe(525600);
+    inWhy('52만 분'); inWhy('20.6 kg'); inWhy('152 t CO2-eq');
+  });
+});

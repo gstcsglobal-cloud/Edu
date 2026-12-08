@@ -65,3 +65,39 @@ describe('L10 부피비 = 분자수비 — 숫자 검산', () => {
     for (const s of ['7.3 %', '9.2 %', '1.7 %', '1.86', '6.8 %']) expect(text).toContain(s);
   });
 });
+
+// «왜?» 꼬리물기 답에 새로 쓴 숫자 — 다시 계산해 답 글자와 대조한다
+describe('L10 «왜?» 답의 숫자', () => {
+  type W = { q: string; a: string; more?: W[] };
+  const whyText = (ws: W[] = []): string => ws.map((w) => w.q + '\n' + w.a + '\n' + whyText(w.more)).join('\n');
+  const wt = lesson.cards.map((c) => whyText(c.whys as W[] | undefined)).join('\n');
+
+  it('에탄올 1 mol ≈ 58 mL (M 46.069, 밀도 0.789 g/mL, 20 °C)', () => {
+    const m = 2 * 12.011 + 6 * 1.008 + 15.999;
+    expect(fmt(m, 3)).toBe('46.069');
+    expect(fmt(m / 0.789, 0)).toBe('58');
+    expect(wt).toContain('약 58 mL');
+  });
+
+  it('25 °C 1 L 는 0 °C 1 L 보다 분자 약 8 % 적다', () => {
+    expect(fmt((1 - REF_NORMAL.vm / REF_25C.vm) * 100, 0)).toBe('8');
+    expect(fmt((1 - 273.15 / 298.15) * 100, 0)).toBe('8');
+    expect(wt).toContain('약 8 % 적어요');
+  });
+
+  it('공기 1 ÷ 0.21 = 4.76 · 메탄 10 LPM 에 공기 약 95 LPM', () => {
+    expect(fmt(1 / 0.21, 2)).toBe('4.76');
+    expect(fmt((2 * 10) / 0.21, 0)).toBe('95');
+    expect(wt).toContain('4.76');
+    expect(wt).toContain('약 95 LPM');
+    expect(wt).toContain('9.52');
+  });
+
+  it('20 °C 기준 1 L = 0 °C 기준 0.932 L · 산소 20 → 18.6 · 비 1.86', () => {
+    const f = REF_NORMAL.vm / REF_20C.vm;
+    expect(fmt(f, 3)).toBe('0.932');
+    expect(fmt(20 * f, 1)).toBe('18.6');
+    expect(fmt((20 * f) / 10, 2)).toBe('1.86');
+    for (const s of ['0.932 L', '18.6', '1.86']) expect(wt).toContain(s);
+  });
+});

@@ -48,3 +48,33 @@ describe('L26 반응 메커니즘 — 숫자 검산', () => {
     expect(Math.round(EaJ / 1000)).toBe(71);
   });
 });
+
+// «왜?» 꼬리물기에 새로 쓴 숫자 검산
+import type { Why } from '../schema';
+const whyAll = (() => {
+  const out: string[] = [];
+  const walk = (w: Why) => { out.push(w.q, w.a); (w.more ?? []).forEach(walk); };
+  for (const c of lesson.cards) (c.whys ?? []).forEach(walk);
+  return out.join('\n');
+})();
+const inWhy = (s: string) => expect(whyAll.includes(s), `«왜?»에 «${s}» 없음`).toBe(true);
+
+describe('L26 «왜?» 꼬리물기 — 숫자 검산', () => {
+  it('곱하기로 불어나는 라디칼: 2¹⁰ = 1,024 (약 1,000배), 2²⁰ ≈ 100만 배', () => {
+    expect(2 ** 10).toBe(1024);
+    expect(Math.round(2 ** 20 / 1e6)).toBe(1);
+    inWhy('2¹⁰ = 1,024'); inWhy('약 **100만 배**');
+  });
+  it('풀이 ① 쪼개 보기: Tⁿ 0.82배 × exp 4.2배 = 3.44배', () => {
+    const Tn = (T: number) => T ** n;
+    const ex = (T: number) => Math.exp(-EaJ / (R * T));
+    expect(fmt(Tn(1500), 6)).toBe('0.007393');
+    expect(fmt(Tn(2000), 6)).toBe('0.006095');
+    expect(fmt(Tn(2000) / Tn(1500), 2)).toBe('0.82');
+    expect(fmt(ex(1500), 6)).toBe('0.003290');
+    expect(fmt(ex(2000), 5)).toBe('0.01374');
+    expect(fmt(ex(2000) / ex(1500), 1)).toBe('4.2');
+    expect(fmt(k(2000) / k(1500), 2)).toBe('3.44');
+    inWhy('**약 0.82배**'); inWhy('**약 4.2배**'); inWhy('3.44배');
+  });
+});

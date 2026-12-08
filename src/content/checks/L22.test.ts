@@ -129,3 +129,25 @@ describe('L22 단열 화염 온도 — 숫자 검산', () => {
     shows(text, '802.3');
   });
 });
+
+// «왜?» 꼬리물기에 새로 쓴 숫자 검산 (CONTENT_GUIDE §7)
+describe('L22 «왜?» 숫자', () => {
+  const W = JSON.stringify(lesson.cards.map((c) => c.whys ?? []));
+  it('cp 298 → 2,000 K 증가율: N2 +24 % · CO2 +63 %', () => {
+    expect(Math.round((cp('N2', 2000) / cp('N2', T0) - 1) * 100)).toBe(24);
+    expect(Math.round((cp('CO2', 2000) / cp('CO2', T0) - 1) * 100)).toBe(63);
+    for (const s of ['+24 %', '+63 %', '29.1 → 36.0', '37.1 → 60.4']) shows(W, s);
+  });
+  it('예열 600 K: 반응물 약 302 K 데움 → 화염 +221 K', () => {
+    expect(Math.round(600 - T0)).toBe(302);
+    expect(Math.round(air(1, 600) - air(1))).toBe(221);
+    for (const s of ['약 302 K', '221 K']) shows(W, s);
+  });
+  it('덩치 395.9 → 165.2 J/K · 배기 몰수 약 29 % · CO2 → CO + ½O2 는 1 → 1.5', () => {
+    expect(fmt(55.0 + 2 * 44.5 + 7.52 * 33.5, 1)).toBe('395.9');
+    expect(fmt(58.2 + 2 * 53.5, 1)).toBe('165.2');
+    expect(Math.round(3 / (3 + N2) * 100)).toBe(29);
+    expect(1 + 0.5).toBe(1.5);
+    for (const s of ['395.9 J/K', '165.2 J/K', '약 29 %', '1개가 1.5개', '802.3 kJ', '약 3,050 K', '5,154 K']) shows(W, s);
+  });
+});

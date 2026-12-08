@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { load, card, quiz, correct, text, shows } from './_lesson';
 import { MOLAR_MASS, REF_NORMAL } from '../../engine';
+import type { Card, Why } from '../schema';
 
 const L = load('L04');
 const RHO_L = 422.6, RHO_G = 0.717;
@@ -38,5 +39,31 @@ describe('L04 숫자', () => {
 
   it('메탄 증발열 8.19 kJ/mol ≈ 510 kJ/kg', () => {
     expect(Math.round((8.19 / MOLAR_MASS.CH4) * 1000 / 10) * 10).toBe(510);
+  });
+});
+
+// «왜?» 꼬리물기 글자 — 카드 하나의 질문·답 전체(깊이 무관)
+const whyAll = (c: Card): string => {
+  const walk = (w: Why): string[] => [w.q, w.a, ...(w.more ?? []).flatMap(walk)];
+  return (c.whys ?? []).flatMap(walk).join('\n');
+};
+
+describe('L04 «왜?» 꼬리물기 숫자', () => {
+  it('25 °C N2 평균 속력 √(8RT/πM) ≈ 475 m/s', () => {
+    const v = Math.sqrt((8 * 8.314462618 * 298.15) / (Math.PI * 0.028014));
+    expect(Math.round(v / 5) * 5).toBe(475);
+    expect(whyAll(card(L, '세 가지 상태의 특징'))).toContain('약 475 m');
+  });
+  it('물 100 °C − 메탄 −161.5 °C = 261.5 → «260 °C 넘게»', () => {
+    expect(100 - -161.5).toBeGreaterThan(260);
+    expect(whyAll(card(L, '끓는점 — 액체가'))).toContain('260 °C 넘게');
+  });
+  it('부피 600배 = 거리 ∛600 ≈ 8.4배', () => {
+    expect(Math.cbrt(600).toFixed(1)).toBe('8.4');
+    expect(whyAll(card(L, '액체로 바꾸면'))).toContain('약 8.4배');
+  });
+  it('O–H 463 kJ/mol 은 물 증발열 40.65 kJ/mol 의 10배 넘게', () => {
+    expect(463 / 40.65).toBeGreaterThan(10);
+    expect(whyAll(card(L, '같은 분자, 세 가지 배치'))).toContain('10배 넘게');
   });
 });

@@ -1,6 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { load, fmt, shows, answerHas, optionHas, exampleHas } from './_p2b';
 import { REF_NORMAL, REF_20C, REF_25C, molarVolume, convertLpm, lambda, cp, combustion, P_STD } from '../../engine';
+import { readFileSync as readFileSyncW } from 'node:fs';
+import type { Lesson as LessonW, Why } from '../schema';
 
 const { lesson, text } = load('L29');
 const M_CH4 = 16.043;
@@ -110,5 +112,39 @@ describe('L29 MFC와 단위 — 숫자 검산', () => {
     expect(opt('L29-q7', 2)).toContain('10.61 %');
     expect(opt('L29-q7', 2)).toContain('+5.6 %');
     expect(opt('L29-q7', 2)).toContain('−5.3 %');
+  });
+});
+
+// ── «왜?» 꼬리물기(CONTENT_GUIDE §7) 답에 새로 적은 숫자 검산 — whys 글자만 모아 대조한다.
+const whyAll = (() => {
+  const l = JSON.parse(readFileSyncW(new URL('../lessons/L29.json', import.meta.url), 'utf8')) as LessonW;
+  const f = (w: Why): string[] => [w.q, w.a, ...(w.more ?? []).flatMap(f)];
+  return l.cards.flatMap((c) => (c.whys ?? []).flatMap(f)).join('\n');
+})();
+const why = (s: string) => expect(whyAll.includes(s), `«왜?»에 «${s}» 없음`).toBe(true);
+
+describe('L29 «왜?» — 새 숫자 검산', () => {
+  it('부피 비 293.15 ÷ 273.15 = 1.073 (약 7 %) · 22.414 = R × 273.15 ÷ 101.325', () => {
+    expect((293.15 / 273.15).toFixed(3)).toBe('1.073');
+    expect(Math.round((293.15 / 273.15 - 1) * 100)).toBe(7);
+    expect((8.314462618 * 273.15 / 101.325).toFixed(3)).toBe('22.414');
+    why('293.15 K ÷ 273.15 K = **1.073**배, 약 7 %'); why('8.314 × 273.15 ÷ 101.325 = **22.414**');
+  });
+  it('가설 A·B 의 건배기 유량: 99.4 · 94.2 LPM (B 는 약 6 % 감소)', () => {
+    const dryTot = (f: number, c: number) => f + (0.21 * c - 2 * f) + 0.79 * c;
+    const o2 = (f: number, c: number) => (0.21 * c - 2 * f) / dryTot(f, c) * 100;
+    // 본문과 같은 물질수지: 건배기 O2 2.0 % 가 되는 메탄(CDA 110) · CDA(메탄 10) 를 이분법으로
+    let lo = 10, hi = 11; for (let i = 0; i < 60; i++) { const m = (lo + hi) / 2; if (o2(m, 110) > 2) lo = m; else hi = m; }
+    const A = dryTot(lo, 110);
+    let lo2 = 100, hi2 = 110; for (let i = 0; i < 60; i++) { const m = (lo2 + hi2) / 2; if (o2(10, m) < 2) lo2 = m; else hi2 = m; }
+    const B = dryTot(10, lo2);
+    expect(lo.toFixed(2)).toBe('10.56'); expect(lo2.toFixed(1)).toBe('104.2');
+    expect(A.toFixed(1)).toBe('99.4'); expect(B.toFixed(1)).toBe('94.2');
+    expect(Math.round((1 - B / dryTot(10, 110)) * 100)).toBe(6);
+    why('약 **99.4** LPM'); why('약 **94.2** LPM으로 약 6 % 줄어요');
+  });
+  it('메탄 최대 눈금 20 × 0.72 = 14.4 · 몰 열용량 29.1 ÷ 35.7 = 0.82 (본문 값 재사용)', () => {
+    expect((20 * 0.72).toFixed(1)).toBe('14.4'); expect((29.1 / 35.7).toFixed(2)).toBe('0.82');
+    why('20 × 0.72 = 14.4 SLM'); why('25 °C 비(0.82)');
   });
 });

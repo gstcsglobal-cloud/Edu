@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { AW, load, card, quiz, correct, text, shows } from './_lesson';
 import { HHV_CH4_KJ_MOL, MOLAR_MASS } from '../../engine';
+import type { Card, Why } from '../schema';
 
 const L = load('L06');
 const CH4 = AW.C + 4 * AW.H, O2 = 2 * AW.O, CO2 = AW.C + 2 * AW.O, H2O = 2 * AW.H + AW.O, C3H8 = 3 * AW.C + 8 * AW.H;
@@ -47,5 +48,39 @@ describe('L06 숫자', () => {
   it('물 수지 100 − 70 = 30 L/h', () => {
     expect(100 - 70).toBe(30);
     expect(correct(quiz(L, 'L06-q7'))).toContain('30 L/h');
+  });
+});
+
+// «왜?» 꼬리물기 글자 — 카드 하나의 질문·답 전체(깊이 무관)
+const whyAll = (c: Card): string => {
+  const walk = (w: Why): string[] => [w.q, w.a, ...(w.more ?? []).flatMap(walk)];
+  return (c.whys ?? []).flatMap(walk).join('\n');
+};
+
+describe('L06 «왜?» 꼬리물기 숫자', () => {
+  it('철 100 g → Fe2O3 약 143 g (붙은 산소 약 43 g)', () => {
+    const Fe = 55.845;
+    const rust = (100 * (2 * Fe + 3 * AW.O)) / (2 * Fe);
+    expect(Math.round(rust)).toBe(143);
+    const t = whyAll(card(L, "'사라진 것처럼'"));
+    expect(t).toContain('약 143 g');
+    expect(t).toContain('약 43 g');
+  });
+  it('CO2 1 kg 속 탄소 0.273 kg · CO2/C 약 3.66배', () => {
+    expect((AW.C / CO2).toFixed(3)).toBe('0.273');
+    expect((CO2 / AW.C).toFixed(2)).toBe('3.66');
+    const t = whyAll(card(L, '배기로 나간 메탄'));
+    expect(t).toContain('0.273 kg');
+    expect(t).toContain('약 3.66배');
+  });
+  it('메탄 16 g → 공기 64 ÷ 0.231 ≈ 277 g ≈ 약 17배', () => {
+    expect(Math.round(64 / 0.231)).toBe(277);
+    expect(Math.round(64 / 0.231 / 16)).toBe(17);
+    const t = whyAll(card(L, '배기로 나간 메탄'));
+    expect(t).toContain('277 g');
+    expect(t).toContain('약 17배');
+  });
+  it('달의 중력 ≈ 지구의 1/6', () => {
+    expect(Math.round(9.80665 / 1.62)).toBe(6);
   });
 });

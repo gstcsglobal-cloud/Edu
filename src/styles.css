@@ -401,6 +401,7 @@ a.lesson-row:active { background: var(--panel-2); }
 .gl-input { width: 100%; min-height: 48px; border: 1px solid var(--line-strong); border-radius: 12px; background: var(--panel); color: var(--text); font: inherit; font-size: 16px; padding: 0 48px 0 14px; }
 .gl-input:focus { outline: 2px solid var(--accent); }
 .gl-clear { position: absolute; right: 2px; top: 2px; }
+.gl-input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; } /* 자체 × 단추와 겹치지 않게 */
 .gl-count { margin: 0 0 8px; }
 .gl-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .gl-item { padding: 10px 12px; border-radius: 12px; background: var(--panel); border: 1px solid var(--line); content-visibility: auto; contain-intrinsic-size: auto 110px; }
@@ -476,3 +477,46 @@ a.lesson-row:active { background: var(--panel-2); }
 .pfc-swatch { display: inline-block; width: 14px; height: 3px; border-radius: 2px; vertical-align: middle; }
 .pfc-notes h2 { margin-bottom: 4px; }
 .pfc-notes .calc-notes { display: grid; gap: 4px; }
+
+/* «왜?» 꼬리물기 — 카드 아래 칩 → 답 → «그럼 왜?» 칩. 390px 에서 가로로 넘치지 않게 칩은 한 줄 전체 폭, 빵부스러기는 줄바꿈. */
+.whys { margin: 16px 0 4px; padding: 10px 12px 12px; border-radius: 12px; background: #f6f9ff; border: 1px solid #dbe6fb; min-width: 0; }
+.why-head { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.why-badge { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 800; font-size: 0.85rem; flex: 0 0 auto; }
+.why-title { font-weight: 800; font-size: 0.95rem; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.why-x { min-height: 36px; padding: 0 10px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; }
+.why-chips { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.why-folded { margin-top: 6px; }
+.why-chip { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 44px; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--line-strong); background: var(--panel); color: var(--text); font: inherit; font-size: 0.95rem; font-weight: 700; line-height: 1.4; text-align: left; cursor: pointer; touch-action: manipulation; }
+.why-chip:active { background: var(--accent-soft); }
+.why-chip-q { flex: 1; min-width: 0; }
+.why-chip-meta { display: inline-flex; align-items: center; gap: 4px; flex: 0 0 auto; }
+.why-chip .lv { padding: 1px 7px; font-size: 0.68rem; }
+.why-tail { font-size: 0.72rem; color: var(--accent); font-weight: 800; }
+.why-tick { font-size: 0.8rem; color: var(--ok); }
+.why-read { border-color: var(--line); background: #fbfcfd; }
+.why-read .why-chip-q { color: var(--muted); font-weight: 600; }
+.why-fold { margin-top: 6px; width: 100%; min-height: 40px; border: 1px dashed #c4b5fd; border-radius: 10px; background: transparent; color: var(--deep); font: inherit; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
+.why-trail { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-wrap: wrap; gap: 2px 4px; font-size: 0.78rem; line-height: 1.35; }
+.why-trail li { display: inline-flex; align-items: center; min-width: 0; max-width: 100%; }
+.why-trail li + li::before { content: "›"; color: var(--muted); margin-right: 4px; }
+.why-crumb { display: inline-block; max-width: 15em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; border: 0; background: none; padding: 4px 0; font: inherit; color: var(--accent); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.why-trail .here .why-crumb { color: var(--text); font-weight: 700; text-decoration: none; cursor: default; }
+.why-answer { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px; padding: 10px 12px 4px; }
+.why-q { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 6px; }
+.why-q h3 { flex: 1 1 100%; font-size: 1rem; }
+.why-step { font-size: 0.72rem; font-weight: 800; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 1px 8px; }
+.why-answer .rich { font-size: 0.95rem; }
+.why-more { border-top: 1px dashed var(--line-strong); margin: 4px -2px 8px; padding-top: 8px; }
+.why-more-head { font-size: 0.8rem; font-weight: 800; color: var(--flame); margin-bottom: 6px; }
+.why-nav { margin-top: 8px; }
+.why-up { min-height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--accent); font: inherit; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
+/* 모아 보기 */
+.why-group { margin-top: 18px; }
+.why-group-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+.why-group-head h2 { font-size: 1rem; min-width: 0; }
+.why-go { flex: 0 0 auto; font-size: 0.85rem; font-weight: 700; text-decoration: none; min-height: 32px; display: inline-flex; align-items: center; }
+.why-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.why-row .whys { margin: 0; }
+.why-chip-wide { flex-wrap: wrap; }
+.why-ctx { flex: 1 1 100%; font-size: 0.75rem; font-weight: 500; color: var(--muted); }
+.why-card { font-size: 0.7rem; font-weight: 600; color: var(--muted); max-width: 8em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

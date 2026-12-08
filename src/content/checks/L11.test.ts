@@ -80,3 +80,48 @@ describe('L11 화학량론 — 숫자 검산', () => {
     expect(text).toContain('75 % 미만');
   });
 });
+
+// «왜?» 꼬리물기 답에 새로 쓴 숫자 — 다시 계산해 답 글자와 대조한다
+describe('L11 «왜?» 답의 숫자', () => {
+  type W = { q: string; a: string; more?: W[] };
+  const whyText = (ws: W[] = []): string => ws.map((w) => w.q + '\n' + w.a + '\n' + whyText(w.more)).join('\n');
+  const wt = lesson.cards.map((c) => whyText(c.whys as W[] | undefined)).join('\n');
+
+  it('메탄 1 kg 질량 장부: O2 3.99 + → CO2 2.74 + H2O 2.25 = 4.99 kg', () => {
+    const n = 1000 / M.CH4;
+    const o2 = (2 * n * M.O2) / 1000;
+    const co2 = (n * M.CO2) / 1000;
+    const h2o = (2 * n * M.H2O) / 1000;
+    expect(fmt(o2, 2)).toBe('3.99');
+    expect(fmt(co2, 2)).toBe('2.74');
+    expect(fmt(h2o, 2)).toBe('2.25');
+    expect(fmt(1 + o2, 2)).toBe('4.99');
+    expect(fmt(co2 + h2o, 2)).toBe('4.99');
+    for (const s of ['약 3.99 kg', '약 2.74 kg', '약 2.25 kg', '약 4.99 kg']) expect(wt).toContain(s);
+  });
+
+  it('탄소 0.749 kg · 산소 몫 1.99 kg · 44.009/12.011 = 3.664', () => {
+    const c = 12.011 / M.CH4;
+    const co2 = M.CO2 / M.CH4;
+    expect(fmt(c, 3)).toBe('0.749');
+    expect(fmt(co2 - c, 2)).toBe('1.99');
+    expect(fmt(M.CO2 / 12.011, 3)).toBe('3.664');
+    expect(fmt(c * (M.CO2 / 12.011), 2)).toBe('2.74');
+    for (const s of ['0.749 kg', '약 1.99 kg', '3.664']) expect(wt).toContain(s);
+  });
+
+  it('2 × 22.4 = 44.8 Nm³ · ÷ 16 = 2.8', () => {
+    expect(fmt(2 * 22.4, 1)).toBe('44.8');
+    expect(fmt((2 * 22.4) / 16, 1)).toBe('2.8');
+    expect(wt).toContain('44.8 Nm³');
+  });
+
+  it('엔진이 답을 내는 최소 산소 = 1.5 mol = 양론의 75 %', () => {
+    expect(1 + 0.5).toBe(1.5);
+    expect((1.5 / 2) * 100).toBe(75);
+    expect(productsRich({ fuel: 1, o2: 1.5 })).not.toBeNull();
+    expect(productsRich({ fuel: 1, o2: 1.49 })).toBeNull();
+    expect(wt).toContain('최소 1.5 mol');
+    expect(wt).toContain('75 %');
+  });
+});
