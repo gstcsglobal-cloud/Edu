@@ -1,6 +1,9 @@
-// 용어집 — #/glossary(모든 과목) · #/glossary/<과목>. load.ts 가 모든 과목의 용어집 파일을 합친 목록(glossaryList) 그대로.
+// 용어집 — #/glossary(모든 과목) · #/glossary/<과목>. load.ts 가 모든 과목의 용어집 파일을 합친 목록(loadGlossary) 그대로 — 이 화면을 열 때 받는다.
 import { useDeferredValue, useMemo, useState } from 'react';
-import { curriculumOf, getLesson, glossaryList } from '../content/load';
+import { curriculumOf, getLessonMeta } from '../content/load';
+import type { GlossaryEntry } from '../content/schema';
+import { useGlossary } from '../content/useContent';
+import { Pending } from '../components/Pending';
 import { getSubject, parseLessonId, subjectOfLesson } from '../content/subjects';
 import { TopBar } from '../components/TopBar';
 import { SubjectChips } from '../components/SubjectChips';
@@ -14,7 +17,7 @@ function plannedTitle(id: string): string | undefined {
 }
 
 function LessonRef({ id }: { id: string }) {
-  const lesson = getLesson(id);
+  const lesson = getLessonMeta(id);
   const title = lesson?.title ?? plannedTitle(id) ?? '';
   const text = `${id}${title ? ` ${title}` : ''}`;
   return (
@@ -25,13 +28,16 @@ function LessonRef({ id }: { id: string }) {
   );
 }
 
-const subjectsWithTerms = new Set(glossaryList.map((g) => g.subject ?? 'chem'));
+const EMPTY: GlossaryEntry[] = [];
 
 export function GlossaryPage({ subject }: { subject?: string }) {
   const subj = getSubject(subject);
+  const g = useGlossary();
+  const glossaryList = g.data?.list ?? EMPTY;
+  const subjectsWithTerms = useMemo(() => new Set(glossaryList.map((e) => e.subject ?? 'chem')), [glossaryList]);
   const [q, setQ] = useState('');
   const dq = useDeferredValue(q);
-  const source = useMemo(() => (subj ? glossaryList.filter((g) => (g.subject ?? 'chem') === subj.id) : glossaryList), [subj]);
+  const source = useMemo(() => (subj ? glossaryList.filter((e) => (e.subject ?? 'chem') === subj.id) : glossaryList), [subj, glossaryList]);
   const index = useMemo(() => indexGlossary(source), [source]);
   const list = useMemo(() => searchGlossary(index, dq), [index, dq]);
   const firstLatin = dq.trim() ? -1 : list.findIndex((e) => !isHangulTerm(e.term));
@@ -46,10 +52,12 @@ export function GlossaryPage({ subject }: { subject?: string }) {
           placeholder="용어·설명 찾기 (예: 몰, LFL, ㅁㅂ)" value={q} onChange={(e) => setQ(e.target.value)} />
         {q && <button type="button" className="mini gl-clear" aria-label="지우기" onClick={() => setQ('')}>×</button>}
       </div>
-      <p className="muted small gl-count" aria-live="polite">
+      {g.data && <p className="muted small gl-count" aria-live="polite">
         {dq.trim() ? `«${dq.trim()}» ${list.length}개 / 전체 ${source.length}개` : `전체 ${source.length}개 · 가나다순, 영문·약어는 뒤에`}
-      </p>
-      {source.length === 0 ? (
+      </p>}
+      {!g.data ? (
+        <Pending error={g.error} retry={g.retry} />
+      ) : source.length === 0 ? (
         <p className="empty">이 과목의 용어는 아직 없어요. 레슨이 생기면 여기에 모여요.</p>
       ) : list.length === 0 ? (
         <p className="empty">맞는 용어가 없어요. 띄어쓰기 없이, 또는 초성(ㅁㅂ)으로 찾아 보세요.</p>

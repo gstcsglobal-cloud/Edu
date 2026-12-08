@@ -1,5 +1,5 @@
 // 과목 홈 — #/s/<과목 id>. 그 과목의 파트·레슨 목록(진도)·도구·파트 요약. 연소·화학은 옛 첫 화면이 그대로 이리 왔다.
-import { curriculumOf, findQuiz, getLessonByNo, lessonsOf, lessonTotal } from '../content/load';
+import { curriculumOf, getLessonByNo, hasQuiz, lessonsOf, lessonTotal } from '../content/load';
 import { getSubject, summaryHref, type SubjectTool } from '../content/subjects';
 import { autoChem } from '../components/Formula';
 import { TopBar } from '../components/TopBar';
@@ -31,7 +31,7 @@ export function SubjectHome({ id }: { id: string }) {
   }
   const mine = lessonsOf(subject.id);
   const ids = new Set(mine.flatMap((l) => l.quiz.map((q) => q.id)));
-  const due = dueQuestions(progress.srs, Date.now()).filter((q) => ids.has(q) && findQuiz(q));
+  const due = dueQuestions(progress.srs, Date.now()).filter((q) => ids.has(q) && hasQuiz(q));
   const doneCount = mine.filter((l) => progress.completed[l.id]).length;
   const total = lessonTotal(subject.id);
   const parts = curriculumOf(subject.id).filter((p) => p.items.length > 0 || hasSummary(p.part, subject.id));

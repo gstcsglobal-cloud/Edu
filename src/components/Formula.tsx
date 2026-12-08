@@ -43,7 +43,8 @@ export function isChemToken(tok: string): boolean {
   if (!/\d/.test(tok) || !/^(?:[A-Z][a-z]?\d*|\(|\)\d*)+$/.test(tok)) return false;
   const parts = tok.match(/[A-Z][a-z]?|\d+/g) ?? [];
   for (const p of parts) {
-    if (/^\d/.test(p)) { if (p.startsWith('0')) return false; continue; }
+    // 세 자리 이상 숫자(SS275·SS400 강재 기호 등)는 화학식 아래첨자가 아니다.
+    if (/^\d/.test(p)) { if (p.startsWith('0') || p.length > 2) return false; continue; }
     if (!ELEMENTS.has(p)) return false;
   }
   return true;

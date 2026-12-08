@@ -1,7 +1,9 @@
 // 레슨 보기 — 화면 한 장 = 카드 한 장. 이전/다음 단추, 좌우 밀기, 진행 점.
 import { useEffect, useRef, useState } from 'react';
 import type { PointerEvent as RPointerEvent } from 'react';
-import { getLesson } from '../content/load';
+import { getLessonMeta } from '../content/load';
+import { useLesson } from '../content/useContent';
+import { Pending } from '../components/Pending';
 import { KIND_LABEL } from '../lib/kinds';
 import { RichText } from '../components/RichText';
 import { Formula } from '../components/Formula';
@@ -18,7 +20,9 @@ import { sanitizeWhys } from '../lib/whys';
 import { subjectOfLesson } from '../content/subjects';
 
 export function LessonPage({ id }: { id: string }) {
-  const lesson = getLesson(id);
+  // 본문은 그 과목 묶음으로 받는다 — 받는 동안 제목은 목차에서
+  const { data: lesson, loading, error, retry } = useLesson(id);
+  const meta = getLessonMeta(id);
   // «목록» = 이 레슨의 과목 홈. 모르는 id 면 과목 고르기로.
   const subject = subjectOfLesson(id);
   const home = subject ? `#/s/${subject.id}` : '#/';
@@ -45,6 +49,15 @@ export function LessonPage({ id }: { id: string }) {
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   });
+
+  if (loading || error) {
+    return (
+      <main className="page">
+        <TopBar title={meta ? `${meta.no}. ${meta.title}` : '레슨'} back={home} kicker={subject?.title} />
+        <Pending error={error} retry={retry} />
+      </main>
+    );
+  }
 
   if (!lesson) {
     return (

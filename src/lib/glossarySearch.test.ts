@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { choseong, indexGlossary, normalizeQuery, searchGlossary, sortGlossary } from './glossarySearch';
-import { glossaryList } from '../content/load';
+import { loadGlossary } from '../content/load';
 
 const sample = [
   { term: 'LFL', plain: '연소 하한' },
@@ -28,7 +28,8 @@ describe('glossary 정렬·검색', () => {
     expect(choseong('몰분율')).toBe('ㅁㅂㅇ');
     expect(searchGlossary(indexGlossary(sample), 'ㅁㅂ').map((e) => e.term)).toEqual(['몰분율']);
   });
-  it('실제 용어집: 빈 검색은 전부, «몰» 은 하나 이상', () => {
+  it('실제 용어집: 빈 검색은 전부, «몰» 은 하나 이상', async () => {
+    const glossaryList = (await loadGlossary()).list;
     const idx = indexGlossary(glossaryList);
     expect(searchGlossary(idx, '').length).toBe(glossaryList.length);
     expect(searchGlossary(idx, '몰').length).toBeGreaterThan(0);

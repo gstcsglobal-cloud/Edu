@@ -1,7 +1,10 @@
 // «왜?» 모아 보기 — #/whys(모든 과목) · #/whys/<과목>. 모든 레슨 카드의 꼬리 질문을 레슨별로 모아 찾는다(용어집과 같은 찾기 규칙).
 // 빈 검색이면 맨 위 질문만 보이고, 누르면 레슨 카드와 같은 꼬리물기 화면이 그 자리에서 열린다.
 import { useDeferredValue, useMemo, useState } from 'react';
-import { lessons, lessonsOf } from '../content/load';
+import { lessonIndex } from '../content/load';
+import type { Lesson } from '../content/schema';
+import { useLessons } from '../content/useContent';
+import { Pending } from '../components/Pending';
 import { getSubject, subjectOfLesson } from '../content/subjects';
 import { TopBar } from '../components/TopBar';
 import { SubjectChips } from '../components/SubjectChips';
@@ -15,13 +18,17 @@ import { useWhyRead } from '../lib/whyRead';
 
 const entryId = (e: WhyEntry) => `${e.lessonId}:${e.cardIndex}:${e.path.join('.')}`;
 
-const subjectsWithWhys = new Set<string>(collectWhys(lessons).map((e) => subjectOfLesson(e.lessonId)?.id ?? ''));
+// 과목 칩은 목차로(본문 없이) — 본문은 이 화면을 열 때 그 과목(또는 모든 과목) 묶음을 받는다.
+const subjectsWithWhys = new Set<string>(lessonIndex.filter((l) => l.whys).map((l) => subjectOfLesson(l.id)?.id ?? ''));
+const NONE: Lesson[] = [];
 
 export function WhysPage({ subject }: { subject?: string }) {
   const subj = getSubject(subject);
   const level = useProgress().prefs.level;
   const read = useWhyRead();
-  const all = useMemo(() => collectWhys(subj ? lessonsOf(subj.id) : lessons), [subj]);
+  const body = useLessons(subj?.id);
+  const lessons = body.data ?? NONE;
+  const all = useMemo(() => collectWhys(lessons), [lessons]);
   const index = useMemo(() => indexWhys(all), [all]);
   const [q, setQ] = useState('');
   const dq = useDeferredValue(q);
@@ -41,11 +48,13 @@ export function WhysPage({ subject }: { subject?: string }) {
           placeholder="질문·답 찾기 (예: 산소, CO2, ㅅㅅ)" value={q} onChange={(e) => { setQ(e.target.value); setOpen(null); }} />
         {q && <button type="button" className="mini gl-clear" aria-label="지우기" onClick={() => { setQ(''); setOpen(null); }}>×</button>}
       </div>
-      <p className="muted small gl-count" aria-live="polite">
+      {body.data && <p className="muted small gl-count" aria-live="polite">
         {searching ? `«${dq.trim()}» ${list.length}개 / 전체 ${all.length}개` : `질문 ${all.length}개 (꼬리 포함) · 읽음 ${readCount}`}
-      </p>
+      </p>}
 
-      {all.length === 0 ? (
+      {!body.data ? (
+        <Pending error={body.error} retry={body.retry} />
+      ) : all.length === 0 ? (
         <p className="empty">아직 모인 질문이 없어요. 레슨에 «왜?» 질문이 붙으면 여기에 모여요.</p>
       ) : list.length === 0 ? (
         <p className="empty">맞는 질문이 없어요. 띄어쓰기 없이, 또는 초성(ㅅㅅ)으로 찾아 보세요.</p>

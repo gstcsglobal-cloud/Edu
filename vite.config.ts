@@ -1,11 +1,14 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
+import { lessonIndexPlugin } from './src/content/indexPlugin.ts';
 
 // base './' — 어느 경로(GitHub Pages 하위 폴더·아티팩트)에 올려도 자산이 깨지지 않게
 export default defineConfig({
   base: './',
   plugins: [
+    // 레슨 목차(?lesson-index) — 첫 화면은 목차만, 본문은 과목별 묶음으로(src/content/load.ts)
+    lessonIndexPlugin(),
     react(),
     VitePWA({
       registerType: 'autoUpdate',
@@ -22,15 +25,24 @@ export default defineConfig({
           { src: 'icon.svg', sizes: 'any', type: 'image/svg+xml' }
         ]
       },
-      // 오프라인에서도 모든 강의가 열리도록 콘텐츠 묶음까지 미리 받아 둔다(기본 상한 2 MiB 로는 강의가 늘면 빠진다).
+      // 오프라인에서도 모든 강의가 열리도록 과목별 콘텐츠 묶음까지 미리 받아 둔다(첫 화면은 기다리지 않는다 — 서비스 워커가 뒤에서 받는다).
+      // 상한은 묶음 하나의 크기 — 과목 하나가 2 MiB 를 넘을 수 있어 넉넉히 둔다.
       workbox: { globPatterns: ['**/*.{js,css,html,svg,json,png}'], maximumFileSizeToCacheInBytes: 16 * 1024 * 1024 }
     })
   ],
   build: {
     rollupOptions: {
       output: {
-        // 강의 JSON 은 화면 코드와 따로 묶는다 — 코드만 바뀐 배포에서 콘텐츠를 다시 받지 않게.
-        manualChunks: (id) => (id.includes('/src/content/') && id.endsWith('.json') ? 'content' : undefined),
+        // 콘텐츠 JSON 은 과목별로 묶는다 — 한 과목을 열면 그 과목 본문만 받고, 코드만 바뀐 배포에서 콘텐츠를 다시 받지 않게.
+        //   lessons-<과목> · summaries-<과목> · glossary(모든 과목 한 벌). chem 은 옛 자리(src/content/lessons 등).
+        // 목차(?lesson-index → 가상 모듈)는 .json 으로 끝나지 않아 여기 걸리지 않고 첫 화면 묶음에 남는다.
+        manualChunks: (id) => {
+          if (!id.endsWith('.json')) return undefined;
+          const m = /\/src\/content\/(?:subjects\/([^/]+)\/)?(lessons|summaries|glossary-parts|glossary)(?:\/|\.json$)/.exec(id);
+          if (!m) return undefined;
+          if (m[2].startsWith('glossary')) return 'glossary';
+          return `${m[2]}-${m[1] ?? 'chem'}`;
+        },
       },
     },
     chunkSizeWarningLimit: 4096,

@@ -18,3 +18,11 @@ describe('반도체 가스·강의 번호', () => {
     expect(ict2('SF12')).toBe(false);
   });
 });
+
+describe('강재 기호', () => {
+  it('SS275·SS400 은 화학식이 아니고 C10H22 는 화학식', () => {
+    expect(ict2('SS275')).toBe(false);
+    expect(ict2('SS400')).toBe(false);
+    expect(ict2('C10H22')).toBe(true);
+  });
+});

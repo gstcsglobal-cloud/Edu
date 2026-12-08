@@ -1,5 +1,8 @@
 import { useState } from 'react';
-import { getLesson, nextLesson } from '../content/load';
+import { getLessonMeta, nextLesson } from '../content/load';
+import type { Lesson } from '../content/schema';
+import { useLesson } from '../content/useContent';
+import { Pending } from '../components/Pending';
 import { QuestionView } from '../components/QuestionView';
 import { TopBar } from '../components/TopBar';
 import { markCompleted, updateProgress, useProgress } from '../lib/storage';
@@ -9,9 +12,24 @@ import { recordWrong } from '../lib/srs';
 import { subjectOfLesson } from '../content/subjects';
 
 export function QuizPage({ id }: { id: string }) {
-  const lesson = getLesson(id);
+  const { data: lesson, loading, error, retry } = useLesson(id);
   const subject = subjectOfLesson(id);
   const home = subject ? `#/s/${subject.id}` : '#/';
+  if (loading || error) {
+    const meta = getLessonMeta(id);
+    return (
+      <main className="page">
+        <TopBar title={meta ? `${meta.no}. ${meta.title} 퀴즈` : '퀴즈'} back={`#/lesson/${id}`} backLabel="레슨" kicker={subject?.title} />
+        <Pending error={error} retry={retry} />
+      </main>
+    );
+  }
+  // 문항 목록은 본문을 받은 뒤 한 번 정한다(QuizRun 의 useState) — 그래서 따로 띄운다.
+  return <QuizRun id={id} lesson={lesson} home={home} />;
+}
+
+function QuizRun({ id, lesson, home }: { id: string; lesson: Lesson | undefined; home: string }) {
+  const subject = subjectOfLesson(id);
   const [qi, setQi] = useState(0);
   const [score, setScore] = useState(0);
   const [done, setDone] = useState(false);

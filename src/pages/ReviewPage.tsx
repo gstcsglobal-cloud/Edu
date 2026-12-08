@@ -1,7 +1,9 @@
 // 복습 — 지금 때가 된 오답 문항을 레슨·과목을 가리지 않고 모아 푼다(#/review). #/review/<과목> 은 그 과목 것만.
-// 시작 순간의 목록을 고정해 한 바퀴 돈다.
+// 시작 순간의 목록을 고정해 한 바퀴 돈다. 본문은 «때가 된 문항이 있는 과목»의 묶음만 받는다.
 import { useState } from 'react';
-import { findQuiz } from '../content/load';
+import { hasQuiz, peekQuiz } from '../content/load';
+import { useSubjectsLessons } from '../content/useContent';
+import { Pending } from '../components/Pending';
 import { getSubject, subjectOfLesson } from '../content/subjects';
 import { SubjectChips } from '../components/SubjectChips';
 import { getProgress, updateProgress } from '../lib/storage';
@@ -10,7 +12,7 @@ import { QuestionView } from '../components/QuestionView';
 import { TopBar } from '../components/TopBar';
 
 function snapshot(subject?: string): string[] {
-  return dueQuestions(getProgress().srs, Date.now()).filter((id) => findQuiz(id) && (!subject || subjectOfLesson(id)?.id === subject));
+  return dueQuestions(getProgress().srs, Date.now()).filter((id) => hasQuiz(id) && (!subject || subjectOfLesson(id)?.id === subject));
 }
 
 export function ReviewPage({ subject }: { subject?: string }) {
@@ -20,6 +22,8 @@ export function ReviewPage({ subject }: { subject?: string }) {
   const [queue, setQueue] = useState<string[]>(() => snapshot(subj?.id));
   const [i, setI] = useState(0);
   const [right, setRight] = useState(0);
+  const need = [...new Set(queue.flatMap((id) => { const s = subjectOfLesson(id)?.id; return s ? [s as string] : []; }))].sort();
+  const body = useSubjectsLessons(need);
 
   if (queue.length === 0) {
     return (
@@ -53,7 +57,16 @@ export function ReviewPage({ subject }: { subject?: string }) {
     );
   }
 
-  const ref = findQuiz(queue[i]);
+  if (!body.data) {
+    return (
+      <main className="page">
+        <TopBar title={title} back={back} />
+        <Pending error={body.error} retry={body.retry} />
+      </main>
+    );
+  }
+
+  const ref = peekQuiz(queue[i]);
   if (!ref) { setI(i + 1); return null; }
 
   const onAnswer = (correct: boolean) => {

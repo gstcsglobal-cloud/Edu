@@ -1,8 +1,9 @@
 // 파트 한 장 요약 — 연소·화학 #/summary/1 … #/summary/4 · 그 밖의 과목 #/s/<과목>/summary/<n>.
 // 인쇄해도 겹치는 고정 요소가 없게(상단 막대는 print 에서 숨김).
-import { curriculumOf, getLesson } from '../content/load';
+import { curriculumOf, getLessonMeta as getLesson } from '../content/load';
+import { useSummary } from '../content/useContent';
+import { Pending } from '../components/Pending';
 import { getSubject, summaryHref } from '../content/subjects';
-import { getSummary } from '../lib/summaries';
 import { TopBar } from '../components/TopBar';
 import { Formula, autoChem } from '../components/Formula';
 import { InlineText, RichText } from '../components/RichText';
@@ -20,7 +21,8 @@ export function SummaryPage({ part, subject: subjectId = 'chem' }: { part: numbe
   const kicker = subject?.title;
   const parts = subject ? curriculumOf(subject.id) : [];
   const meta = parts.find((p) => p.part === part);
-  const s = subject ? getSummary(part, subject.id) : undefined;
+  const sum = useSummary(part, subject?.id ?? '');
+  const s = subject ? sum.data : undefined;
   const at = parts.findIndex((p) => p.part === part);
   const prev = at > 0 ? parts[at - 1].part : undefined;
   const next = at >= 0 && at < parts.length - 1 ? parts[at + 1].part : undefined;
@@ -37,6 +39,16 @@ export function SummaryPage({ part, subject: subjectId = 'chem' }: { part: numbe
       <main className="page">
         <TopBar title="한 장 요약" back={home} kicker={kicker} />
         <p className="empty">그런 파트는 없어요.{parts.length > 0 && ` Part ${parts[0].part}–${parts[parts.length - 1].part} 중에서 골라 주세요.`}</p>
+      </main>
+    );
+  }
+
+  if (subject && (sum.loading || sum.error)) {
+    return (
+      <main className="page summary">
+        <TopBar title={`Part ${part} 한 장 요약`} back={home} kicker={kicker} />
+        <h1 className="sum-title"><span className="part-no">Part {part}</span> {meta.title}</h1>
+        <Pending error={sum.error} retry={sum.retry} />
       </main>
     );
   }

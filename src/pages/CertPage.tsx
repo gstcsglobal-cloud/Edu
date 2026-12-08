@@ -1,7 +1,10 @@
 // 자격증 연습 — 불러온 모든 퀴즈의 cert 라벨을 사다리 순서로 모아 보이고, 하나를 누르면 그 문항만 푼다.
 // #/cert 모든 과목 · #/cert/<과목> 그 과목 문항만 · #/cert[/<과목>]/<라벨> 풀기. 틀린 문항은 레슨 퀴즈와 똑같이 복습함(SRS)으로 간다.
 import { useState } from 'react';
-import { lessons, lessonsOf, type QuizRef } from '../content/load';
+import { lessonIndex, lessonsOf, type QuizRef } from '../content/load';
+import type { Lesson } from '../content/schema';
+import { useLessons } from '../content/useContent';
+import { Pending } from '../components/Pending';
 import { getSubject, subjectOfLesson } from '../content/subjects';
 import { SubjectChips } from '../components/SubjectChips';
 import { QuestionView } from '../components/QuestionView';
@@ -10,10 +13,11 @@ import { updateProgress } from '../lib/storage';
 import { recordWrong } from '../lib/srs';
 import { certCounts } from '../lib/cert';
 
-const subjectsWithCerts = new Set<string>(lessons.filter((l) => l.quiz.some((q) => (q.cert ?? []).length > 0)).map((l) => subjectOfLesson(l.id)?.id ?? ''));
+// 라벨 목록·수는 목차(문항 id·라벨)로 센다 — 본문은 시험 하나를 골라 풀 때 받는다.
+const subjectsWithCerts = new Set<string>(lessonIndex.filter((l) => l.quiz.some((q) => (q.cert ?? []).length > 0)).map((l) => subjectOfLesson(l.id)?.id ?? ''));
 
-function refsFor(label: string, subject?: string): QuizRef[] {
-  return (subject ? lessonsOf(subject) : lessons).flatMap((lesson) => (Array.isArray(lesson.quiz) ? lesson.quiz : [])
+function refsFor(lessons: readonly Lesson[], label: string): QuizRef[] {
+  return lessons.flatMap((lesson) => (Array.isArray(lesson.quiz) ? lesson.quiz : [])
     .filter((quiz) => Array.isArray(quiz.cert) && quiz.cert.includes(label))
     .map((quiz) => ({ quiz, lesson })));
 }
@@ -21,7 +25,7 @@ function refsFor(label: string, subject?: string): QuizRef[] {
 export function CertPage({ label, subject }: { label?: string; subject?: string }) {
   const subj = getSubject(subject);
   if (label) return <CertSession key={label} label={label} subject={subj?.id} />;
-  const pool = subj ? lessonsOf(subj.id) : lessons;
+  const pool = subj ? lessonsOf(subj.id) : lessonIndex;
   const counts = certCounts(pool.flatMap((l) => (Array.isArray(l.quiz) ? l.quiz : [])));
   const base = subj ? `#/cert/${subj.id}/` : '#/cert/';
   return (
@@ -50,8 +54,22 @@ export function CertPage({ label, subject }: { label?: string; subject?: string 
 }
 
 function CertSession({ label, subject }: { label: string; subject?: string }) {
-  const [queue] = useState(() => refsFor(label, subject));
+  const body = useLessons(subject);
   const back = subject ? `#/cert/${subject}` : '#/cert';
+  if (!body.data) {
+    return (
+      <main className="page">
+        <TopBar title={label} back={back} backLabel="자격증" />
+        <Pending error={body.error} retry={body.retry} />
+      </main>
+    );
+  }
+  // 문항 목록은 본문을 받은 뒤 한 번 정한다(푸는 도중 흔들리지 않게)
+  return <CertRun label={label} back={back} subject={subject} lessons={body.data} />;
+}
+
+function CertRun({ label, back, subject, lessons }: { label: string; back: string; subject?: string; lessons: readonly Lesson[] }) {
+  const [queue] = useState(() => refsFor(lessons, label));
   const [i, setI] = useState(0);
   const [right, setRight] = useState(0);
 

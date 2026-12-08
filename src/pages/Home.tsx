@@ -1,6 +1,6 @@
 // 첫 화면 = 과목 고르기. 정해진 시작 순서는 없다 — 학습자가 고른다(사용자 결정).
 // 언어(영어·일본어·중국어)는 주 영역이라 맨 위, 그 아래 기술 과목 12개, 끝에 모든 과목을 가로지르는 복습·용어집·왜?·자격증.
-import { findQuiz, lessonsOf, lessonTotal } from '../content/load';
+import { hasQuiz, lessonsOf, lessonTotal } from '../content/load';
 import { LANGUAGES, SUBJECTS, subjectHref } from '../content/subjects';
 import { useProgress } from '../lib/storage';
 import { dueQuestions } from '../lib/srs';
@@ -14,7 +14,7 @@ const GLOBAL_TOOLS: { href: string; name: string; ico: string }[] = [
 
 export function Home() {
   const progress = useProgress();
-  const due = dueQuestions(progress.srs, Date.now()).filter((id) => findQuiz(id));
+  const due = dueQuestions(progress.srs, Date.now()).filter((id) => hasQuiz(id));
   const last = getLastSubject();
 
   return (
