@@ -83,3 +83,20 @@ describe('L02 «왜?» 꼬리물기 숫자', () => {
     expect(1.5 * O2bond).toBeGreaterThan(3 * dHfO - dHfO3);
   });
 });
+
+describe('L02 «왜?» 검토 보강', () => {
+  it('셋째 껍질 정원 2n² = 18 이지만 Ar 은 2, 8, 8', () => {
+    expect(2 * 3 * 3).toBe(18);
+    expect(2 + 8 + 8).toBe(18); // Ar 원자 번호
+    const t = whyAll(card(L, '전자껍질과 원자가 전자'));
+    expect(t).toContain('정원이 18');
+    expect(t).toContain('Ar(2, 8, 8)');
+  });
+  it('HArF: 7.5 K ≈ −266 °C 에서 만들고 27 K ≈ −246 °C 위에서 분해', () => {
+    expect(Math.round(7.5 - 273.15)).toBe(-266);
+    expect(Math.round(27 - 273.15)).toBe(-246);
+    const t = whyAll(card(L, '분자 — 블록을 끼운'));
+    expect(t).toContain('7.5 K, 약 −266 °C');
+    expect(t).toContain('약 −246 °C(27 K)');
+  });
+});

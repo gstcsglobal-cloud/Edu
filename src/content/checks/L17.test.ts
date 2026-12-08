@@ -97,3 +97,22 @@ describe('L17 «왜?» 숫자 검산', () => {
     has('6.8×10⁻⁴'); has('59.16 mV'); has('6.63'); has('13.26');
   });
 });
+
+describe('L17 «왜?» 검토 보강', () => {
+  const W = whysOf(lesson);
+  // HF(aq) ⇌ H⁺(aq) + F⁻(aq) — NBS 표(Wagman 1982) ΔfH°·ΔfG°, kJ/mol (H⁺ = 0)
+  const dH = -332.63 - -320.08;
+  const dG = -278.79 - -296.82;
+  it('물속 HF 이온화: ΔH° < 0(살짝 발열) · ΔG° > 0 → 엔트로피가 승부, Ka ≈ 6.8×10⁻⁴', () => {
+    expect(dH).toBeLessThan(0);
+    expect(dH).toBeGreaterThan(-20);
+    expect(dG).toBeGreaterThan(0);
+    const dS = ((dH - dG) * 1000) / 298.15; // J/mol·K
+    expect(dS).toBeLessThan(-80);
+    const Ka = Math.exp((-dG * 1000) / (R * 298.15));
+    expect(Ka).toBeGreaterThan(6e-4);
+    expect(Ka).toBeLessThan(8e-4);
+    expect(W).toContain('살짝 발열');
+    expect(W).toContain('**엔트로피**');
+  });
+});

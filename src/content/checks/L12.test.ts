@@ -111,3 +111,15 @@ describe('L12 «왜?» 답의 숫자', () => {
     expect(wt).toContain('약 537 °C');
   });
 });
+
+describe('L12 «왜?» 검토 보강', () => {
+  type W = { q: string; a: string; more?: W[] };
+  const whyText = (ws: W[] = []): string => ws.map((w) => w.q + '\n' + w.a + '\n' + whyText(w.more)).join('\n');
+  const wt = lesson.cards.map((c) => whyText(c.whys as W[] | undefined)).join('\n');
+  it('O=O 498 은 CO2 속 C=O 799 보다 약하다 (본문 결합 에너지 표와 같은 글자)', () => {
+    expect(498).toBeLessThan(799);
+    expect(wt).toContain('O=O(498 kJ/mol)');
+    expect(wt).toContain('C=O(799)');
+    expect(text).toContain('799');
+  });
+});

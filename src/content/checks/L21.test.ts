@@ -160,4 +160,12 @@ describe('L21 «왜?» 숫자', () => {
     expect(fmt(21 / (21 - 1.03), 2)).toBe('1.05');
     for (const s of ['22.414 ÷ 24.055 = 0.932', '21.8 ÷ 20 = 1.09', 'λ ≈ 1.05', '약 2.50 %', '1.155']) shows(W, s);
   });
+  it('해리 무시 엔진의 최고점은 정확히 λ = 1: 0.98 → 약 2,305 K · 1.0 → 2,326 K · 1.02 → 약 2,296 K', () => {
+    const T = (L: number) => adiabaticFlame({ fuel: 1, cda: 2 * L / 0.21 }).T;
+    expect(fmt(T(0.98), 0, true)).toBe('2,305');
+    expect(Math.abs(T(1.0) - 2325.5)).toBeLessThan(0.1); // §4: 2,326 K(엔진 2,325.5 K)
+    expect(fmt(T(1.02), 0, true)).toBe('2,296');
+    for (const L of [0.97, 0.99, 0.995, 1.005, 1.01, 1.03]) expect(T(L)).toBeLessThan(T(1.0));
+    shows(W, 'λ 0.98 → 약 2,305 K, 1.0 → 2,326 K, 1.02 → 약 2,296 K');
+  });
 });

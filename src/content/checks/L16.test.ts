@@ -111,3 +111,12 @@ describe('L16 «왜?» 숫자 검산', () => {
     has('C2H6의 C는 −3'); has('C2H4의 C는 −2');
   });
 });
+
+describe('L16 «왜?» 검토 보강', () => {
+  const W = whysOf(lesson);
+  it('폴링 척도 Cl 3.16 > N 3.04 — N·Cl 순서는 척도마다 다를 수 있다고 밝힌다', () => {
+    expect(3.16).toBeGreaterThan(3.04);
+    expect(W).toContain('Cl 3.16 > N 3.04');
+    expect(W).toContain('F > O > N·Cl > C > H');
+  });
+});

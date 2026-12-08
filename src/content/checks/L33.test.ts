@@ -169,7 +169,8 @@ describe('L33 «왜?» — 새 숫자 검산', () => {
     const massRatio = gph(300, on.exhaustDryLpm) / gph(40, off.exhaustDryLpm);
     expect((c1 / c2).toFixed(1)).toBe('20.5'); expect(massRatio.toFixed(1)).toBe('20.5');
     expect(c1 / c2).toBeCloseTo(massRatio, 9);
-    why('740 ÷ 36 ≈ **20.5**배');
+    expect((740 / 36).toFixed(1)).toBe('20.6'); // 반올림한 값끼리 나누면 20.6 — «왜?»가 그 차이를 밝힌다
+    why('비는 약 **20.5**배로(반올림 전 값끼리'); why('740 ÷ 36 으로 하면 20.6');
   });
   it('λ 0.90 산소 장부: O2 18 − 10(물) = 8 → − 5(C→CO) = 3 → CO 6 개를 CO2 로 → CO2 6 · CO 4', () => {
     const o2 = 18, h2o = 10 * 4 / 2, o2ForH = h2o / 2;

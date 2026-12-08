@@ -520,3 +520,7 @@ a.lesson-row:active { background: var(--panel-2); }
 .why-chip-wide { flex-wrap: wrap; }
 .why-ctx { flex: 1 1 100%; font-size: 0.75rem; font-weight: 500; color: var(--muted); }
 .why-card { font-size: 0.7rem; font-weight: 600; color: var(--muted); max-width: 8em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* 격자 칸은 기본 min-width:auto 라 긴 반응식 한 줄이 칸을 밀어 화면 밖으로 잘린다 — 칸을 0 까지 줄일 수 있게 */
+.why-list, .why-chips { grid-template-columns: minmax(0, 1fr); }
+.why-list > li, .why-chips > li, .why-row, .why-answer { min-width: 0; }
+.why-answer .rich, .why-chip-q, .why-q h3 { overflow-wrap: anywhere; }

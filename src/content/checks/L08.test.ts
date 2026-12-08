@@ -95,3 +95,21 @@ describe('L08 «왜?» 답의 숫자', () => {
     expect(wt).toContain('약 **4 kg**');
   });
 });
+
+describe('L08 «왜?» 검토 보강', () => {
+  type W = { q: string; a: string; more?: W[] };
+  const whyText = (ws: W[] = []): string => ws.map((w) => w.q + '\n' + w.a + '\n' + whyText(w.more)).join('\n');
+  const wt = lesson.cards.map((c) => whyText(c.whys as W[] | undefined)).join('\n');
+  it('킬로그램 원기 어긋남 약 50 µg = 1 kg 의 1억분의 5', () => {
+    expect(50e-9 / 1).toBeCloseTo(5e-8, 12);
+    expect(wt).toContain('약 50 µg(1억분의 5)');
+    expect(wt).toContain('백금-이리듐');
+    expect(wt).not.toContain('쇠붙이');
+  });
+  it('탄소 원자량 구간 [12.0096, 12.0116] 은 표준값 12.011 을 품고, 폭은 소수 셋째 자리', () => {
+    expect(12.011).toBeGreaterThanOrEqual(12.0096);
+    expect(12.011).toBeLessThanOrEqual(12.0116);
+    expect(fmt(12.0116 - 12.0096, 3)).toBe('0.002');
+    expect(wt).toContain('12.0096~12.0116');
+  });
+});

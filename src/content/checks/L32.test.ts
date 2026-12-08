@@ -188,10 +188,11 @@ describe('L32 «왜?» — 새 숫자 검산', () => {
     const rise = noN2.flameK - 298.15;
     expect(Math.round(rise)).toBe(1707);
     const naive = 298.15 + rise / ratio;
+    expect(Math.round(rise / ratio)).toBe(419);
     expect(Math.round(naive)).toBe(717);
     expect(naive).toBeLessThan(base.flameK);
     expect(Math.round(base.flameK)).toBe(795); expect(Math.round(noN2.flameK)).toBe(2005);
-    why('**4배 넘게**'); why('2,005 − 298 = 약 **1,707 K**'); why('4.08로 나누면 약 **717 K**'); why('약 795 K로 더 높아요');
+    why('**4배 넘게**'); why('2,005 − 298 = 약 **1,707 K**'); why('4.08로 나누면 약 **419 K** — 들어온 298 K에 더하면 약 **717 K**'); why('약 795 K로 더 높아요');
   });
   it('CO → CO2 열 282.98 ÷ 메탄 802.3 = 약 35 % · 5.1 % × 0.35 ≈ 1.8 % · 메탄 → CO 단계 약 519 kJ/mol', () => {
     expect(CO_HEAT.toFixed(2)).toBe('282.98');

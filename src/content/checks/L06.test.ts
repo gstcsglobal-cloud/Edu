@@ -84,3 +84,13 @@ describe('L06 «왜?» 꼬리물기 숫자', () => {
     expect(Math.round(9.80665 / 1.62)).toBe(6);
   });
 });
+
+describe('L06 «왜?» 검토 보강', () => {
+  it('메탄 16 g + 산소 64 g 이 탈 때 줄어드는 질량 ≈ 1×10⁻⁸ g (HHV 890.3 kJ ÷ c²)', () => {
+    const dmG = (HHV_CH4_KJ_MOL * 1e3 / 299792458 ** 2) * 1e3; // g, 메탄 1 mol(16 g) 기준
+    expect(Math.round(dmG / 1e-8)).toBe(1);
+    const t = whyAll(card(L, '질량 보존 법칙'));
+    expect(t).toContain('메탄 16 g이 산소 64 g과 다 타도(반응물 합 80 g)');
+    expect(t).toContain('약 1×10⁻⁸ g');
+  });
+});

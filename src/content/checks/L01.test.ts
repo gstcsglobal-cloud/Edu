@@ -107,3 +107,13 @@ describe('L01 «왜?» 꼬리물기 숫자', () => {
     expect(whyAll(card(L, '부피분율 = 분자 수 분율'))).toContain('약 75.5%');
   });
 });
+
+describe('L01 «왜?» 검토 보강', () => {
+  it('21/79 의 이론 공기량 0.2 % 차이는 O2 20.95 → 21 반올림 몫(아르곤 탓이 아님)', () => {
+    expect(fmt1(((2 / 0.2095) / (2 / 0.21) - 1) * 100)).toBe('0.2');
+    const t = whyAll(card(L, "계산할 땐 '산소 21"));
+    expect(t).toContain('20.95%를 21%로 반올림');
+    expect(t).not.toContain('그 몫이에요(전문 카드)');
+  });
+});
+function fmt1(x: number) { return x.toFixed(1); }

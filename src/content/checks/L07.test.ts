@@ -104,3 +104,13 @@ describe('L07 «왜?» 꼬리물기 숫자', () => {
     expect(1 + 4 / 4).toBe(2);
   });
 });
+
+describe('L07 «왜?» 검토 보강', () => {
+  it('메탄 10 LPM(0 °C) = 초당 약 4×10²¹ 분자 = 수십해(10²¹~10²²) 개', () => {
+    const n = (10 / 22.414 / 60) * 6.02214076e23;
+    expect(Math.round(n / 1e21)).toBe(4);
+    expect(n).toBeGreaterThan(1e21);
+    expect(n).toBeLessThan(1e22);
+    expect(whyAll(card(L, '계수 vs 아래첨자'))).toContain('약 4×10²¹개');
+  });
+});
