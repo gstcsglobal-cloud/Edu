@@ -1,0 +1,428 @@
+{
+  "id": "en-daily-6",
+  "lang": "en",
+  "stage": "en-s4",
+  "title": "아플 때",
+  "goal": "증상과 기간을 말하고, 약 먹는 법과 충고를 알아듣는다",
+  "tags": [
+    "CEFR-B1"
+  ],
+  "lessons": [
+    {
+      "title": "증상 말하기 — 현재완료 맛보기 (since · for)",
+      "items": [
+        {
+          "id": "en-dl-headache",
+          "type": "vocab",
+          "term": "headache",
+          "ko": "두통"
+        },
+        {
+          "id": "en-dl-sorethroat",
+          "type": "vocab",
+          "term": "sore throat",
+          "ko": "목 아픔(인후통)"
+        },
+        {
+          "id": "en-dl-fever",
+          "type": "vocab",
+          "term": "fever",
+          "ko": "열"
+        },
+        {
+          "id": "en-dl-cough",
+          "type": "vocab",
+          "term": "cough",
+          "reading": "/kɔːf/",
+          "ko": "기침",
+          "note": "gh 가 f 소리"
+        },
+        {
+          "id": "en-dl-runnynose",
+          "type": "vocab",
+          "term": "runny nose",
+          "ko": "콧물"
+        },
+        {
+          "id": "en-dl-stomachache",
+          "type": "vocab",
+          "term": "stomachache",
+          "reading": "/ˈstʌməkeɪk/",
+          "ko": "복통"
+        },
+        {
+          "id": "en-dl-dizzy",
+          "type": "vocab",
+          "term": "dizzy",
+          "ko": "어지러운"
+        },
+        {
+          "id": "en-dl-feelwell",
+          "type": "vocab",
+          "term": "I don't feel well.",
+          "ko": "몸이 안 좋아요.",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-g-since",
+          "type": "grammar",
+          "title": "현재완료 맛보기 — I've had a cough since Monday",
+          "body": "**과거에 시작해서 지금도 계속**되는 일은 **have/has + 과거분사**.\n\n- I**'ve had** a fever **since** yesterday.(어제부터 열이 있어요 — 지금도)\n- I**'ve had** this cough **for** three days.(사흘째 기침을 해요)\n- How long **have** you **had** these symptoms?(증상이 얼마나 됐어요?)\n\n**since** + 시작점(since Monday, since last night) / **for** + 기간(for two days, for a week).\n\n아픈 곳은 **have a** + 증상: I have a headache / a sore throat / a fever.",
+          "examples": [
+            {
+              "t": "I've had a sore throat since Monday.",
+              "ko": "월요일부터 목이 아파요."
+            },
+            {
+              "t": "I've felt dizzy for two days.",
+              "ko": "이틀째 어지러워요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "I have a fever since yesterday 는 왜 틀려요?",
+              "a": "한국어 «어제부터 열이 있어요»는 현재형이지만, 영어는 «어제부터 지금까지»라는 **기간**을 현재형으로 말할 수 없다. since·for 와 함께 지금까지 이어지는 일은 **현재완료**: I**'ve had** a fever since yesterday. 한국 사람이 가장 많이 틀리는 자리다."
+            },
+            {
+              "q": "since 와 for 는 어떻게 골라요?",
+              "a": "뒤에 오는 말을 본다. **시작한 때**(Monday, 2020, last night)면 **since**, **길이**(two days, a week, a long time)면 **for**. «~부터»면 since, «~ 동안»이면 for."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-f-since",
+          "type": "fill",
+          "text": "I've had a cough ___ Monday.",
+          "answer": "since",
+          "ko": "월요일부터 기침을 해요.",
+          "choices": [
+            "since",
+            "for",
+            "from"
+          ]
+        },
+        {
+          "id": "en-dl-f-for",
+          "type": "fill",
+          "text": "I've felt dizzy ___ two days.",
+          "answer": "for",
+          "ko": "이틀째 어지러워요.",
+          "choices": [
+            "for",
+            "since",
+            "during"
+          ]
+        },
+        {
+          "id": "en-dl-f-had",
+          "type": "fill",
+          "text": "I've ___ a headache since this morning.",
+          "answer": "had",
+          "ko": "아침부터 머리가 아파요.",
+          "choices": [
+            "had",
+            "have",
+            "having"
+          ]
+        },
+        {
+          "id": "en-dl-b-feel",
+          "type": "build",
+          "ko": "몸이 별로 안 좋아요.",
+          "tiles": [
+            "I",
+            "don't",
+            "feel",
+            "very well"
+          ],
+          "extra": [
+            "good"
+          ],
+          "sep": " ",
+          "answer": "I don't feel very well"
+        },
+        {
+          "id": "en-dl-l-symptoms",
+          "type": "listen",
+          "audio": "I have a runny nose and a sore throat.",
+          "q": "증상은?",
+          "choices": [
+            "콧물이 나고 목이 아파요.",
+            "열이 나고 머리가 아파요.",
+            "배가 아프고 어지러워요."
+          ],
+          "answer": "콧물이 나고 목이 아파요."
+        },
+        {
+          "id": "en-dl-r-howlong",
+          "type": "read",
+          "prompt": "How long have you had these symptoms?",
+          "q": "의사의 질문은?",
+          "choices": [
+            "증상이 얼마나 됐어요?",
+            "증상이 얼마나 심해요?",
+            "증상이 언제 끝났어요?"
+          ],
+          "answer": "증상이 얼마나 됐어요?"
+        },
+        {
+          "id": "en-dl-d-doctor",
+          "type": "dialogue",
+          "title": "진료실에서",
+          "scene": "출장지 클리닉에서 의사에게 증상을 말한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "의사",
+              "t": "So, what seems to be the problem?",
+              "ko": "어디가 불편하세요?"
+            },
+            {
+              "who": "나",
+              "t": "I've had a sore throat and a fever since Monday.",
+              "ko": "월요일부터 목이 아프고 열이 나요."
+            },
+            {
+              "who": "의사",
+              "t": "I see. Do you have a cough?",
+              "ko": "그렇군요. 기침도 하세요?"
+            },
+            {
+              "who": "나",
+              "t": "Yes, a little. And I've felt dizzy since this morning.",
+              "ko": "네, 조금요. 그리고 아침부터 어지러워요."
+            },
+            {
+              "who": "의사",
+              "t": "Let me take a look. It looks like a throat infection. I'll give you some antibiotics.",
+              "ko": "한번 볼게요. 목에 염증이 생긴 것 같네요. 항생제를 처방해 드릴게요."
+            },
+            {
+              "who": "나",
+              "t": "Thank you. Should I stay home from work?",
+              "ko": "감사합니다. 출근하지 말아야 할까요?"
+            },
+            {
+              "who": "의사",
+              "t": "Yes, get some rest for a couple of days.",
+              "ko": "네, 이삼일 쉬세요."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-s-sorethroat",
+          "type": "speak",
+          "text": "I've had a sore throat since Monday.",
+          "ko": "월요일부터 목이 아파요."
+        }
+      ],
+      "id": "en-daily-6-1"
+    },
+    {
+      "title": "약국에서 — take · should",
+      "items": [
+        {
+          "id": "en-dl-pharmacy",
+          "type": "vocab",
+          "term": "pharmacy",
+          "ko": "약국",
+          "note": "미국은 drugstore 도"
+        },
+        {
+          "id": "en-dl-prescription",
+          "type": "vocab",
+          "term": "prescription",
+          "ko": "처방전"
+        },
+        {
+          "id": "en-dl-painkiller",
+          "type": "vocab",
+          "term": "painkiller",
+          "ko": "진통제"
+        },
+        {
+          "id": "en-dl-anything",
+          "type": "vocab",
+          "term": "Do you have anything for a cold?",
+          "ko": "감기에 먹을 만한 약 있어요?",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-twice",
+          "type": "vocab",
+          "term": "twice a day",
+          "ko": "하루 두 번"
+        },
+        {
+          "id": "en-dl-sideeffects",
+          "type": "vocab",
+          "term": "side effects",
+          "ko": "부작용"
+        },
+        {
+          "id": "en-dl-drowsy",
+          "type": "vocab",
+          "term": "drowsy",
+          "ko": "졸린",
+          "ex": {
+            "t": "This may make you drowsy.",
+            "ko": "이 약은 졸릴 수 있어요."
+          }
+        },
+        {
+          "id": "en-dl-g-should",
+          "type": "grammar",
+          "title": "take · should — 약 먹는 법과 충고",
+          "body": "약은 영어로 **take**(복용하다): **Take** one tablet three times a day.(한 알씩 하루 세 번 드세요)\n\n- **with food** / **after meals**(식후) · **on an empty stomach**(공복에)\n- once a day / **twice** a day / three times a day\n\n충고는 **should** + 동사원형:\n\n- You **should** get some rest.(좀 쉬는 게 좋아요)\n- You **shouldn't** drink alcohol with this.(이 약과 술은 안 돼요)\n- **Should** I see a doctor?(병원에 가 봐야 할까요?)",
+          "examples": [
+            {
+              "t": "Take two tablets twice a day after meals.",
+              "ko": "하루 두 번, 식후에 두 알씩 드세요."
+            },
+            {
+              "t": "You shouldn't drive after taking this.",
+              "ko": "이 약을 먹은 뒤에는 운전하지 않는 게 좋아요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "약은 왜 eat 이 아니라 take 예요?",
+              "a": "영어는 약을 «먹는다»가 아니라 «복용한다»는 뜻의 **take**로 말한다: take medicine, take a pill, take vitamins. eat medicine 은 사탕처럼 씹어 먹는 이상한 그림이 된다. 물약도 take."
+            },
+            {
+              "q": "should 와 have to 는 어떻게 달라요?",
+              "a": "**should**는 «그러는 게 좋겠다»는 충고, **have to**는 «꼭 해야 한다»는 의무다. You should rest(쉬는 게 좋아요) / You have to finish all of it(다 드셔야 해요 — 항생제처럼). 의사·약사의 should 는 가볍게 넘기지 말자."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-f-take",
+          "type": "fill",
+          "text": "___ one tablet three times a day.",
+          "answer": "Take",
+          "ko": "하루 세 번 한 알씩 드세요.",
+          "choices": [
+            "Take",
+            "Eat",
+            "Drink"
+          ]
+        },
+        {
+          "id": "en-dl-f-shouldnt",
+          "type": "fill",
+          "text": "You ___ drink alcohol with this medicine.",
+          "answer": "shouldn't",
+          "ko": "이 약을 드실 때는 술을 마시지 않는 게 좋아요.",
+          "choices": [
+            "shouldn't",
+            "should",
+            "don't have to"
+          ]
+        },
+        {
+          "id": "en-dl-f-twice",
+          "type": "fill",
+          "text": "Take two tablets ___ a day.",
+          "answer": "twice",
+          "ko": "하루 두 번 두 알씩 드세요.",
+          "choices": [
+            "twice",
+            "two",
+            "second"
+          ]
+        },
+        {
+          "id": "en-dl-b-anything",
+          "type": "build",
+          "ko": "감기에 먹을 만한 약 있어요?",
+          "tiles": [
+            "Do you have",
+            "anything",
+            "for",
+            "a cold"
+          ],
+          "extra": [
+            "with"
+          ],
+          "sep": " ",
+          "answer": "Do you have anything for a cold"
+        },
+        {
+          "id": "en-dl-l-drowsy",
+          "type": "listen",
+          "audio": "This might make you drowsy, so don't drive.",
+          "q": "약사의 주의는?",
+          "choices": [
+            "졸릴 수 있으니 운전하지 마세요.",
+            "배가 아플 수 있으니 식후에 드세요.",
+            "어지러울 수 있으니 누워 계세요."
+          ],
+          "answer": "졸릴 수 있으니 운전하지 마세요."
+        },
+        {
+          "id": "en-dl-r-prescription",
+          "type": "read",
+          "prompt": "You need a prescription for this.",
+          "q": "뜻은?",
+          "choices": [
+            "이 약은 처방전이 있어야 해요.",
+            "이 약은 처방전 없이 살 수 있어요.",
+            "이 약은 다 떨어졌어요."
+          ],
+          "answer": "이 약은 처방전이 있어야 해요."
+        },
+        {
+          "id": "en-dl-d-pharmacy",
+          "type": "dialogue",
+          "title": "약국에서",
+          "scene": "약국에서 감기약을 산다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "약사",
+              "t": "Hi, what can I help you with?",
+              "ko": "안녕하세요, 뭘 도와드릴까요?"
+            },
+            {
+              "who": "나",
+              "t": "Do you have anything for a cold? I have a runny nose and a cough.",
+              "ko": "감기에 먹을 만한 약 있어요? 콧물이 나고 기침을 해요."
+            },
+            {
+              "who": "약사",
+              "t": "This one works well. Take two tablets every six hours.",
+              "ko": "이게 잘 들어요. 여섯 시간마다 두 알씩 드세요."
+            },
+            {
+              "who": "나",
+              "t": "Does it have any side effects?",
+              "ko": "부작용은 있어요?"
+            },
+            {
+              "who": "약사",
+              "t": "It might make you a little drowsy, so you shouldn't drive after taking it.",
+              "ko": "조금 졸릴 수 있으니 드신 뒤에는 운전하지 않는 게 좋아요."
+            },
+            {
+              "who": "나",
+              "t": "Got it. Thanks a lot.",
+              "ko": "알겠어요. 고맙습니다."
+            },
+            {
+              "who": "약사",
+              "t": "Feel better soon!",
+              "ko": "빨리 나으세요!"
+            }
+          ]
+        },
+        {
+          "id": "en-dl-s-anything",
+          "type": "speak",
+          "text": "Do you have anything for a cold?",
+          "ko": "감기에 먹을 만한 약 있어요?"
+        }
+      ],
+      "id": "en-daily-6-2"
+    }
+  ]
+}

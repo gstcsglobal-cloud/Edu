@@ -1,0 +1,453 @@
+{
+  "id": "zh-daily-6",
+  "lang": "zh",
+  "stage": "zh-s4",
+  "title": "아플 때",
+  "goal": "증상을 말하고, 의원에서 접수하고, 약 먹는 법을 알아듣는다",
+  "tags": [
+    "TOCFL-A2"
+  ],
+  "lessons": [
+    {
+      "title": "증상 말하기 — 了 ③ · 從…開始",
+      "items": [
+        {
+          "id": "zh-dl-bushufu",
+          "type": "vocab",
+          "term": "不舒服",
+          "reading": "bù shūfú",
+          "ko": "(몸이) 불편하다·안 좋다"
+        },
+        {
+          "id": "zh-dl-toutong",
+          "type": "vocab",
+          "term": "頭痛",
+          "reading": "tóutòng",
+          "ko": "두통·머리가 아프다"
+        },
+        {
+          "id": "zh-dl-duzitong",
+          "type": "vocab",
+          "term": "肚子痛",
+          "reading": "dùzi tòng",
+          "ko": "배가 아프다"
+        },
+        {
+          "id": "zh-dl-houlongtong",
+          "type": "vocab",
+          "term": "喉嚨痛",
+          "reading": "hóulóng tòng",
+          "ko": "목이 아프다"
+        },
+        {
+          "id": "zh-dl-fashao",
+          "type": "vocab",
+          "term": "發燒",
+          "reading": "fāshāo",
+          "ko": "열이 나다"
+        },
+        {
+          "id": "zh-dl-ganmao",
+          "type": "vocab",
+          "term": "感冒",
+          "reading": "gǎnmào",
+          "ko": "감기(에 걸리다)"
+        },
+        {
+          "id": "zh-dl-kesou",
+          "type": "vocab",
+          "term": "咳嗽",
+          "reading": "késòu",
+          "ko": "기침(하다)"
+        },
+        {
+          "id": "zh-dl-liubishui",
+          "type": "vocab",
+          "term": "流鼻水",
+          "reading": "liú bíshuǐ",
+          "ko": "콧물이 나다"
+        },
+        {
+          "id": "zh-dl-ladu",
+          "type": "vocab",
+          "term": "拉肚子",
+          "reading": "lā dùzi",
+          "ko": "설사하다"
+        },
+        {
+          "id": "zh-dl-g-le3",
+          "type": "grammar",
+          "title": "了 ③ — 아프게 됐다 · 從…開始",
+          "body": "몸 상태가 바뀐 것은 문장 끝 **了**로.\n\n- 我感冒**了**。 감기에 걸렸어요.\n- 我發燒**了**。 열이 나요(열이 나기 시작했어요).\n\n아픈 곳: **(부위) + 痛** 또는 **(부위) + 很痛**: 我頭很痛 · 喉嚨痛.\n\n언제부터: **從 + 때 + 開始**: 我**從**昨天晚上**開始**拉肚子(어젯밤부터 설사를 해요).",
+          "examples": [
+            {
+              "t": "我從昨天開始發燒。",
+              "r": "wǒ cóng zuótiān kāishǐ fāshāo.",
+              "ko": "어제부터 열이 나요."
+            },
+            {
+              "t": "我好像感冒了，喉嚨很痛。",
+              "r": "wǒ hǎoxiàng gǎnmào le, hóulóng hěn tòng.",
+              "ko": "감기에 걸린 것 같아요, 목이 많이 아파요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "我感冒 라고만 하면 왜 어색해요?",
+              "a": "感冒는 «감기에 걸리다»라는 변화라서, 지금 걸려 있는 상태를 말하려면 **了**가 필요하다: 我感冒了. 了 없이 我感冒는 문장이 덜 끝난 느낌이다. 我常常感冒(자주 감기에 걸려요)처럼 습관을 말할 때만 了가 빠진다."
+            },
+            {
+              "q": "疼 이라는 말도 있던데 痛 이랑 달라요?",
+              "a": "둘 다 «아프다». 대만에서는 **痛**이 훨씬 흔하고(頭痛·肚子痛), **疼**은 대륙 북방에서 많이 쓴다. 대만에서 疼은 오히려 «아끼다·예뻐하다»(疼小孩)로 더 자주 듣는다."
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-f-ganmao",
+          "type": "fill",
+          "text": "我好像感冒___。",
+          "answer": "了",
+          "ko": "감기에 걸린 것 같아요.",
+          "choices": [
+            "了",
+            "嗎",
+            "呢"
+          ],
+          "reading": "le"
+        },
+        {
+          "id": "zh-dl-f-kaishi",
+          "type": "fill",
+          "text": "我從昨天晚上___發燒。",
+          "answer": "開始",
+          "ko": "어젯밤부터 열이 나요.",
+          "choices": [
+            "開始",
+            "以後",
+            "時候"
+          ],
+          "reading": "kāishǐ"
+        },
+        {
+          "id": "zh-dl-b-toutong",
+          "type": "build",
+          "ko": "머리가 아프고 열도 나요.",
+          "tiles": [
+            "我",
+            "頭很痛",
+            "也",
+            "發燒了"
+          ],
+          "extra": [
+            "在"
+          ],
+          "sep": "",
+          "answer": "我頭很痛也發燒了",
+          "reading": "wǒ tóu hěn tòng yě fāshāo le"
+        },
+        {
+          "id": "zh-dl-l-kesou",
+          "type": "listen",
+          "audio": "我咳嗽，還流鼻水。",
+          "q": "증상은?",
+          "choices": [
+            "기침하고 콧물도 나요.",
+            "목이 아프고 열이 나요.",
+            "배가 아파요."
+          ],
+          "answer": "기침하고 콧물도 나요."
+        },
+        {
+          "id": "zh-dl-r-bushufu",
+          "type": "read",
+          "prompt": "你哪裡不舒服？",
+          "reading": "nǐ nǎlǐ bù shūfú?",
+          "q": "의사의 질문은?",
+          "choices": [
+            "어디가 불편하세요?",
+            "언제부터 아팠어요?",
+            "약 드셨어요?"
+          ],
+          "answer": "어디가 불편하세요?"
+        },
+        {
+          "id": "zh-dl-d-zhensuo",
+          "type": "dialogue",
+          "title": "의원 진료실",
+          "scene": "동네 의원(診所)에서 의사에게 증상을 말한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "의사",
+              "t": "你哪裡不舒服？",
+              "r": "nǐ nǎlǐ bù shūfú?",
+              "ko": "어디가 불편하세요?"
+            },
+            {
+              "who": "나",
+              "t": "我從昨天開始喉嚨痛，晚上還發燒了。",
+              "r": "wǒ cóng zuótiān kāishǐ hóulóng tòng, wǎnshàng hái fāshāo le.",
+              "ko": "어제부터 목이 아프고, 밤에는 열까지 났어요."
+            },
+            {
+              "who": "의사",
+              "t": "燒到幾度？",
+              "r": "shāo dào jǐ dù?",
+              "ko": "열이 몇 도까지 올랐어요?"
+            },
+            {
+              "who": "나",
+              "t": "三十八度。",
+              "r": "sānshíbā dù.",
+              "ko": "38도요."
+            },
+            {
+              "who": "의사",
+              "t": "有沒有咳嗽？",
+              "r": "yǒu méiyǒu késòu?",
+              "ko": "기침은 해요?"
+            },
+            {
+              "who": "나",
+              "t": "有一點。",
+              "r": "yǒu yìdiǎn.",
+              "ko": "조금요."
+            },
+            {
+              "who": "의사",
+              "t": "應該是感冒了。我開三天的藥給你。",
+              "r": "yīnggāi shì gǎnmào le. wǒ kāi sān tiān de yào gěi nǐ.",
+              "ko": "감기 같네요. 사흘 치 약을 처방해 드릴게요."
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-s-ganmao",
+          "type": "speak",
+          "text": "我好像感冒了，喉嚨很痛。",
+          "reading": "wǒ hǎoxiàng gǎnmào le, hóulóng hěn tòng.",
+          "ko": "감기에 걸린 것 같아요, 목이 많이 아파요."
+        }
+      ],
+      "id": "zh-daily-6-1"
+    },
+    {
+      "title": "의원 접수·약국 — 要 · 不要 · 횟수",
+      "items": [
+        {
+          "id": "zh-dl-zhensuo",
+          "type": "vocab",
+          "term": "診所",
+          "reading": "zhěnsuǒ",
+          "ko": "의원(동네 병원)"
+        },
+        {
+          "id": "zh-dl-guahao",
+          "type": "vocab",
+          "term": "掛號",
+          "reading": "guàhào",
+          "ko": "접수하다",
+          "note": "대만 병원·의원은 먼저 掛號"
+        },
+        {
+          "id": "zh-dl-jianbaoka",
+          "type": "vocab",
+          "term": "健保卡",
+          "reading": "jiànbǎokǎ",
+          "ko": "건강보험 카드",
+          "note": "대만 국민건강보험 카드"
+        },
+        {
+          "id": "zh-dl-yaoju",
+          "type": "vocab",
+          "term": "藥局",
+          "reading": "yàojú",
+          "ko": "약국",
+          "note": "대륙은 藥店·藥房"
+        },
+        {
+          "id": "zh-dl-yaowu",
+          "type": "vocab",
+          "term": "藥",
+          "reading": "yào",
+          "ko": "약"
+        },
+        {
+          "id": "zh-dl-santimes",
+          "type": "vocab",
+          "term": "一天三次",
+          "reading": "yì tiān sān cì",
+          "ko": "하루 세 번"
+        },
+        {
+          "id": "zh-dl-fanhou",
+          "type": "vocab",
+          "term": "飯後",
+          "reading": "fànhòu",
+          "ko": "식후"
+        },
+        {
+          "id": "zh-dl-xiuxi",
+          "type": "vocab",
+          "term": "休息",
+          "reading": "xiūxí",
+          "ko": "쉬다",
+          "note": "대만 발음 xiūxí"
+        },
+        {
+          "id": "zh-dl-heshui",
+          "type": "vocab",
+          "term": "多喝水",
+          "reading": "duō hē shuǐ",
+          "ko": "물을 많이 마시다",
+          "phrase": true
+        },
+        {
+          "id": "zh-dl-g-yaobuyao",
+          "type": "grammar",
+          "title": "要 · 不要 · 不能 — 약 먹는 법",
+          "body": "약사·의사의 지시는 **要**(~해야 한다) / **不要**(~하지 마세요) / **不能**(~하면 안 된다)로 나온다.\n\n- 這個藥一天**要**吃三次，飯後吃。 이 약은 하루 세 번, 식후에 드세요.\n- **不要**喝酒。 술 마시지 마세요.\n- 吃了這個藥**不能**開車。 이 약을 먹으면 운전하면 안 돼요.\n\n권할 때는 **多 + 동사**: **多**喝水, **多**休息(물 많이 마시고 푹 쉬세요).\n\n중국어도 약은 **吃**(먹다): 吃藥.",
+          "examples": [
+            {
+              "t": "這個藥一天吃三次，飯後吃。",
+              "r": "zhège yào yì tiān chī sān cì, fànhòu chī.",
+              "ko": "이 약은 하루 세 번, 식후에 드세요."
+            },
+            {
+              "t": "你要多喝水，多休息。",
+              "r": "nǐ yào duō hē shuǐ, duō xiūxí.",
+              "ko": "물 많이 마시고 푹 쉬세요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "一天三次吃 가 아니라 왜 吃三次 예요?",
+              "a": "**횟수(三次)·기간(十分鐘)은 동사 뒤**에 온다: 吃三次, 等十分鐘. 반면 **때(飯後·明天)는 동사 앞**: 飯後吃. 그래서 一天(하루에) + 吃 + 三次(세 번) 순서가 된다."
+            },
+            {
+              "q": "多喝水 의 多 는 «많이» 예요?",
+              "a": "그렇다. 동사 **앞**의 多는 «더 많이 ~하라»는 권유: 多吃一點(좀 더 드세요)·多穿一點(좀 더 껴입어요). 형용사 뒤에 오면 정도: 好多了(훨씬 나아졌어요)."
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-f-ci",
+          "type": "fill",
+          "text": "這個藥一天吃三___。",
+          "answer": "次",
+          "ko": "이 약은 하루에 세 번 드세요.",
+          "choices": [
+            "次",
+            "個",
+            "點"
+          ],
+          "reading": "cì"
+        },
+        {
+          "id": "zh-dl-f-buyao",
+          "type": "fill",
+          "text": "吃藥的時候___喝酒。",
+          "answer": "不要",
+          "ko": "약 먹는 동안에는 술 마시지 마세요.",
+          "choices": [
+            "不要",
+            "不會",
+            "沒有"
+          ],
+          "reading": "búyào"
+        },
+        {
+          "id": "zh-dl-b-guahao",
+          "type": "build",
+          "ko": "안녕하세요, 접수하려고요.",
+          "tiles": [
+            "你好",
+            "我要",
+            "掛號"
+          ],
+          "extra": [
+            "吃藥"
+          ],
+          "sep": "",
+          "answer": "你好我要掛號",
+          "reading": "nǐ hǎo wǒ yào guàhào"
+        },
+        {
+          "id": "zh-dl-b-duo",
+          "type": "build",
+          "ko": "물 많이 마시고 푹 쉬세요.",
+          "tiles": [
+            "你要",
+            "多喝水",
+            "多休息"
+          ],
+          "extra": [
+            "不要"
+          ],
+          "sep": "",
+          "answer": "你要多喝水多休息",
+          "reading": "nǐ yào duō hē shuǐ duō xiūxí"
+        },
+        {
+          "id": "zh-dl-l-jianbaoka",
+          "type": "listen",
+          "audio": "請給我你的健保卡。",
+          "q": "접수 직원의 말은?",
+          "choices": [
+            "건강보험 카드 주세요.",
+            "여권 주세요.",
+            "처방전 주세요."
+          ],
+          "answer": "건강보험 카드 주세요."
+        },
+        {
+          "id": "zh-dl-d-yaoju",
+          "type": "dialogue",
+          "title": "약국에서",
+          "scene": "약국에서 처방받은 약을 받는다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "약사",
+              "t": "這是你的藥。一天三次，飯後吃。",
+              "r": "zhè shì nǐ de yào. yì tiān sān cì, fànhòu chī.",
+              "ko": "약 여기 있어요. 하루 세 번, 식후에 드세요."
+            },
+            {
+              "who": "나",
+              "t": "吃了會想睡覺嗎？",
+              "r": "chī le huì xiǎng shuìjiào ma?",
+              "ko": "먹으면 졸리나요?"
+            },
+            {
+              "who": "약사",
+              "t": "會有一點，所以不要開車。",
+              "r": "huì yǒu yìdiǎn, suǒyǐ búyào kāichē.",
+              "ko": "조금 그럴 수 있으니 운전은 하지 마세요."
+            },
+            {
+              "who": "나",
+              "t": "好，我知道了。",
+              "r": "hǎo, wǒ zhīdào le.",
+              "ko": "네, 알겠습니다."
+            },
+            {
+              "who": "약사",
+              "t": "多喝水，多休息，早日康復！",
+              "r": "duō hē shuǐ, duō xiūxí, zǎorì kāngfù!",
+              "ko": "물 많이 마시고 푹 쉬세요. 빨리 나으세요!"
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-s-jici",
+          "type": "speak",
+          "text": "這個藥一天吃幾次？",
+          "reading": "zhège yào yì tiān chī jǐ cì?",
+          "ko": "이 약은 하루에 몇 번 먹어요?"
+        }
+      ],
+      "id": "zh-daily-6-2"
+    }
+  ]
+}

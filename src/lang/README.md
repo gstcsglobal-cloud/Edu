@@ -69,4 +69,4 @@ Course(언어) → Stage(단계) → Unit(단원) → Lesson(레슨) → Item(�
 
 ## 시험 꼬리표
 
-`JLPT-N5`·`JLPT-N4`·`JLPT-N3` · `TOCFL-A1`·`TOCFL-A2`·`TOCFL-B1` · `OPIc`. 시험 대비 탭에서 꼬리표별 15문제 연습이 생긴다.
+`JLPT-N5`·`JLPT-N4`·`JLPT-N3` · `TOCFL-A1`·`TOCFL-A2`·`TOCFL-B1` · `CEFR-A2`·`CEFR-B1`(영어 일상 회화) · `OPIc`. 시험 대비 탭에서 꼬리표별 15문제 연습이 생긴다.

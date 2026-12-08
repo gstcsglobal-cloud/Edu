@@ -1,0 +1,426 @@
+{
+  "id": "en-daily-2",
+  "lang": "en",
+  "stage": "en-s4",
+  "title": "쇼핑",
+  "goal": "크기·색을 묻고, 입어 보고, 두 물건을 비교한다",
+  "tags": [
+    "CEFR-A2"
+  ],
+  "lessons": [
+    {
+      "title": "크기와 값 — too · enough",
+      "items": [
+        {
+          "id": "en-dl-howmuch",
+          "type": "vocab",
+          "term": "How much is this?",
+          "ko": "이거 얼마예요?",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-medium",
+          "type": "vocab",
+          "term": "Do you have this in a medium?",
+          "ko": "이거 M 사이즈 있어요?",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-tryon",
+          "type": "vocab",
+          "term": "try on",
+          "ko": "입어 보다",
+          "ex": {
+            "t": "Can I try this on?",
+            "ko": "이거 입어 봐도 돼요?"
+          }
+        },
+        {
+          "id": "en-dl-fitting",
+          "type": "vocab",
+          "term": "fitting room",
+          "ko": "탈의실",
+          "note": "영국은 changing room"
+        },
+        {
+          "id": "en-dl-onsale",
+          "type": "vocab",
+          "term": "on sale",
+          "ko": "할인 중인"
+        },
+        {
+          "id": "en-dl-receipt",
+          "type": "vocab",
+          "term": "receipt",
+          "reading": "/rɪˈsiːt/",
+          "ko": "영수증",
+          "note": "p 는 소리 나지 않는다"
+        },
+        {
+          "id": "en-dl-looking",
+          "type": "vocab",
+          "term": "I'm just looking.",
+          "ko": "그냥 구경하는 중이에요.",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-fit",
+          "type": "vocab",
+          "term": "fit",
+          "ko": "(크기가) 맞다",
+          "ex": {
+            "t": "It doesn't fit.",
+            "ko": "사이즈가 안 맞아요."
+          }
+        },
+        {
+          "id": "en-dl-g-too",
+          "type": "grammar",
+          "title": "too + 형용사 · 형용사 + enough",
+          "body": "크기가 안 맞을 때.\n\n- **too** + 형용사 = 너무 ~해서 문제: It's **too** small.(너무 작아요)\n- 형용사 + **enough** = 충분히 ~: It's not big **enough**.(충분히 크지 않아요)\n- **fit** = 크기가 맞다: It doesn't **fit**.\n\n색·크기를 물을 때: Do you have this **in** blue? / **in** a large? — 색·사이즈 앞에 **in**.\n\n가게에 들어가자마자 Can I help you? 라고 물으면: **I'm just looking, thanks.**",
+          "examples": [
+            {
+              "t": "These shoes are too tight.",
+              "ko": "이 신발은 너무 꽉 껴요."
+            },
+            {
+              "t": "Do you have this in a larger size?",
+              "ko": "이거 더 큰 사이즈 있어요?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "too 는 «매우» 랑 같은 거 아니에요?",
+              "a": "다르다. **very**는 그냥 정도가 크다는 것, **too**는 «지나쳐서 문제가 된다»는 뜻이다. It's very expensive(아주 비싸다 — 그래도 살 수도) / It's **too** expensive(너무 비싸서 못 산다)."
+            },
+            {
+              "q": "enough 는 왜 형용사 뒤에 와요?",
+              "a": "형용사·부사를 꾸밀 때 **enough**는 뒤에 붙는다: big enough, fast enough. 명사를 꾸밀 때는 앞: enough time, enough money. 한국어 «충분히 크다»와 순서가 반대라서 자주 틀린다."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-f-too",
+          "type": "fill",
+          "text": "These jeans are ___ tight. Do you have a bigger size?",
+          "answer": "too",
+          "ko": "이 청바지 너무 꽉 껴요. 더 큰 사이즈 있어요?",
+          "choices": [
+            "too",
+            "enough",
+            "much"
+          ]
+        },
+        {
+          "id": "en-dl-f-enough",
+          "type": "fill",
+          "text": "It's not big ___.",
+          "answer": "enough",
+          "ko": "충분히 크지 않아요.",
+          "choices": [
+            "enough",
+            "too",
+            "very"
+          ]
+        },
+        {
+          "id": "en-dl-f-in",
+          "type": "fill",
+          "text": "Do you have this ___ blue?",
+          "answer": "in",
+          "ko": "이거 파란색 있어요?",
+          "choices": [
+            "in",
+            "on",
+            "with"
+          ]
+        },
+        {
+          "id": "en-dl-b-tryon",
+          "type": "build",
+          "ko": "이거 입어 봐도 돼요?",
+          "tiles": [
+            "Can",
+            "I",
+            "try",
+            "this",
+            "on"
+          ],
+          "extra": [
+            "it"
+          ],
+          "sep": " ",
+          "answer": "Can I try this on"
+        },
+        {
+          "id": "en-dl-l-sale",
+          "type": "listen",
+          "audio": "Everything on this rack is thirty percent off.",
+          "q": "할인 내용은?",
+          "choices": [
+            "이 옷걸이 전부 30% 할인",
+            "이 옷걸이 전부 13% 할인",
+            "이 옷걸이 전부 30달러"
+          ],
+          "answer": "이 옷걸이 전부 30% 할인",
+          "explain": "thirty(30)는 앞에, thirteen(13)은 뒤에 강세."
+        },
+        {
+          "id": "en-dl-r-justlooking",
+          "type": "read",
+          "prompt": "I'm just looking, thanks.",
+          "q": "언제 하는 말?",
+          "choices": [
+            "점원이 도와줄까 물을 때",
+            "계산할 때",
+            "환불할 때"
+          ],
+          "answer": "점원이 도와줄까 물을 때"
+        },
+        {
+          "id": "en-dl-d-store",
+          "type": "dialogue",
+          "title": "재킷 고르기",
+          "scene": "옷가게에서 재킷을 고른다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "점원",
+              "t": "Hi there! Can I help you find anything?",
+              "ko": "안녕하세요! 찾으시는 거 있으세요?"
+            },
+            {
+              "who": "나",
+              "t": "Yes, do you have this jacket in a medium?",
+              "ko": "네, 이 재킷 M 사이즈 있어요?"
+            },
+            {
+              "who": "점원",
+              "t": "Let me check. Here you go.",
+              "ko": "확인해 볼게요. 여기 있습니다."
+            },
+            {
+              "who": "나",
+              "t": "Thanks. Can I try it on?",
+              "ko": "고마워요. 입어 봐도 돼요?"
+            },
+            {
+              "who": "점원",
+              "t": "Of course. The fitting room is right over there.",
+              "ko": "그럼요. 탈의실은 바로 저쪽이에요."
+            },
+            {
+              "who": "나",
+              "t": "Hmm, it's a little too tight. Do you have a large?",
+              "ko": "음, 조금 너무 끼네요. L 있어요?"
+            }
+          ]
+        },
+        {
+          "id": "en-dl-s-medium",
+          "type": "speak",
+          "text": "Do you have this in a medium?",
+          "ko": "이거 M 사이즈 있어요?"
+        }
+      ],
+      "id": "en-daily-2-1"
+    },
+    {
+      "title": "비교하기 — cheaper than · more comfortable than",
+      "items": [
+        {
+          "id": "en-dl-cheaper",
+          "type": "vocab",
+          "term": "cheaper",
+          "ko": "더 싼"
+        },
+        {
+          "id": "en-dl-moreexp",
+          "type": "vocab",
+          "term": "more expensive",
+          "ko": "더 비싼"
+        },
+        {
+          "id": "en-dl-comfortable",
+          "type": "vocab",
+          "term": "comfortable",
+          "reading": "/ˈkʌmftərbəl/",
+          "ko": "편안한",
+          "note": "3음절로: COMF-ter-ble"
+        },
+        {
+          "id": "en-dl-better",
+          "type": "vocab",
+          "term": "better",
+          "ko": "더 좋은(good 의 비교급)"
+        },
+        {
+          "id": "en-dl-sameas",
+          "type": "vocab",
+          "term": "the same as",
+          "ko": "~와 같은"
+        },
+        {
+          "id": "en-dl-refund",
+          "type": "vocab",
+          "term": "refund",
+          "ko": "환불"
+        },
+        {
+          "id": "en-dl-exchange",
+          "type": "vocab",
+          "term": "exchange",
+          "ko": "교환(하다)"
+        },
+        {
+          "id": "en-dl-g-comparative",
+          "type": "grammar",
+          "title": "비교급 — cheaper than · more comfortable than",
+          "body": "두 개를 비교할 때.\n\n- 짧은 형용사(1음절, -y 로 끝나는 2음절): **-er + than** — cheap**er than**, bigg**er than**, eas**ier than**\n- 긴 형용사(2음절 이상): **more + 형용사 + than** — **more** comfortable **than**, **more** expensive **than**\n- 불규칙: good → **better**, bad → **worse**\n\n차이 크기는 앞에: **a little** cheaper(조금 더 싼), **much** better(훨씬 좋은).\n\n같으면: This one is **the same** size **as** that one.",
+          "examples": [
+            {
+              "t": "This one is a little cheaper than that one.",
+              "ko": "이게 저것보다 조금 더 싸요."
+            },
+            {
+              "t": "These shoes are more comfortable than my old ones.",
+              "ko": "이 신발이 예전 것보다 더 편해요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "more cheaper 라고 하면 틀려요?",
+              "a": "틀린다 — 이미 -er 이 «더»라서 more 와 겹친다. 짧은 말은 -er, 긴 말은 more 중 **하나만**. 헷갈리면 소리 내 보자: «comfortabler» 는 발음하기 어렵다 → more comfortable."
+            },
+            {
+              "q": "much better 의 much 는 왜 very 가 아니에요?",
+              "a": "비교급은 very 로 꾸미지 않는다: very better (X). 차이가 크면 **much / a lot**, 작으면 **a little / a bit**: It's a lot cheaper online. very 는 원래 모양(very good)에만."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-f-cheaper",
+          "type": "fill",
+          "text": "This one is a little ___ than that one.",
+          "answer": "cheaper",
+          "ko": "이게 저것보다 조금 더 싸요.",
+          "choices": [
+            "cheaper",
+            "more cheap",
+            "cheapest"
+          ]
+        },
+        {
+          "id": "en-dl-f-more",
+          "type": "fill",
+          "text": "These shoes are ___ comfortable than my old ones.",
+          "answer": "more",
+          "ko": "이 신발이 예전 것보다 더 편해요.",
+          "choices": [
+            "more",
+            "much",
+            "very"
+          ]
+        },
+        {
+          "id": "en-dl-f-better",
+          "type": "fill",
+          "text": "The blue one looks ___ on you.",
+          "answer": "better",
+          "ko": "파란 게 더 잘 어울려요.",
+          "choices": [
+            "better",
+            "gooder",
+            "more good"
+          ]
+        },
+        {
+          "id": "en-dl-b-exchange",
+          "type": "build",
+          "ko": "이거 더 큰 사이즈로 교환할 수 있어요?",
+          "tiles": [
+            "Can I",
+            "exchange this",
+            "for",
+            "a bigger size"
+          ],
+          "extra": [
+            "to"
+          ],
+          "sep": " ",
+          "answer": "Can I exchange this for a bigger size"
+        },
+        {
+          "id": "en-dl-l-cheaper",
+          "type": "listen",
+          "audio": "It's much cheaper online.",
+          "q": "들은 말은?",
+          "choices": [
+            "온라인이 훨씬 싸요.",
+            "온라인이 조금 비싸요.",
+            "온라인에서는 안 팔아요."
+          ],
+          "answer": "온라인이 훨씬 싸요."
+        },
+        {
+          "id": "en-dl-r-same",
+          "type": "read",
+          "prompt": "This one is the same price as that one.",
+          "q": "뜻은?",
+          "choices": [
+            "이건 저것과 가격이 같아요.",
+            "이건 저것보다 싸요.",
+            "이건 저것보다 비싸요."
+          ],
+          "answer": "이건 저것과 가격이 같아요."
+        },
+        {
+          "id": "en-dl-d-compare",
+          "type": "dialogue",
+          "title": "신발 비교하기",
+          "scene": "신발가게에서 두 켤레를 비교한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "나",
+              "t": "Which one is more comfortable?",
+              "ko": "어느 게 더 편해요?"
+            },
+            {
+              "who": "점원",
+              "t": "These are lighter, so most people find them more comfortable.",
+              "ko": "이게 더 가벼워서 대부분 더 편하다고 해요."
+            },
+            {
+              "who": "나",
+              "t": "But they're more expensive than the black ones, right?",
+              "ko": "그런데 검은 것보다 더 비싸죠?"
+            },
+            {
+              "who": "점원",
+              "t": "Yes, about twenty dollars more. But the black ones are on sale today.",
+              "ko": "네, 20달러쯤 더요. 그런데 검은 건 오늘 할인 중이에요."
+            },
+            {
+              "who": "나",
+              "t": "I think I'll take the black ones. Can I return them if they don't fit?",
+              "ko": "검은 걸로 할게요. 안 맞으면 반품할 수 있어요?"
+            },
+            {
+              "who": "점원",
+              "t": "Sure, just keep your receipt. You have thirty days.",
+              "ko": "그럼요, 영수증만 챙기세요. 30일 안에 하시면 돼요."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-s-comfortable",
+          "type": "speak",
+          "text": "These are much more comfortable than my old shoes.",
+          "ko": "이게 예전 신발보다 훨씬 편해요."
+        }
+      ],
+      "id": "en-daily-2-2"
+    }
+  ]
+}

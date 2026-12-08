@@ -43,9 +43,17 @@
     {
       "id": "zh-s4",
       "title": "일상 회화",
-      "goal": "식당·교통·숙소·잡담",
+      "goal": "식당·쇼핑·교통·숙소·약속·전화·병원·취미 이야기",
       "track": "main",
-      "units": []
+      "units": [
+        "zh-daily-1",
+        "zh-daily-2",
+        "zh-daily-3",
+        "zh-daily-4",
+        "zh-daily-5",
+        "zh-daily-6",
+        "zh-daily-7"
+      ]
     },
     {
       "id": "zh-s5",

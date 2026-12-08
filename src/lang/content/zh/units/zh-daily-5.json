@@ -1,0 +1,628 @@
+{
+  "id": "zh-daily-5",
+  "lang": "zh",
+  "stage": "zh-s4",
+  "title": "날씨·약속·연락",
+  "goal": "날씨 이야기를 하고, 약속을 잡고, 전화·메시지로 연락한다",
+  "tags": [
+    "TOCFL-A2"
+  ],
+  "lessons": [
+    {
+      "title": "날씨 — 會 ① (~일 것이다)",
+      "items": [
+        {
+          "id": "zh-dl-tianqi",
+          "type": "vocab",
+          "term": "天氣",
+          "reading": "tiānqì",
+          "ko": "날씨"
+        },
+        {
+          "id": "zh-dl-re",
+          "type": "vocab",
+          "term": "熱",
+          "reading": "rè",
+          "ko": "덥다"
+        },
+        {
+          "id": "zh-dl-leng",
+          "type": "vocab",
+          "term": "冷",
+          "reading": "lěng",
+          "ko": "춥다"
+        },
+        {
+          "id": "zh-dl-xiayu",
+          "type": "vocab",
+          "term": "下雨",
+          "reading": "xià yǔ",
+          "ko": "비가 오다"
+        },
+        {
+          "id": "zh-dl-taifeng",
+          "type": "vocab",
+          "term": "颱風",
+          "reading": "táifēng",
+          "ko": "태풍"
+        },
+        {
+          "id": "zh-dl-yusan",
+          "type": "vocab",
+          "term": "雨傘",
+          "reading": "yǔsǎn",
+          "ko": "우산"
+        },
+        {
+          "id": "zh-dl-menre",
+          "type": "vocab",
+          "term": "悶熱",
+          "reading": "mēnrè",
+          "ko": "후텁지근하다",
+          "note": "대만 여름 날씨"
+        },
+        {
+          "id": "zh-dl-yubao",
+          "type": "vocab",
+          "term": "氣象預報",
+          "reading": "qìxiàng yùbào",
+          "ko": "일기예보"
+        },
+        {
+          "id": "zh-dl-g-hui1",
+          "type": "grammar",
+          "title": "會 ① — ~할 것이다(예측)",
+          "body": "앞일을 짐작할 때 **會 + 동사**.\n\n- 明天**會**下雨。 내일 비가 올 거예요.\n- 颱風**會**來嗎？ 태풍이 올까요?\n- 今天**不會**很熱。 오늘은 많이 덥지 않을 거예요.\n\n날씨는 **很 + 형용사**: 今天很熱 · 外面很冷. 대만 여름은 **悶熱**, 여름~가을엔 **颱風** 소식이 잦다.\n\n**好像** = «~인 것 같다»: 好像要下雨了(비가 올 것 같아요).",
+          "examples": [
+            {
+              "t": "氣象預報說明天會下雨。",
+              "r": "qìxiàng yùbào shuō míngtiān huì xià yǔ.",
+              "ko": "일기예보에서 내일 비가 온대요."
+            },
+            {
+              "t": "好像要下雨了，帶雨傘吧。",
+              "r": "hǎoxiàng yào xià yǔ le, dài yǔsǎn ba.",
+              "ko": "비가 올 것 같아요, 우산 가져가세요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "會 는 «할 줄 안다» 아니에요?",
+              "a": "그 뜻도 있다(我會游泳 — 수영할 줄 알아요, 7단원). 하지만 날씨·앞일에 쓰면 «~할 것이다»라는 예측이다. 사람 + 會 + 기술이면 «할 줄 안다», 날씨·사건 + 會면 «그렇게 될 것이다»."
+            },
+            {
+              "q": "要下雨了 와 會下雨 는 어떻게 달라요?",
+              "a": "**要…了**는 «곧 ~하려고 한다»(임박) — 하늘이 어두워졌을 때. **會**는 «(앞으로) 그럴 것이다»(예측) — 일기예보처럼. 지금 당장이면 要下雨了, 내일이면 明天會下雨."
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-f-hui",
+          "type": "fill",
+          "text": "明天___下雨。",
+          "answer": "會",
+          "ko": "내일 비가 올 거예요.",
+          "choices": [
+            "會",
+            "在",
+            "了"
+          ],
+          "reading": "huì"
+        },
+        {
+          "id": "zh-dl-f-taifeng",
+          "type": "fill",
+          "text": "這個週末___要來了。",
+          "answer": "颱風",
+          "ko": "이번 주말에 태풍이 온대요.",
+          "choices": [
+            "颱風",
+            "雨傘",
+            "天氣"
+          ],
+          "reading": "táifēng"
+        },
+        {
+          "id": "zh-dl-b-dai",
+          "type": "build",
+          "ko": "비 올 것 같아요, 우산 가져가세요.",
+          "tiles": [
+            "好像要下雨了",
+            "帶",
+            "雨傘",
+            "吧"
+          ],
+          "extra": [
+            "會"
+          ],
+          "sep": "",
+          "answer": "好像要下雨了帶雨傘吧",
+          "reading": "hǎoxiàng yào xià yǔ le dài yǔsǎn ba"
+        },
+        {
+          "id": "zh-dl-l-menre",
+          "type": "listen",
+          "audio": "今天好悶熱喔。",
+          "q": "들은 말은?",
+          "choices": [
+            "오늘 정말 후텁지근하네요.",
+            "오늘 정말 춥네요.",
+            "오늘 비가 많이 오네요."
+          ],
+          "answer": "오늘 정말 후텁지근하네요."
+        },
+        {
+          "id": "zh-dl-r-leng",
+          "type": "read",
+          "prompt": "外面很冷，多穿一點。",
+          "reading": "wàimiàn hěn lěng, duō chuān yìdiǎn.",
+          "q": "뜻은?",
+          "choices": [
+            "밖이 추우니 좀 더 껴입어요.",
+            "밖이 더우니 가볍게 입어요.",
+            "밖에 비가 오니 우산 챙겨요."
+          ],
+          "answer": "밖이 추우니 좀 더 껴입어요."
+        },
+        {
+          "id": "zh-dl-d-tianqi",
+          "type": "dialogue",
+          "title": "퇴근길 날씨 이야기",
+          "scene": "퇴근길, 대만 동료 린 씨와 날씨 이야기.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "린",
+              "t": "今天好熱喔！",
+              "r": "jīntiān hǎo rè o!",
+              "ko": "오늘 진짜 덥네요!"
+            },
+            {
+              "who": "나",
+              "t": "對啊。明天也會這麼熱嗎？",
+              "r": "duì a. míngtiān yě huì zhème rè ma?",
+              "ko": "그러게요. 내일도 이렇게 더울까요?"
+            },
+            {
+              "who": "린",
+              "t": "氣象預報說明天會下雨，颱風快來了。",
+              "r": "qìxiàng yùbào shuō míngtiān huì xià yǔ, táifēng kuài lái le.",
+              "ko": "일기예보에서 내일 비가 온대요. 태풍이 곧 온대요."
+            },
+            {
+              "who": "나",
+              "t": "真的嗎？那我要帶雨傘。",
+              "r": "zhēnde ma? nà wǒ yào dài yǔsǎn.",
+              "ko": "정말요? 그럼 우산 챙겨야겠네요."
+            },
+            {
+              "who": "린",
+              "t": "對，颱風天最好不要出門。",
+              "r": "duì, táifēng tiān zuìhǎo búyào chūmén.",
+              "ko": "맞아요, 태풍 오는 날엔 안 나가는 게 제일 좋아요."
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-s-xiayu",
+          "type": "speak",
+          "text": "明天會下雨，記得帶雨傘。",
+          "reading": "míngtiān huì xià yǔ, jìde dài yǔsǎn.",
+          "ko": "내일 비 온대요, 우산 꼭 챙기세요."
+        }
+      ],
+      "id": "zh-daily-5-1"
+    },
+    {
+      "title": "약속 잡기 — 때 말은 동사 앞에 · 吧",
+      "items": [
+        {
+          "id": "zh-dl-mingtian",
+          "type": "vocab",
+          "term": "明天",
+          "reading": "míngtiān",
+          "ko": "내일"
+        },
+        {
+          "id": "zh-dl-xingqiliu",
+          "type": "vocab",
+          "term": "星期六",
+          "reading": "xīngqíliù",
+          "ko": "토요일",
+          "note": "대만 발음 xīngqí · 禮拜六라고도 한다"
+        },
+        {
+          "id": "zh-dl-zhoumo",
+          "type": "vocab",
+          "term": "週末",
+          "reading": "zhōumò",
+          "ko": "주말"
+        },
+        {
+          "id": "zh-dl-youkong",
+          "type": "vocab",
+          "term": "有空",
+          "reading": "yǒu kòng",
+          "ko": "시간이 있다(한가하다)"
+        },
+        {
+          "id": "zh-dl-jianmian",
+          "type": "vocab",
+          "term": "見面",
+          "reading": "jiànmiàn",
+          "ko": "만나다"
+        },
+        {
+          "id": "zh-dl-yiqi",
+          "type": "vocab",
+          "term": "一起",
+          "reading": "yìqǐ",
+          "ko": "같이"
+        },
+        {
+          "id": "zh-dl-wanshang",
+          "type": "vocab",
+          "term": "晚上",
+          "reading": "wǎnshàng",
+          "ko": "저녁·밤"
+        },
+        {
+          "id": "zh-dl-gaitian",
+          "type": "vocab",
+          "term": "改天",
+          "reading": "gǎitiān",
+          "ko": "다음에(다른 날)"
+        },
+        {
+          "id": "zh-dl-g-time",
+          "type": "grammar",
+          "title": "때 말은 동사 앞에 · 吧",
+          "body": "중국어는 **때 → 곳 → 동작** 순서. 때 말은 주어 앞이나 바로 뒤에 온다.\n\n- 我**星期六晚上**有空。 저는 토요일 저녁에 시간 있어요.\n- 我們**明天下午三點**在車站見面吧。 내일 오후 3시에 역에서 만나요.\n\n큰 단위 → 작은 단위: 明天 → 下午 → 三點.\n\n권하기·정하기는 끝에 **吧**: 一起去**吧**(같이 가요). 시간 있는지: 你星期六**有空嗎**？\n\n대만에서는 **星期**와 함께 **禮拜**도 흔하다: 禮拜六 = 星期六.",
+          "examples": [
+            {
+              "t": "你這個週末有空嗎？",
+              "r": "nǐ zhège zhōumò yǒu kòng ma?",
+              "ko": "이번 주말에 시간 있어요?"
+            },
+            {
+              "t": "我們明天下午三點在車站見面吧。",
+              "r": "wǒmen míngtiān xiàwǔ sān diǎn zài chēzhàn jiànmiàn ba.",
+              "ko": "내일 오후 3시에 역에서 만나요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "我們見面在車站明天 처럼 영어 순서로 말하면 안 돼요?",
+              "a": "안 된다. 중국어는 때·장소를 **동사 앞**에 놓는다: 明天 在車站 見面. 동사 뒤에는 결과·횟수·기간 같은 것만 온다(等十分鐘). 한국어 어순(내일 역에서 만나요)과 거의 같다고 생각하면 쉽다."
+            },
+            {
+              "q": "吧 는 무슨 뜻이에요?",
+              "a": "문장 끝의 **吧**는 «~하자 / ~하죠»라는 제안. 一起吃飯吧(같이 밥 먹어요). 질문 끝에 오면 «~죠?»라는 확인: 你是韓國人吧？(한국 분이시죠?)."
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-f-youkong",
+          "type": "fill",
+          "text": "你星期六___嗎？",
+          "answer": "有空",
+          "ko": "토요일에 시간 있어요?",
+          "choices": [
+            "有空",
+            "見面",
+            "一起"
+          ],
+          "reading": "yǒu kòng"
+        },
+        {
+          "id": "zh-dl-f-ba",
+          "type": "fill",
+          "text": "我們一起去___！",
+          "answer": "吧",
+          "ko": "같이 가요!",
+          "choices": [
+            "吧",
+            "嗎",
+            "呢"
+          ],
+          "reading": "ba"
+        },
+        {
+          "id": "zh-dl-b-jianmian",
+          "type": "build",
+          "ko": "내일 오후 3시에 역에서 만나요.",
+          "tiles": [
+            "我們",
+            "明天下午三點",
+            "在車站",
+            "見面吧"
+          ],
+          "extra": [
+            "了"
+          ],
+          "sep": "",
+          "answer": "我們明天下午三點在車站見面吧",
+          "reading": "wǒmen míngtiān xiàwǔ sān diǎn zài chēzhàn jiànmiàn ba"
+        },
+        {
+          "id": "zh-dl-l-gaitian",
+          "type": "listen",
+          "audio": "不好意思，我那天有事，改天吧。",
+          "q": "상대의 대답은?",
+          "choices": [
+            "그날은 일이 있으니 다음에 하자",
+            "그날 괜찮으니 만나자",
+            "그날 좀 늦게 오겠다"
+          ],
+          "answer": "그날은 일이 있으니 다음에 하자"
+        },
+        {
+          "id": "zh-dl-d-yue",
+          "type": "dialogue",
+          "title": "야시장 약속",
+          "scene": "대만 동료 린 씨에게 주말 야시장 약속을 잡는다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "나",
+              "t": "小林，你這個週末有空嗎？",
+              "r": "Xiǎo Lín, nǐ zhège zhōumò yǒu kòng ma?",
+              "ko": "린 씨, 이번 주말에 시간 있어요?"
+            },
+            {
+              "who": "린",
+              "t": "星期六有事，星期天有空。",
+              "r": "xīngqíliù yǒu shì, xīngqítiān yǒu kòng.",
+              "ko": "토요일엔 일이 있고 일요일엔 시간 있어요."
+            },
+            {
+              "who": "나",
+              "t": "那我們星期天晚上一起去逛夜市吧！",
+              "r": "nà wǒmen xīngqítiān wǎnshàng yìqǐ qù guàng yèshì ba!",
+              "ko": "그럼 일요일 저녁에 같이 야시장 구경 가요!"
+            },
+            {
+              "who": "린",
+              "t": "好啊！幾點見面？",
+              "r": "hǎo a! jǐ diǎn jiànmiàn?",
+              "ko": "좋아요! 몇 시에 만나요?"
+            },
+            {
+              "who": "나",
+              "t": "六點在捷運站見面，怎麼樣？",
+              "r": "liù diǎn zài jiéyùn zhàn jiànmiàn, zěnmeyàng?",
+              "ko": "6시에 MRT 역에서 만나는 거 어때요?"
+            },
+            {
+              "who": "린",
+              "t": "沒問題，不見不散！",
+              "r": "méi wèntí, bújiàn búsàn!",
+              "ko": "좋아요, 꼭 봐요!"
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-s-youkong",
+          "type": "speak",
+          "text": "你這個週末有空嗎？",
+          "reading": "nǐ zhège zhōumò yǒu kòng ma?",
+          "ko": "이번 주말에 시간 있어요?"
+        }
+      ],
+      "id": "zh-daily-5-2"
+    },
+    {
+      "title": "전화·메시지 — 在 + 동사(~하는 중)",
+      "items": [
+        {
+          "id": "zh-dl-wei",
+          "type": "vocab",
+          "term": "喂",
+          "reading": "wéi",
+          "ko": "여보세요",
+          "note": "대만에선 2성 wéi로 받는 일이 많다"
+        },
+        {
+          "id": "zh-dl-dadianhua",
+          "type": "vocab",
+          "term": "打電話",
+          "reading": "dǎ diànhuà",
+          "ko": "전화하다"
+        },
+        {
+          "id": "zh-dl-xunxi",
+          "type": "vocab",
+          "term": "傳訊息",
+          "reading": "chuán xùnxí",
+          "ko": "메시지를 보내다",
+          "note": "대만식 — 息를 xí로 읽는다"
+        },
+        {
+          "id": "zh-dl-dengyixia",
+          "type": "vocab",
+          "term": "等一下",
+          "reading": "děng yíxià",
+          "ko": "잠깐만요·이따가"
+        },
+        {
+          "id": "zh-dl-chidao",
+          "type": "vocab",
+          "term": "遲到",
+          "reading": "chídào",
+          "ko": "늦다(지각하다)"
+        },
+        {
+          "id": "zh-dl-kuaidaole",
+          "type": "vocab",
+          "term": "快到了",
+          "reading": "kuài dào le",
+          "ko": "거의 다 왔어요",
+          "phrase": true
+        },
+        {
+          "id": "zh-dl-fangbian",
+          "type": "vocab",
+          "term": "方便",
+          "reading": "fāngbiàn",
+          "ko": "편하다·(통화가) 괜찮다"
+        },
+        {
+          "id": "zh-dl-huidian",
+          "type": "vocab",
+          "term": "回電",
+          "reading": "huídiàn",
+          "ko": "다시 전화하다(콜백)"
+        },
+        {
+          "id": "zh-dl-g-zai2",
+          "type": "grammar",
+          "title": "在 + 동사 — ~하는 중",
+          "body": "**在 + 동사** = «지금 ~하고 있다».\n\n- 我**在**開會。 지금 회의 중이에요.\n- 我**在**搭捷運，等一下打給你。 지금 MRT 타고 있어요, 이따 전화할게요.\n- 你**在**做什麼？ 뭐 하고 있어요?\n\n**正在**는 «바로 지금»을 더 강조: 他正在講電話(그는 지금 통화 중이에요).\n\n전화 첫마디: **喂**，你好。 통화 괜찮은지: 現在**方便**講電話嗎？ 늦을 때: 我會遲到十分鐘 · 我**快到了**.",
+          "examples": [
+            {
+              "t": "不好意思，我在開會，等一下回電給你。",
+              "r": "bù hǎoyìsi, wǒ zài kāihuì, děng yíxià huídiàn gěi nǐ.",
+              "ko": "죄송해요, 회의 중이라 이따 다시 전화할게요."
+            },
+            {
+              "t": "我快到了，再等我五分鐘。",
+              "r": "wǒ kuài dào le, zài děng wǒ wǔ fēnzhōng.",
+              "ko": "거의 다 왔어요, 5분만 더 기다려 줘요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "在 가 장소의 在 랑 같은 글자예요?",
+              "a": "같은 글자다. 我**在**公司(회사에 있다)의 «~에 있다»가 «그 동작 안에 있다»로 넓어져 **在 + 동사** = «하는 중»이 됐다. 我在公司開會처럼 장소와 같이 오면 在 하나로 «회사에서 회의하는 중»까지 나타낸다."
+            },
+            {
+              "q": "等一下 는 «잠깐만요» 예요, «이따가» 예요?",
+              "a": "둘 다다. 혼자 쓰면 «잠깐만요»(等一下！), 동사 앞에 오면 «이따가»(等一下打給你 — 이따 전화할게). 대만에서는 두 번째 뜻으로 아주 많이 쓴다."
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-f-zai2",
+          "type": "fill",
+          "text": "我___開會，等一下回電給你。",
+          "answer": "在",
+          "ko": "지금 회의 중이라 이따 다시 전화할게요.",
+          "choices": [
+            "在",
+            "會",
+            "了"
+          ],
+          "reading": "zài"
+        },
+        {
+          "id": "zh-dl-f-kuai",
+          "type": "fill",
+          "text": "我___到了，再等我五分鐘。",
+          "answer": "快",
+          "ko": "거의 다 왔어요, 5분만 더 기다려 줘요.",
+          "choices": [
+            "快",
+            "在",
+            "會"
+          ],
+          "reading": "kuài"
+        },
+        {
+          "id": "zh-dl-b-fangbian",
+          "type": "build",
+          "ko": "지금 통화 괜찮아요?",
+          "tiles": [
+            "現在",
+            "方便",
+            "講電話",
+            "嗎"
+          ],
+          "extra": [
+            "在"
+          ],
+          "sep": "",
+          "answer": "現在方便講電話嗎",
+          "reading": "xiànzài fāngbiàn jiǎng diànhuà ma"
+        },
+        {
+          "id": "zh-dl-l-chidao",
+          "type": "listen",
+          "audio": "不好意思，我會遲到十分鐘。",
+          "q": "들은 말은?",
+          "choices": [
+            "10분 늦을 것 같아요.",
+            "10분 일찍 도착해요.",
+            "10분 뒤에 전화할게요."
+          ],
+          "answer": "10분 늦을 것 같아요."
+        },
+        {
+          "id": "zh-dl-r-xunxi",
+          "type": "read",
+          "prompt": "我到了，你在哪裡？",
+          "reading": "wǒ dào le, nǐ zài nǎlǐ?",
+          "q": "메시지 뜻은?",
+          "choices": [
+            "도착했어요, 어디 있어요?",
+            "거의 다 왔어요, 어디예요?",
+            "지금 가는 중이에요."
+          ],
+          "answer": "도착했어요, 어디 있어요?"
+        },
+        {
+          "id": "zh-dl-d-dianhua",
+          "type": "dialogue",
+          "title": "가는 길에 걸려 온 전화",
+          "scene": "약속 장소에 가는 길에 린 씨가 전화를 건다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "린",
+              "t": "喂，你在哪裡？",
+              "r": "wéi, nǐ zài nǎlǐ?",
+              "ko": "여보세요, 어디예요?"
+            },
+            {
+              "who": "나",
+              "t": "不好意思，我在搭捷運，快到了。",
+              "r": "bù hǎoyìsi, wǒ zài dā jiéyùn, kuài dào le.",
+              "ko": "미안해요, MRT 타고 있어요. 거의 다 왔어요."
+            },
+            {
+              "who": "린",
+              "t": "沒關係。我在出口等你。",
+              "r": "méi guānxi. wǒ zài chūkǒu děng nǐ.",
+              "ko": "괜찮아요. 출구에서 기다릴게요."
+            },
+            {
+              "who": "나",
+              "t": "幾號出口？",
+              "r": "jǐ hào chūkǒu?",
+              "ko": "몇 번 출구요?"
+            },
+            {
+              "who": "린",
+              "t": "二號出口，便利商店前面。",
+              "r": "èr hào chūkǒu, biànlì shāngdiàn qiánmiàn.",
+              "ko": "2번 출구, 편의점 앞이요."
+            },
+            {
+              "who": "나",
+              "t": "好，我到了再傳訊息給你。",
+              "r": "hǎo, wǒ dào le zài chuán xùnxí gěi nǐ.",
+              "ko": "네, 도착하면 메시지 보낼게요."
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-s-kaihui",
+          "type": "speak",
+          "text": "不好意思，我在開會，等一下回電給你。",
+          "reading": "bù hǎoyìsi, wǒ zài kāihuì, děng yíxià huídiàn gěi nǐ.",
+          "ko": "죄송해요, 회의 중이라 이따 다시 전화할게요."
+        }
+      ],
+      "id": "zh-daily-5-3"
+    }
+  ]
+}

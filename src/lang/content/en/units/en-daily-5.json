@@ -1,0 +1,594 @@
+{
+  "id": "en-daily-5",
+  "lang": "en",
+  "stage": "en-s4",
+  "title": "날씨·약속·연락",
+  "goal": "날씨를 예측하고, 약속을 잡고, 늦을 때 전화·문자로 알린다",
+  "tags": [
+    "CEFR-A2"
+  ],
+  "lessons": [
+    {
+      "title": "날씨 — be going to vs will",
+      "items": [
+        {
+          "id": "en-dl-forecast",
+          "type": "vocab",
+          "term": "forecast",
+          "ko": "일기예보"
+        },
+        {
+          "id": "en-dl-humid",
+          "type": "vocab",
+          "term": "humid",
+          "ko": "습한·후텁지근한"
+        },
+        {
+          "id": "en-dl-freezing",
+          "type": "vocab",
+          "term": "freezing",
+          "ko": "꽁꽁 얼 듯 추운"
+        },
+        {
+          "id": "en-dl-pouring",
+          "type": "vocab",
+          "term": "pouring",
+          "ko": "(비가) 퍼붓는",
+          "ex": {
+            "t": "It's pouring outside.",
+            "ko": "밖에 비가 퍼부어요."
+          }
+        },
+        {
+          "id": "en-dl-chance",
+          "type": "vocab",
+          "term": "chance of rain",
+          "ko": "비 올 확률"
+        },
+        {
+          "id": "en-dl-umbrella",
+          "type": "vocab",
+          "term": "umbrella",
+          "ko": "우산"
+        },
+        {
+          "id": "en-dl-cool",
+          "type": "vocab",
+          "term": "cool",
+          "ko": "선선한"
+        },
+        {
+          "id": "en-dl-g-goingto",
+          "type": "grammar",
+          "title": "be going to vs will — 앞일 말하기",
+          "body": "둘 다 미래지만 쓰는 자리가 조금 다르다.\n\n- **be going to**: 지금 보이는 증거가 있는 예측, 이미 정해 둔 계획 — Look at those clouds. It**'s going to** rain. / I**'m going to** visit my aunt this weekend.\n- **will**: 생각·짐작, 그 자리에서 정한 일 — I think it**'ll** be sunny tomorrow. / It's cold. I**'ll** close the window.\n\n일기예보는 둘 다 쓴다: The forecast says it**'ll** snow tomorrow.\n\n회화에서 going to 는 **gonna**처럼 들린다(쓸 때는 going to).",
+          "examples": [
+            {
+              "t": "Take an umbrella. It's going to rain.",
+              "ko": "우산 챙겨요. 비 올 거예요."
+            },
+            {
+              "t": "I think it'll be warmer tomorrow.",
+              "ko": "내일은 더 따뜻할 것 같아요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "I'm going to the park 와 I'm going to go 는 같은 going to 예요?",
+              "a": "아니다. **I'm going to the park**는 «공원에 가는 중이다 / 공원에 간다»(go + 장소 to). **I'm going to go**는 «갈 것이다»(미래 표현 + 동사원형). to 뒤에 **장소**가 오면 이동, **동사원형**이 오면 미래다."
+            },
+            {
+              "q": "날씨 말할 때 왜 it 이 주어예요?",
+              "a": "영어 문장은 주어가 꼭 있어야 해서, 날씨·시간·거리처럼 주인공이 없는 말에는 뜻 없는 **it**을 세운다: It's hot. It's raining. It's two o'clock. 한국어 «덥다»를 영어로는 It's hot."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-f-goingto",
+          "type": "fill",
+          "text": "Look at those dark clouds. It's ___ to rain.",
+          "answer": "going",
+          "ko": "저 먹구름 좀 봐요. 비 오겠어요.",
+          "choices": [
+            "going",
+            "will",
+            "go"
+          ]
+        },
+        {
+          "id": "en-dl-f-itll",
+          "type": "fill",
+          "text": "I think ___ be sunny tomorrow.",
+          "answer": "it'll",
+          "ko": "내일은 맑을 것 같아요.",
+          "choices": [
+            "it'll",
+            "it's",
+            "it"
+          ]
+        },
+        {
+          "id": "en-dl-b-umbrella",
+          "type": "build",
+          "ko": "우산 챙겨요. 비 올 거예요.",
+          "tiles": [
+            "Take an umbrella.",
+            "It's going to",
+            "rain"
+          ],
+          "extra": [
+            "will"
+          ],
+          "sep": " ",
+          "answer": "Take an umbrella. It's going to rain"
+        },
+        {
+          "id": "en-dl-l-forecast",
+          "type": "listen",
+          "audio": "The forecast says there's a seventy percent chance of rain.",
+          "q": "일기예보 내용은?",
+          "choices": [
+            "비 올 확률 70%",
+            "비 올 확률 17%",
+            "기온 70도"
+          ],
+          "answer": "비 올 확률 70%"
+        },
+        {
+          "id": "en-dl-r-humid",
+          "type": "read",
+          "prompt": "It's so humid today.",
+          "q": "뜻은?",
+          "choices": [
+            "오늘 정말 후텁지근하네요.",
+            "오늘 정말 춥네요.",
+            "오늘 정말 바람이 많이 부네요."
+          ],
+          "answer": "오늘 정말 후텁지근하네요."
+        },
+        {
+          "id": "en-dl-d-weather",
+          "type": "dialogue",
+          "title": "아침 날씨 이야기",
+          "scene": "아침에 사무실 앞에서 동료 Mike 와 날씨 이야기.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "Mike",
+              "t": "Morning! Wow, it's freezing today.",
+              "ko": "좋은 아침! 와, 오늘 진짜 춥네요."
+            },
+            {
+              "who": "나",
+              "t": "I know. Is it going to snow?",
+              "ko": "그러게요. 눈 오려나요?"
+            },
+            {
+              "who": "Mike",
+              "t": "The forecast says it'll snow this afternoon.",
+              "ko": "일기예보에선 오후에 눈 온대요."
+            },
+            {
+              "who": "나",
+              "t": "Really? I didn't bring a warm jacket.",
+              "ko": "정말요? 따뜻한 재킷 안 가져왔는데."
+            },
+            {
+              "who": "Mike",
+              "t": "You can borrow mine. I'm going to stay inside all day anyway.",
+              "ko": "제 거 빌려 가요. 어차피 하루 종일 안에 있을 거예요."
+            },
+            {
+              "who": "나",
+              "t": "Thanks, that's really kind of you.",
+              "ko": "고마워요, 정말 친절하시네요."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-s-goingto",
+          "type": "speak",
+          "text": "Take an umbrella. It's going to rain this afternoon.",
+          "ko": "우산 챙겨요. 오후에 비 올 거예요."
+        }
+      ],
+      "id": "en-daily-5-1"
+    },
+    {
+      "title": "약속 잡기 — 현재진행형으로 정해 둔 약속",
+      "items": [
+        {
+          "id": "en-dl-free",
+          "type": "vocab",
+          "term": "Are you free on Saturday?",
+          "ko": "토요일에 시간 있어요?",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-howabout",
+          "type": "vocab",
+          "term": "How about…?",
+          "ko": "~는 어때요?",
+          "phrase": true,
+          "ex": {
+            "t": "How about seven?",
+            "ko": "7시 어때요?"
+          }
+        },
+        {
+          "id": "en-dl-letsmeet",
+          "type": "vocab",
+          "term": "Let's meet at the station.",
+          "ko": "역에서 만나요.",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-afraid",
+          "type": "vocab",
+          "term": "I'm afraid I can't.",
+          "ko": "아쉽지만 못 갈 것 같아요.",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-reschedule",
+          "type": "vocab",
+          "term": "reschedule",
+          "ko": "일정을 다시 잡다"
+        },
+        {
+          "id": "en-dl-sounds",
+          "type": "vocab",
+          "term": "Sounds good.",
+          "ko": "좋아요.",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-another",
+          "type": "vocab",
+          "term": "Maybe another time.",
+          "ko": "다음에 해요.",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-g-presentcont",
+          "type": "grammar",
+          "title": "정해 둔 약속 — 현재진행형으로 미래",
+          "body": "날짜·시간까지 정해 둔 약속은 **현재진행형**(be + -ing)으로 말한다.\n\n- I**'m meeting** a client on Friday.(금요일에 고객을 만나기로 했어요)\n- What **are** you **doing** this weekend?(이번 주말에 뭐 해요?)\n\n권하기·정하기:\n\n- **Are you free** on Saturday? / **Do you want to** grab dinner?\n- **How about** seven? / **Let's** meet at the station.\n- 거절은 부드럽게: **I'm afraid I can't.** I'm working that day. **Maybe another time?**",
+          "examples": [
+            {
+              "t": "What are you doing on Saturday?",
+              "ko": "토요일에 뭐 해요?"
+            },
+            {
+              "t": "I'm afraid I can't. I'm visiting my parents.",
+              "ko": "아쉽지만 안 돼요. 부모님 댁에 가기로 했어요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "What do you do this weekend? 는 왜 틀려요?",
+              "a": "현재형 do 는 «평소 늘 하는 일»(What do you do on weekends? — 주말엔 보통 뭐 해요?)을 묻는다. «이번 주말 계획»은 **What are you doing this weekend?** 진행형이 «이미 잡혀 있는 일정»을 나타낸다."
+            },
+            {
+              "q": "I'm afraid 는 무섭다는 뜻 아니에요?",
+              "a": "**I'm afraid (that)…**는 «유감이지만 ~»라고 나쁜 소식·거절을 부드럽게 꺼내는 말이다: I'm afraid I can't make it.(아쉽지만 못 가요). 정말 무서울 때는 I'm afraid **of** dogs 처럼 of 가 붙는다."
+            }
+          ],
+          "tags": [
+            "CEFR-B1"
+          ]
+        },
+        {
+          "id": "en-dl-f-doing",
+          "type": "fill",
+          "text": "What are you ___ this weekend?",
+          "answer": "doing",
+          "ko": "이번 주말에 뭐 해요?",
+          "choices": [
+            "doing",
+            "do",
+            "did"
+          ],
+          "tags": [
+            "CEFR-B1"
+          ]
+        },
+        {
+          "id": "en-dl-f-howabout",
+          "type": "fill",
+          "text": "___ about seven o'clock?",
+          "answer": "How",
+          "ko": "7시 어때요?",
+          "choices": [
+            "How",
+            "Why",
+            "Which"
+          ]
+        },
+        {
+          "id": "en-dl-f-afraid",
+          "type": "fill",
+          "text": "I'm ___ I can't. I'm working that day.",
+          "answer": "afraid",
+          "ko": "아쉽지만 안 돼요. 그날 일해요.",
+          "choices": [
+            "afraid",
+            "scared",
+            "worried"
+          ]
+        },
+        {
+          "id": "en-dl-b-free",
+          "type": "build",
+          "ko": "토요일 저녁에 시간 있어요?",
+          "tiles": [
+            "Are you",
+            "free",
+            "on",
+            "Saturday evening"
+          ],
+          "extra": [
+            "in"
+          ],
+          "sep": " ",
+          "answer": "Are you free on Saturday evening"
+        },
+        {
+          "id": "en-dl-l-reschedule",
+          "type": "listen",
+          "audio": "Something came up. Can we reschedule?",
+          "q": "상대가 하려는 말은?",
+          "choices": [
+            "일이 생겨서 일정을 다시 잡고 싶다",
+            "일찍 도착해서 기다리고 있다",
+            "시간을 앞당기고 싶다"
+          ],
+          "answer": "일이 생겨서 일정을 다시 잡고 싶다"
+        },
+        {
+          "id": "en-dl-d-plans",
+          "type": "dialogue",
+          "title": "주말 저녁 약속",
+          "scene": "동료 Mike 에게 주말 저녁 약속을 잡는다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "나",
+              "t": "Hey Mike, are you free on Saturday?",
+              "ko": "Mike, 토요일에 시간 있어요?"
+            },
+            {
+              "who": "Mike",
+              "t": "Saturday? I'm helping my brother move in the morning, but I'm free after that.",
+              "ko": "토요일요? 오전엔 동생 이사를 돕기로 했는데, 그 뒤엔 괜찮아요."
+            },
+            {
+              "who": "나",
+              "t": "Do you want to grab dinner? There's a great Korean place downtown.",
+              "ko": "저녁 같이 먹을래요? 시내에 괜찮은 한식집이 있어요."
+            },
+            {
+              "who": "Mike",
+              "t": "Sounds good! What time?",
+              "ko": "좋아요! 몇 시에요?"
+            },
+            {
+              "who": "나",
+              "t": "How about seven? Let's meet in front of the theater.",
+              "ko": "7시 어때요? 극장 앞에서 만나요."
+            },
+            {
+              "who": "Mike",
+              "t": "Perfect. See you then!",
+              "ko": "좋아요. 그때 봐요!"
+            }
+          ]
+        },
+        {
+          "id": "en-dl-s-free",
+          "type": "speak",
+          "text": "Are you free on Saturday? How about dinner?",
+          "ko": "토요일에 시간 있어요? 저녁 어때요?"
+        }
+      ],
+      "id": "en-daily-5-2"
+    },
+    {
+      "title": "전화·문자 — be + -ing · will · in ten minutes",
+      "items": [
+        {
+          "id": "en-dl-callback",
+          "type": "vocab",
+          "term": "Can I call you back?",
+          "ko": "다시 전화해도 될까요?",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-running",
+          "type": "vocab",
+          "term": "I'm running late.",
+          "ko": "좀 늦을 것 같아요.",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-bethere",
+          "type": "vocab",
+          "term": "I'll be there in ten minutes.",
+          "ko": "10분 뒤에 도착해요.",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-missedcall",
+          "type": "vocab",
+          "term": "missed call",
+          "ko": "부재중 전화"
+        },
+        {
+          "id": "en-dl-breaking",
+          "type": "vocab",
+          "term": "You're breaking up.",
+          "ko": "(전화가) 끊겨서 들려요.",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-text",
+          "type": "vocab",
+          "term": "text",
+          "ko": "문자(를 보내다)",
+          "ex": {
+            "t": "I'll text you the address.",
+            "ko": "주소 문자로 보낼게요."
+          }
+        },
+        {
+          "id": "en-dl-hangup",
+          "type": "vocab",
+          "term": "hang up",
+          "ko": "전화를 끊다"
+        },
+        {
+          "id": "en-dl-g-phone",
+          "type": "grammar",
+          "title": "전화 영어 — 지금 상황(be + -ing) · 약속(will)",
+          "body": "전화·메시지에서 자주 쓰는 두 모양.\n\n1. **지금 하는 중**(be + -ing): I**'m driving** right now. / I**'m running** late.\n2. **곧 할 일 약속**(will): I**'ll call** you back in five minutes. / I**'ll text** you the address.\n\n지금부터 «~ 뒤에»는 **in**: in ten minutes(10분 뒤에).\n\n잘 안 들리면: Sorry, **you're breaking up.** / Can you hear me now?",
+          "examples": [
+            {
+              "t": "I'm in a meeting. Can I call you back in ten minutes?",
+              "ko": "회의 중이에요. 10분 뒤에 다시 전화해도 될까요?"
+            },
+            {
+              "t": "I'll text you when I get there.",
+              "ko": "도착하면 문자할게요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "10분 뒤에 는 왜 after ten minutes 가 아니에요?",
+              "a": "지금을 기준으로 «~ 뒤에»는 **in**: I'll be there **in** ten minutes. **after**는 다른 일의 뒤를 말할 때: after lunch, after the meeting. after ten minutes 는 «(어떤 일이 시작되고) 10분이 지나서»라는 이야기 속 시간이 된다."
+            },
+            {
+              "q": "When I will get there 라고 하면 왜 틀려요?",
+              "a": "when·if·after 로 시작하는 «때·조건» 부분에는 미래라도 **현재형**을 쓴다: I'll text you **when I get** there. will 은 주된 문장(I'll text you)에만. 한국어 «도착하면»에 미래 표시가 없는 것과 비슷하다."
+            }
+          ],
+          "tags": [
+            "CEFR-B1"
+          ]
+        },
+        {
+          "id": "en-dl-f-in10",
+          "type": "fill",
+          "text": "I'll be there ___ ten minutes.",
+          "answer": "in",
+          "ko": "10분 뒤에 도착해요.",
+          "choices": [
+            "in",
+            "after",
+            "on"
+          ]
+        },
+        {
+          "id": "en-dl-f-get",
+          "type": "fill",
+          "text": "I'll text you when I ___ there.",
+          "answer": "get",
+          "ko": "도착하면 문자할게요.",
+          "choices": [
+            "get",
+            "will get",
+            "got"
+          ],
+          "tags": [
+            "CEFR-B1"
+          ]
+        },
+        {
+          "id": "en-dl-b-callback",
+          "type": "build",
+          "ko": "회의 중이에요. 이따 다시 전화해도 될까요?",
+          "tiles": [
+            "I'm in a meeting.",
+            "Can I",
+            "call you",
+            "back later"
+          ],
+          "extra": [
+            "again"
+          ],
+          "sep": " ",
+          "answer": "I'm in a meeting. Can I call you back later"
+        },
+        {
+          "id": "en-dl-l-breaking",
+          "type": "listen",
+          "audio": "Sorry, you're breaking up. Can you hear me now?",
+          "q": "무슨 상황?",
+          "choices": [
+            "전화가 끊겨서 잘 안 들린다",
+            "상대가 화가 났다",
+            "전화를 끊겠다"
+          ],
+          "answer": "전화가 끊겨서 잘 안 들린다"
+        },
+        {
+          "id": "en-dl-r-missedcall",
+          "type": "read",
+          "prompt": "Sorry I missed your call. What's up?",
+          "q": "뜻은?",
+          "choices": [
+            "전화 못 받아서 미안해요. 무슨 일이에요?",
+            "전화 걸었는데 안 받았잖아요.",
+            "전화가 고장 났어요."
+          ],
+          "answer": "전화 못 받아서 미안해요. 무슨 일이에요?"
+        },
+        {
+          "id": "en-dl-d-late",
+          "type": "dialogue",
+          "title": "늦는다고 전화하기",
+          "scene": "약속 장소로 가는 중, Mike 에게 전화한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "Mike",
+              "t": "Hello?",
+              "ko": "여보세요?"
+            },
+            {
+              "who": "나",
+              "t": "Hi Mike, it's Kim. Sorry, I'm running a little late.",
+              "ko": "Mike, 저 Kim이에요. 미안해요, 좀 늦을 것 같아요."
+            },
+            {
+              "who": "Mike",
+              "t": "No worries. Where are you now?",
+              "ko": "괜찮아요. 지금 어디예요?"
+            },
+            {
+              "who": "나",
+              "t": "I'm on the subway. I'll be there in ten minutes.",
+              "ko": "지하철 타고 있어요. 10분 뒤에 도착해요."
+            },
+            {
+              "who": "Mike",
+              "t": "Okay. I'm sitting by the window, so you'll see me.",
+              "ko": "알았어요. 창가에 앉아 있으니까 보일 거예요."
+            },
+            {
+              "who": "나",
+              "t": "Great. I'll text you when I get there.",
+              "ko": "좋아요. 도착하면 문자할게요."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-s-late",
+          "type": "speak",
+          "text": "Sorry, I'm running late. I'll be there in ten minutes.",
+          "ko": "미안해요, 좀 늦어요. 10분 뒤에 도착해요."
+        }
+      ],
+      "id": "en-daily-5-3"
+    }
+  ]
+}

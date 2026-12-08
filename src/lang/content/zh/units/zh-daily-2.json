@@ -1,0 +1,469 @@
+{
+  "id": "zh-daily-2",
+  "lang": "zh",
+  "stage": "zh-s4",
+  "title": "쇼핑",
+  "goal": "옷·신발을 세고, 값을 묻고, 비교하고, 입어 본다",
+  "tags": [
+    "TOCFL-A2"
+  ],
+  "lessons": [
+    {
+      "title": "얼마예요? — 양사 件·雙·條",
+      "items": [
+        {
+          "id": "zh-dl-jian",
+          "type": "vocab",
+          "term": "件",
+          "reading": "jiàn",
+          "ko": "벌(옷)·건(양사)"
+        },
+        {
+          "id": "zh-dl-shuang",
+          "type": "vocab",
+          "term": "雙",
+          "reading": "shuāng",
+          "ko": "켤레·쌍(양사)"
+        },
+        {
+          "id": "zh-dl-tiao",
+          "type": "vocab",
+          "term": "條",
+          "reading": "tiáo",
+          "ko": "가늘고 긴 것(양사: 바지·수건·길)"
+        },
+        {
+          "id": "zh-dl-yifu",
+          "type": "vocab",
+          "term": "衣服",
+          "reading": "yīfú",
+          "ko": "옷"
+        },
+        {
+          "id": "zh-dl-xiezi",
+          "type": "vocab",
+          "term": "鞋子",
+          "reading": "xiézi",
+          "ko": "신발"
+        },
+        {
+          "id": "zh-dl-kuzi",
+          "type": "vocab",
+          "term": "褲子",
+          "reading": "kùzi",
+          "ko": "바지"
+        },
+        {
+          "id": "zh-dl-pianyi",
+          "type": "vocab",
+          "term": "便宜",
+          "reading": "piányí",
+          "ko": "싸다",
+          "note": "대만 발음 piányí"
+        },
+        {
+          "id": "zh-dl-gui",
+          "type": "vocab",
+          "term": "貴",
+          "reading": "guì",
+          "ko": "비싸다"
+        },
+        {
+          "id": "zh-dl-youdian",
+          "type": "vocab",
+          "term": "有點",
+          "reading": "yǒudiǎn",
+          "ko": "좀(아쉬움)",
+          "ex": {
+            "t": "有點貴。",
+            "r": "yǒudiǎn guì.",
+            "ko": "좀 비싸네요."
+          }
+        },
+        {
+          "id": "zh-dl-g-mw",
+          "type": "grammar",
+          "title": "양사 더 — 件 · 雙 · 條",
+          "body": "옷가게·신발가게에서 쓰는 양사.\n\n- **件** jiàn — 윗옷·외투: 一件衣服, 一件外套\n- **雙** shuāng — 짝을 이루는 것: 一雙鞋子, 一雙筷子\n- **條** tiáo — 가늘고 긴 것: 一條褲子, 一條毛巾\n\n가리키며 말할 때는 **這/那 + 양사**: **這件**多少錢？(이 옷 얼마예요?) · **那雙**呢？(저 신발은요?) — 명사를 빼도 통한다.\n\n있는지 묻기: **有沒有** + 명사？ 有沒有黑色的？(검은색 있어요?)",
+          "examples": [
+            {
+              "t": "這件多少錢？",
+              "r": "zhè jiàn duōshǎo qián?",
+              "ko": "이 옷 얼마예요?"
+            },
+            {
+              "t": "有沒有黑色的？",
+              "r": "yǒu méiyǒu hēisè de?",
+              "ko": "검은색 있어요?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "這個 라고 하면 안 돼요?",
+              "a": "통한다. 다만 옷을 가리키며 **這件**이라고 하면 훨씬 자연스럽다. 양사는 «무엇을 세는지»를 알려 주는 표시라서, 명사를 빼고 這件·那雙만 말해도 무엇인지 드러난다."
+            },
+            {
+              "q": "有沒有 와 有…嗎 는 같아요?",
+              "a": "뜻은 같다. **有沒有…？**(있어요 없어요?)는 긍정·부정을 나란히 놓은 질문으로 대만 회화에서 아주 흔하다. 이때 끝에 嗎를 붙이지 않는다: 有沒有…嗎？(X)."
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-f-shuang",
+          "type": "fill",
+          "text": "這___鞋子多少錢？",
+          "answer": "雙",
+          "ko": "이 신발 얼마예요?",
+          "choices": [
+            "雙",
+            "件",
+            "條"
+          ],
+          "reading": "shuāng"
+        },
+        {
+          "id": "zh-dl-f-tiao",
+          "type": "fill",
+          "text": "我想買一___褲子。",
+          "answer": "條",
+          "ko": "바지 한 벌 사고 싶어요.",
+          "choices": [
+            "條",
+            "件",
+            "雙"
+          ],
+          "reading": "tiáo"
+        },
+        {
+          "id": "zh-dl-b-youmeiyou",
+          "type": "build",
+          "ko": "검은색 있어요?",
+          "tiles": [
+            "有沒有",
+            "黑色",
+            "的"
+          ],
+          "extra": [
+            "嗎"
+          ],
+          "sep": "",
+          "answer": "有沒有黑色的",
+          "reading": "yǒu méiyǒu hēisè de"
+        },
+        {
+          "id": "zh-dl-l-jiage",
+          "type": "listen",
+          "audio": "這件三百九十九。",
+          "q": "가격은?",
+          "choices": [
+            "399",
+            "309",
+            "390"
+          ],
+          "answer": "399"
+        },
+        {
+          "id": "zh-dl-r-suan",
+          "type": "read",
+          "prompt": "可以算便宜一點嗎？",
+          "reading": "kěyǐ suàn piányí yìdiǎn ma?",
+          "q": "뜻은?",
+          "choices": [
+            "좀 깎아 주실 수 있어요?",
+            "좀 더 싼 거 있어요?",
+            "이게 제일 싸요?"
+          ],
+          "answer": "좀 깎아 주실 수 있어요?",
+          "explain": "算 = 셈하다. 算便宜一點 = «조금 싸게 계산해 달라» — 야시장에서 흥정할 때."
+        },
+        {
+          "id": "zh-dl-d-yeshi",
+          "type": "dialogue",
+          "title": "야시장 옷 가게",
+          "scene": "야시장 옷 가게에서 티셔츠를 산다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "나",
+              "t": "老闆，這件多少錢？",
+              "r": "lǎobǎn, zhè jiàn duōshǎo qián?",
+              "ko": "사장님, 이거 얼마예요?"
+            },
+            {
+              "who": "사장님",
+              "t": "這件三百五。",
+              "r": "zhè jiàn sānbǎi wǔ.",
+              "ko": "그건 350이에요."
+            },
+            {
+              "who": "나",
+              "t": "有點貴。兩件可以算便宜一點嗎？",
+              "r": "yǒudiǎn guì. liǎng jiàn kěyǐ suàn piányí yìdiǎn ma?",
+              "ko": "좀 비싸네요. 두 장 사면 좀 깎아 주실 수 있어요?"
+            },
+            {
+              "who": "사장님",
+              "t": "好啦，兩件六百。",
+              "r": "hǎo la, liǎng jiàn liùbǎi.",
+              "ko": "좋아요, 두 장에 600."
+            },
+            {
+              "who": "나",
+              "t": "好，我要這兩件。",
+              "r": "hǎo, wǒ yào zhè liǎng jiàn.",
+              "ko": "네, 이 두 장 주세요."
+            },
+            {
+              "who": "사장님",
+              "t": "要袋子嗎？",
+              "r": "yào dàizi ma?",
+              "ko": "봉투 필요해요?"
+            },
+            {
+              "who": "나",
+              "t": "不用，謝謝。",
+              "r": "búyòng, xièxie.",
+              "ko": "괜찮아요, 감사합니다."
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-s-duoshao",
+          "type": "speak",
+          "text": "老闆，這件多少錢？",
+          "reading": "lǎobǎn, zhè jiàn duōshǎo qián?",
+          "ko": "사장님, 이거 얼마예요?"
+        }
+      ],
+      "id": "zh-daily-2-1"
+    },
+    {
+      "title": "비교하기 — 比 · 試穿",
+      "items": [
+        {
+          "id": "zh-dl-bi",
+          "type": "vocab",
+          "term": "比",
+          "reading": "bǐ",
+          "ko": "~보다"
+        },
+        {
+          "id": "zh-dl-shichuan",
+          "type": "vocab",
+          "term": "試穿",
+          "reading": "shìchuān",
+          "ko": "입어 보다·신어 보다"
+        },
+        {
+          "id": "zh-dl-dayidian",
+          "type": "vocab",
+          "term": "大一點",
+          "reading": "dà yìdiǎn",
+          "ko": "좀 더 큰"
+        },
+        {
+          "id": "zh-dl-xiaoyidian",
+          "type": "vocab",
+          "term": "小一點",
+          "reading": "xiǎo yìdiǎn",
+          "ko": "좀 더 작은"
+        },
+        {
+          "id": "zh-dl-yanse",
+          "type": "vocab",
+          "term": "顏色",
+          "reading": "yánsè",
+          "ko": "색깔"
+        },
+        {
+          "id": "zh-dl-geng",
+          "type": "vocab",
+          "term": "更",
+          "reading": "gèng",
+          "ko": "더"
+        },
+        {
+          "id": "zh-dl-dazhe",
+          "type": "vocab",
+          "term": "打折",
+          "reading": "dǎzhé",
+          "ko": "할인하다",
+          "note": "打八折 = 정가의 80%(20% 할인)"
+        },
+        {
+          "id": "zh-dl-yiyang",
+          "type": "vocab",
+          "term": "一樣",
+          "reading": "yíyàng",
+          "ko": "같다"
+        },
+        {
+          "id": "zh-dl-g-bi",
+          "type": "grammar",
+          "title": "比 — A 比 B + 형용사",
+          "body": "비교는 **A + 比 + B + 형용사**.\n\n- 這件**比**那件便宜。 이게 저것보다 싸요.\n- 黑色的**比**白色的好看。 검은 게 흰 것보다 예뻐요.\n\n차이는 형용사 **뒤**에: 比那件便宜**一百塊**(100원 싸요) · 比那雙大**一點**(조금 커요).\n\n주의: 比 문장에는 **很**을 쓰지 않는다 — 這件比那件很便宜(X). 강조는 **更**: 這件比那件**更**便宜.\n\n«같다»는 **A 跟 B 一樣**: 這件跟那件一樣大(크기가 같아요).",
+          "examples": [
+            {
+              "t": "這件比那件便宜。",
+              "r": "zhè jiàn bǐ nà jiàn piányí.",
+              "ko": "이게 저것보다 싸요."
+            },
+            {
+              "t": "這雙比那雙大一點。",
+              "r": "zhè shuāng bǐ nà shuāng dà yìdiǎn.",
+              "ko": "이 신발이 저 신발보다 조금 커요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "比 문장에 왜 很 을 쓰면 안 돼요?",
+              "a": "很은 «정도가 높다»를 그냥 단정하는 말이고, 比는 «둘을 견준 결과»를 말한다. 둘이 겹치면 문법이 어긋난다. 얼마나 차이 나는지는 형용사 **뒤**에 **一點**(조금)·**很多**(많이)로 붙인다: 便宜很多."
+            },
+            {
+              "q": "打八折 는 80% 할인이에요?",
+              "a": "반대다. **打八折** = 정가의 **80%를 받는다** = 20% 할인. 打九折는 10% 할인, 打對折는 반값. 한국식으로 «8할 할인»이라고 생각하면 손해 보는 줄 안다."
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-f-bi",
+          "type": "fill",
+          "text": "這件___那件便宜。",
+          "answer": "比",
+          "ko": "이게 저것보다 싸요.",
+          "choices": [
+            "比",
+            "跟",
+            "很"
+          ],
+          "reading": "bǐ"
+        },
+        {
+          "id": "zh-dl-f-yidian",
+          "type": "fill",
+          "text": "有沒有大___的？",
+          "answer": "一點",
+          "ko": "좀 더 큰 거 있어요?",
+          "choices": [
+            "一點",
+            "一下",
+            "一樣"
+          ],
+          "reading": "yìdiǎn"
+        },
+        {
+          "id": "zh-dl-b-bi",
+          "type": "build",
+          "ko": "이 신발이 저 신발보다 조금 커요.",
+          "tiles": [
+            "這雙",
+            "比",
+            "那雙",
+            "大一點"
+          ],
+          "extra": [
+            "很"
+          ],
+          "sep": "",
+          "answer": "這雙比那雙大一點",
+          "reading": "zhè shuāng bǐ nà shuāng dà yìdiǎn"
+        },
+        {
+          "id": "zh-dl-b-shichuan",
+          "type": "build",
+          "ko": "입어 봐도 돼요?",
+          "tiles": [
+            "我",
+            "可以",
+            "試穿",
+            "嗎"
+          ],
+          "extra": [
+            "想"
+          ],
+          "sep": "",
+          "answer": "我可以試穿嗎",
+          "reading": "wǒ kěyǐ shìchuān ma"
+        },
+        {
+          "id": "zh-dl-l-dazhe",
+          "type": "listen",
+          "audio": "今天全部打八折。",
+          "q": "오늘 할인은?",
+          "choices": [
+            "전 품목 20% 할인",
+            "전 품목 80% 할인",
+            "8개 사면 할인"
+          ],
+          "answer": "전 품목 20% 할인"
+        },
+        {
+          "id": "zh-dl-r-yiyang",
+          "type": "read",
+          "prompt": "這兩件一樣大。",
+          "reading": "zhè liǎng jiàn yíyàng dà.",
+          "q": "뜻은?",
+          "choices": [
+            "두 벌 크기가 같아요.",
+            "두 벌 다 커요.",
+            "두 벌 다 싸요."
+          ],
+          "answer": "두 벌 크기가 같아요."
+        },
+        {
+          "id": "zh-dl-d-shichuan",
+          "type": "dialogue",
+          "title": "입어 보기",
+          "scene": "옷 가게에서 셔츠를 입어 본다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "나",
+              "t": "不好意思，這件可以試穿嗎？",
+              "r": "bù hǎoyìsi, zhè jiàn kěyǐ shìchuān ma?",
+              "ko": "실례지만, 이거 입어 봐도 돼요?"
+            },
+            {
+              "who": "점원",
+              "t": "可以，試衣間在那邊。",
+              "r": "kěyǐ, shìyījiān zài nàbiān.",
+              "ko": "네, 탈의실은 저쪽이에요."
+            },
+            {
+              "who": "나",
+              "t": "這件有點小。有沒有大一點的？",
+              "r": "zhè jiàn yǒudiǎn xiǎo. yǒu méiyǒu dà yìdiǎn de?",
+              "ko": "이건 좀 작아요. 좀 더 큰 거 있어요?"
+            },
+            {
+              "who": "점원",
+              "t": "這件比那件大一號。",
+              "r": "zhè jiàn bǐ nà jiàn dà yí hào.",
+              "ko": "이건 그것보다 한 치수 커요."
+            },
+            {
+              "who": "나",
+              "t": "很好，就這件。現在有打折嗎？",
+              "r": "hěn hǎo, jiù zhè jiàn. xiànzài yǒu dǎzhé ma?",
+              "ko": "좋네요, 이걸로 할게요. 지금 할인해요?"
+            },
+            {
+              "who": "점원",
+              "t": "有，打九折。",
+              "r": "yǒu, dǎ jiǔ zhé.",
+              "ko": "네, 10% 할인이에요."
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-s-bi",
+          "type": "speak",
+          "text": "這件比那件便宜一點。",
+          "reading": "zhè jiàn bǐ nà jiàn piányí yìdiǎn.",
+          "ko": "이게 저것보다 조금 싸요."
+        }
+      ],
+      "id": "zh-daily-2-2"
+    }
+  ]
+}

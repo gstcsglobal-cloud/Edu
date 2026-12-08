@@ -46,9 +46,17 @@
     {
       "id": "ja-s4",
       "title": "일상 회화",
-      "goal": "식당·이동·숙소·잡담",
+      "goal": "식당·쇼핑·교통·숙소·약속·전화·병원·취미 이야기",
       "track": "main",
-      "units": []
+      "units": [
+        "ja-daily-1",
+        "ja-daily-2",
+        "ja-daily-3",
+        "ja-daily-4",
+        "ja-daily-5",
+        "ja-daily-6",
+        "ja-daily-7"
+      ]
     },
     {
       "id": "ja-s5",

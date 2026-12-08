@@ -1,0 +1,455 @@
+{
+  "id": "zh-daily-4",
+  "lang": "zh",
+  "stage": "zh-s4",
+  "title": "호텔·숙소",
+  "goal": "체크인하고, 방에 문제가 있을 때 부탁한다",
+  "tags": [
+    "TOCFL-A2"
+  ],
+  "lessons": [
+    {
+      "title": "체크인 — 了 ① (동사 + 了)",
+      "items": [
+        {
+          "id": "zh-dl-fandian",
+          "type": "vocab",
+          "term": "飯店",
+          "reading": "fàndiàn",
+          "ko": "호텔",
+          "note": "대만에서 飯店은 주로 호텔(식당이 아님)"
+        },
+        {
+          "id": "zh-dl-dingfang",
+          "type": "vocab",
+          "term": "訂房",
+          "reading": "dìngfáng",
+          "ko": "방을 예약하다"
+        },
+        {
+          "id": "zh-dl-ruzhu",
+          "type": "vocab",
+          "term": "入住",
+          "reading": "rùzhù",
+          "ko": "체크인(투숙)"
+        },
+        {
+          "id": "zh-dl-tuifang",
+          "type": "vocab",
+          "term": "退房",
+          "reading": "tuìfáng",
+          "ko": "체크아웃"
+        },
+        {
+          "id": "zh-dl-huzhao",
+          "type": "vocab",
+          "term": "護照",
+          "reading": "hùzhào",
+          "ko": "여권"
+        },
+        {
+          "id": "zh-dl-fangjian",
+          "type": "vocab",
+          "term": "房間",
+          "reading": "fángjiān",
+          "ko": "방"
+        },
+        {
+          "id": "zh-dl-zaocan",
+          "type": "vocab",
+          "term": "早餐",
+          "reading": "zǎocān",
+          "ko": "아침 식사"
+        },
+        {
+          "id": "zh-dl-xingli",
+          "type": "vocab",
+          "term": "行李",
+          "reading": "xínglǐ",
+          "ko": "짐",
+          "note": "대만 발음 xínglǐ"
+        },
+        {
+          "id": "zh-dl-jifang",
+          "type": "vocab",
+          "term": "寄放",
+          "reading": "jìfàng",
+          "ko": "(물건을) 맡기다"
+        },
+        {
+          "id": "zh-dl-g-le1",
+          "type": "grammar",
+          "title": "了 ① — 이미 한 일 (동사 + 了)",
+          "body": "동사 바로 뒤의 **了**는 «그 동작을 했다(완료)».\n\n- 我訂**了**兩個晚上。 이틀 밤을 예약했어요.\n- 我已經付**了**錢。 이미 돈을 냈어요.\n\n부정은 了를 빼고 **沒(有)**: 我**沒**訂房(예약 안 했어요) — 沒…了(X).\n\n질문은 **…了嗎？** 또는 **…了沒有？**\n\n체크인 첫마디: 我有訂房，我姓金。(예약했어요, 김입니다) — 대만에선 **有 + 동사**로 «했다»를 말하는 일이 많다.",
+          "examples": [
+            {
+              "t": "我訂了兩個晚上。",
+              "r": "wǒ dìng le liǎng ge wǎnshàng.",
+              "ko": "이틀 밤을 예약했어요."
+            },
+            {
+              "t": "我有訂房，我姓金。",
+              "r": "wǒ yǒu dìngfáng, wǒ xìng Jīn.",
+              "ko": "예약했어요, 김입니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "我有訂房 은 문법적으로 맞아요?",
+              "a": "**有 + 동사**로 «했다»를 말하는 것은 대만 구어의 특징이다(대만어 영향). 대만에서는 아주 자연스럽고 호텔 직원도 그렇게 말한다. 교과서·대륙식으로는 **我訂了房**·**我已經訂房了**. 시험에서는 了 문장을 쓰자."
+            },
+            {
+              "q": "了 를 과거형이라고 생각하면 안 돼요?",
+              "a": "비슷하지만 같지 않다. 了는 «완료·변화» 표시라서, 과거라도 습관에는 붙이지 않는다: 以前我常常去台北(예전에 자주 타이베이에 갔다) — 了 없음. 반대로 앞일에도 쓴다: 你下了班打給我(퇴근하면 전화해)."
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-f-le",
+          "type": "fill",
+          "text": "我訂___兩個晚上。",
+          "answer": "了",
+          "ko": "이틀 밤을 예약했어요.",
+          "choices": [
+            "了",
+            "過",
+            "在"
+          ],
+          "reading": "le"
+        },
+        {
+          "id": "zh-dl-f-mei",
+          "type": "fill",
+          "text": "我___訂房。",
+          "answer": "沒",
+          "ko": "저는 예약을 안 했어요.",
+          "choices": [
+            "沒",
+            "不",
+            "了"
+          ],
+          "reading": "méi"
+        },
+        {
+          "id": "zh-dl-b-tuifang",
+          "type": "build",
+          "ko": "실례지만 체크아웃은 몇 시예요?",
+          "tiles": [
+            "請問",
+            "幾點",
+            "退房"
+          ],
+          "extra": [
+            "入住"
+          ],
+          "sep": "",
+          "answer": "請問幾點退房",
+          "reading": "qǐngwèn jǐ diǎn tuìfáng"
+        },
+        {
+          "id": "zh-dl-b-jifang",
+          "type": "build",
+          "ko": "짐을 맡겨도 돼요?",
+          "tiles": [
+            "可以",
+            "寄放",
+            "行李",
+            "嗎"
+          ],
+          "extra": [
+            "退房"
+          ],
+          "sep": "",
+          "answer": "可以寄放行李嗎",
+          "reading": "kěyǐ jìfàng xínglǐ ma"
+        },
+        {
+          "id": "zh-dl-l-zaocan",
+          "type": "listen",
+          "audio": "早餐在二樓，七點到十點。",
+          "q": "아침 식사는?",
+          "choices": [
+            "2층, 7시~10시",
+            "2층, 7시~9시",
+            "1층, 7시~10시"
+          ],
+          "answer": "2층, 7시~10시"
+        },
+        {
+          "id": "zh-dl-d-ruzhu",
+          "type": "dialogue",
+          "title": "체크인",
+          "scene": "호텔 프런트에서 체크인한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "직원",
+              "t": "您好，請問要入住嗎？",
+              "r": "nín hǎo, qǐngwèn yào rùzhù ma?",
+              "ko": "안녕하세요, 체크인하시겠어요?"
+            },
+            {
+              "who": "나",
+              "t": "對，我有訂房，我姓金。",
+              "r": "duì, wǒ yǒu dìngfáng, wǒ xìng Jīn.",
+              "ko": "네, 예약했어요. 김입니다."
+            },
+            {
+              "who": "직원",
+              "t": "金先生，您訂了兩個晚上。麻煩給我您的護照。",
+              "r": "Jīn xiānshēng, nín dìng le liǎng ge wǎnshàng. máfán gěi wǒ nín de hùzhào.",
+              "ko": "김 선생님, 이틀 밤 예약하셨네요. 여권 부탁드립니다."
+            },
+            {
+              "who": "나",
+              "t": "好。請問幾點退房？",
+              "r": "hǎo. qǐngwèn jǐ diǎn tuìfáng?",
+              "ko": "네. 체크아웃은 몇 시예요?"
+            },
+            {
+              "who": "직원",
+              "t": "中午十二點以前。這是您的房卡，房間在八樓。",
+              "r": "zhōngwǔ shí'èr diǎn yǐqián. zhè shì nín de fángkǎ, fángjiān zài bā lóu.",
+              "ko": "낮 12시 전입니다. 카드 키 여기 있습니다. 방은 8층이에요."
+            },
+            {
+              "who": "나",
+              "t": "退房以後，可以寄放行李嗎？",
+              "r": "tuìfáng yǐhòu, kěyǐ jìfàng xínglǐ ma?",
+              "ko": "체크아웃 후에 짐을 맡겨도 돼요?"
+            },
+            {
+              "who": "직원",
+              "t": "可以，沒問題。",
+              "r": "kěyǐ, méi wèntí.",
+              "ko": "네, 물론이죠."
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-s-dingfang",
+          "type": "speak",
+          "text": "你好，我有訂房，我姓金。",
+          "reading": "nǐ hǎo, wǒ yǒu dìngfáng, wǒ xìng Jīn.",
+          "ko": "안녕하세요, 예약했어요. 김입니다."
+        }
+      ],
+      "id": "zh-daily-4-1"
+    },
+    {
+      "title": "방에 문제가 있을 때 — 了 ② · 幫我",
+      "items": [
+        {
+          "id": "zh-dl-lengqi",
+          "type": "vocab",
+          "term": "冷氣",
+          "reading": "lěngqì",
+          "ko": "에어컨",
+          "note": "대륙은 空調"
+        },
+        {
+          "id": "zh-dl-huaile",
+          "type": "vocab",
+          "term": "壞了",
+          "reading": "huài le",
+          "ko": "고장 났다"
+        },
+        {
+          "id": "zh-dl-reshui",
+          "type": "vocab",
+          "term": "熱水",
+          "reading": "rèshuǐ",
+          "ko": "뜨거운 물"
+        },
+        {
+          "id": "zh-dl-maojin",
+          "type": "vocab",
+          "term": "毛巾",
+          "reading": "máojīn",
+          "ko": "수건"
+        },
+        {
+          "id": "zh-dl-chao",
+          "type": "vocab",
+          "term": "吵",
+          "reading": "chǎo",
+          "ko": "시끄럽다"
+        },
+        {
+          "id": "zh-dl-huan",
+          "type": "vocab",
+          "term": "換",
+          "reading": "huàn",
+          "ko": "바꾸다"
+        },
+        {
+          "id": "zh-dl-bang",
+          "type": "vocab",
+          "term": "幫",
+          "reading": "bāng",
+          "ko": "돕다·대신 ~해 주다"
+        },
+        {
+          "id": "zh-dl-wanglu",
+          "type": "vocab",
+          "term": "網路",
+          "reading": "wǎnglù",
+          "ko": "인터넷",
+          "note": "대륙은 網絡"
+        },
+        {
+          "id": "zh-dl-mima",
+          "type": "vocab",
+          "term": "密碼",
+          "reading": "mìmǎ",
+          "ko": "비밀번호"
+        },
+        {
+          "id": "zh-dl-g-le2",
+          "type": "grammar",
+          "title": "了 ② — 상황이 바뀌었다 · 可以幫我…嗎",
+          "body": "문장 **끝**의 **了**는 «새 상황이 됐다».\n\n- 冷氣壞**了**。 에어컨이 고장 났어요(전엔 됐는데 지금은 안 됨).\n- 沒有熱水**了**。 뜨거운 물이 안 나와요(이제 없어요).\n\n부탁은 **可以幫我 + 동사 + 嗎？** 또는 **麻煩你**로 시작한다.\n\n- **可以幫我**換房間**嗎**？ 방을 바꿔 주실 수 있어요?\n- **麻煩你**再給我兩條毛巾。 죄송하지만 수건 두 장만 더 주세요.\n\n幫我 = «나를 위해 대신»: 幫我叫計程車(택시 좀 불러 주세요).",
+          "examples": [
+            {
+              "t": "不好意思，房間的冷氣壞了。",
+              "r": "bù hǎoyìsi, fángjiān de lěngqì huài le.",
+              "ko": "죄송한데, 방 에어컨이 고장 났어요."
+            },
+            {
+              "t": "可以幫我換房間嗎？",
+              "r": "kěyǐ bāng wǒ huàn fángjiān ma?",
+              "ko": "방을 바꿔 주실 수 있어요?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "壞了 의 了 와 訂了 의 了 는 같은 거예요?",
+              "a": "모양은 같지만 자리가 다르다. **동사 바로 뒤**(訂了兩個晚上)는 «그 동작을 마쳤다», **문장 끝**(冷氣壞了)은 «상황이 바뀌어 지금 이렇다». 壞了는 «지금 고장 난 상태가 됐다»라서 끝의 了다."
+            },
+            {
+              "q": "麻煩你 는 무슨 뜻이에요?",
+              "a": "직역하면 «당신을 번거롭게 한다». 부탁 앞에 붙여 «죄송하지만 ~ 좀 부탁해요»가 된다. 대만에서 직원·동료에게 가장 무난하게 쓰는 부탁 첫마디다. 끝에 **謝謝**까지 붙이면 완벽하다."
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-f-huaile",
+          "type": "fill",
+          "text": "房間的冷氣壞___。",
+          "answer": "了",
+          "ko": "방 에어컨이 고장 났어요.",
+          "choices": [
+            "了",
+            "嗎",
+            "過"
+          ],
+          "reading": "le"
+        },
+        {
+          "id": "zh-dl-f-bang",
+          "type": "fill",
+          "text": "可以___我叫計程車嗎？",
+          "answer": "幫",
+          "ko": "택시 좀 불러 주실 수 있어요?",
+          "choices": [
+            "幫",
+            "給",
+            "跟"
+          ],
+          "reading": "bāng"
+        },
+        {
+          "id": "zh-dl-b-huanfang",
+          "type": "build",
+          "ko": "방을 바꿔 주실 수 있어요?",
+          "tiles": [
+            "可以",
+            "幫我",
+            "換",
+            "房間",
+            "嗎"
+          ],
+          "extra": [
+            "了"
+          ],
+          "sep": "",
+          "answer": "可以幫我換房間嗎",
+          "reading": "kěyǐ bāng wǒ huàn fángjiān ma"
+        },
+        {
+          "id": "zh-dl-l-chao",
+          "type": "listen",
+          "audio": "隔壁房間太吵了。",
+          "q": "무슨 문제?",
+          "choices": [
+            "옆방이 너무 시끄러워요.",
+            "방이 너무 추워요.",
+            "방이 너무 좁아요."
+          ],
+          "answer": "옆방이 너무 시끄러워요."
+        },
+        {
+          "id": "zh-dl-r-mima",
+          "type": "read",
+          "prompt": "網路的密碼是多少？",
+          "reading": "wǎnglù de mìmǎ shì duōshǎo?",
+          "q": "뜻은?",
+          "choices": [
+            "인터넷 비밀번호가 뭐예요?",
+            "인터넷 요금이 얼마예요?",
+            "방 번호가 몇 번이에요?"
+          ],
+          "answer": "인터넷 비밀번호가 뭐예요?",
+          "explain": "번호·비밀번호를 물을 때는 是什麼보다 **是多少**가 자연스럽다(숫자이므로)."
+        },
+        {
+          "id": "zh-dl-d-guitai",
+          "type": "dialogue",
+          "title": "프런트에 전화",
+          "scene": "방에서 프런트로 전화한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "직원",
+              "t": "您好，這裡是櫃檯。",
+              "r": "nín hǎo, zhèlǐ shì guìtái.",
+              "ko": "안녕하세요, 프런트입니다."
+            },
+            {
+              "who": "나",
+              "t": "你好，我是八零五號房。房間的冷氣壞了。",
+              "r": "nǐ hǎo, wǒ shì bā líng wǔ hào fáng. fángjiān de lěngqì huài le.",
+              "ko": "안녕하세요, 805호인데요. 방 에어컨이 고장 났어요."
+            },
+            {
+              "who": "직원",
+              "t": "不好意思，我馬上請人過去看看。",
+              "r": "bù hǎoyìsi, wǒ mǎshàng qǐng rén guòqù kànkan.",
+              "ko": "죄송합니다, 바로 사람을 보내 살펴보겠습니다."
+            },
+            {
+              "who": "나",
+              "t": "謝謝。另外，麻煩你再給我兩條毛巾。",
+              "r": "xièxie. lìngwài, máfán nǐ zài gěi wǒ liǎng tiáo máojīn.",
+              "ko": "감사합니다. 그리고 수건 두 장만 더 부탁드려요."
+            },
+            {
+              "who": "직원",
+              "t": "好的，等一下幫您送過去。",
+              "r": "hǎo de, děng yíxià bāng nín sòng guòqù.",
+              "ko": "네, 잠시 후 가져다드리겠습니다."
+            }
+          ]
+        },
+        {
+          "id": "zh-dl-s-lengqi",
+          "type": "speak",
+          "text": "不好意思，房間的冷氣壞了。",
+          "reading": "bù hǎoyìsi, fángjiān de lěngqì huài le.",
+          "ko": "죄송한데, 방 에어컨이 고장 났어요."
+        }
+      ],
+      "id": "zh-daily-4-2"
+    }
+  ]
+}

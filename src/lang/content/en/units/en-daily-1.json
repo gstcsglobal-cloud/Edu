@@ -1,0 +1,435 @@
+{
+  "id": "en-daily-1",
+  "lang": "en",
+  "stage": "en-s4",
+  "title": "식당에서",
+  "goal": "식당에서 공손하게 주문하고, 식사 평을 말하고, 계산한다",
+  "tags": [
+    "CEFR-A2"
+  ],
+  "lessons": [
+    {
+      "title": "주문하기 — I'd like · Can I get · Could I have",
+      "items": [
+        {
+          "id": "en-dl-table",
+          "type": "vocab",
+          "term": "a table for two",
+          "ko": "두 명 자리",
+          "phrase": true,
+          "ex": {
+            "t": "Hi, a table for two, please.",
+            "ko": "안녕하세요, 두 명 자리 부탁해요."
+          }
+        },
+        {
+          "id": "en-dl-ready",
+          "type": "vocab",
+          "term": "Are you ready to order?",
+          "ko": "주문하시겠어요?",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-idlike",
+          "type": "vocab",
+          "term": "I'd like the chicken salad.",
+          "ko": "치킨 샐러드로 할게요.",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-recommend",
+          "type": "vocab",
+          "term": "What do you recommend?",
+          "ko": "뭘 추천하세요?",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-togo",
+          "type": "vocab",
+          "term": "For here or to go?",
+          "ko": "드시고 가세요, 포장이세요?",
+          "phrase": true,
+          "note": "영국은 Eat in or take away?"
+        },
+        {
+          "id": "en-dl-refill",
+          "type": "vocab",
+          "term": "Can I get a refill?",
+          "ko": "리필 돼요?",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-allergic",
+          "type": "vocab",
+          "term": "allergic to",
+          "ko": "~에 알레르기가 있는",
+          "ex": {
+            "t": "I'm allergic to peanuts.",
+            "ko": "저는 땅콩 알레르기가 있어요."
+          }
+        },
+        {
+          "id": "en-dl-g-request",
+          "type": "grammar",
+          "title": "주문은 I'd like · Can I get · Could I have",
+          "body": "주문할 때 가장 많이 쓰는 세 가지.\n\n- **I'd like** + 음식 — I'd like the steak, please.(가장 무난하고 공손)\n- **Can I get** + 음식 — Can I get a coffee?(미국 카페에서 아주 흔함)\n- **Could I have** + 음식 — Could I have some water?(조금 더 공손)\n\n**I want**는 아이처럼·퉁명스럽게 들리기 쉬우니 주문에서는 피한다.\n\n**I'd** = I would 의 줄임. I'd like는 «~를 원합니다»의 정중한 말.",
+          "examples": [
+            {
+              "t": "I'd like the chicken salad, please.",
+              "ko": "치킨 샐러드로 할게요."
+            },
+            {
+              "t": "Could I have some water?",
+              "ko": "물 좀 주시겠어요?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "Give me a coffee 는 왜 안 돼요?",
+              "a": "문법은 맞지만 **명령문**이라 «커피 내놔»처럼 퉁명스럽게 들린다. 영어권 가게에서는 손님도 부탁의 모양(Can I get…?, I'd like…, please)을 쓰는 것이 기본 예의다. please 하나만 붙여도 낫지만, 질문 모양이 가장 자연스럽다."
+            },
+            {
+              "q": "could 는 can 의 과거 아니에요?",
+              "a": "과거도 되지만, 부탁에서는 **could**가 «혹시 ~해 주실 수 있을까요?»처럼 한 걸음 물러선 공손한 말이다. Can I…? < **Could I…?** < Would it be possible to…? 순으로 공손해진다. 식당·호텔에서는 Could 하나면 충분하다."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-f-like",
+          "type": "fill",
+          "text": "I'd ___ the chicken salad, please.",
+          "answer": "like",
+          "ko": "치킨 샐러드로 할게요.",
+          "choices": [
+            "like",
+            "liking",
+            "likes"
+          ]
+        },
+        {
+          "id": "en-dl-f-could",
+          "type": "fill",
+          "text": "___ I have some water, please?",
+          "answer": "Could",
+          "ko": "물 좀 주시겠어요?",
+          "choices": [
+            "Could",
+            "Would",
+            "Do"
+          ]
+        },
+        {
+          "id": "en-dl-b-recommend",
+          "type": "build",
+          "ko": "뭘 추천하세요?",
+          "tiles": [
+            "What",
+            "do",
+            "you",
+            "recommend"
+          ],
+          "extra": [
+            "does"
+          ],
+          "sep": " ",
+          "answer": "What do you recommend"
+        },
+        {
+          "id": "en-dl-b-table",
+          "type": "build",
+          "ko": "두 명 자리 있어요?",
+          "tiles": [
+            "Do you have",
+            "a table",
+            "for two"
+          ],
+          "extra": [
+            "two for"
+          ],
+          "sep": " ",
+          "answer": "Do you have a table for two"
+        },
+        {
+          "id": "en-dl-l-togo",
+          "type": "listen",
+          "audio": "For here or to go?",
+          "q": "직원이 묻는 것은?",
+          "choices": [
+            "드시고 가세요, 포장이세요?",
+            "몇 분이세요?",
+            "더 필요한 거 있으세요?"
+          ],
+          "answer": "드시고 가세요, 포장이세요?"
+        },
+        {
+          "id": "en-dl-r-allergic",
+          "type": "read",
+          "prompt": "I'm allergic to shrimp.",
+          "q": "뜻은?",
+          "choices": [
+            "저는 새우 알레르기가 있어요.",
+            "저는 새우를 아주 좋아해요.",
+            "새우는 빼 주세요."
+          ],
+          "answer": "저는 새우 알레르기가 있어요."
+        },
+        {
+          "id": "en-dl-d-order",
+          "type": "dialogue",
+          "title": "자리 잡고 주문하기",
+          "scene": "미국 출장 중 동료와 둘이 식당에 들어간다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "직원",
+              "t": "Hi there! How many?",
+              "ko": "어서 오세요! 몇 분이세요?"
+            },
+            {
+              "who": "나",
+              "t": "A table for two, please.",
+              "ko": "두 명이요."
+            },
+            {
+              "who": "직원",
+              "t": "Right this way. Are you ready to order?",
+              "ko": "이쪽으로 오세요. 주문하시겠어요?"
+            },
+            {
+              "who": "나",
+              "t": "Not yet. What do you recommend?",
+              "ko": "아직요. 뭘 추천하세요?"
+            },
+            {
+              "who": "직원",
+              "t": "The grilled salmon is really popular.",
+              "ko": "연어구이가 인기가 많아요."
+            },
+            {
+              "who": "나",
+              "t": "Sounds good. I'd like the salmon, and could I have some water?",
+              "ko": "좋네요. 연어로 할게요. 그리고 물 좀 주시겠어요?"
+            },
+            {
+              "who": "직원",
+              "t": "Sure. I'll be right back with your water.",
+              "ko": "네, 물 바로 가져다드릴게요."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-s-like",
+          "type": "speak",
+          "text": "I'd like the grilled salmon, please.",
+          "ko": "연어구이로 할게요.",
+          "tip": "I'd 는 «아이드» 한 박자. like 의 l 은 혀끝을 윗니 뒤에."
+        }
+      ],
+      "id": "en-daily-1-1"
+    },
+    {
+      "title": "식사 평과 계산 — was / were",
+      "items": [
+        {
+          "id": "en-dl-check",
+          "type": "vocab",
+          "term": "Could we get the check?",
+          "ko": "계산서 주시겠어요?",
+          "phrase": true,
+          "note": "영국은 the bill"
+        },
+        {
+          "id": "en-dl-split",
+          "type": "vocab",
+          "term": "split the bill",
+          "ko": "나눠서 계산하다"
+        },
+        {
+          "id": "en-dl-onme",
+          "type": "vocab",
+          "term": "It's on me.",
+          "ko": "제가 살게요.",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-change",
+          "type": "vocab",
+          "term": "Keep the change.",
+          "ko": "잔돈은 가지세요.",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-tip",
+          "type": "vocab",
+          "term": "tip",
+          "ko": "팁"
+        },
+        {
+          "id": "en-dl-delicious",
+          "type": "vocab",
+          "term": "delicious",
+          "reading": "/dɪˈlɪʃəs/",
+          "ko": "맛있는"
+        },
+        {
+          "id": "en-dl-spicy",
+          "type": "vocab",
+          "term": "spicy",
+          "ko": "매운"
+        },
+        {
+          "id": "en-dl-g-was",
+          "type": "grammar",
+          "title": "was / were — «~였다» (be동사 과거)",
+          "body": "식사가 어땠는지 말할 때는 be동사 과거.\n\n- I / he / she / it → **was**: The soup **was** delicious.\n- you / we / they → **were**: The portions **were** huge.\n\n부정: **wasn't** / **weren't** — It **wasn't** too spicy.\n\n질문: **How was** everything?(다 괜찮으셨어요?) — 직원이 식사 중에 꼭 묻는다. 대답은 **It was great, thanks.**",
+          "examples": [
+            {
+              "t": "Everything was great, thank you.",
+              "ko": "전부 좋았어요, 감사합니다."
+            },
+            {
+              "t": "The pasta wasn't very hot.",
+              "ko": "파스타가 별로 따뜻하지 않았어요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "How was everything? 에 뭐라고 답해요?",
+              "a": "대부분 짧게: **It was great, thanks!** / **Everything was delicious.** 불만이 있으면 부드럽게: It was good, but the soup was a little cold. 직원이 식사 중에 와서 묻는 것은 서비스의 일부라 길게 답할 필요는 없다."
+            },
+            {
+              "q": "미국 식당에서 팁은 꼭 줘야 해요?",
+              "a": "앉아서 서빙받는 식당은 사실상 필수로, 보통 세금 전 금액의 **15~20%**. 계산서에 이미 service charge 가 붙어 있으면 따로 주지 않아도 된다. 카드로 낼 때는 영수증의 Tip 칸에 금액을 적는다."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-f-was",
+          "type": "fill",
+          "text": "The soup ___ delicious.",
+          "answer": "was",
+          "ko": "수프가 맛있었어요.",
+          "choices": [
+            "was",
+            "were",
+            "be"
+          ]
+        },
+        {
+          "id": "en-dl-f-were",
+          "type": "fill",
+          "text": "The portions ___ really big.",
+          "answer": "were",
+          "ko": "양이 정말 많았어요.",
+          "choices": [
+            "were",
+            "was",
+            "be"
+          ]
+        },
+        {
+          "id": "en-dl-b-check",
+          "type": "build",
+          "ko": "계산서 주시겠어요?",
+          "tiles": [
+            "Could",
+            "we",
+            "get",
+            "the check"
+          ],
+          "extra": [
+            "give"
+          ],
+          "sep": " ",
+          "answer": "Could we get the check"
+        },
+        {
+          "id": "en-dl-b-split",
+          "type": "build",
+          "ko": "나눠서 계산해도 될까요?",
+          "tiles": [
+            "Can",
+            "we",
+            "split",
+            "the bill"
+          ],
+          "extra": [
+            "divide"
+          ],
+          "sep": " ",
+          "answer": "Can we split the bill"
+        },
+        {
+          "id": "en-dl-l-onme",
+          "type": "listen",
+          "audio": "Don't worry, it's on me.",
+          "q": "들은 말은?",
+          "choices": [
+            "걱정 마요, 제가 낼게요.",
+            "걱정 마요, 나눠서 내요.",
+            "걱정 마요, 카드 있어요."
+          ],
+          "answer": "걱정 마요, 제가 낼게요."
+        },
+        {
+          "id": "en-dl-r-howwas",
+          "type": "read",
+          "prompt": "How was everything?",
+          "q": "직원이 묻는 뜻은?",
+          "choices": [
+            "식사는 괜찮으셨어요?",
+            "다 드셨어요?",
+            "전부 얼마예요?"
+          ],
+          "answer": "식사는 괜찮으셨어요?"
+        },
+        {
+          "id": "en-dl-d-check",
+          "type": "dialogue",
+          "title": "계산하기",
+          "scene": "식사가 끝나 갈 무렵 직원이 다가온다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "직원",
+              "t": "How was everything?",
+              "ko": "식사는 괜찮으셨어요?"
+            },
+            {
+              "who": "나",
+              "t": "It was great, thanks. The salmon was delicious.",
+              "ko": "아주 좋았어요. 연어가 맛있었어요."
+            },
+            {
+              "who": "직원",
+              "t": "Glad to hear that. Can I get you anything else?",
+              "ko": "다행이네요. 더 필요한 거 있으세요?"
+            },
+            {
+              "who": "나",
+              "t": "No, thank you. Could we get the check, please?",
+              "ko": "아니요, 괜찮아요. 계산서 주시겠어요?"
+            },
+            {
+              "who": "직원",
+              "t": "Sure. Will that be together or separate?",
+              "ko": "네. 같이 하세요, 따로 하세요?"
+            },
+            {
+              "who": "나",
+              "t": "Together. It's on me tonight.",
+              "ko": "같이요. 오늘은 제가 살게요."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-s-check",
+          "type": "speak",
+          "text": "Could we get the check, please?",
+          "ko": "계산서 주시겠어요?"
+        }
+      ],
+      "id": "en-daily-1-2"
+    }
+  ]
+}

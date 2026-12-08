@@ -1,0 +1,423 @@
+{
+  "id": "en-daily-7",
+  "lang": "en",
+  "stage": "en-s4",
+  "title": "취미·주말 이야기",
+  "goal": "주말에 한 일을 과거형으로, 경험을 현재완료로 말하고 묻는다",
+  "tags": [
+    "CEFR-B1"
+  ],
+  "lessons": [
+    {
+      "title": "주말에 뭐 했어요? — 불규칙 과거형",
+      "items": [
+        {
+          "id": "en-dl-hiking",
+          "type": "vocab",
+          "term": "went hiking",
+          "ko": "등산 갔다"
+        },
+        {
+          "id": "en-dl-hungout",
+          "type": "vocab",
+          "term": "hung out with friends",
+          "ko": "친구들이랑 놀았다"
+        },
+        {
+          "id": "en-dl-stayedhome",
+          "type": "vocab",
+          "term": "stayed home",
+          "ko": "집에 있었다"
+        },
+        {
+          "id": "en-dl-caughtup",
+          "type": "vocab",
+          "term": "caught up on sleep",
+          "ko": "밀린 잠을 잤다"
+        },
+        {
+          "id": "en-dl-howwas",
+          "type": "vocab",
+          "term": "How was your weekend?",
+          "ko": "주말 어땠어요?",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-relaxing",
+          "type": "vocab",
+          "term": "It was relaxing.",
+          "ko": "편히 쉬었어요.",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-exhausted",
+          "type": "vocab",
+          "term": "exhausted",
+          "ko": "녹초가 된"
+        },
+        {
+          "id": "en-dl-g-past2",
+          "type": "grammar",
+          "title": "과거형 늘리기 — 주말 이야기",
+          "body": "주말 이야기에 자주 나오는 불규칙 동사.\n\n- go → **went** · see → **saw** · eat → **ate** · have → **had** · buy → **bought** · catch → **caught** · hang out → **hung out** · sleep → **slept**\n\n이야기를 이을 때: **First**, … **Then**, … **After that**, …\n\n월요일 아침 첫마디: **How was your weekend?** → **It was great.** I went hiking with some friends. / **Nothing special.** I just stayed home.",
+          "examples": [
+            {
+              "t": "I went hiking on Saturday, and then we had dinner downtown.",
+              "ko": "토요일에 등산 가고, 그다음에 시내에서 저녁 먹었어요."
+            },
+            {
+              "t": "Nothing special. I just caught up on sleep.",
+              "ko": "별일 없었어요. 그냥 밀린 잠 잤어요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "How was your weekend? 에 Good. 하고 끝내면 안 돼요?",
+              "a": "문법상 괜찮지만 대화가 끊긴다. 영어권 small talk 는 **짧은 답 + 한 가지 이야기 + 되묻기**가 기본이다: It was great! I went hiking. **How about you?** 이 세 박자만 지켜도 어색한 침묵이 사라진다."
+            },
+            {
+              "q": "Nothing special 은 부정적인 말이에요?",
+              "a": "아니다. «별일 없었어요»라는 가벼운 답이다. 뒤에 **I just…**(그냥 ~했어요)를 붙이면 자연스럽다: Nothing special. I just relaxed at home."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-f-went",
+          "type": "fill",
+          "text": "I ___ hiking with some friends on Saturday.",
+          "answer": "went",
+          "ko": "토요일에 친구들이랑 등산 갔어요.",
+          "choices": [
+            "went",
+            "goed",
+            "go"
+          ]
+        },
+        {
+          "id": "en-dl-f-bought",
+          "type": "fill",
+          "text": "We ___ some souvenirs at the market.",
+          "answer": "bought",
+          "ko": "시장에서 기념품을 좀 샀어요.",
+          "choices": [
+            "bought",
+            "buyed",
+            "brought"
+          ],
+          "explain": "brought 는 bring(가져오다)의 과거. buy → bought."
+        },
+        {
+          "id": "en-dl-b-weekend",
+          "type": "build",
+          "ko": "주말 어땠어요?",
+          "tiles": [
+            "How",
+            "was",
+            "your",
+            "weekend"
+          ],
+          "extra": [
+            "did"
+          ],
+          "sep": " ",
+          "answer": "How was your weekend"
+        },
+        {
+          "id": "en-dl-b-nothing",
+          "type": "build",
+          "ko": "별일 없었어요. 그냥 집에 있었어요.",
+          "tiles": [
+            "Nothing special.",
+            "I just",
+            "stayed",
+            "home"
+          ],
+          "extra": [
+            "at"
+          ],
+          "sep": " ",
+          "answer": "Nothing special. I just stayed home"
+        },
+        {
+          "id": "en-dl-l-exhausted",
+          "type": "listen",
+          "audio": "We walked for six hours. I was exhausted.",
+          "q": "들은 내용은?",
+          "choices": [
+            "6시간 걸어서 녹초가 됐어요.",
+            "6시간 자서 개운했어요.",
+            "6시간 기다려서 화났어요."
+          ],
+          "answer": "6시간 걸어서 녹초가 됐어요."
+        },
+        {
+          "id": "en-dl-r-caughtup",
+          "type": "read",
+          "prompt": "I just caught up on sleep.",
+          "q": "뜻은?",
+          "choices": [
+            "밀린 잠을 잤어요.",
+            "잠을 거의 못 잤어요.",
+            "늦잠을 자서 늦었어요."
+          ],
+          "answer": "밀린 잠을 잤어요."
+        },
+        {
+          "id": "en-dl-d-weekend",
+          "type": "dialogue",
+          "title": "월요일 아침",
+          "scene": "월요일 아침, 동료 Sarah 와 주말 이야기.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "Sarah",
+              "t": "Morning! How was your weekend?",
+              "ko": "좋은 아침! 주말 어땠어요?"
+            },
+            {
+              "who": "나",
+              "t": "It was great. I went hiking with some friends on Saturday.",
+              "ko": "좋았어요. 토요일에 친구들이랑 등산 갔어요."
+            },
+            {
+              "who": "Sarah",
+              "t": "Nice! Where did you go?",
+              "ko": "좋네요! 어디로 갔어요?"
+            },
+            {
+              "who": "나",
+              "t": "We went up a mountain near the city. The view was amazing, but I was exhausted.",
+              "ko": "시 근처 산에 올라갔어요. 경치는 끝내줬는데 녹초가 됐어요."
+            },
+            {
+              "who": "Sarah",
+              "t": "Sounds fun. I didn't do much. I just caught up on sleep.",
+              "ko": "재밌었겠다. 저는 별거 안 했어요. 그냥 밀린 잠 잤어요."
+            },
+            {
+              "who": "나",
+              "t": "That sounds relaxing, too.",
+              "ko": "그것도 푹 쉬었겠네요."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-s-weekend",
+          "type": "speak",
+          "text": "It was great. I went hiking with some friends.",
+          "ko": "좋았어요. 친구들이랑 등산 갔어요."
+        }
+      ],
+      "id": "en-daily-7-1"
+    },
+    {
+      "title": "취미와 경험 — Have you ever…?",
+      "items": [
+        {
+          "id": "en-dl-haveyouever",
+          "type": "vocab",
+          "term": "Have you ever…?",
+          "ko": "~해 본 적 있어요?",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-ivenever",
+          "type": "vocab",
+          "term": "I've never…",
+          "ko": "~해 본 적 없어요",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-into",
+          "type": "vocab",
+          "term": "be into",
+          "ko": "~에 빠져 있다(좋아하다)",
+          "ex": {
+            "t": "I'm really into photography these days.",
+            "ko": "요즘 사진에 푹 빠져 있어요."
+          }
+        },
+        {
+          "id": "en-dl-freetime",
+          "type": "vocab",
+          "term": "in my free time",
+          "ko": "시간 날 때·여가에"
+        },
+        {
+          "id": "en-dl-once",
+          "type": "vocab",
+          "term": "once",
+          "ko": "한 번"
+        },
+        {
+          "id": "en-dl-afewtimes",
+          "type": "vocab",
+          "term": "a few times",
+          "ko": "몇 번"
+        },
+        {
+          "id": "en-dl-takeup",
+          "type": "vocab",
+          "term": "take up",
+          "ko": "(취미를) 시작하다",
+          "ex": {
+            "t": "I took up tennis last year.",
+            "ko": "작년에 테니스를 시작했어요."
+          }
+        },
+        {
+          "id": "en-dl-g-ever",
+          "type": "grammar",
+          "title": "현재완료 ② — Have you ever…? (경험)",
+          "body": "«살면서 해 본 적 있나»는 **have + 과거분사**.\n\n- **Have** you **ever been** to Japan?(일본 가 본 적 있어요?)\n- Yes, I**'ve been** there twice.(두 번 가 봤어요)\n- No, I**'ve never tried** surfing.(서핑은 해 본 적 없어요)\n\n언제인지 말하는 순간 **과거형**으로 바꾼다: I**'ve been** to Japan. → I **went** there **last year**.\n\n과거분사: go → **been**(경험은 gone 이 아니라 been), eat → **eaten**, try → **tried**, see → **seen**, do → **done**.",
+          "examples": [
+            {
+              "t": "Have you ever tried Korean barbecue?",
+              "ko": "한국식 바비큐 먹어 본 적 있어요?"
+            },
+            {
+              "t": "I've never been skiing, but I'd love to try.",
+              "ko": "스키는 타 본 적 없는데, 꼭 해 보고 싶어요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "I've been to Japan last year 는 왜 틀려요?",
+              "a": "현재완료는 «지금까지의 경험»이라 **언제**를 콕 집는 말(last year, yesterday, in 2019)과 함께 쓰지 않는다. 때를 말하려면 과거형: I **went** to Japan last year. 경험만 말할 때 현재완료: I**'ve been** to Japan."
+            },
+            {
+              "q": "have been to 와 have gone to 는 어떻게 달라요?",
+              "a": "**have been to**는 «가 봤다(다녀왔다)», **have gone to**는 «가 버려서 지금 여기 없다». She's been to Paris(파리에 가 본 적 있다) / She's gone to Paris(파리에 가서 지금 없다). 경험은 언제나 **been**."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-f-ever",
+          "type": "fill",
+          "text": "Have you ___ been to Taiwan?",
+          "answer": "ever",
+          "ko": "대만에 가 본 적 있어요?",
+          "choices": [
+            "ever",
+            "never",
+            "yet"
+          ]
+        },
+        {
+          "id": "en-dl-f-been",
+          "type": "fill",
+          "text": "I've ___ to Japan twice.",
+          "answer": "been",
+          "ko": "일본에 두 번 가 봤어요.",
+          "choices": [
+            "been",
+            "gone",
+            "went"
+          ]
+        },
+        {
+          "id": "en-dl-f-into",
+          "type": "fill",
+          "text": "I'm really ___ photography these days.",
+          "answer": "into",
+          "ko": "요즘 사진에 푹 빠져 있어요.",
+          "choices": [
+            "into",
+            "in",
+            "on"
+          ]
+        },
+        {
+          "id": "en-dl-b-never",
+          "type": "build",
+          "ko": "서핑은 한 번도 해 본 적 없어요.",
+          "tiles": [
+            "I've",
+            "never",
+            "tried",
+            "surfing"
+          ],
+          "extra": [
+            "ever"
+          ],
+          "sep": " ",
+          "answer": "I've never tried surfing"
+        },
+        {
+          "id": "en-dl-b-freetime",
+          "type": "build",
+          "ko": "시간 날 때 주로 뭐 해요?",
+          "tiles": [
+            "What do you",
+            "usually do",
+            "in your",
+            "free time"
+          ],
+          "extra": [
+            "on"
+          ],
+          "sep": " ",
+          "answer": "What do you usually do in your free time"
+        },
+        {
+          "id": "en-dl-l-tookup",
+          "type": "listen",
+          "audio": "I took up tennis last year, and now I play every weekend.",
+          "q": "들은 내용은?",
+          "choices": [
+            "작년에 테니스를 시작해서 지금은 주말마다 친다",
+            "작년에 테니스를 그만뒀다",
+            "작년부터 주말마다 테니스 경기를 본다"
+          ],
+          "answer": "작년에 테니스를 시작해서 지금은 주말마다 친다"
+        },
+        {
+          "id": "en-dl-d-hobby",
+          "type": "dialogue",
+          "title": "취미 이야기",
+          "scene": "회식 자리에서 동료 Mike 와 취미 이야기.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "Mike",
+              "t": "So, what do you usually do in your free time?",
+              "ko": "그래서, 시간 날 때 주로 뭐 해요?"
+            },
+            {
+              "who": "나",
+              "t": "I'm really into photography these days. I take pictures of old buildings.",
+              "ko": "요즘 사진에 푹 빠져 있어요. 오래된 건물을 찍어요."
+            },
+            {
+              "who": "Mike",
+              "t": "Cool! Have you ever been to the old town here?",
+              "ko": "멋지네요! 여기 구시가지 가 봤어요?"
+            },
+            {
+              "who": "나",
+              "t": "Not yet, but I've heard it's beautiful.",
+              "ko": "아직요. 그런데 예쁘다고 들었어요."
+            },
+            {
+              "who": "Mike",
+              "t": "It is. I've been there a few times. I can show you around this weekend.",
+              "ko": "예뻐요. 저는 몇 번 가 봤어요. 이번 주말에 구경시켜 줄게요."
+            },
+            {
+              "who": "나",
+              "t": "That would be great. Thanks!",
+              "ko": "그럼 정말 좋죠. 고마워요!"
+            }
+          ]
+        },
+        {
+          "id": "en-dl-s-ever",
+          "type": "speak",
+          "text": "Have you ever tried Korean barbecue?",
+          "ko": "한국식 바비큐 먹어 본 적 있어요?"
+        }
+      ],
+      "id": "en-daily-7-2"
+    }
+  ]
+}

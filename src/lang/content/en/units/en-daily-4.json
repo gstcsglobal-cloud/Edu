@@ -1,0 +1,407 @@
+{
+  "id": "en-daily-4",
+  "lang": "en",
+  "stage": "en-s4",
+  "title": "호텔·숙소",
+  "goal": "체크인하고, 방에 문제가 있을 때 공손하게 부탁한다",
+  "tags": [
+    "CEFR-A2"
+  ],
+  "lessons": [
+    {
+      "title": "체크인 — will (그 자리에서 정한 일)",
+      "items": [
+        {
+          "id": "en-dl-reservation",
+          "type": "vocab",
+          "term": "I have a reservation under Kim.",
+          "ko": "김 이름으로 예약했어요.",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-checkin",
+          "type": "vocab",
+          "term": "check in",
+          "ko": "체크인하다"
+        },
+        {
+          "id": "en-dl-checkout",
+          "type": "vocab",
+          "term": "check out",
+          "ko": "체크아웃하다"
+        },
+        {
+          "id": "en-dl-id",
+          "type": "vocab",
+          "term": "ID",
+          "ko": "신분증",
+          "note": "여권(passport)이면 충분"
+        },
+        {
+          "id": "en-dl-keycard",
+          "type": "vocab",
+          "term": "key card",
+          "ko": "카드 키"
+        },
+        {
+          "id": "en-dl-included",
+          "type": "vocab",
+          "term": "Is breakfast included?",
+          "ko": "조식 포함이에요?",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-luggage",
+          "type": "vocab",
+          "term": "store my luggage",
+          "ko": "짐을 맡기다"
+        },
+        {
+          "id": "en-dl-g-will",
+          "type": "grammar",
+          "title": "will — 그 자리에서 정한 일 · 약속",
+          "body": "**will** + 동사원형 = 말하는 그 순간에 정한 일·약속·제안.\n\n- I**'ll** take the room on the higher floor.(그럼 높은 층 방으로 할게요)\n- I**'ll** send someone up right away.(바로 사람을 올려 보내겠습니다)\n- **Will** you be paying by card?(카드로 결제하시겠어요?)\n\n축약: I'll, we'll, it'll. 부정: **won't**(= will not) — It won't take long.(오래 안 걸릴 거예요)",
+          "examples": [
+            {
+              "t": "I'll take it.",
+              "ko": "그걸로 할게요."
+            },
+            {
+              "t": "We'll bring more towels in a minute.",
+              "ko": "수건을 곧 더 가져다드릴게요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "won't 와 want 는 발음이 같아요?",
+              "a": "다르다. **won't** /woʊnt/ 은 «오운트»처럼 입술을 둥글게 오므렸다 풀고, **want** /wɑːnt/ 는 입을 크게 벌린 «완트». I won't go(안 갈 거예요)와 I want to go(가고 싶어요)는 정반대니 입 모양에 신경 쓰자."
+            },
+            {
+              "q": "I will take it 이라고 풀어 말하면 어색해요?",
+              "a": "틀리지 않지만, 회화에서 I will 을 다 말하면 «반드시 하겠다»는 다짐처럼 들린다. 가벼운 결정·제안은 **I'll** 로 줄여 말하는 것이 자연스럽다."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-f-under",
+          "type": "fill",
+          "text": "I have a reservation ___ Kim.",
+          "answer": "under",
+          "ko": "김 이름으로 예약했어요.",
+          "choices": [
+            "under",
+            "on",
+            "at"
+          ]
+        },
+        {
+          "id": "en-dl-f-ill",
+          "type": "fill",
+          "text": "Okay, ___ take the room on the tenth floor.",
+          "answer": "I'll",
+          "ko": "좋아요, 10층 방으로 할게요.",
+          "choices": [
+            "I'll",
+            "I'm",
+            "I"
+          ]
+        },
+        {
+          "id": "en-dl-f-wont",
+          "type": "fill",
+          "text": "Don't worry. It ___ take long.",
+          "answer": "won't",
+          "ko": "걱정 마세요. 오래 안 걸려요.",
+          "choices": [
+            "won't",
+            "want",
+            "not will"
+          ]
+        },
+        {
+          "id": "en-dl-b-breakfast",
+          "type": "build",
+          "ko": "조식 포함이에요?",
+          "tiles": [
+            "Is",
+            "breakfast",
+            "included"
+          ],
+          "extra": [
+            "include"
+          ],
+          "sep": " ",
+          "answer": "Is breakfast included"
+        },
+        {
+          "id": "en-dl-b-luggage",
+          "type": "build",
+          "ko": "3시까지 짐 맡아 주실 수 있어요?",
+          "tiles": [
+            "Could you",
+            "store my luggage",
+            "until",
+            "three"
+          ],
+          "extra": [
+            "by"
+          ],
+          "sep": " ",
+          "answer": "Could you store my luggage until three"
+        },
+        {
+          "id": "en-dl-l-checkout",
+          "type": "listen",
+          "audio": "Check-out is at eleven a.m.",
+          "q": "들은 내용은?",
+          "choices": [
+            "체크아웃은 오전 11시",
+            "체크아웃은 오전 7시",
+            "체크인은 오전 11시"
+          ],
+          "answer": "체크아웃은 오전 11시"
+        },
+        {
+          "id": "en-dl-d-checkin",
+          "type": "dialogue",
+          "title": "체크인",
+          "scene": "호텔 프런트에서 체크인한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "직원",
+              "t": "Good evening. Checking in?",
+              "ko": "안녕하세요. 체크인하세요?"
+            },
+            {
+              "who": "나",
+              "t": "Yes. I have a reservation under Kim.",
+              "ko": "네. 김 이름으로 예약했어요."
+            },
+            {
+              "who": "직원",
+              "t": "Let me see. Yes, three nights. Can I see your ID, please?",
+              "ko": "확인해 볼게요. 네, 3박이시네요. 신분증 좀 보여 주시겠어요?"
+            },
+            {
+              "who": "나",
+              "t": "Here's my passport. Is breakfast included?",
+              "ko": "여권 여기요. 조식 포함이에요?"
+            },
+            {
+              "who": "직원",
+              "t": "Yes, it's served from six thirty to ten on the second floor.",
+              "ko": "네, 2층에서 6시 반부터 10시까지예요."
+            },
+            {
+              "who": "나",
+              "t": "Great. What time is check-out?",
+              "ko": "좋네요. 체크아웃은 몇 시예요?"
+            },
+            {
+              "who": "직원",
+              "t": "Eleven a.m. Here's your key card. Enjoy your stay!",
+              "ko": "오전 11시입니다. 카드 키 여기 있습니다. 즐거운 시간 되세요!"
+            }
+          ]
+        },
+        {
+          "id": "en-dl-s-reservation",
+          "type": "speak",
+          "text": "Hi, I have a reservation under Kim.",
+          "ko": "안녕하세요, 김 이름으로 예약했어요."
+        }
+      ],
+      "id": "en-daily-4-1"
+    },
+    {
+      "title": "방에 문제가 있을 때 — isn't working · Would it be possible…?",
+      "items": [
+        {
+          "id": "en-dl-notworking",
+          "type": "vocab",
+          "term": "isn't working",
+          "ko": "작동이 안 된다",
+          "ex": {
+            "t": "The air conditioner isn't working.",
+            "ko": "에어컨이 안 돼요."
+          }
+        },
+        {
+          "id": "en-dl-nohot",
+          "type": "vocab",
+          "term": "There's no hot water.",
+          "ko": "뜨거운 물이 안 나와요.",
+          "phrase": true
+        },
+        {
+          "id": "en-dl-towels",
+          "type": "vocab",
+          "term": "extra towels",
+          "ko": "여분의 수건"
+        },
+        {
+          "id": "en-dl-noisy",
+          "type": "vocab",
+          "term": "noisy",
+          "ko": "시끄러운"
+        },
+        {
+          "id": "en-dl-changerooms",
+          "type": "vocab",
+          "term": "change rooms",
+          "ko": "방을 바꾸다",
+          "note": "rooms 복수!"
+        },
+        {
+          "id": "en-dl-frontdesk",
+          "type": "vocab",
+          "term": "front desk",
+          "ko": "프런트"
+        },
+        {
+          "id": "en-dl-rightaway",
+          "type": "vocab",
+          "term": "right away",
+          "ko": "바로·즉시"
+        },
+        {
+          "id": "en-dl-g-problem",
+          "type": "grammar",
+          "title": "문제 말하기 — isn't working · Would it be possible to…?",
+          "body": "고장은 진행형 부정으로: **isn't working**(지금 안 된다).\n\n- The TV **isn't working**.\n- The Wi-Fi **keeps** disconnecting.(자꾸 끊겨요)\n- **There's no** hot water.\n\n부탁은 **Could you…?** 또는 더 공손하게 **Would it be possible to…?**\n\n- **Could you** send someone to fix it?\n- **Would it be possible to** change rooms?\n\n직원의 대답에는 will 이 나온다: I'll send someone up right away.",
+          "examples": [
+            {
+              "t": "The air conditioner in my room isn't working.",
+              "ko": "방 에어컨이 안 돼요."
+            },
+            {
+              "t": "Would it be possible to change rooms?",
+              "ko": "방을 바꿀 수 있을까요?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "It doesn't work 와 It isn't working 은 어떻게 달라요?",
+              "a": "**doesn't work**는 «원래 안 되는 물건이다»처럼 늘 그렇다는 느낌, **isn't working**은 «지금 (잠시) 고장이다». 호텔 방 에어컨이 지금 안 되는 것은 isn't working 이 자연스럽다. 다만 구어에서는 둘 다 흔히 쓴다."
+            },
+            {
+              "q": "change room 이 아니라 왜 change rooms 예요?",
+              "a": "방을 바꾸려면 지금 방과 새 방, **두 개**가 오가니 복수다. 같은 원리: change trains(기차를 갈아타다), switch seats(자리를 바꾸다), shake hands(악수하다)."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-f-working",
+          "type": "fill",
+          "text": "The TV in my room isn't ___.",
+          "answer": "working",
+          "ko": "방 TV가 안 돼요.",
+          "choices": [
+            "working",
+            "work",
+            "worked"
+          ]
+        },
+        {
+          "id": "en-dl-f-rooms",
+          "type": "fill",
+          "text": "Would it be possible to change ___?",
+          "answer": "rooms",
+          "ko": "방을 바꿀 수 있을까요?",
+          "choices": [
+            "rooms",
+            "room",
+            "a room"
+          ]
+        },
+        {
+          "id": "en-dl-b-towels",
+          "type": "build",
+          "ko": "수건 좀 더 갖다주실 수 있어요?",
+          "tiles": [
+            "Could you",
+            "bring me",
+            "some",
+            "extra towels"
+          ],
+          "extra": [
+            "more"
+          ],
+          "sep": " ",
+          "answer": "Could you bring me some extra towels"
+        },
+        {
+          "id": "en-dl-l-rightaway",
+          "type": "listen",
+          "audio": "I'm so sorry. I'll send someone up right away.",
+          "q": "직원의 대답은?",
+          "choices": [
+            "죄송합니다. 바로 사람을 올려 보낼게요.",
+            "죄송합니다. 내일 고쳐 드릴게요.",
+            "죄송합니다. 방을 바꿔 드릴게요."
+          ],
+          "answer": "죄송합니다. 바로 사람을 올려 보낼게요."
+        },
+        {
+          "id": "en-dl-r-noisy",
+          "type": "read",
+          "prompt": "The room next door is really noisy.",
+          "q": "뜻은?",
+          "choices": [
+            "옆방이 너무 시끄러워요.",
+            "옆방이 비어 있어요.",
+            "옆방으로 옮기고 싶어요."
+          ],
+          "answer": "옆방이 너무 시끄러워요."
+        },
+        {
+          "id": "en-dl-d-frontdesk",
+          "type": "dialogue",
+          "title": "프런트에 전화",
+          "scene": "방에서 프런트로 전화한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "직원",
+              "t": "Front desk. How can I help you?",
+              "ko": "프런트입니다. 무엇을 도와드릴까요?"
+            },
+            {
+              "who": "나",
+              "t": "Hi, this is room twelve-oh-four. The air conditioner isn't working.",
+              "ko": "안녕하세요, 1204호인데요. 에어컨이 안 돼요."
+            },
+            {
+              "who": "직원",
+              "t": "I'm sorry about that. I'll send someone up right away.",
+              "ko": "죄송합니다. 바로 사람을 올려 보내겠습니다."
+            },
+            {
+              "who": "나",
+              "t": "Thanks. Also, could you bring me some extra towels?",
+              "ko": "고마워요. 그리고 수건 좀 더 갖다주실 수 있어요?"
+            },
+            {
+              "who": "직원",
+              "t": "Of course. Is there anything else?",
+              "ko": "물론이죠. 더 필요한 건 없으세요?"
+            },
+            {
+              "who": "나",
+              "t": "No, that's all. Thank you.",
+              "ko": "아니요, 그게 다예요. 감사합니다."
+            }
+          ]
+        },
+        {
+          "id": "en-dl-s-notworking",
+          "type": "speak",
+          "text": "The air conditioner in my room isn't working.",
+          "ko": "방 에어컨이 안 돼요."
+        }
+      ],
+      "id": "en-daily-4-2"
+    }
+  ]
+}
