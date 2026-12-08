@@ -1,0 +1,79 @@
+{
+  "lang": "en",
+  "title": "영어",
+  "native": "English",
+  "tts": [
+    "en-US",
+    "en-GB",
+    "en"
+  ],
+  "stages": [
+    {
+      "id": "en-s1",
+      "title": "소리와 발음",
+      "goal": "R/L·F/P·V/B·TH·모음 길이·강세·연음",
+      "track": "main",
+      "units": [
+        "en-snd-1",
+        "en-snd-2",
+        "en-snd-3",
+        "en-snd-4",
+        "en-snd-5"
+      ]
+    },
+    {
+      "id": "en-s2",
+      "title": "생존·직장 표현",
+      "goal": "인사·소개·되묻기·부탁",
+      "track": "main",
+      "units": [
+        "en-surv-1",
+        "en-surv-2"
+      ]
+    },
+    {
+      "id": "en-s3",
+      "title": "기초 문장",
+      "goal": "be동사·일반동사·질문·There is·can·need to",
+      "track": "main",
+      "units": [
+        "en-gram-1",
+        "en-gram-2"
+      ]
+    },
+    {
+      "id": "en-s4",
+      "title": "일상 회화",
+      "goal": "식당·이동·호텔·잡담",
+      "track": "main",
+      "units": []
+    },
+    {
+      "id": "en-s5",
+      "title": "업무 회화",
+      "goal": "회의·이메일·전화·발표",
+      "track": "main",
+      "units": []
+    },
+    {
+      "id": "en-exam",
+      "title": "시험 대비 (OPIc · TOEIC Speaking)",
+      "goal": "자기소개·직업·하루·의견 말하기",
+      "track": "exam",
+      "units": [
+        "en-opic-1"
+      ]
+    },
+    {
+      "id": "en-field",
+      "title": "현장 부록",
+      "goal": "고장 설명·출입 허가·안전 브리핑",
+      "track": "field",
+      "units": [
+        "en-field-1",
+        "en-field-2",
+        "en-field-3"
+      ]
+    }
+  ]
+}

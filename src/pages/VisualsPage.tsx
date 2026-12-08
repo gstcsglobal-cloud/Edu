@@ -6,7 +6,7 @@ import { VISUAL_IDS } from '../lib/kinds';
 export function VisualsPage() {
   return (
     <main className="page">
-      <TopBar title="그림 모음" />
+      <TopBar title="그림 모음" back="#/s/chem" kicker="연소·화학" />
       {VISUAL_IDS.filter((v) => v !== 'balance-game').map((id) => (
         <section key={id} className="card visual-sample" id={`v-${id}`}>
           <div className="muted small">{id}</div>

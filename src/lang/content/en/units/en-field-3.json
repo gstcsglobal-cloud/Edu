@@ -1,0 +1,135 @@
+{
+  "id": "en-field-3",
+  "lang": "en",
+  "stage": "en-field",
+  "title": "현장 3 — 안전 브리핑",
+  "goal": "작업 전 안전 사항을 설명하고 확인한다",
+  "lessons": [
+    {
+      "id": "en-field-3-1",
+      "title": "안전 낱말과 지시",
+      "items": [
+        {
+          "id": "en-f-ppe",
+          "type": "vocab",
+          "term": "PPE",
+          "ko": "개인 보호구",
+          "note": "personal protective equipment"
+        },
+        {
+          "id": "en-f-safetyglasses",
+          "type": "vocab",
+          "term": "safety glasses",
+          "ko": "보안경"
+        },
+        {
+          "id": "en-f-hazard",
+          "type": "vocab",
+          "term": "hazard",
+          "reading": "/ˈhæzɚd/",
+          "ko": "위험 요소"
+        },
+        {
+          "id": "en-f-toxic",
+          "type": "vocab",
+          "term": "toxic",
+          "reading": "/ˈtɑːksɪk/",
+          "ko": "독성의"
+        },
+        {
+          "id": "en-f-evacuate",
+          "type": "vocab",
+          "term": "evacuate",
+          "reading": "/ɪˈvækjueɪt/",
+          "ko": "대피하다"
+        },
+        {
+          "id": "en-f-purge",
+          "type": "vocab",
+          "term": "purge",
+          "reading": "/pɝːdʒ/",
+          "ko": "퍼지(가스를 불활성 가스로 밀어내다)"
+        },
+        {
+          "id": "en-f-restricted",
+          "type": "vocab",
+          "term": "This area is restricted.",
+          "ko": "이 구역은 출입이 제한됩니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-f-atalltimes",
+          "type": "vocab",
+          "term": "Wear your safety glasses at all times.",
+          "ko": "항상 보안경을 착용하세요.",
+          "phrase": true
+        },
+        {
+          "id": "en-g-briefing",
+          "type": "grammar",
+          "title": "안전 브리핑의 틀",
+          "body": "작업 전 브리핑은 짧은 명령문으로 한다.\n\n1. **Before we start, let's review the safety points.** (시작 전에 안전 사항을 확인합시다.)\n2. **Hazards**: The line may contain toxic gas.\n3. **PPE**: Wear your safety glasses and gloves at all times.\n4. **Emergency**: In case of a gas alarm, evacuate immediately to the muster point.\n5. **Check**: Any questions?\n\n**Make sure ~**(반드시 ~하세요)는 확인 지시에 가장 많이 쓰는 말이다: Make sure the line is purged before opening it.",
+          "examples": [
+            {
+              "t": "Make sure the line is purged before opening it.",
+              "ko": "열기 전에 라인이 퍼지됐는지 반드시 확인하세요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "명령문은 무례하지 않아요?",
+              "a": "안전 지시는 **짧고 분명한 명령문**이 국제 표준이다. 공손함은 앞뒤에 붙인다: «Please …», 끝에 «Thank you». 안전 문장에서 «Could you maybe…» 같은 돌려 말하기는 오히려 혼란을 준다."
+            }
+          ]
+        },
+        {
+          "id": "en-b-makesure",
+          "type": "build",
+          "ko": "열기 전에 라인이 퍼지됐는지 반드시 확인하세요.",
+          "tiles": [
+            "Make sure",
+            "the line",
+            "is purged",
+            "before",
+            "opening it"
+          ],
+          "sep": " ",
+          "answer": "Make sure the line is purged before opening it",
+          "extra": [
+            "after"
+          ]
+        },
+        {
+          "id": "en-f-evacuate2",
+          "type": "fill",
+          "text": "In case of a gas alarm, ___ immediately.",
+          "answer": "evacuate",
+          "ko": "가스 알람이 울리면 즉시 대피하세요.",
+          "choices": [
+            "evacuate",
+            "evaluate",
+            "operate"
+          ]
+        },
+        {
+          "id": "en-r-restricted",
+          "type": "read",
+          "prompt": "This area is restricted.",
+          "q": "뜻은?",
+          "choices": [
+            "이 구역은 출입이 제한됩니다.",
+            "이 구역은 안전합니다.",
+            "이 구역은 청소 중입니다."
+          ],
+          "answer": "이 구역은 출입이 제한됩니다."
+        },
+        {
+          "id": "en-s-briefing",
+          "type": "speak",
+          "text": "Before we start, let's review the safety points.",
+          "ko": "시작하기 전에 안전 사항을 확인합시다."
+        }
+      ]
+    }
+  ]
+}

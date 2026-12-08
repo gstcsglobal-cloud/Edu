@@ -1,0 +1,781 @@
+{
+  "id": "ja-kata-3",
+  "lang": "ja",
+  "stage": "ja-s1",
+  "title": "가타카나 3 — 탁음·요음·외래어 소리",
+  "goal": "현장 외래어(ポンプ·バルブ·フィルター)를 읽는다",
+  "tags": [
+    "JLPT-N5"
+  ],
+  "lessons": [
+    {
+      "id": "ja-kata-3-1",
+      "title": "탁음·반탁음",
+      "items": [
+        {
+          "id": "ja-k-ga",
+          "type": "script",
+          "char": "ガ",
+          "answer": "ga",
+          "ko": "가",
+          "set": "kata",
+          "mnemonic": "カ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-gi",
+          "type": "script",
+          "char": "ギ",
+          "answer": "gi",
+          "ko": "기",
+          "set": "kata",
+          "mnemonic": "キ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-gu",
+          "type": "script",
+          "char": "グ",
+          "answer": "gu",
+          "ko": "구",
+          "set": "kata",
+          "mnemonic": "ク + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-ge",
+          "type": "script",
+          "char": "ゲ",
+          "answer": "ge",
+          "ko": "게",
+          "set": "kata",
+          "mnemonic": "ケ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-go",
+          "type": "script",
+          "char": "ゴ",
+          "answer": "go",
+          "ko": "고",
+          "set": "kata",
+          "mnemonic": "コ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-za",
+          "type": "script",
+          "char": "ザ",
+          "answer": "za",
+          "ko": "자(z)",
+          "set": "kata",
+          "mnemonic": "サ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-ji",
+          "type": "script",
+          "char": "ジ",
+          "answer": "ji",
+          "ko": "지",
+          "set": "kata",
+          "mnemonic": "シ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-zu",
+          "type": "script",
+          "char": "ズ",
+          "answer": "zu",
+          "ko": "즈(z)",
+          "set": "kata",
+          "mnemonic": "ス + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-ze",
+          "type": "script",
+          "char": "ゼ",
+          "answer": "ze",
+          "ko": "제(z)",
+          "set": "kata",
+          "mnemonic": "セ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-zo",
+          "type": "script",
+          "char": "ゾ",
+          "answer": "zo",
+          "ko": "조(z)",
+          "set": "kata",
+          "mnemonic": "ソ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-da",
+          "type": "script",
+          "char": "ダ",
+          "answer": "da",
+          "ko": "다",
+          "set": "kata",
+          "mnemonic": "タ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-ji2",
+          "type": "script",
+          "char": "ヂ",
+          "answer": "ji",
+          "ko": "지(じ와 같은 소리)",
+          "set": "kata",
+          "mnemonic": "チ + ゛(점 둘) → 목이 울리는 소리 · 드물게 쓴다(예: はなぢ 코피, つづく 이어지다)",
+          "noListen": true
+        },
+        {
+          "id": "ja-k-zu2",
+          "type": "script",
+          "char": "ヅ",
+          "answer": "zu",
+          "ko": "즈(ず와 같은 소리)",
+          "set": "kata",
+          "mnemonic": "ツ + ゛(점 둘) → 목이 울리는 소리 · 드물게 쓴다(예: はなぢ 코피, つづく 이어지다)",
+          "noListen": true
+        },
+        {
+          "id": "ja-k-de",
+          "type": "script",
+          "char": "デ",
+          "answer": "de",
+          "ko": "데",
+          "set": "kata",
+          "mnemonic": "テ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-do",
+          "type": "script",
+          "char": "ド",
+          "answer": "do",
+          "ko": "도",
+          "set": "kata",
+          "mnemonic": "ト + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-ba",
+          "type": "script",
+          "char": "バ",
+          "answer": "ba",
+          "ko": "바",
+          "set": "kata",
+          "mnemonic": "ハ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-bi",
+          "type": "script",
+          "char": "ビ",
+          "answer": "bi",
+          "ko": "비",
+          "set": "kata",
+          "mnemonic": "ヒ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-bu",
+          "type": "script",
+          "char": "ブ",
+          "answer": "bu",
+          "ko": "부",
+          "set": "kata",
+          "mnemonic": "フ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-be",
+          "type": "script",
+          "char": "ベ",
+          "answer": "be",
+          "ko": "베",
+          "set": "kata",
+          "mnemonic": "ヘ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-bo",
+          "type": "script",
+          "char": "ボ",
+          "answer": "bo",
+          "ko": "보",
+          "set": "kata",
+          "mnemonic": "ホ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-k-pa",
+          "type": "script",
+          "char": "パ",
+          "answer": "pa",
+          "ko": "파(빠)",
+          "set": "kata",
+          "mnemonic": "ハ + ゜(동그라미) → 입술을 터뜨리는 p"
+        },
+        {
+          "id": "ja-k-pi",
+          "type": "script",
+          "char": "ピ",
+          "answer": "pi",
+          "ko": "피(삐)",
+          "set": "kata",
+          "mnemonic": "ヒ + ゜(동그라미) → 입술을 터뜨리는 p"
+        },
+        {
+          "id": "ja-k-pu",
+          "type": "script",
+          "char": "プ",
+          "answer": "pu",
+          "ko": "푸(뿌)",
+          "set": "kata",
+          "mnemonic": "フ + ゜(동그라미) → 입술을 터뜨리는 p"
+        },
+        {
+          "id": "ja-k-pe",
+          "type": "script",
+          "char": "ペ",
+          "answer": "pe",
+          "ko": "페(뻬)",
+          "set": "kata",
+          "mnemonic": "ヘ + ゜(동그라미) → 입술을 터뜨리는 p"
+        },
+        {
+          "id": "ja-k-po",
+          "type": "script",
+          "char": "ポ",
+          "answer": "po",
+          "ko": "포(뽀)",
+          "set": "kata",
+          "mnemonic": "ホ + ゜(동그라미) → 입술을 터뜨리는 p"
+        }
+      ]
+    },
+    {
+      "id": "ja-kata-3-2",
+      "title": "요음",
+      "items": [
+        {
+          "id": "ja-k-kya",
+          "type": "script",
+          "char": "キャ",
+          "answer": "kya",
+          "ko": "캬",
+          "set": "kata",
+          "mnemonic": "キ + 작은 ャ → 한 박자로 «캬»"
+        },
+        {
+          "id": "ja-k-kyu",
+          "type": "script",
+          "char": "キュ",
+          "answer": "kyu",
+          "ko": "큐",
+          "set": "kata",
+          "mnemonic": "キ + 작은 ュ → 한 박자로 «큐»"
+        },
+        {
+          "id": "ja-k-kyo",
+          "type": "script",
+          "char": "キョ",
+          "answer": "kyo",
+          "ko": "쿄",
+          "set": "kata",
+          "mnemonic": "キ + 작은 ョ → 한 박자로 «쿄»"
+        },
+        {
+          "id": "ja-k-sha",
+          "type": "script",
+          "char": "シャ",
+          "answer": "sha",
+          "ko": "샤",
+          "set": "kata",
+          "mnemonic": "シ + 작은 ャ → 한 박자로 «샤»"
+        },
+        {
+          "id": "ja-k-shu",
+          "type": "script",
+          "char": "シュ",
+          "answer": "shu",
+          "ko": "슈",
+          "set": "kata",
+          "mnemonic": "シ + 작은 ュ → 한 박자로 «슈»"
+        },
+        {
+          "id": "ja-k-sho",
+          "type": "script",
+          "char": "ショ",
+          "answer": "sho",
+          "ko": "쇼",
+          "set": "kata",
+          "mnemonic": "シ + 작은 ョ → 한 박자로 «쇼»"
+        },
+        {
+          "id": "ja-k-cha",
+          "type": "script",
+          "char": "チャ",
+          "answer": "cha",
+          "ko": "챠",
+          "set": "kata",
+          "mnemonic": "チ + 작은 ャ → 한 박자로 «챠»"
+        },
+        {
+          "id": "ja-k-chu",
+          "type": "script",
+          "char": "チュ",
+          "answer": "chu",
+          "ko": "츄",
+          "set": "kata",
+          "mnemonic": "チ + 작은 ュ → 한 박자로 «츄»"
+        },
+        {
+          "id": "ja-k-cho",
+          "type": "script",
+          "char": "チョ",
+          "answer": "cho",
+          "ko": "쵸",
+          "set": "kata",
+          "mnemonic": "チ + 작은 ョ → 한 박자로 «쵸»"
+        },
+        {
+          "id": "ja-k-nya",
+          "type": "script",
+          "char": "ニャ",
+          "answer": "nya",
+          "ko": "냐",
+          "set": "kata",
+          "mnemonic": "ニ + 작은 ャ → 한 박자로 «냐»"
+        },
+        {
+          "id": "ja-k-nyu",
+          "type": "script",
+          "char": "ニュ",
+          "answer": "nyu",
+          "ko": "뉴",
+          "set": "kata",
+          "mnemonic": "ニ + 작은 ュ → 한 박자로 «뉴»"
+        },
+        {
+          "id": "ja-k-nyo",
+          "type": "script",
+          "char": "ニョ",
+          "answer": "nyo",
+          "ko": "뇨",
+          "set": "kata",
+          "mnemonic": "ニ + 작은 ョ → 한 박자로 «뇨»"
+        },
+        {
+          "id": "ja-k-hya",
+          "type": "script",
+          "char": "ヒャ",
+          "answer": "hya",
+          "ko": "햐",
+          "set": "kata",
+          "mnemonic": "ヒ + 작은 ャ → 한 박자로 «햐»"
+        },
+        {
+          "id": "ja-k-hyu",
+          "type": "script",
+          "char": "ヒュ",
+          "answer": "hyu",
+          "ko": "휴",
+          "set": "kata",
+          "mnemonic": "ヒ + 작은 ュ → 한 박자로 «휴»"
+        },
+        {
+          "id": "ja-k-hyo",
+          "type": "script",
+          "char": "ヒョ",
+          "answer": "hyo",
+          "ko": "효",
+          "set": "kata",
+          "mnemonic": "ヒ + 작은 ョ → 한 박자로 «효»"
+        },
+        {
+          "id": "ja-k-mya",
+          "type": "script",
+          "char": "ミャ",
+          "answer": "mya",
+          "ko": "먀",
+          "set": "kata",
+          "mnemonic": "ミ + 작은 ャ → 한 박자로 «먀»"
+        },
+        {
+          "id": "ja-k-myu",
+          "type": "script",
+          "char": "ミュ",
+          "answer": "myu",
+          "ko": "뮤",
+          "set": "kata",
+          "mnemonic": "ミ + 작은 ュ → 한 박자로 «뮤»"
+        },
+        {
+          "id": "ja-k-myo",
+          "type": "script",
+          "char": "ミョ",
+          "answer": "myo",
+          "ko": "묘",
+          "set": "kata",
+          "mnemonic": "ミ + 작은 ョ → 한 박자로 «묘»"
+        },
+        {
+          "id": "ja-k-rya",
+          "type": "script",
+          "char": "リャ",
+          "answer": "rya",
+          "ko": "랴",
+          "set": "kata",
+          "mnemonic": "リ + 작은 ャ → 한 박자로 «랴»"
+        },
+        {
+          "id": "ja-k-ryu",
+          "type": "script",
+          "char": "リュ",
+          "answer": "ryu",
+          "ko": "류",
+          "set": "kata",
+          "mnemonic": "リ + 작은 ュ → 한 박자로 «류»"
+        },
+        {
+          "id": "ja-k-ryo",
+          "type": "script",
+          "char": "リョ",
+          "answer": "ryo",
+          "ko": "료",
+          "set": "kata",
+          "mnemonic": "リ + 작은 ョ → 한 박자로 «료»"
+        },
+        {
+          "id": "ja-k-gya",
+          "type": "script",
+          "char": "ギャ",
+          "answer": "gya",
+          "ko": "갸",
+          "set": "kata",
+          "mnemonic": "ギ + 작은 ャ → 한 박자로 «갸»"
+        },
+        {
+          "id": "ja-k-gyu",
+          "type": "script",
+          "char": "ギュ",
+          "answer": "gyu",
+          "ko": "규",
+          "set": "kata",
+          "mnemonic": "ギ + 작은 ュ → 한 박자로 «규»"
+        },
+        {
+          "id": "ja-k-gyo",
+          "type": "script",
+          "char": "ギョ",
+          "answer": "gyo",
+          "ko": "교",
+          "set": "kata",
+          "mnemonic": "ギ + 작은 ョ → 한 박자로 «교»"
+        },
+        {
+          "id": "ja-k-ja",
+          "type": "script",
+          "char": "ジャ",
+          "answer": "ja",
+          "ko": "쟈",
+          "set": "kata",
+          "mnemonic": "ジ + 작은 ャ → 한 박자로 «쟈»"
+        },
+        {
+          "id": "ja-k-ju",
+          "type": "script",
+          "char": "ジュ",
+          "answer": "ju",
+          "ko": "쥬",
+          "set": "kata",
+          "mnemonic": "ジ + 작은 ュ → 한 박자로 «쥬»"
+        },
+        {
+          "id": "ja-k-jo",
+          "type": "script",
+          "char": "ジョ",
+          "answer": "jo",
+          "ko": "죠",
+          "set": "kata",
+          "mnemonic": "ジ + 작은 ョ → 한 박자로 «죠»"
+        },
+        {
+          "id": "ja-k-bya",
+          "type": "script",
+          "char": "ビャ",
+          "answer": "bya",
+          "ko": "뱌",
+          "set": "kata",
+          "mnemonic": "ビ + 작은 ャ → 한 박자로 «뱌»"
+        },
+        {
+          "id": "ja-k-byu",
+          "type": "script",
+          "char": "ビュ",
+          "answer": "byu",
+          "ko": "뷰",
+          "set": "kata",
+          "mnemonic": "ビ + 작은 ュ → 한 박자로 «뷰»"
+        },
+        {
+          "id": "ja-k-byo",
+          "type": "script",
+          "char": "ビョ",
+          "answer": "byo",
+          "ko": "뵤",
+          "set": "kata",
+          "mnemonic": "ビ + 작은 ョ → 한 박자로 «뵤»"
+        },
+        {
+          "id": "ja-k-pya",
+          "type": "script",
+          "char": "ピャ",
+          "answer": "pya",
+          "ko": "퍄",
+          "set": "kata",
+          "mnemonic": "ピ + 작은 ャ → 한 박자로 «퍄»"
+        },
+        {
+          "id": "ja-k-pyu",
+          "type": "script",
+          "char": "ピュ",
+          "answer": "pyu",
+          "ko": "퓨",
+          "set": "kata",
+          "mnemonic": "ピ + 작은 ュ → 한 박자로 «퓨»"
+        },
+        {
+          "id": "ja-k-pyo",
+          "type": "script",
+          "char": "ピョ",
+          "answer": "pyo",
+          "ko": "표",
+          "set": "kata",
+          "mnemonic": "ピ + 작은 ョ → 한 박자로 «표»"
+        }
+      ]
+    },
+    {
+      "id": "ja-kata-3-3",
+      "title": "외래어용 조합",
+      "items": [
+        {
+          "id": "ja-k-ti",
+          "type": "script",
+          "char": "ティ",
+          "answer": "ti",
+          "ko": "티",
+          "mnemonic": "テ + 작은 ィ — party → パーティー",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-di",
+          "type": "script",
+          "char": "ディ",
+          "answer": "di",
+          "ko": "디",
+          "mnemonic": "デ + 작은 ィ — CD → シーディー",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-fa",
+          "type": "script",
+          "char": "ファ",
+          "answer": "fa",
+          "ko": "파(f)",
+          "mnemonic": "フ + 작은 ァ — fan → ファン",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-fi",
+          "type": "script",
+          "char": "フィ",
+          "answer": "fi",
+          "ko": "피(f)",
+          "mnemonic": "フ + 작은 ィ — filter → フィルター",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-fe",
+          "type": "script",
+          "char": "フェ",
+          "answer": "fe",
+          "ko": "페(f)",
+          "mnemonic": "フ + 작은 ェ — safety → セーフティ",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-fo",
+          "type": "script",
+          "char": "フォ",
+          "answer": "fo",
+          "ko": "포(f)",
+          "mnemonic": "フ + 작은 ォ — phone → フォン",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-wi",
+          "type": "script",
+          "char": "ウィ",
+          "answer": "wi",
+          "ko": "위",
+          "mnemonic": "ウ + 작은 ィ — window → ウィンドウ",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-we",
+          "type": "script",
+          "char": "ウェ",
+          "answer": "we",
+          "ko": "웨",
+          "mnemonic": "ウ + 작은 ェ — web → ウェブ",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-she",
+          "type": "script",
+          "char": "シェ",
+          "answer": "she",
+          "ko": "셰",
+          "mnemonic": "シ + 작은 ェ — share → シェア",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-je",
+          "type": "script",
+          "char": "ジェ",
+          "answer": "je",
+          "ko": "제",
+          "mnemonic": "ジ + 작은 ェ — jet → ジェット",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-che",
+          "type": "script",
+          "char": "チェ",
+          "answer": "che",
+          "ko": "체",
+          "mnemonic": "チ + 작은 ェ — check → チェック",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-vu",
+          "type": "script",
+          "char": "ヴ",
+          "answer": "vu",
+          "ko": "부(v, 실제로는 ブ처럼)",
+          "mnemonic": "ウ + ゛ — v 소리를 적을 때(요즘은 ブ로 쓰는 일이 많다)",
+          "set": "kata"
+        }
+      ]
+    },
+    {
+      "id": "ja-kata-3-4",
+      "title": "현장 외래어 읽기",
+      "items": [
+        {
+          "id": "ja-v-gasu",
+          "type": "vocab",
+          "term": "ガス",
+          "reading": "ガス",
+          "ko": "가스",
+          "tags": [
+            "JLPT-N4"
+          ]
+        },
+        {
+          "id": "ja-v-ponpu",
+          "type": "vocab",
+          "term": "ポンプ",
+          "reading": "ポンプ",
+          "ko": "펌프"
+        },
+        {
+          "id": "ja-v-barubu",
+          "type": "vocab",
+          "term": "バルブ",
+          "reading": "バルブ",
+          "ko": "밸브"
+        },
+        {
+          "id": "ja-v-firuta",
+          "type": "vocab",
+          "term": "フィルター",
+          "reading": "フィルター",
+          "ko": "필터"
+        },
+        {
+          "id": "ja-v-sensa",
+          "type": "vocab",
+          "term": "センサー",
+          "reading": "センサー",
+          "ko": "센서"
+        },
+        {
+          "id": "ja-v-araamu",
+          "type": "vocab",
+          "term": "アラーム",
+          "reading": "アラーム",
+          "ko": "알람·경보"
+        },
+        {
+          "id": "ja-v-eraa",
+          "type": "vocab",
+          "term": "エラー",
+          "reading": "エラー",
+          "ko": "에러·오류"
+        },
+        {
+          "id": "ja-v-suicchi",
+          "type": "vocab",
+          "term": "スイッチ",
+          "reading": "スイッチ",
+          "ko": "스위치"
+        },
+        {
+          "id": "ja-v-hiitaa",
+          "type": "vocab",
+          "term": "ヒーター",
+          "reading": "ヒーター",
+          "ko": "히터"
+        },
+        {
+          "id": "ja-v-tanku",
+          "type": "vocab",
+          "term": "タンク",
+          "reading": "タンク",
+          "ko": "탱크"
+        },
+        {
+          "id": "ja-v-mentenansu",
+          "type": "vocab",
+          "term": "メンテナンス",
+          "reading": "メンテナンス",
+          "ko": "유지 보수(정비)"
+        },
+        {
+          "id": "ja-v-chekku",
+          "type": "vocab",
+          "term": "チェック",
+          "reading": "チェック",
+          "ko": "체크·확인"
+        },
+        {
+          "id": "ja-g-gairaigo",
+          "type": "grammar",
+          "title": "외래어는 일본식 박자로",
+          "body": "영어 낱말도 일본어 안에서는 **가나 박자**로 바뀐다. 자음 뒤에 모음이 붙고(pump → ポ·ン·プ), 긴 소리는 ー로 적는다(sensor → セ·ン·サ·ー).\n\n영어 발음 그대로 말하면 오히려 못 알아듣는 경우가 많다 — 현장에서는 **가타카나 발음 그대로** 말하자.",
+          "examples": [
+            {
+              "t": "フィルターを交換します。",
+              "r": "フィルターをこうかんします。",
+              "ko": "필터를 교환합니다."
+            }
+          ]
+        },
+        {
+          "id": "ja-k-l-barubu",
+          "type": "listen",
+          "audio": "バルブ",
+          "q": "들린 말은?",
+          "choices": [
+            "バルブ",
+            "パルプ",
+            "ボルト"
+          ],
+          "answer": "バルブ",
+          "explain": "バルブ(밸브) — ba·ru·bu. ボルト는 볼트."
+        }
+      ]
+    }
+  ]
+}

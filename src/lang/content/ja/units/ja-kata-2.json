@@ -1,0 +1,279 @@
+{
+  "id": "ja-kata-2",
+  "lang": "ja",
+  "stage": "ja-s1",
+  "title": "가타카나 2 — ナ·ハ·マ·ヤ·ラ·ワ행",
+  "goal": "가타카나 46자를 모두 읽는다",
+  "tags": [
+    "JLPT-N5"
+  ],
+  "lessons": [
+    {
+      "id": "ja-kata-2-1",
+      "title": "ナ행 · ハ행",
+      "items": [
+        {
+          "id": "ja-k-na",
+          "type": "script",
+          "char": "ナ",
+          "answer": "na",
+          "ko": "나",
+          "mnemonic": "십자에서 아래가 휜 모양 — «나»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-ni",
+          "type": "script",
+          "char": "ニ",
+          "answer": "ni",
+          "ko": "니",
+          "mnemonic": "한자 二(두 이)와 같다 — «니»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-nu",
+          "type": "script",
+          "char": "ヌ",
+          "answer": "nu",
+          "ko": "누",
+          "mnemonic": "젓가락으로 국수(누들)를 집는 모양",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-ne",
+          "type": "script",
+          "char": "ネ",
+          "answer": "ne",
+          "ko": "네",
+          "mnemonic": "고양이(네코)의 다리 — «네»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-no",
+          "type": "script",
+          "char": "ノ",
+          "answer": "no",
+          "ko": "노",
+          "mnemonic": "비스듬한 한 획 — «No»라고 그어 버림",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-ha",
+          "type": "script",
+          "char": "ハ",
+          "answer": "ha",
+          "ko": "하",
+          "mnemonic": "한자 八(여덟 팔) — 웃는 입꼬리 «하하»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-hi",
+          "type": "script",
+          "char": "ヒ",
+          "answer": "hi",
+          "ko": "히",
+          "mnemonic": "한자 匕(비수 비) 모양 — «히»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-fu",
+          "type": "script",
+          "char": "フ",
+          "answer": "fu",
+          "ko": "후",
+          "mnemonic": "ふ의 윗부분만 남긴 갈고리 — «후»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-he",
+          "type": "script",
+          "char": "ヘ",
+          "answer": "he",
+          "ko": "헤",
+          "mnemonic": "へ와 거의 같다 — «헤»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-ho",
+          "type": "script",
+          "char": "ホ",
+          "answer": "ho",
+          "ko": "호",
+          "mnemonic": "한자 木(나무 목)과 닮음 — «호»",
+          "set": "kata"
+        }
+      ]
+    },
+    {
+      "id": "ja-kata-2-2",
+      "title": "マ행 · ヤ행",
+      "items": [
+        {
+          "id": "ja-k-ma",
+          "type": "script",
+          "char": "マ",
+          "answer": "ma",
+          "ko": "마",
+          "mnemonic": "마스크 끈 모양 — «마»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-mi",
+          "type": "script",
+          "char": "ミ",
+          "answer": "mi",
+          "ko": "미",
+          "mnemonic": "비스듬한 세 줄 — 三 → «미»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-mu",
+          "type": "script",
+          "char": "ム",
+          "answer": "mu",
+          "ko": "무",
+          "mnemonic": "구부린 팔꿈치 — «무»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-me",
+          "type": "script",
+          "char": "メ",
+          "answer": "me",
+          "ko": "메",
+          "mnemonic": "X 표시 — 눈(め)을 감은 «메»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-mo",
+          "type": "script",
+          "char": "モ",
+          "answer": "mo",
+          "ko": "모",
+          "mnemonic": "も를 각지게 — «모»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-ya",
+          "type": "script",
+          "char": "ヤ",
+          "answer": "ya",
+          "ko": "야",
+          "mnemonic": "や를 각지게 — «야»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-yu",
+          "type": "script",
+          "char": "ユ",
+          "answer": "yu",
+          "ko": "유",
+          "mnemonic": "U턴하는 길 — «유»턴",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-yo",
+          "type": "script",
+          "char": "ヨ",
+          "answer": "yo",
+          "ko": "요",
+          "mnemonic": "거울에 비친 E — «요»",
+          "set": "kata"
+        }
+      ]
+    },
+    {
+      "id": "ja-kata-2-3",
+      "title": "ラ행 · ワ행 — ソ와 ン 구별",
+      "items": [
+        {
+          "id": "ja-k-ra",
+          "type": "script",
+          "char": "ラ",
+          "answer": "ra",
+          "ko": "라",
+          "mnemonic": "라면 그릇의 뚜껑 — «라»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-ri",
+          "type": "script",
+          "char": "リ",
+          "answer": "ri",
+          "ko": "리",
+          "mnemonic": "り를 곧게 — «리»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-ru",
+          "type": "script",
+          "char": "ル",
+          "answer": "ru",
+          "ko": "루",
+          "mnemonic": "두 다리, 오른쪽 끝이 올라간다 — «루»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-re",
+          "type": "script",
+          "char": "レ",
+          "answer": "re",
+          "ko": "레",
+          "mnemonic": "체크 표시(✓) — «레»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-ro",
+          "type": "script",
+          "char": "ロ",
+          "answer": "ro",
+          "ko": "로",
+          "mnemonic": "한자 口(입 구) 네모 — «로»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-wa",
+          "type": "script",
+          "char": "ワ",
+          "answer": "wa",
+          "ko": "와",
+          "mnemonic": "와인잔의 윗부분 — «와»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-wo",
+          "type": "script",
+          "char": "ヲ",
+          "answer": "wo",
+          "ko": "오(조사)",
+          "mnemonic": "を의 가타카나 — 거의 쓰지 않는다",
+          "set": "kata",
+          "noListen": true
+        },
+        {
+          "id": "ja-k-n",
+          "type": "script",
+          "char": "ン",
+          "answer": "n",
+          "ko": "응(받침)",
+          "mnemonic": "짧은 점이 아래쪽, 긴 획은 아래→위(ソ와 구별)",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-r-son",
+          "type": "read",
+          "prompt": "ン",
+          "q": "이 글자는?",
+          "choices": [
+            "n",
+            "so",
+            "shi",
+            "tsu"
+          ],
+          "answer": "n",
+          "explain": "ン: 짧은 점이 왼쪽 위, 긴 획이 아래에서 위로 삐친다. ソ: 긴 획이 위에서 아래로."
+        }
+      ]
+    }
+  ]
+}

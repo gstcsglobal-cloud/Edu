@@ -1,5 +1,6 @@
 // 레슨 데이터 형식 — 콘텐츠(JSON)와 화면 코드가 서로 약속하는 단 한 곳.
-// 레슨 파일: src/content/lessons/LNN.json (NN = 01..35). 코드를 고치지 않고 내용만 바꿀 수 있게 한다.
+// 레슨 파일: 연소·화학 = src/content/lessons/LNN.json · 그 밖의 과목 = src/content/subjects/<과목 id>/lessons/<PREFIX><NN>.json
+// (과목·머리글자는 src/content/subjects.ts). 코드를 고치지 않고 내용만 바꿀 수 있게 한다.
 
 /** 카드 한 장 = 화면 한 장. 레슨은 «비유 → 시각 → 개념 → 수식 → 현장 적용» 순서로 카드를 늘어놓는다. */
 export type CardKind = 'analogy' | 'visual' | 'concept' | 'formula' | 'field' | 'summary' | 'example';
@@ -86,7 +87,7 @@ export interface QuizOption {
 }
 
 export interface Quiz {
-  /** 전역 고유 id: "L01-q1" 형식. 오답 반복 학습(간격 반복)이 이 id 로 기록한다. */
+  /** 전역 고유 id: "<레슨 id>-q<번호>" 형식(예: "L01-q1", "EL03-q2"). 오답 반복 학습(간격 반복)이 이 id 로 기록한다. */
   id: string;
   question: string;
   options: QuizOption[];   // 3~4개
@@ -94,14 +95,17 @@ export interface Quiz {
   level?: Level;
   /** 계산 문제면 true — 화면이 «계산기 꺼내기»를 붙인다. */
   calc?: boolean;
-  /** 관련 자격증 시험 범위(예: "가스기사 필기 · 연소공학", "대기환경기사 필기 · 연소공학"). 근거 있는 것만. */
+  /** 관련 자격증 시험 범위 — src/content/certs.ts 의 글자 그대로, 그 과목(subjects.ts certs)에 허용된 것만. 근거 있는 것만. */
   cert?: string[];
 }
 
 export interface Lesson {
-  id: string;              // "L01"
-  part: 1 | 2 | 3 | 4;
-  no: number;              // 1..35
+  /** 과목 머리글자 + 두 자리 번호: "L01"(연소·화학) · "EL03"(전기·제어). 모든 과목에서 고유(진도·복습 열쇠). 과목은 머리글자로 정한다. */
+  id: string;
+  /** 과목 안의 파트 번호 — subjects.ts 의 그 과목 parts 에 있는 번호 */
+  part: number;
+  /** 과목 안의 레슨 번호(1부터) — id 의 숫자와 같다 */
+  no: number;
   title: string;
   minutes: number;         // 기초 카드 기준 5~10분 (심화·전문 카드는 덧붙인다)
   /** 이 레슨이 처음 소개하는 용어 — 이전 레슨에서 배운 것만 써야 하므로 «새로 나온 말»을 밝혀 둔다. */
@@ -116,11 +120,14 @@ export interface GlossaryEntry {
   term: string;            // [[term]] 과 정확히 같은 글자
   plain: string;           // 쉬운 말 한두 문장
   lesson?: string;         // 처음 나온 레슨 id
+  /** 과목 id(subjects.ts). 파일 자리에서 채워진다(chem 파일 = 'chem', subjects/<id>/glossary = <id>) — 적어 두면 그 값이 이긴다. */
+  subject?: string;
 }
 
-/** 파트별 한 장 요약: src/content/summaries/P1.json … P4.json. 레슨을 다 본 뒤 «한눈에» 다시 훑는 화면. */
+/** 파트별 한 장 요약: 연소·화학 = src/content/summaries/P1.json … P4.json · 그 밖의 과목 = src/content/subjects/<id>/summaries/P<n>.json.
+ *  레슨을 다 본 뒤 «한눈에» 다시 훑는 화면. */
 export interface PartSummary {
-  part: 1 | 2 | 3 | 4;
+  part: number;
   title: string;
   /** 이 파트를 한 문장으로 */
   oneLine: string;

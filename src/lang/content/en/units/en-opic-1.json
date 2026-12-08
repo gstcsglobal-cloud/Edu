@@ -1,0 +1,198 @@
+{
+  "id": "en-opic-1",
+  "lang": "en",
+  "stage": "en-exam",
+  "title": "OPIc 시작 — 자기소개와 내 일",
+  "goal": "자기소개·직업·하루 일과를 1–2분 말한다",
+  "tags": [
+    "OPIc"
+  ],
+  "lessons": [
+    {
+      "id": "en-opic-1-1",
+      "title": "답변의 뼈대",
+      "items": [
+        {
+          "id": "en-g-opic",
+          "type": "grammar",
+          "title": "OPIc 답변은 «서론 → 본론 셋 → 마무리»",
+          "body": "OPIc은 질문 하나에 **1~2분** 말한다. 내용보다 **얼마나 길고 자연스럽게 이어 말하는가**를 본다.\n\n1. **첫 문장으로 답하기**: Well, let me tell you about my job.\n2. **본론 셋**: First, … / Also, … / On top of that, …\n3. **예시·감정**: For example, … / To be honest, I really enjoy …\n4. **마무리**: So, that's why … / Overall, …\n\n외운 티가 나는 문장보다, 쉬운 문장을 **연결어**로 길게 잇는 것이 점수가 높다.",
+          "examples": [
+            {
+              "t": "To be honest, I really enjoy solving problems.",
+              "ko": "솔직히 저는 문제 해결을 정말 좋아합니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "틀리면 멈추고 고쳐야 해요?",
+              "a": "작은 실수는 그냥 넘어가는 것이 낫다. 멈춰서 고치면 흐름이 끊겨 감점이 더 크다. 큰 실수만 **I mean, …**(제 말은…)으로 자연스럽게 바로잡자."
+            }
+          ]
+        },
+        {
+          "id": "en-x-tobehonest",
+          "type": "vocab",
+          "term": "To be honest,",
+          "ko": "솔직히 말하면,",
+          "phrase": true,
+          "tags": [
+            "OPIc"
+          ]
+        },
+        {
+          "id": "en-x-forexample",
+          "type": "vocab",
+          "term": "For example,",
+          "ko": "예를 들어,",
+          "phrase": true,
+          "tags": [
+            "OPIc"
+          ]
+        },
+        {
+          "id": "en-x-ontopofthat",
+          "type": "vocab",
+          "term": "On top of that,",
+          "ko": "게다가,",
+          "phrase": true,
+          "tags": [
+            "OPIc"
+          ]
+        },
+        {
+          "id": "en-x-thatswhy",
+          "type": "vocab",
+          "term": "That's why",
+          "ko": "그래서 ~이다",
+          "phrase": true,
+          "tags": [
+            "OPIc"
+          ]
+        },
+        {
+          "id": "en-x-overall",
+          "type": "vocab",
+          "term": "Overall,",
+          "ko": "전반적으로, 종합하면",
+          "phrase": true,
+          "tags": [
+            "OPIc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-opic-1-2",
+      "title": "자기소개",
+      "items": [
+        {
+          "id": "en-x-intro",
+          "type": "prompt",
+          "exam": "OPIc",
+          "q": "Let's start the interview now. Tell me a little bit about yourself.",
+          "qko": "인터뷰를 시작하겠습니다. 자신에 대해 조금 이야기해 주세요.",
+          "model": "Sure. Hi, my name is Minho Kim, and I'm from Korea. I'm a field service engineer at a semiconductor equipment company. Basically, I take care of exhaust gas treatment systems at customer sites, so I travel a lot, especially to Taiwan and Japan. In my free time, I like hiking and trying new food. To be honest, my job is pretty busy, but I really enjoy meeting people from different countries. That's why I'm studying English these days. So, that's a little bit about me.",
+          "modelKo": "네. 안녕하세요, 제 이름은 김민호이고 한국에서 왔습니다. 반도체 장비 회사의 현장 서비스 엔지니어입니다. 주로 고객사 현장의 배기가스 처리 장치를 맡고 있어서 출장이 많은데, 특히 대만과 일본에 자주 갑니다. 쉬는 시간에는 등산과 새로운 음식 먹어 보기를 좋아합니다. 솔직히 일이 꽤 바쁘지만, 여러 나라 사람을 만나는 것이 정말 즐겁습니다. 그래서 요즘 영어를 공부하고 있습니다. 저는 이런 사람입니다.",
+          "structure": [
+            "시작: Sure. / Hi, my name is …",
+            "일: I'm a … at … / Basically, I …",
+            "특징: so I travel a lot, especially …",
+            "취미: In my free time, I like …",
+            "감정·이유: To be honest, … That's why …",
+            "마무리: So, that's a little bit about me."
+          ],
+          "tips": [
+            "회사 이름·고객사 이름은 말하지 않아도 된다 — «a semiconductor equipment company»로 충분하다.",
+            "이름은 예시다. 자기 이름으로 바꿔 말하자.",
+            "50초 안에 끝나면 취미나 이유를 한 문장 더 붙인다."
+          ]
+        },
+        {
+          "id": "en-s-intro",
+          "type": "speak",
+          "text": "I'm a field service engineer at a semiconductor equipment company.",
+          "ko": "저는 반도체 장비 회사의 현장 서비스 엔지니어입니다."
+        }
+      ]
+    },
+    {
+      "id": "en-opic-1-3",
+      "title": "내 일 설명하기",
+      "items": [
+        {
+          "id": "en-x-job",
+          "type": "prompt",
+          "exam": "OPIc",
+          "q": "You indicated in the survey that you work at a company. Tell me about your job. What do you do, and what do you like about it?",
+          "qko": "설문에서 회사에 다닌다고 답하셨습니다. 하시는 일에 대해 말해 주세요. 무슨 일을 하고, 어떤 점이 좋은가요?",
+          "model": "Well, I work as a field service engineer. My main job is to keep the equipment running at our customers' factories. First, I do regular maintenance, like replacing filters and checking the pipes for leaks. Also, when an alarm goes off, I go to the site and find the root cause. For example, last month a unit shut down at night, and I found a damaged gasket in the exhaust line. On top of that, I write reports and explain the results to the customer. What I like most is that every problem is different, so I keep learning. Overall, it's a tough job, but it's really rewarding.",
+          "modelKo": "저는 현장 서비스 엔지니어로 일합니다. 주된 일은 고객사 공장에서 장비가 계속 돌아가게 하는 것입니다. 먼저 필터 교체와 배관 누설 점검 같은 정기 정비를 합니다. 또 알람이 울리면 현장에 가서 근본 원인을 찾습니다. 예를 들어 지난달 장비가 밤에 정지했는데, 배기 라인에서 손상된 개스킷을 찾았습니다. 게다가 보고서를 쓰고 고객에게 결과를 설명합니다. 가장 좋은 점은 문제마다 달라서 계속 배운다는 것입니다. 전반적으로 힘든 일이지만 정말 보람 있습니다.",
+          "structure": [
+            "시작: Well, I work as …",
+            "핵심: My main job is to …",
+            "하는 일 1: First, I do …, like …",
+            "하는 일 2: Also, when …, I …",
+            "예시: For example, last month …",
+            "좋은 점: What I like most is that …",
+            "마무리: Overall, it's … but …"
+          ],
+          "tips": [
+            "과거 이야기(For example, last month …)는 과거 시제로 — shut down, found.",
+            "전문 용어는 쉬운 말과 함께: «a gasket, which is a kind of seal».",
+            "좋은 점 + 힘든 점을 같이 말하면 자연스럽다."
+          ]
+        },
+        {
+          "id": "en-x-day",
+          "type": "prompt",
+          "exam": "OPIc",
+          "q": "Describe a typical day at work. What do you usually do from the morning until you go home?",
+          "qko": "평소 회사에서의 하루를 묘사해 주세요. 아침부터 퇴근까지 보통 무엇을 하나요?",
+          "model": "Sure. On a typical day, I get to the site at around eight. First, I check the alarm history and talk with the customer's engineers about any issues. Then, I put on my safety gear and go into the sub-fab to inspect the units. Usually, I check the pressure, the flow rate, and the exhaust lines. If something looks wrong, I fix it right away or plan a shutdown with the customer. After lunch, I often write reports or join a short meeting. I usually finish at around six, but when there's an emergency, I stay late. So, my days are busy, but they go by really fast.",
+          "modelKo": "네. 평소에는 8시쯤 현장에 도착합니다. 먼저 알람 이력을 확인하고 고객사 엔지니어와 문제가 없는지 이야기합니다. 그다음 안전 장비를 착용하고 서브팹에 들어가 장비를 점검합니다. 보통 압력, 유량, 배기 라인을 확인합니다. 이상해 보이는 것이 있으면 바로 고치거나 고객과 정지 계획을 세웁니다. 점심 뒤에는 보고서를 쓰거나 짧은 회의에 들어가는 일이 많습니다. 보통 6시쯤 끝나지만, 긴급 상황이 있으면 늦게까지 남습니다. 그래서 하루가 바쁘지만 정말 빨리 지나갑니다.",
+          "structure": [
+            "시작: On a typical day, I …",
+            "아침: First, … / Then, …",
+            "오전 일: Usually, I check …",
+            "조건: If …, I …",
+            "오후: After lunch, I often …",
+            "끝: I usually finish at …, but when …",
+            "마무리: So, my days are …"
+          ],
+          "tips": [
+            "시간 순서 연결어(First → Then → After lunch → Finally)만 지켜도 구조가 산다.",
+            "빈도 부사(usually, often, sometimes)를 섞으면 «평소»라는 질문에 딱 맞는다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-opic-1-4",
+      "title": "TOEIC Speaking — 의견 말하기",
+      "items": [
+        {
+          "id": "en-x-teamwork",
+          "type": "prompt",
+          "exam": "TOEIC Speaking",
+          "q": "Do you prefer working alone or working in a team? Give specific reasons and examples to support your opinion.",
+          "qko": "혼자 일하는 것과 팀으로 일하는 것 중 무엇을 선호합니까? 구체적인 이유와 예를 들어 의견을 뒷받침하세요.",
+          "model": "I prefer working in a team, for two reasons. First, when we solve a problem together, we can find the cause much faster. For example, when a unit had a repeated alarm last year, my coworker checked the electrical parts while I checked the gas lines, and we fixed it in half a day. Second, I can learn a lot from my teammates. Senior engineers share tips that I can't find in any manual. Of course, working alone can be more efficient for simple tasks, but for difficult problems, teamwork is better. That's why I prefer working in a team.",
+          "modelKo": "저는 두 가지 이유로 팀으로 일하는 것을 선호합니다. 첫째, 함께 문제를 풀면 원인을 훨씬 빨리 찾을 수 있습니다. 예를 들어 작년에 장비에 같은 알람이 반복됐을 때, 동료는 전기 부품을, 저는 가스 라인을 확인해서 반나절 만에 고쳤습니다. 둘째, 팀원들에게서 많이 배울 수 있습니다. 선배 엔지니어들은 어떤 매뉴얼에도 없는 요령을 알려 줍니다. 물론 간단한 일은 혼자가 더 효율적일 수 있지만, 어려운 문제에는 팀워크가 낫습니다. 그래서 저는 팀으로 일하는 것을 선호합니다.",
+          "structure": [
+            "입장: I prefer …, for two reasons.",
+            "이유 1: First, …",
+            "예시: For example, …",
+            "이유 2: Second, …",
+            "양보: Of course, …, but …",
+            "결론: That's why I prefer …"
+          ],
+          "tips": [
+            "TOEIC Speaking 의견 문제는 준비 45초·답변 60초 — 이유 둘 + 예시 하나가 시간에 맞는다.",
+            "첫 문장에서 입장을 바로 밝힌다. 끝에서 같은 말로 한 번 더 닫는다."
+          ]
+        }
+      ]
+    }
+  ]
+}

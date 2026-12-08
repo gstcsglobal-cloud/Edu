@@ -133,7 +133,7 @@ export function PfcPage() {
 
   return (
     <main className="page pfc">
-      <TopBar title="PFC 처리 계산기" />
+      <TopBar title="PFC 처리 계산기" back="#/s/chem" kicker="연소·화학" />
       <p className="muted small">{autoChem('공정 N2 에 섞인 PFC 를 LNG(CH4) 버너로 목표 온도까지 데우려면 연료·산화제가 얼마나 필요한지, HF 가 얼마나 생기는지 N2 유량별로 봐요.')}</p>
 
       <fieldset className="conv-box">

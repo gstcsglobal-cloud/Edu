@@ -1,0 +1,113 @@
+{
+  "id": "en-gram-2",
+  "lang": "en",
+  "stage": "en-s3",
+  "title": "기본 문장 — There is · can · need to",
+  "goal": "있다·할 수 있다·해야 한다를 말한다",
+  "lessons": [
+    {
+      "id": "en-gram-2-1",
+      "title": "There is / There are",
+      "items": [
+        {
+          "id": "en-g-there",
+          "type": "grammar",
+          "title": "There is ~ = «~이 있다»",
+          "body": "무엇이 «있다»고 처음 알릴 때 **There is**(하나) / **There are**(여럿).\n\n- **There is** a leak in the exhaust line. 배기 라인에 누설이 있습니다.\n- **There are** two alarms. 알람이 두 개 있습니다.\n- 질문: **Is there** a restroom nearby?",
+          "examples": [
+            {
+              "t": "There's a strange noise.",
+              "ko": "이상한 소리가 납니다."
+            }
+          ]
+        },
+        {
+          "id": "en-b-there",
+          "type": "build",
+          "ko": "배기 라인에 누설이 있습니다.",
+          "tiles": [
+            "There is",
+            "a leak",
+            "in",
+            "the exhaust line"
+          ],
+          "sep": " ",
+          "answer": "There is a leak in the exhaust line",
+          "extra": [
+            "are"
+          ]
+        },
+        {
+          "id": "en-f-are",
+          "type": "fill",
+          "text": "There ___ two alarms on the screen.",
+          "answer": "are",
+          "ko": "화면에 알람이 두 개 있습니다.",
+          "choices": [
+            "are",
+            "is",
+            "be"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-gram-2-2",
+      "title": "can · need to · have to",
+      "items": [
+        {
+          "id": "en-g-modal",
+          "type": "grammar",
+          "title": "can / need to / have to",
+          "body": "- **can** + 동사원형 = 할 수 있다 / 해도 된다: I **can** start now.\n- **need to** + 동사원형 = ~해야 한다(필요): We **need to** replace the sensor.\n- **have to** + 동사원형 = ~해야 한다(규칙·의무): You **have to** wear safety glasses.\n\n**can**은 절대 -s를 붙이지 않는다: He can fix it (O), He cans (X).",
+          "examples": [
+            {
+              "t": "Can I start the work now?",
+              "ko": "지금 작업을 시작해도 될까요?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "must 와 have to 는 같아요?",
+              "a": "긍정문에서는 거의 같지만 must가 더 딱딱하다(규정·표지판). 부정은 뜻이 갈린다: **must not** = 절대 하면 안 된다, **don't have to** = 안 해도 된다. 안전 수칙의 must not은 «금지»다."
+            }
+          ]
+        },
+        {
+          "id": "en-b-need",
+          "type": "build",
+          "ko": "센서를 교체해야 합니다.",
+          "tiles": [
+            "We",
+            "need to",
+            "replace",
+            "the sensor"
+          ],
+          "sep": " ",
+          "answer": "We need to replace the sensor",
+          "extra": [
+            "can"
+          ]
+        },
+        {
+          "id": "en-f-haveto",
+          "type": "fill",
+          "text": "You ___ wear safety glasses here.",
+          "answer": "have to",
+          "ko": "여기서는 보안경을 써야 합니다.",
+          "choices": [
+            "have to",
+            "can",
+            "need"
+          ]
+        },
+        {
+          "id": "en-s-can",
+          "type": "speak",
+          "text": "Can I start the work now?",
+          "ko": "지금 작업을 시작해도 될까요?"
+        }
+      ]
+    }
+  ]
+}

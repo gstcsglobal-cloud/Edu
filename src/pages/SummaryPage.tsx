@@ -1,5 +1,7 @@
-// 파트 한 장 요약 — #/summary/1 … #/summary/4. 인쇄해도 겹치는 고정 요소가 없게(상단 막대는 print 에서 숨김).
-import { CURRICULUM, getLesson } from '../content/load';
+// 파트 한 장 요약 — 연소·화학 #/summary/1 … #/summary/4 · 그 밖의 과목 #/s/<과목>/summary/<n>.
+// 인쇄해도 겹치는 고정 요소가 없게(상단 막대는 print 에서 숨김).
+import { curriculumOf, getLesson } from '../content/load';
+import { getSubject, summaryHref } from '../content/subjects';
 import { getSummary } from '../lib/summaries';
 import { TopBar } from '../components/TopBar';
 import { Formula, autoChem } from '../components/Formula';
@@ -12,24 +14,29 @@ function LessonChip({ id }: { id: string }) {
     : <span className="sum-chip sum-chip-off" title="준비 중">{id}</span>;
 }
 
-export function SummaryPage({ part }: { part: number }) {
-  const meta = CURRICULUM.find((p) => p.part === part);
-  const s = getSummary(part);
-  const prev = part > 1 ? part - 1 : undefined;
-  const next = part < 4 ? part + 1 : undefined;
-  const nav = (
+export function SummaryPage({ part, subject: subjectId = 'chem' }: { part: number; subject?: string }) {
+  const subject = getSubject(subjectId);
+  const home = subject ? `#/s/${subject.id}` : '#/';
+  const kicker = subject?.title;
+  const parts = subject ? curriculumOf(subject.id) : [];
+  const meta = parts.find((p) => p.part === part);
+  const s = subject ? getSummary(part, subject.id) : undefined;
+  const at = parts.findIndex((p) => p.part === part);
+  const prev = at > 0 ? parts[at - 1].part : undefined;
+  const next = at >= 0 && at < parts.length - 1 ? parts[at + 1].part : undefined;
+  const nav = subject && (
     <nav className="sum-nav no-print" aria-label="다른 파트 요약">
-      {prev ? <a className="btn" href={`#/summary/${prev}`}>‹ Part {prev}</a> : <span />}
+      {prev ? <a className="btn" href={summaryHref(subject.id, prev)}>‹ Part {prev}</a> : <span />}
       <button type="button" className="btn" onClick={() => window.print()}>인쇄</button>
-      {next ? <a className="btn" href={`#/summary/${next}`}>Part {next} ›</a> : <span />}
+      {next ? <a className="btn" href={summaryHref(subject.id, next)}>Part {next} ›</a> : <span />}
     </nav>
   );
 
   if (!meta) {
     return (
       <main className="page">
-        <TopBar title="한 장 요약" />
-        <p className="empty">그런 파트는 없어요. Part 1–4 중에서 골라 주세요.</p>
+        <TopBar title="한 장 요약" back={home} kicker={kicker} />
+        <p className="empty">그런 파트는 없어요.{parts.length > 0 && ` Part ${parts[0].part}–${parts[parts.length - 1].part} 중에서 골라 주세요.`}</p>
       </main>
     );
   }
@@ -37,12 +44,12 @@ export function SummaryPage({ part }: { part: number }) {
   if (!s) {
     return (
       <main className="page summary">
-        <TopBar title={`Part ${part} 한 장 요약`} />
+        <TopBar title={`Part ${part} 한 장 요약`} back={home} kicker={kicker} />
         <h1 className="sum-title"><span className="part-no">Part {part}</span> {meta.title}</h1>
         <p className="empty">요약 준비 중이에요. 그동안 레슨을 차례로 보세요.</p>
-        <ol className="sum-todo">
+        {meta.items.length > 0 && <ol className="sum-todo">
           {meta.items.map((it) => <li key={it.no}>{it.no}. {autoChem(it.title)}</li>)}
-        </ol>
+        </ol>}
         {nav}
       </main>
     );
@@ -50,7 +57,7 @@ export function SummaryPage({ part }: { part: number }) {
 
   return (
     <main className="page summary">
-      <TopBar title={`Part ${part} 한 장 요약`} />
+      <TopBar title={`Part ${part} 한 장 요약`} back={home} kicker={kicker} />
       <header className="sum-head">
         <h1 className="sum-title"><span className="part-no">Part {part}</span> {s.title || meta.title}</h1>
         {s.oneLine && <div className="sum-one"><RichText text={s.oneLine} /></div>}
@@ -117,7 +124,7 @@ export function SummaryPage({ part }: { part: number }) {
           <ul className="sum-exam">
             {s.exam.map((e, i) => (
               <li key={i}>
-                <a className="sum-cert" href={`#/cert/${encodeURIComponent(e.cert)}`}>{e.cert}</a>
+                <a className="sum-cert" href={`#/cert/${subject ? `${subject.id}/` : ''}${encodeURIComponent(e.cert)}`}>{e.cert}</a>
                 <span className="sum-chips">{e.lessons.map((id) => <LessonChip key={id} id={id} />)}</span>
               </li>
             ))}

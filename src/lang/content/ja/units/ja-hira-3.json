@@ -1,0 +1,199 @@
+{
+  "id": "ja-hira-3",
+  "lang": "ja",
+  "stage": "ja-s1",
+  "title": "히라가나 3 — ま·や·ら·わ행과 ん",
+  "goal": "히라가나 46자를 모두 읽는다",
+  "tags": [
+    "JLPT-N5"
+  ],
+  "lessons": [
+    {
+      "id": "ja-hira-3-1",
+      "title": "ま행",
+      "items": [
+        {
+          "id": "ja-h-ma",
+          "type": "script",
+          "char": "ま",
+          "answer": "ma",
+          "ko": "마",
+          "mnemonic": "가로 두 줄 아래 고리 — «마»",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-mi",
+          "type": "script",
+          "char": "み",
+          "answer": "mi",
+          "ko": "미",
+          "mnemonic": "숫자 21처럼 보이는 모양 — «미»(美) 스물한 살",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-mu",
+          "type": "script",
+          "char": "む",
+          "answer": "mu",
+          "ko": "무",
+          "mnemonic": "소가 «무~» 하고 우는 얼굴과 뿔",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-me",
+          "type": "script",
+          "char": "め",
+          "answer": "me",
+          "ko": "메",
+          "mnemonic": "눈(め) — ぬ에서 끝 고리를 뺀 둥근 눈, «메»",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-mo",
+          "type": "script",
+          "char": "も",
+          "answer": "mo",
+          "ko": "모",
+          "mnemonic": "낚싯바늘에 가로줄 둘 — 물고기를 «모»아 낚는다",
+          "set": "hira"
+        }
+      ]
+    },
+    {
+      "id": "ja-hira-3-2",
+      "title": "や행 · わ행 · ん",
+      "items": [
+        {
+          "id": "ja-h-ya",
+          "type": "script",
+          "char": "や",
+          "answer": "ya",
+          "ko": "야",
+          "mnemonic": "야크(yak)의 뿔 모양 — «야»",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-yu",
+          "type": "script",
+          "char": "ゆ",
+          "answer": "yu",
+          "ko": "유",
+          "mnemonic": "물고기 한 마리가 헤엄치는 모양 — «유»영",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-yo",
+          "type": "script",
+          "char": "よ",
+          "answer": "yo",
+          "ko": "요",
+          "mnemonic": "실에 매달린 요요 — «요»",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-wa",
+          "type": "script",
+          "char": "わ",
+          "answer": "wa",
+          "ko": "와",
+          "mnemonic": "れ·ね의 친척, 끝이 둥글게 닫힌다 — «와»",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-wo",
+          "type": "script",
+          "char": "を",
+          "answer": "wo",
+          "ko": "오(조사 «을/를»에만)",
+          "mnemonic": "조사 «을/를»에만 쓰는 글자 — 소리는 お와 같다",
+          "set": "hira",
+          "noListen": true
+        },
+        {
+          "id": "ja-h-n",
+          "type": "script",
+          "char": "ん",
+          "answer": "n",
+          "ko": "응(받침 ㄴ·ㅁ·ㅇ)",
+          "mnemonic": "필기체 n 모양 — 받침처럼 앞 글자에 붙는다",
+          "set": "hira"
+        },
+        {
+          "id": "ja-g-n",
+          "type": "grammar",
+          "title": "ん — 뒤 소리에 따라 바뀌는 받침",
+          "body": "**ん**은 혼자 한 박자를 차지하는 받침이다. 소리는 뒤 글자에 맞춰 바뀐다.\n\n- ば·ぱ·ま 앞 → **ㅁ**: さんぽ(산뽀 → 삼뽀)\n- た·な·ら 앞 → **ㄴ**: はんたい(한따이)\n- か·が 앞 → **ㅇ**: てんけん → 뗑껭\n\n한 박자라는 것이 중요하다: て·ん·け·ん 은 네 박자.",
+          "examples": [
+            {
+              "t": "点検",
+              "r": "てんけん",
+              "ko": "점검"
+            },
+            {
+              "t": "ほん",
+              "ko": "책"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-hira-3-3",
+      "title": "ら행",
+      "items": [
+        {
+          "id": "ja-h-ra",
+          "type": "script",
+          "char": "ら",
+          "answer": "ra",
+          "ko": "라(혀끝을 한 번 튕김)",
+          "mnemonic": "ち에서 위가 점으로 바뀐 모양 — «라»",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-ri",
+          "type": "script",
+          "char": "り",
+          "answer": "ri",
+          "ko": "리",
+          "mnemonic": "두 줄기 리본 — «리»본",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-ru",
+          "type": "script",
+          "char": "る",
+          "answer": "ru",
+          "ko": "루",
+          "mnemonic": "ろ 끝에 고리(루프) — «루»프",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-re",
+          "type": "script",
+          "char": "れ",
+          "answer": "re",
+          "ko": "레",
+          "mnemonic": "ね와 닮았지만 끝이 바깥으로 뻗는다 — «레»일처럼",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-ro",
+          "type": "script",
+          "char": "ろ",
+          "answer": "ro",
+          "ko": "로",
+          "mnemonic": "숫자 3 모양, 고리가 없다 — «로»",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-say-arigatou",
+          "type": "speak",
+          "text": "ありがとうございます",
+          "ko": "감사합니다",
+          "tip": "ら행은 혀끝을 윗잇몸에 한 번 가볍게 튕긴다(한국어 «ㄹ» 첫소리와 비슷)."
+        }
+      ]
+    }
+  ]
+}

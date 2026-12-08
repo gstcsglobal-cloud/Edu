@@ -1,11 +1,17 @@
 // 레슨 숫자 검사 공용 — JSON 을 파일 그대로 읽고, 카드·문항을 «제목/ id»로 찾는다(순서가 바뀌어도 검사가 따라간다).
 import { readFileSync } from 'node:fs';
 import type { Card, Lesson, Quiz } from '../schema';
+import { subjectOfLesson } from '../subjects';
 
 export const AW = { H: 1.008, C: 12.011, N: 14.007, O: 15.999, Ar: 39.95 } as const; // IUPAC 2021 약식값
 
+/** 레슨 JSON 을 id 로 읽는다 — 머리글자로 과목 폴더를 찾는다(L = 옛 자리 lessons/, 그 밖 = subjects/<id>/lessons/).
+ *  다른 과목 검사(subjects/<id>/checks/<ID>.test.ts)는 `import { load, card, quiz } from '../../../checks/_lesson'` 로 쓴다. */
 export function load(id: string): Lesson {
-  return JSON.parse(readFileSync(new URL(`../lessons/${id}.json`, import.meta.url), 'utf8')) as Lesson;
+  const s = subjectOfLesson(id);
+  if (!s) throw new Error(`모르는 레슨 머리글자: ${id}`);
+  const path = s.id === 'chem' ? `../lessons/${id}.json` : `../subjects/${s.id}/lessons/${id}.json`;
+  return JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8')) as Lesson;
 }
 export function card(l: Lesson, titlePart: string): Card {
   const c = l.cards.find((x) => x.title.includes(titlePart));

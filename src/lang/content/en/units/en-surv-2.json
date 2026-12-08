@@ -1,0 +1,198 @@
+{
+  "id": "en-surv-2",
+  "lang": "en",
+  "stage": "en-s2",
+  "title": "되묻기와 부탁",
+  "goal": "못 알아들었을 때 정중하게 다시 묻는다",
+  "lessons": [
+    {
+      "id": "en-surv-2-1",
+      "title": "다시 말해 주세요",
+      "items": [
+        {
+          "id": "en-p-sayagain",
+          "type": "vocab",
+          "term": "Sorry, could you say that again?",
+          "ko": "죄송한데, 다시 말씀해 주시겠어요?",
+          "phrase": true
+        },
+        {
+          "id": "en-p-slowly",
+          "type": "vocab",
+          "term": "Could you speak a little more slowly?",
+          "ko": "조금 더 천천히 말씀해 주시겠어요?",
+          "phrase": true
+        },
+        {
+          "id": "en-p-mean",
+          "type": "vocab",
+          "term": "What does that mean?",
+          "ko": "그게 무슨 뜻이에요?",
+          "phrase": true
+        },
+        {
+          "id": "en-p-spell",
+          "type": "vocab",
+          "term": "How do you spell that?",
+          "ko": "철자가 어떻게 되나요?",
+          "phrase": true
+        },
+        {
+          "id": "en-p-writedown",
+          "type": "vocab",
+          "term": "Could you write it down?",
+          "ko": "적어 주시겠어요?",
+          "phrase": true
+        },
+        {
+          "id": "en-p-letmecheck",
+          "type": "vocab",
+          "term": "Let me check.",
+          "ko": "확인해 볼게요.",
+          "phrase": true
+        },
+        {
+          "id": "en-g-could",
+          "type": "grammar",
+          "title": "Could you ~? — 정중한 부탁",
+          "body": "**Could you + 동사원형?** = «~해 주시겠어요?» 직장에서 가장 무난한 부탁이다.\n\n- **Can you** ~? — 편한 사이\n- **Could you** ~? — 정중(기본으로 쓰자)\n- **Would you mind** ~ing? — 아주 정중\n\n못 알아들었을 때 **What?**만 말하면 무례하게 들릴 수 있다. **Sorry?** 또는 **Sorry, could you say that again?**",
+          "examples": [
+            {
+              "t": "Could you send me the log file?",
+              "ko": "로그 파일을 보내 주시겠어요?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "못 알아들었는데 계속 물어봐도 돼요?",
+              "a": "된다. 현장에서 잘못 알아듣고 작업하는 것이 훨씬 위험하다. 들은 내용을 되풀이해 확인하는 것도 좋은 방법이다: **So you mean the exhaust line, right?**(배기 라인 말씀이시죠?)"
+            }
+          ]
+        },
+        {
+          "id": "en-b-slowly",
+          "type": "build",
+          "ko": "조금 더 천천히 말씀해 주시겠어요?",
+          "tiles": [
+            "Could",
+            "you",
+            "speak",
+            "a little",
+            "more",
+            "slowly?"
+          ],
+          "sep": " ",
+          "answer": "Could you speak a little more slowly?",
+          "extra": [
+            "fast"
+          ]
+        },
+        {
+          "id": "en-f-spell",
+          "type": "fill",
+          "text": "How do you ___ that?",
+          "answer": "spell",
+          "ko": "철자가 어떻게 되나요?",
+          "choices": [
+            "spell",
+            "say",
+            "write"
+          ]
+        },
+        {
+          "id": "en-s-again",
+          "type": "speak",
+          "text": "Sorry, could you say that again?",
+          "ko": "죄송한데, 다시 말씀해 주시겠어요?",
+          "tip": "could you는 «쿠쥬»처럼 이어서."
+        }
+      ]
+    },
+    {
+      "id": "en-surv-2-2",
+      "title": "부탁하고 알리기",
+      "items": [
+        {
+          "id": "en-p-moment",
+          "type": "vocab",
+          "term": "Just a moment, please.",
+          "ko": "잠시만요.",
+          "phrase": true
+        },
+        {
+          "id": "en-p-getback",
+          "type": "vocab",
+          "term": "I'll get back to you.",
+          "ko": "나중에 다시 연락드릴게요.",
+          "phrase": true
+        },
+        {
+          "id": "en-p-onmyway",
+          "type": "vocab",
+          "term": "I'm on my way.",
+          "ko": "가는 중이에요.",
+          "phrase": true
+        },
+        {
+          "id": "en-p-photo",
+          "type": "vocab",
+          "term": "Is it okay if I take a photo?",
+          "ko": "사진 찍어도 될까요?",
+          "phrase": true,
+          "note": "공장 안 촬영은 반드시 먼저 허락을"
+        },
+        {
+          "id": "en-p-helpme",
+          "type": "vocab",
+          "term": "Could you help me with this?",
+          "ko": "이것 좀 도와주시겠어요?",
+          "phrase": true
+        },
+        {
+          "id": "en-b-photo",
+          "type": "build",
+          "ko": "사진 찍어도 될까요?",
+          "tiles": [
+            "Is",
+            "it",
+            "okay",
+            "if",
+            "I",
+            "take",
+            "a",
+            "photo?"
+          ],
+          "sep": " ",
+          "answer": "Is it okay if I take a photo?",
+          "extra": [
+            "do"
+          ]
+        },
+        {
+          "id": "en-f-getback",
+          "type": "fill",
+          "text": "I'll get ___ to you.",
+          "answer": "back",
+          "ko": "나중에 다시 연락드릴게요.",
+          "choices": [
+            "back",
+            "out",
+            "up"
+          ]
+        },
+        {
+          "id": "en-l-onmyway",
+          "type": "listen",
+          "audio": "I'm on my way.",
+          "q": "들린 말의 뜻은?",
+          "choices": [
+            "가는 중이에요.",
+            "잠시만요.",
+            "확인해 볼게요."
+          ],
+          "answer": "가는 중이에요."
+        }
+      ]
+    }
+  ]
+}

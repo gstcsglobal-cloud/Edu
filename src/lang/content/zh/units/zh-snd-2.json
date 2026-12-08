@@ -1,0 +1,199 @@
+{
+  "id": "zh-snd-2",
+  "lang": "zh",
+  "stage": "zh-s1",
+  "title": "주음부호 1 — 입술·혀끝·목 소리",
+  "goal": "ㄅㄆㄇㄈ ㄉㄊㄋㄌ ㄍㄎㄏ 를 읽는다",
+  "tags": [
+    "TOCFL-A1"
+  ],
+  "lessons": [
+    {
+      "id": "zh-snd-2-0",
+      "title": "숨을 섞느냐 마느냐",
+      "items": [
+        {
+          "id": "zh-g-aspir",
+          "type": "grammar",
+          "title": "무기음 · 유기음",
+          "body": "중국어 자음은 **숨을 세게 내뿜느냐**로 짝을 이룬다.\n\n- ㄅ b · ㄉ d · ㄍ g — **숨 없이**(한국어 ㅃ·ㄸ·ㄲ에 가깝다)\n- ㄆ p · ㄊ t · ㄎ k — **숨을 세게**(ㅍ·ㅌ·ㅋ)\n\n병음 b·d·g를 영어처럼 목을 울리는 소리로 읽지 말자. 입 앞에 휴지를 대고 ㄆ에서만 휴지가 흔들리면 성공이다.",
+          "examples": [
+            {
+              "t": "爸爸",
+              "r": "bàba",
+              "ko": "아빠(숨 없이)"
+            },
+            {
+              "t": "怕",
+              "r": "pà",
+              "ko": "무서워하다(숨 세게)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh-snd-2-1",
+      "title": "ㄅㄆㄇㄈ",
+      "items": [
+        {
+          "id": "zh-z-b",
+          "type": "script",
+          "char": "ㄅ",
+          "answer": "b",
+          "ko": "ㅃ(숨을 거의 안 섞은 ㅂ)",
+          "mnemonic": "한자 包(쌀 포)의 바깥 획 勹 — 감싸는 모양",
+          "say": "玻",
+          "sayReading": "bō",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-p",
+          "type": "script",
+          "char": "ㄆ",
+          "answer": "p",
+          "ko": "ㅍ(숨을 세게)",
+          "mnemonic": "ㄅ 옆에 획을 하나 더 친 모양 — 입김을 «푸» 하고 세게",
+          "say": "坡",
+          "sayReading": "pō",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-m",
+          "type": "script",
+          "char": "ㄇ",
+          "answer": "m",
+          "ko": "ㅁ",
+          "mnemonic": "덮개 冖 — 입을 다문 모양, «ㅁ»",
+          "say": "摸",
+          "sayReading": "mō",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-f",
+          "type": "script",
+          "char": "ㄈ",
+          "answer": "f",
+          "ko": "f(윗니로 아랫입술을 살짝)",
+          "mnemonic": "상자 匚 — 한쪽이 열린 상자, 입술 사이로 바람 «f»",
+          "say": "佛",
+          "sayReading": "fó",
+          "set": "zhuyin"
+        }
+      ]
+    },
+    {
+      "id": "zh-snd-2-2",
+      "title": "ㄉㄊㄋㄌ",
+      "items": [
+        {
+          "id": "zh-z-d",
+          "type": "script",
+          "char": "ㄉ",
+          "answer": "d",
+          "ko": "ㄸ(숨 없는 ㄷ)",
+          "mnemonic": "칼 刀(도) 모양 — 칼날로 «딱»",
+          "say": "得",
+          "sayReading": "dé",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-t",
+          "type": "script",
+          "char": "ㄊ",
+          "answer": "t",
+          "ko": "ㅌ(숨을 세게)",
+          "mnemonic": "ㄉ에서 획이 바뀐 모양 — 숨을 «트»게",
+          "say": "特",
+          "sayReading": "tè",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-n",
+          "type": "script",
+          "char": "ㄋ",
+          "answer": "n",
+          "ko": "ㄴ",
+          "mnemonic": "한자 乃(내) 모양 — «ㄴ»",
+          "say": "訥",
+          "sayReading": "nè",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-l",
+          "type": "script",
+          "char": "ㄌ",
+          "answer": "l",
+          "ko": "ㄹ(혀끝을 윗잇몸에, L)",
+          "mnemonic": "힘 力(력) 모양 — «ㄹ»",
+          "say": "勒",
+          "sayReading": "lè",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-l-dt",
+          "type": "listen",
+          "audio": "特",
+          "q": "들린 첫소리는?",
+          "choices": [
+            "ㄉ d",
+            "ㄊ t"
+          ],
+          "answer": "ㄊ t",
+          "explain": "特 tè — 숨이 세게 나온다."
+        }
+      ]
+    },
+    {
+      "id": "zh-snd-2-3",
+      "title": "ㄍㄎㄏ",
+      "items": [
+        {
+          "id": "zh-z-g",
+          "type": "script",
+          "char": "ㄍ",
+          "answer": "g",
+          "ko": "ㄲ(숨 없는 ㄱ)",
+          "mnemonic": "두 번 꺾인 물길 — 목 안쪽 «ㄲ»",
+          "say": "哥",
+          "sayReading": "gē",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-k",
+          "type": "script",
+          "char": "ㄎ",
+          "answer": "k",
+          "ko": "ㅋ(숨을 세게)",
+          "mnemonic": "ㄍ 위에 뚜껑 — 숨을 세게 «ㅋ»",
+          "say": "科",
+          "sayReading": "kē",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-h",
+          "type": "script",
+          "char": "ㄏ",
+          "answer": "h",
+          "ko": "ㅎ(목 안쪽을 긁듯이)",
+          "mnemonic": "언덕 厂(엄) 모양 — 언덕에서 «허»",
+          "say": "喝",
+          "sayReading": "hē",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-l-gk",
+          "type": "listen",
+          "audio": "哥",
+          "q": "들린 첫소리는?",
+          "choices": [
+            "ㄍ g",
+            "ㄎ k"
+          ],
+          "answer": "ㄍ g",
+          "explain": "哥 gē — 숨 없는 ㄲ에 가깝다."
+        }
+      ]
+    }
+  ]
+}

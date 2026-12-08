@@ -1,0 +1,243 @@
+{
+  "id": "zh-gram-1",
+  "lang": "zh",
+  "stage": "zh-s3",
+  "title": "是 · 不是 · 嗎",
+  "goal": "«저는 ~입니다», «~입니까?»로 소개하고 묻는다",
+  "tags": [
+    "TOCFL-A1"
+  ],
+  "lessons": [
+    {
+      "id": "zh-gram-1-1",
+      "title": "我是韓國人",
+      "items": [
+        {
+          "id": "zh-g-shi",
+          "type": "grammar",
+          "title": "A 是 B — «A는 B이다»",
+          "body": "중국어 기본 어순은 **주어 + 동사 + 목적어**(영어와 같다).\n\n- 我**是**韓國人。 저는 한국인입니다.\n- 부정: 我**不是**台灣人。(bú shì)\n- 질문: 你是工程師**嗎**？ — 문장 끝에 **嗎**(ma)만 붙인다.\n\n동사 꼴은 사람·시제에 따라 **바뀌지 않는다**. 是는 언제나 是다.",
+          "examples": [
+            {
+              "t": "我是韓國人。",
+              "r": "wǒ shì Hánguó rén.",
+              "ko": "저는 한국인입니다."
+            },
+            {
+              "t": "他不是工程師。",
+              "r": "tā bú shì gōngchéngshī.",
+              "ko": "그는 엔지니어가 아닙니다."
+            },
+            {
+              "t": "你是台灣人嗎？",
+              "r": "nǐ shì Táiwān rén ma?",
+              "ko": "당신은 대만 사람입니까?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "嗎 말고 묻는 방법이 또 있어요?",
+              "a": "**是不是**처럼 긍정과 부정을 나란히 놓아도 질문이 된다: 你是不是工程師？(엔지니어 맞아요?) 嗎보다 «맞죠?» 하고 확인하는 느낌이 조금 더 있다. 이때는 嗎를 붙이지 않는다."
+            }
+          ]
+        },
+        {
+          "id": "zh-v-shi",
+          "type": "vocab",
+          "term": "是",
+          "reading": "shì",
+          "ko": "~이다",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-v-hanguoren",
+          "type": "vocab",
+          "term": "韓國人",
+          "reading": "Hánguó rén",
+          "ko": "한국인",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-v-taiwanren",
+          "type": "vocab",
+          "term": "台灣人",
+          "reading": "Táiwān rén",
+          "ko": "대만 사람",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-v-gongchengshi",
+          "type": "vocab",
+          "term": "工程師",
+          "reading": "gōngchéngshī",
+          "ko": "엔지니어",
+          "tags": [
+            "TOCFL-A2"
+          ]
+        },
+        {
+          "id": "zh-v-women",
+          "type": "vocab",
+          "term": "我們",
+          "reading": "wǒmen",
+          "ko": "우리",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-v-ma",
+          "type": "vocab",
+          "term": "嗎",
+          "reading": "ma",
+          "ko": "~입니까?(질문 끝말)",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-b-shi",
+          "type": "build",
+          "ko": "저는 한국인입니다.",
+          "tiles": [
+            "我",
+            "是",
+            "韓國人"
+          ],
+          "sep": "",
+          "answer": "我是韓國人",
+          "extra": [
+            "嗎"
+          ],
+          "reading": "wǒ shì Hánguó rén"
+        },
+        {
+          "id": "zh-b-ma",
+          "type": "build",
+          "ko": "당신은 엔지니어입니까?",
+          "tiles": [
+            "你",
+            "是",
+            "工程師",
+            "嗎"
+          ],
+          "sep": "",
+          "answer": "你是工程師嗎",
+          "extra": [
+            "不"
+          ],
+          "reading": "nǐ shì gōngchéngshī ma"
+        },
+        {
+          "id": "zh-f-bushi",
+          "type": "fill",
+          "text": "我___台灣人。(아닙니다)",
+          "answer": "不是",
+          "ko": "저는 대만 사람이 아닙니다.",
+          "choices": [
+            "不是",
+            "是",
+            "嗎"
+          ],
+          "reading": "bú shì"
+        }
+      ]
+    },
+    {
+      "id": "zh-gram-1-2",
+      "title": "이름 말하기",
+      "items": [
+        {
+          "id": "zh-v-jiao",
+          "type": "vocab",
+          "term": "叫",
+          "reading": "jiào",
+          "ko": "(이름을) ~라고 하다",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-v-shenme",
+          "type": "vocab",
+          "term": "什麼",
+          "reading": "shénme",
+          "ko": "무엇, 무슨",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-v-mingzi",
+          "type": "vocab",
+          "term": "名字",
+          "reading": "míngzì",
+          "ko": "이름",
+          "tags": [
+            "TOCFL-A1"
+          ],
+          "note": "대만 발음 míngzì (본토 míngzi)"
+        },
+        {
+          "id": "zh-v-xing",
+          "type": "vocab",
+          "term": "姓",
+          "reading": "xìng",
+          "ko": "성이 ~이다",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-g-shenme",
+          "type": "grammar",
+          "title": "의문사는 «그 자리»에",
+          "body": "중국어는 묻는 말을 **답이 들어갈 자리에 그대로** 둔다.\n\n- 你叫**什麼**名字？ — 我叫 **(이름)**。\n- 你姓**什麼**？ — 我姓**金**。\n\n의문사(什麼·哪裡·多少)가 있으면 끝에 嗎를 붙이지 않는다.",
+          "examples": [
+            {
+              "t": "你叫什麼名字？",
+              "r": "nǐ jiào shénme míngzì?",
+              "ko": "이름이 뭐예요?"
+            }
+          ]
+        },
+        {
+          "id": "zh-b-mingzi",
+          "type": "build",
+          "ko": "이름이 뭐예요?",
+          "tiles": [
+            "你",
+            "叫",
+            "什麼",
+            "名字"
+          ],
+          "sep": "",
+          "answer": "你叫什麼名字",
+          "extra": [
+            "嗎"
+          ],
+          "reading": "nǐ jiào shénme míngzì"
+        },
+        {
+          "id": "zh-r-xing",
+          "type": "read",
+          "prompt": "我姓金。",
+          "q": "뜻은?",
+          "choices": [
+            "제 성은 김입니다.",
+            "저는 김을 좋아합니다.",
+            "저는 한국인입니다."
+          ],
+          "answer": "제 성은 김입니다.",
+          "reading": "wǒ xìng Jīn."
+        }
+      ]
+    }
+  ]
+}

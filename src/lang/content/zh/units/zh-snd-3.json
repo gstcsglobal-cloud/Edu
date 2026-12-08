@@ -1,0 +1,196 @@
+{
+  "id": "zh-snd-3",
+  "lang": "zh",
+  "stage": "zh-s1",
+  "title": "주음부호 2 — 혀 앞·혀 말기·잇소리",
+  "goal": "ㄐㄑㄒ ㄓㄔㄕㄖ ㄗㄘㄙ 를 구별한다",
+  "tags": [
+    "TOCFL-A1"
+  ],
+  "lessons": [
+    {
+      "id": "zh-snd-3-0",
+      "title": "세 가지 혀 자리",
+      "items": [
+        {
+          "id": "zh-g-tongue",
+          "type": "grammar",
+          "title": "ㄐ조 · ㄓ조 · ㄗ조",
+          "body": "세 무리는 **혀의 자리**가 다르다.\n\n- **ㄐㄑㄒ (j q x)** — 혀끝을 **아랫니 뒤**에 두고 혓바닥으로: 지·치·시\n- **ㄓㄔㄕㄖ (zh ch sh r)** — 혀끝을 **말아 올려** 입천장 앞쪽에: 즈·츠·스·르\n- **ㄗㄘㄙ (z c s)** — 혀끝을 **윗니 뒤**에 붙여: 쯔·츠·쓰\n\n대만에서는 혀 말기(ㄓ조)를 본토보다 **약하게** 하는 사람이 많아 ㄗ조처럼 들리기도 한다. 듣기는 둘 다 익히고, 말하기는 또렷하게 구별해 두자.",
+          "examples": [
+            {
+              "t": "知道",
+              "r": "zhīdào",
+              "ko": "알다"
+            },
+            {
+              "t": "自己",
+              "r": "zìjǐ",
+              "ko": "자기"
+            }
+          ],
+          "whys": [
+            {
+              "q": "병음 zhi·zi의 i는 «이»가 아니에요?",
+              "a": "맞다, **아니다**. zhi·chi·shi·ri·zi·ci·si의 i는 «이»가 아니라 혀 자리를 그대로 둔 채 내는 **«으»** 비슷한 소리다. 주음부호에서는 아예 모음을 적지 않는다(知 = ㄓ). 그래서 주음부호가 이 부분은 더 정직하다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh-snd-3-1",
+      "title": "ㄐㄑㄒ",
+      "items": [
+        {
+          "id": "zh-z-j",
+          "type": "script",
+          "char": "ㄐ",
+          "answer": "j",
+          "ko": "ㅈ(혀를 아랫니 뒤에)",
+          "mnemonic": "넝쿨처럼 얽힌 모양 — «지»",
+          "say": "基",
+          "sayReading": "jī",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-q",
+          "type": "script",
+          "char": "ㄑ",
+          "answer": "q",
+          "ko": "ㅊ(혀를 아랫니 뒤에, 숨 세게)",
+          "mnemonic": "꺾쇠 < 모양 — «치»",
+          "say": "欺",
+          "sayReading": "qī",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-x",
+          "type": "script",
+          "char": "ㄒ",
+          "answer": "x",
+          "ko": "시(혀를 아랫니 뒤에)",
+          "mnemonic": "T를 뒤집은 모양 — 아래 下(하) — «시»",
+          "say": "希",
+          "sayReading": "xī",
+          "set": "zhuyin"
+        }
+      ]
+    },
+    {
+      "id": "zh-snd-3-2",
+      "title": "ㄓㄔㄕㄖ",
+      "items": [
+        {
+          "id": "zh-z-zh",
+          "type": "script",
+          "char": "ㄓ",
+          "answer": "zh",
+          "ko": "즈(혀를 말아 올려)",
+          "mnemonic": "한자 之(지)의 옛 모양 — «즈»",
+          "say": "知",
+          "sayReading": "zhī",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-ch",
+          "type": "script",
+          "char": "ㄔ",
+          "answer": "ch",
+          "ko": "츠(혀를 말아 올려, 숨 세게)",
+          "mnemonic": "조금 걸을 彳(척) — «츠»",
+          "say": "吃",
+          "sayReading": "chī",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-sh",
+          "type": "script",
+          "char": "ㄕ",
+          "answer": "sh",
+          "ko": "스(혀를 말아 올려)",
+          "mnemonic": "주검 尸(시) — «스»",
+          "say": "詩",
+          "sayReading": "shī",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-r",
+          "type": "script",
+          "char": "ㄖ",
+          "answer": "r",
+          "ko": "르(혀를 말아 올려 울리게)",
+          "mnemonic": "해 日(일) — 혀를 만 «르»",
+          "say": "日",
+          "sayReading": "rì",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-l-shs",
+          "type": "listen",
+          "audio": "詩",
+          "q": "들린 첫소리는?",
+          "choices": [
+            "ㄕ sh",
+            "ㄙ s",
+            "ㄒ x"
+          ],
+          "answer": "ㄕ sh",
+          "explain": "詩 shī — 혀를 말아 올린 «스»."
+        }
+      ]
+    },
+    {
+      "id": "zh-snd-3-3",
+      "title": "ㄗㄘㄙ",
+      "items": [
+        {
+          "id": "zh-z-z",
+          "type": "script",
+          "char": "ㄗ",
+          "answer": "z",
+          "ko": "ㅉ(혀끝을 윗니 뒤에)",
+          "mnemonic": "마디 卩(절) 모양 — «쯔»",
+          "say": "資",
+          "sayReading": "zī",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-c",
+          "type": "script",
+          "char": "ㄘ",
+          "answer": "c",
+          "ko": "ㅊ(혀끝을 윗니 뒤에, 숨 세게)",
+          "mnemonic": "ㄗ 비슷한 모양에 획 하나 — 숨을 더 «츠»",
+          "say": "次",
+          "sayReading": "cì",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-s",
+          "type": "script",
+          "char": "ㄙ",
+          "answer": "s",
+          "ko": "ㅆ(혀끝을 윗니 뒤에)",
+          "mnemonic": "사사로울 厶(사) — «쓰»",
+          "say": "思",
+          "sayReading": "sī",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-l-sx",
+          "type": "listen",
+          "audio": "思",
+          "q": "들린 첫소리는?",
+          "choices": [
+            "ㄙ s",
+            "ㄕ sh",
+            "ㄒ x"
+          ],
+          "answer": "ㄙ s",
+          "explain": "思 sī — 혀끝을 윗니 뒤에 댄 «쓰»."
+        }
+      ]
+    }
+  ]
+}

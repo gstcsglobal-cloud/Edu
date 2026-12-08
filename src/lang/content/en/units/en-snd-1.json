@@ -1,0 +1,176 @@
+{
+  "id": "en-snd-1",
+  "lang": "en",
+  "stage": "en-s1",
+  "title": "발음 1 — R과 L",
+  "goal": "right/light, correct/collect를 듣고 구별한다",
+  "lessons": [
+    {
+      "id": "en-snd-1-1",
+      "title": "혀가 닿느냐 마느냐",
+      "items": [
+        {
+          "id": "en-g-rl",
+          "type": "grammar",
+          "title": "R은 «안 닿고», L은 «닿는다»",
+          "body": "한국어 «ㄹ» 하나가 영어에서는 둘로 갈린다.\n\n- **L** — 혀끝을 **윗니 뒤 잇몸에 꾹 붙인 채** 소리를 낸다. light는 «(을)라잇».\n- **R** — 혀끝을 **어디에도 대지 않고** 뒤로 살짝 말며, 입술을 «우» 하듯 내민다. right는 «(우)롸잇».\n\n연습법: L은 «을라», R은 «우롸»처럼 앞에 작은 소리를 붙여 시작해 보자.",
+          "examples": [
+            {
+              "t": "Please collect the samples.",
+              "ko": "샘플을 모아 주세요. (collect = 모으다)"
+            },
+            {
+              "t": "That is correct.",
+              "ko": "맞습니다. (correct = 맞는)"
+            }
+          ],
+          "whys": [
+            {
+              "q": "R·L을 틀리면 정말 못 알아들어요?",
+              "a": "문맥이 도와주는 경우가 많지만, **collect / correct**, **lead / read**, **fly / fry**처럼 둘 다 말이 되는 경우에는 오해가 생긴다. 숫자·부품 이름처럼 문맥이 없는 말에서 특히 조심하자. 자신 없으면 철자를 불러 주는 것(R as in Romeo)이 확실하다."
+            }
+          ]
+        },
+        {
+          "id": "en-l-light",
+          "type": "listen",
+          "audio": "light",
+          "q": "들린 낱말은?",
+          "choices": [
+            "light",
+            "right"
+          ],
+          "answer": "light",
+          "explain": "light — 혀끝이 잇몸에 닿는 L."
+        },
+        {
+          "id": "en-l-right",
+          "type": "listen",
+          "audio": "right",
+          "q": "들린 낱말은?",
+          "choices": [
+            "light",
+            "right"
+          ],
+          "answer": "right",
+          "explain": "right — 혀가 어디에도 닿지 않는 R."
+        },
+        {
+          "id": "en-l-correct",
+          "type": "listen",
+          "audio": "correct",
+          "q": "들린 낱말은?",
+          "choices": [
+            "collect",
+            "correct"
+          ],
+          "answer": "correct",
+          "explain": "correct(맞는) — 가운데가 R."
+        },
+        {
+          "id": "en-l-play",
+          "type": "listen",
+          "audio": "play",
+          "q": "들린 낱말은?",
+          "choices": [
+            "play",
+            "pray"
+          ],
+          "answer": "play",
+          "explain": "play(놀다·재생) — L."
+        },
+        {
+          "id": "en-l-grass",
+          "type": "listen",
+          "audio": "grass",
+          "q": "들린 낱말은?",
+          "choices": [
+            "glass",
+            "grass"
+          ],
+          "answer": "grass",
+          "explain": "grass(풀) — R."
+        },
+        {
+          "id": "en-l-lock",
+          "type": "listen",
+          "audio": "lock",
+          "q": "들린 낱말은?",
+          "choices": [
+            "lock",
+            "rock"
+          ],
+          "answer": "lock",
+          "explain": "lock(잠그다) — L. 현장의 lockout(잠금 조치)에 나온다."
+        }
+      ]
+    },
+    {
+      "id": "en-snd-1-2",
+      "title": "R·L이 든 현장 낱말",
+      "items": [
+        {
+          "id": "en-v-leak",
+          "type": "vocab",
+          "term": "leak",
+          "reading": "/liːk/",
+          "ko": "누설, 새다",
+          "ex": {
+            "t": "There is a leak in the line.",
+            "ko": "배관에 누설이 있습니다."
+          }
+        },
+        {
+          "id": "en-v-line",
+          "type": "vocab",
+          "term": "line",
+          "reading": "/laɪn/",
+          "ko": "배관(라인), 줄",
+          "ex": {
+            "t": "Check the exhaust line.",
+            "ko": "배기 라인을 확인하세요."
+          }
+        },
+        {
+          "id": "en-v-replace",
+          "type": "vocab",
+          "term": "replace",
+          "reading": "/rɪˈpleɪs/",
+          "ko": "교체하다",
+          "ex": {
+            "t": "We need to replace the filter.",
+            "ko": "필터를 교체해야 합니다."
+          }
+        },
+        {
+          "id": "en-v-alarm",
+          "type": "vocab",
+          "term": "alarm",
+          "reading": "/əˈlɑːrm/",
+          "ko": "알람, 경보",
+          "ex": {
+            "t": "The alarm went off.",
+            "ko": "알람이 울렸습니다."
+          }
+        },
+        {
+          "id": "en-v-rate",
+          "type": "vocab",
+          "term": "flow rate",
+          "ko": "유량",
+          "ex": {
+            "t": "The flow rate is too low.",
+            "ko": "유량이 너무 낮습니다."
+          }
+        },
+        {
+          "id": "en-s-rl",
+          "type": "speak",
+          "text": "The flow rate is really low.",
+          "ko": "유량이 정말 낮습니다.",
+          "tip": "flow(L) · rate(R) · really(R…L) · low(L). 천천히, 혀끝이 닿는지 느끼며."
+        }
+      ]
+    }
+  ]
+}

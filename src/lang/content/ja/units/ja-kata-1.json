@@ -1,0 +1,218 @@
+{
+  "id": "ja-kata-1",
+  "lang": "ja",
+  "stage": "ja-s1",
+  "title": "가타카나 1 — ア·カ·サ·タ행",
+  "goal": "가타카나 20자를 읽는다",
+  "tags": [
+    "JLPT-N5"
+  ],
+  "lessons": [
+    {
+      "id": "ja-kata-1-1",
+      "title": "ア행 · カ행",
+      "items": [
+        {
+          "id": "ja-k-a",
+          "type": "script",
+          "char": "ア",
+          "answer": "a",
+          "ko": "아",
+          "mnemonic": "도끼날 모양 — «아!» 조심",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-i",
+          "type": "script",
+          "char": "イ",
+          "answer": "i",
+          "ko": "이",
+          "mnemonic": "사람 인(亻) 변 — «이» 사람",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-u",
+          "type": "script",
+          "char": "ウ",
+          "answer": "u",
+          "ko": "우",
+          "mnemonic": "う 위에 지붕 — 지붕 위 «우»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-e",
+          "type": "script",
+          "char": "エ",
+          "answer": "e",
+          "ko": "에",
+          "mnemonic": "I자 강철 빔 — 공구 «에»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-o",
+          "type": "script",
+          "char": "オ",
+          "answer": "o",
+          "ko": "오",
+          "mnemonic": "팔을 벌린 오페라 가수 — «오»~",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-ka",
+          "type": "script",
+          "char": "カ",
+          "answer": "ka",
+          "ko": "카/가",
+          "mnemonic": "한자 力(힘 력)과 같은 모양 — «카»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-ki",
+          "type": "script",
+          "char": "キ",
+          "answer": "ki",
+          "ko": "키/기",
+          "mnemonic": "き에서 아래 고리를 뺀 열쇠 — «키»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-ku",
+          "type": "script",
+          "char": "ク",
+          "answer": "ku",
+          "ko": "쿠/구",
+          "mnemonic": "꺾인 부리, 위를 덮는다(ケ와 구별)",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-ke",
+          "type": "script",
+          "char": "ケ",
+          "answer": "ke",
+          "ko": "케/게",
+          "mnemonic": "케이크를 비스듬히 자르는 칼",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-ko",
+          "type": "script",
+          "char": "コ",
+          "answer": "ko",
+          "ko": "코/고",
+          "mnemonic": "꺾인 모서리 — «코»너",
+          "set": "kata"
+        }
+      ]
+    },
+    {
+      "id": "ja-kata-1-2",
+      "title": "サ행 · タ행 — シ와 ツ 구별",
+      "items": [
+        {
+          "id": "ja-k-sa",
+          "type": "script",
+          "char": "サ",
+          "answer": "sa",
+          "ko": "사",
+          "mnemonic": "세로 두 줄을 가로로 꿴 모양 — «사»다리",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-shi",
+          "type": "script",
+          "char": "シ",
+          "answer": "shi",
+          "ko": "시",
+          "mnemonic": "점 둘이 왼쪽에서, 긴 획은 아래→위로 삐침(ツ와 구별)",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-su",
+          "type": "script",
+          "char": "ス",
+          "answer": "su",
+          "ko": "스",
+          "mnemonic": "다리를 벌린 스키 선수 — «스»키",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-se",
+          "type": "script",
+          "char": "セ",
+          "answer": "se",
+          "ko": "세",
+          "mnemonic": "せ를 각지게 — «세»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-so",
+          "type": "script",
+          "char": "ソ",
+          "answer": "so",
+          "ko": "소",
+          "mnemonic": "점 둘 중 짧은 점이 위에서, 획은 위→아래(ン과 구별)",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-ta",
+          "type": "script",
+          "char": "タ",
+          "answer": "ta",
+          "ko": "타/다",
+          "mnemonic": "한자 夕(저녁 석)과 닮음 — «타»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-chi",
+          "type": "script",
+          "char": "チ",
+          "answer": "chi",
+          "ko": "치/지",
+          "mnemonic": "한자 千(일천 천)과 닮음 — «치»",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-tsu",
+          "type": "script",
+          "char": "ツ",
+          "answer": "tsu",
+          "ko": "츠(쯔)",
+          "mnemonic": "점 둘이 위에서, 긴 획도 위→아래로 내리긋는다(シ와 구별)",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-te",
+          "type": "script",
+          "char": "テ",
+          "answer": "te",
+          "ko": "테/데",
+          "mnemonic": "텔레비전 안테나 — «테»레비",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-to",
+          "type": "script",
+          "char": "ト",
+          "answer": "to",
+          "ko": "토/도",
+          "mnemonic": "세로줄에 점 하나 — «토»마토 꼭지",
+          "set": "kata"
+        },
+        {
+          "id": "ja-k-r-shitsu",
+          "type": "read",
+          "prompt": "シ",
+          "q": "이 글자는?",
+          "choices": [
+            "shi",
+            "tsu",
+            "so",
+            "n"
+          ],
+          "answer": "shi",
+          "explain": "シ: 점이 왼쪽에 나란하고 긴 획이 아래에서 위로. ツ: 점이 위에 나란하고 긴 획이 위에서 아래로."
+        }
+      ]
+    }
+  ]
+}

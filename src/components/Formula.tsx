@@ -28,11 +28,18 @@ export function Formula({ text, className }: { text: string; className?: string 
 }
 
 const ELEMENTS = new Set(
-  'H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Ti Cr Mn Fe Co Ni Cu Zn Br Kr Ag Sn I Xe Pt Au Hg Pb'.split(' '),
+  'H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Ti Cr Mn Fe Co Ni Cu Zn Br Kr Ag Sn I Xe Pt Au Hg Pb W As Ga Ge Ta Hf Zr Mo Ti Ru Co'.split(' '),
 );
 
+// 원소기호+숫자처럼 생겼지만 화학식이 아닌 기술 용어(계측의 백금 측온저항체 등) — 아래첨자로 내리지 않는다.
+const NOT_CHEM = new Set(['H6', 'H7', 'H8', 'H9', 'H10', 'H11', 'Pt100', 'Pt500', 'Pt1000', 'Ni100', 'Ni120', 'Ni1000', 'Cu10', 'Cu50', 'Cu100']);
+
 /** 본문용: 원소기호+숫자로만 된 낱말인지(숫자 하나 이상, 첫 숫자가 0 아님). */
-function isChemToken(tok: string): boolean {
+// 강의 번호(IN10·SF12 등)는 원소기호처럼 보여도 화학식이 아니다 — 두 글자 접두어 + 두 자리 숫자.
+const LESSON_ID = /^(?:MA|EL|IN|FL|TH|MD|DR|MT|SE|SF|MN)\d{2}$/;
+
+export function isChemToken(tok: string): boolean {
+  if (NOT_CHEM.has(tok) || LESSON_ID.test(tok)) return false;
   if (!/\d/.test(tok) || !/^(?:[A-Z][a-z]?\d*|\(|\)\d*)+$/.test(tok)) return false;
   const parts = tok.match(/[A-Z][a-z]?|\d+/g) ?? [];
   for (const p of parts) {

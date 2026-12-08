@@ -1,0 +1,158 @@
+{
+  "id": "en-snd-2",
+  "lang": "en",
+  "stage": "en-s1",
+  "title": "발음 2 — F와 P, V와 B",
+  "goal": "fan/pan, vest/best를 구별한다",
+  "lessons": [
+    {
+      "id": "en-snd-2-1",
+      "title": "입술과 이",
+      "items": [
+        {
+          "id": "en-g-fv",
+          "type": "grammar",
+          "title": "F·V는 «윗니로 아랫입술»",
+          "body": "한국어에는 F·V 소리가 없어서 ㅍ·ㅂ으로 바꿔 말하기 쉽다.\n\n- **F** — 윗니를 아랫입술에 살짝 얹고 바람을 «ㅎ» 하듯 내보낸다. 입술끼리 닿지 않는다.\n- **V** — F와 같은 자리에서 **목을 울린다**(부르르 떨림).\n- **P·B** — 두 입술을 붙였다 터뜨린다.\n\nfilter를 «필터», valve를 «밸브»로 말하면 현지인은 pilter·balve로 듣는다.",
+          "examples": [
+            {
+              "t": "Turn off the fan.",
+              "ko": "팬을 끄세요."
+            },
+            {
+              "t": "Close the valve.",
+              "ko": "밸브를 닫으세요."
+            }
+          ]
+        },
+        {
+          "id": "en-l-fan",
+          "type": "listen",
+          "audio": "fan",
+          "q": "들린 낱말은?",
+          "choices": [
+            "fan",
+            "pan"
+          ],
+          "answer": "fan",
+          "explain": "fan — 윗니가 아랫입술에 닿는 F."
+        },
+        {
+          "id": "en-l-coffee",
+          "type": "listen",
+          "audio": "coffee",
+          "q": "들린 낱말은?",
+          "choices": [
+            "coffee",
+            "copy"
+          ],
+          "answer": "coffee",
+          "explain": "coffee — 가운데가 F."
+        },
+        {
+          "id": "en-l-file",
+          "type": "listen",
+          "audio": "file",
+          "q": "들린 낱말은?",
+          "choices": [
+            "file",
+            "pile"
+          ],
+          "answer": "file",
+          "explain": "file(파일) — F."
+        },
+        {
+          "id": "en-l-vest",
+          "type": "listen",
+          "audio": "vest",
+          "q": "들린 낱말은?",
+          "choices": [
+            "best",
+            "vest"
+          ],
+          "answer": "vest",
+          "explain": "vest(조끼) — 떨리는 V."
+        },
+        {
+          "id": "en-l-very",
+          "type": "listen",
+          "audio": "very",
+          "q": "들린 낱말은?",
+          "choices": [
+            "berry",
+            "very"
+          ],
+          "answer": "very",
+          "explain": "very — V."
+        },
+        {
+          "id": "en-l-vent",
+          "type": "listen",
+          "audio": "vent",
+          "q": "들린 낱말은?",
+          "choices": [
+            "bent",
+            "vent"
+          ],
+          "answer": "vent",
+          "explain": "vent(배기구) — V."
+        }
+      ]
+    },
+    {
+      "id": "en-snd-2-2",
+      "title": "F·V가 든 현장 낱말",
+      "items": [
+        {
+          "id": "en-v-filter",
+          "type": "vocab",
+          "term": "filter",
+          "reading": "/ˈfɪltɚ/",
+          "ko": "필터"
+        },
+        {
+          "id": "en-v-valve",
+          "type": "vocab",
+          "term": "valve",
+          "reading": "/vælv/",
+          "ko": "밸브"
+        },
+        {
+          "id": "en-v-vacuum",
+          "type": "vocab",
+          "term": "vacuum",
+          "reading": "/ˈvækjuːm/",
+          "ko": "진공"
+        },
+        {
+          "id": "en-v-pump",
+          "type": "vocab",
+          "term": "pump",
+          "reading": "/pʌmp/",
+          "ko": "펌프"
+        },
+        {
+          "id": "en-v-vent",
+          "type": "vocab",
+          "term": "vent",
+          "reading": "/vɛnt/",
+          "ko": "배기구, (가스를) 빼다"
+        },
+        {
+          "id": "en-v-fault",
+          "type": "vocab",
+          "term": "fault",
+          "reading": "/fɔːlt/",
+          "ko": "고장, 결함"
+        },
+        {
+          "id": "en-s-fv",
+          "type": "speak",
+          "text": "Please verify the vacuum valve.",
+          "ko": "진공 밸브를 확인해 주세요.",
+          "tip": "verify·vacuum·valve의 V는 모두 윗니를 아랫입술에."
+        }
+      ]
+    }
+  ]
+}

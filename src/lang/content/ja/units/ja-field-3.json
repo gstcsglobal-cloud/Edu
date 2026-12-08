@@ -1,0 +1,292 @@
+{
+  "id": "ja-field-3",
+  "lang": "ja",
+  "stage": "ja-field",
+  "title": "현장 3 — 설비 용어",
+  "goal": "배기·배관·누설·정지·점검을 말한다",
+  "lessons": [
+    {
+      "id": "ja-field-3-1",
+      "title": "설비와 배관",
+      "items": [
+        {
+          "id": "ja-f-setsubi",
+          "type": "vocab",
+          "term": "設備",
+          "reading": "せつび",
+          "ko": "설비",
+          "tags": [
+            "JLPT-N3"
+          ]
+        },
+        {
+          "id": "ja-f-souchi",
+          "type": "vocab",
+          "term": "装置",
+          "reading": "そうち",
+          "ko": "장치"
+        },
+        {
+          "id": "ja-f-haigasu",
+          "type": "vocab",
+          "term": "排ガス",
+          "reading": "はいガス",
+          "ko": "배기가스"
+        },
+        {
+          "id": "ja-f-haiki",
+          "type": "vocab",
+          "term": "排気",
+          "reading": "はいき",
+          "ko": "배기"
+        },
+        {
+          "id": "ja-f-haikan",
+          "type": "vocab",
+          "term": "配管",
+          "reading": "はいかん",
+          "ko": "배관"
+        },
+        {
+          "id": "ja-f-more",
+          "type": "vocab",
+          "term": "漏れ",
+          "reading": "もれ",
+          "ko": "누설(샘)",
+          "ex": {
+            "t": "ガス漏れがあります。",
+            "r": "ガスもれがあります。",
+            "ko": "가스 누설이 있습니다."
+          }
+        },
+        {
+          "id": "ja-f-reikyakusui",
+          "type": "vocab",
+          "term": "冷却水",
+          "reading": "れいきゃくすい",
+          "ko": "냉각수"
+        },
+        {
+          "id": "ja-f-dengen",
+          "type": "vocab",
+          "term": "電源",
+          "reading": "でんげん",
+          "ko": "전원"
+        },
+        {
+          "id": "ja-r-haikan",
+          "type": "read",
+          "prompt": "配管",
+          "q": "뜻은?",
+          "choices": [
+            "배관",
+            "배기",
+            "배선"
+          ],
+          "answer": "배관",
+          "reading": "はいかん"
+        },
+        {
+          "id": "ja-r-haigasu",
+          "type": "read",
+          "prompt": "排ガス",
+          "q": "뜻은?",
+          "choices": [
+            "배기가스",
+            "가스 누설",
+            "냉각수"
+          ],
+          "answer": "배기가스",
+          "reading": "はいガス"
+        }
+      ]
+    },
+    {
+      "id": "ja-field-3-2",
+      "title": "정지·점검·이상",
+      "items": [
+        {
+          "id": "ja-f-teishi",
+          "type": "vocab",
+          "term": "停止",
+          "reading": "ていし",
+          "ko": "정지",
+          "ex": {
+            "t": "装置を停止してください。",
+            "r": "そうちをていししてください。",
+            "ko": "장치를 정지해 주세요."
+          }
+        },
+        {
+          "id": "ja-f-tenken",
+          "type": "vocab",
+          "term": "点検",
+          "reading": "てんけん",
+          "ko": "점검",
+          "tags": [
+            "JLPT-N3"
+          ]
+        },
+        {
+          "id": "ja-f-koukan",
+          "type": "vocab",
+          "term": "交換",
+          "reading": "こうかん",
+          "ko": "교환",
+          "tags": [
+            "JLPT-N3"
+          ]
+        },
+        {
+          "id": "ja-f-ijou",
+          "type": "vocab",
+          "term": "異常",
+          "reading": "いじょう",
+          "ko": "이상(문제)"
+        },
+        {
+          "id": "ja-f-keihou",
+          "type": "vocab",
+          "term": "警報",
+          "reading": "けいほう",
+          "ko": "경보"
+        },
+        {
+          "id": "ja-f-atsuryoku",
+          "type": "vocab",
+          "term": "圧力",
+          "reading": "あつりょく",
+          "ko": "압력"
+        },
+        {
+          "id": "ja-f-ondo",
+          "type": "vocab",
+          "term": "温度",
+          "reading": "おんど",
+          "ko": "온도",
+          "tags": [
+            "JLPT-N3"
+          ]
+        },
+        {
+          "id": "ja-f-ryuuryou",
+          "type": "vocab",
+          "term": "流量",
+          "reading": "りゅうりょう",
+          "ko": "유량"
+        },
+        {
+          "id": "ja-f-fukkyuu",
+          "type": "vocab",
+          "term": "復旧",
+          "reading": "ふっきゅう",
+          "ko": "복구"
+        },
+        {
+          "id": "ja-b-more",
+          "type": "build",
+          "ko": "배관에서 가스가 새고 있습니다.",
+          "tiles": [
+            "配管から",
+            "ガスが",
+            "漏れて",
+            "います"
+          ],
+          "sep": "",
+          "answer": "配管からガスが漏れています",
+          "extra": [
+            "止めて"
+          ],
+          "reading": "はいかんからガスがもれています"
+        },
+        {
+          "id": "ja-b-teishi",
+          "type": "build",
+          "ko": "장치를 정지해 주세요.",
+          "tiles": [
+            "装置を",
+            "停止して",
+            "ください"
+          ],
+          "sep": "",
+          "answer": "装置を停止してください",
+          "extra": [
+            "点検"
+          ],
+          "reading": "そうちをていししてください"
+        },
+        {
+          "id": "ja-f-tenken2",
+          "type": "fill",
+          "text": "___は何時からですか。(점검)",
+          "answer": "点検",
+          "ko": "점검은 몇 시부터입니까?",
+          "choices": [
+            "点検",
+            "停止",
+            "交換"
+          ],
+          "reading": "てんけん"
+        },
+        {
+          "id": "ja-f-atsu",
+          "type": "fill",
+          "text": "___が高いです。(압력)",
+          "answer": "圧力",
+          "ko": "압력이 높습니다.",
+          "choices": [
+            "圧力",
+            "温度",
+            "流量"
+          ],
+          "reading": "あつりょく"
+        },
+        {
+          "id": "ja-s-arm",
+          "type": "speak",
+          "text": "アラームが出ています。圧力が高いです。",
+          "reading": "アラームがでています。あつりょくがたかいです。",
+          "ko": "알람이 떴습니다. 압력이 높습니다."
+        },
+        {
+          "id": "ja-d-more",
+          "type": "dialogue",
+          "title": "누설 보고",
+          "scene": "배관 이음부에서 가스 냄새가 나서 고객사 담당자에게 알린다.",
+          "role": "B",
+          "lines": [
+            {
+              "who": "B",
+              "t": "すみません、配管からガスが漏れているかもしれません。",
+              "r": "すみません、はいかんからガスがもれているかもしれません。",
+              "ko": "죄송합니다, 배관에서 가스가 새고 있을지도 모릅니다."
+            },
+            {
+              "who": "A",
+              "t": "えっ、どこですか。",
+              "ko": "네? 어디입니까?"
+            },
+            {
+              "who": "B",
+              "t": "この継ぎ手です。装置を停止してください。",
+              "r": "このつぎてです。そうちをていししてください。",
+              "ko": "이 이음부입니다. 장치를 정지해 주세요."
+            },
+            {
+              "who": "A",
+              "t": "わかりました。すぐ止めます。",
+              "r": "わかりました。すぐとめます。",
+              "ko": "알겠습니다. 바로 멈추겠습니다."
+            },
+            {
+              "who": "B",
+              "t": "停止を確認してから、点検します。",
+              "r": "ていしをかくにんしてから、てんけんします。",
+              "ko": "정지를 확인한 뒤에 점검하겠습니다."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

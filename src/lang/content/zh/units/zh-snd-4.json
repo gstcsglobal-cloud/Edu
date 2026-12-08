@@ -1,0 +1,268 @@
+{
+  "id": "zh-snd-4",
+  "lang": "zh",
+  "stage": "zh-s1",
+  "title": "주음부호 3 — 운모",
+  "goal": "ㄧㄨㄩ와 모음·비음 16개를 읽는다",
+  "tags": [
+    "TOCFL-A1"
+  ],
+  "lessons": [
+    {
+      "id": "zh-snd-4-1",
+      "title": "ㄧㄨㄩ — 개모",
+      "items": [
+        {
+          "id": "zh-z-i",
+          "type": "script",
+          "char": "ㄧ",
+          "answer": "i",
+          "ko": "이",
+          "mnemonic": "한 一(일) — 가로로 쓰면 «이»(세로쓰기에서는 세로)",
+          "say": "衣",
+          "sayReading": "yī",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-u",
+          "type": "script",
+          "char": "ㄨ",
+          "answer": "u",
+          "ko": "우",
+          "mnemonic": "다섯 五(오)의 옛 모양 X — «우»",
+          "say": "烏",
+          "sayReading": "wū",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-v",
+          "type": "script",
+          "char": "ㄩ",
+          "answer": "ü",
+          "ko": "위(입술을 둥글게 하고 «이»)",
+          "mnemonic": "그릇 凵 — 입술을 동그랗게 모아 «위»",
+          "say": "魚",
+          "sayReading": "yú",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-g-yw",
+          "type": "grammar",
+          "title": "병음 철자 규칙 — y · w · ü",
+          "body": "병음은 쓰기 규칙 때문에 소리와 철자가 조금 다르다. 주음부호로 보면 단순하다.\n\n- 음절이 i·u·ü로 **시작**하면 y·w로 쓴다: ㄧ = **yi**, ㄨ = **wu**, ㄩ = **yu**\n- j·q·x **뒤의 ü는 점을 빼고 u**로 쓴다: ㄐㄩ = **ju**(«주»가 아니라 «쥐»)\n- 줄여 쓰기: ㄧㄡ = **-iu**(六 liù), ㄨㄟ = **-ui**(對 duì), ㄨㄣ = **-un**(頓 dùn)",
+          "examples": [
+            {
+              "t": "去",
+              "r": "qù",
+              "ko": "가다 — «취»"
+            },
+            {
+              "t": "魚",
+              "r": "yú",
+              "ko": "물고기 — «위»"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh-snd-4-2",
+      "title": "ㄚㄛㄜㄝ",
+      "items": [
+        {
+          "id": "zh-z-a",
+          "type": "script",
+          "char": "ㄚ",
+          "answer": "a",
+          "ko": "아",
+          "mnemonic": "가지 丫(아) — 입을 크게 «아»",
+          "say": "啊",
+          "sayReading": "ā",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-o",
+          "type": "script",
+          "char": "ㄛ",
+          "answer": "o",
+          "ko": "오(어 쪽으로)",
+          "mnemonic": "입을 동그랗게 «오»",
+          "say": "喔",
+          "sayReading": "ō",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-e",
+          "type": "script",
+          "char": "ㄜ",
+          "answer": "e",
+          "ko": "으어",
+          "mnemonic": "ㄛ에 점을 더한 모양 — 입을 덜 둥글게 «으어»",
+          "say": "鵝",
+          "sayReading": "é",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-eh",
+          "type": "script",
+          "char": "ㄝ",
+          "answer": "ê",
+          "ko": "에",
+          "mnemonic": "한자 也(야)의 옛 모양 — 혼자보다 ㄧㄝ(ye)·ㄩㄝ(yue)로 나온다",
+          "say": "也",
+          "sayReading": "yě",
+          "set": "zhuyin"
+        }
+      ]
+    },
+    {
+      "id": "zh-snd-4-3",
+      "title": "ㄞㄟㄠㄡ",
+      "items": [
+        {
+          "id": "zh-z-ai",
+          "type": "script",
+          "char": "ㄞ",
+          "answer": "ai",
+          "ko": "아이",
+          "mnemonic": "돼지 亥(해)에서 온 모양 — «아이»",
+          "say": "愛",
+          "sayReading": "ài",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-ei",
+          "type": "script",
+          "char": "ㄟ",
+          "answer": "ei",
+          "ko": "에이",
+          "mnemonic": "꺾인 한 획 — «에이» (대표음은 杯 bēi)",
+          "say": "杯",
+          "sayReading": "bēi",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-ao",
+          "type": "script",
+          "char": "ㄠ",
+          "answer": "ao",
+          "ko": "아오",
+          "mnemonic": "작을 幺(요) — «아오»",
+          "say": "熬",
+          "sayReading": "áo",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-ou",
+          "type": "script",
+          "char": "ㄡ",
+          "answer": "ou",
+          "ko": "어우",
+          "mnemonic": "또 又(우) — «어우»",
+          "say": "歐",
+          "sayReading": "ōu",
+          "set": "zhuyin"
+        }
+      ]
+    },
+    {
+      "id": "zh-snd-4-4",
+      "title": "ㄢㄣㄤㄥㄦ",
+      "items": [
+        {
+          "id": "zh-z-an",
+          "type": "script",
+          "char": "ㄢ",
+          "answer": "an",
+          "ko": "안",
+          "mnemonic": "입을 벌린 채 «안»",
+          "say": "安",
+          "sayReading": "ān",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-en",
+          "type": "script",
+          "char": "ㄣ",
+          "answer": "en",
+          "ko": "언(으ㄴ)",
+          "mnemonic": "숨을 乚(은) — «언»",
+          "say": "恩",
+          "sayReading": "ēn",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-ang",
+          "type": "script",
+          "char": "ㄤ",
+          "answer": "ang",
+          "ko": "앙",
+          "mnemonic": "절름발이 尢(왕) — «앙»",
+          "say": "昂",
+          "sayReading": "áng",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-eng",
+          "type": "script",
+          "char": "ㄥ",
+          "answer": "eng",
+          "ko": "엉",
+          "mnemonic": "팔뚝 厷 모양 — «엉» (대표음은 燈 dēng)",
+          "say": "燈",
+          "sayReading": "dēng",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-z-er",
+          "type": "script",
+          "char": "ㄦ",
+          "answer": "er",
+          "ko": "얼(혀를 말아)",
+          "mnemonic": "사람 儿(인) — «얼»",
+          "say": "兒",
+          "sayReading": "ér",
+          "set": "zhuyin"
+        },
+        {
+          "id": "zh-l-anang",
+          "type": "listen",
+          "audio": "安",
+          "q": "들린 소리는?",
+          "choices": [
+            "ㄢ an",
+            "ㄤ ang"
+          ],
+          "answer": "ㄢ an",
+          "explain": "安 ān — 혀끝으로 닫는 «안». ㄤ은 목 안쪽 «앙»."
+        },
+        {
+          "id": "zh-r-zy-read",
+          "type": "read",
+          "prompt": "ㄋㄧˇ ㄏㄠˇ",
+          "q": "병음으로는?",
+          "choices": [
+            "nǐ hǎo",
+            "ní hāo",
+            "lǐ hǎo"
+          ],
+          "answer": "nǐ hǎo",
+          "explain": "ㄋ n + ㄧ i + ˇ(3성) = nǐ, ㄏ h + ㄠ ao + ˇ = hǎo."
+        },
+        {
+          "id": "zh-r-zy-xie",
+          "type": "read",
+          "prompt": "ㄒㄧㄝˋ ˙ㄒㄧㄝ",
+          "q": "병음으로는?",
+          "choices": [
+            "xièxie",
+            "xiēxiè",
+            "shièxie"
+          ],
+          "answer": "xièxie",
+          "explain": "앞에 ˙가 붙은 음절은 경성."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "id": "zh-gram-2",
+  "lang": "zh",
+  "stage": "zh-s3",
+  "title": "숫자와 양사(個·台·支)",
+  "goal": "수를 세고, 설비 대수·물건 개수를 말한다",
+  "tags": [
+    "TOCFL-A1"
+  ],
+  "lessons": [
+    {
+      "id": "zh-gram-2-1",
+      "title": "1부터 10, 그리고 0",
+      "items": [
+        {
+          "id": "zh-n-1",
+          "type": "vocab",
+          "term": "一",
+          "reading": "yī",
+          "ko": "1",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-n-2",
+          "type": "vocab",
+          "term": "二",
+          "reading": "èr",
+          "ko": "2",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-n-3",
+          "type": "vocab",
+          "term": "三",
+          "reading": "sān",
+          "ko": "3",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-n-4",
+          "type": "vocab",
+          "term": "四",
+          "reading": "sì",
+          "ko": "4",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-n-5",
+          "type": "vocab",
+          "term": "五",
+          "reading": "wǔ",
+          "ko": "5",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-n-6",
+          "type": "vocab",
+          "term": "六",
+          "reading": "liù",
+          "ko": "6",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-n-7",
+          "type": "vocab",
+          "term": "七",
+          "reading": "qī",
+          "ko": "7",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-n-8",
+          "type": "vocab",
+          "term": "八",
+          "reading": "bā",
+          "ko": "8",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-n-9",
+          "type": "vocab",
+          "term": "九",
+          "reading": "jiǔ",
+          "ko": "9",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-n-10",
+          "type": "vocab",
+          "term": "十",
+          "reading": "shí",
+          "ko": "10",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-n-0",
+          "type": "vocab",
+          "term": "零",
+          "reading": "líng",
+          "ko": "0",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-l-si-shi",
+          "type": "listen",
+          "audio": "四",
+          "q": "들린 숫자는?",
+          "choices": [
+            "4",
+            "10",
+            "7"
+          ],
+          "answer": "4",
+          "explain": "四 sì(4성, 혀끝을 윗니 뒤에) vs 十 shí(2성, 혀를 말아서)."
+        },
+        {
+          "id": "zh-l-shi",
+          "type": "listen",
+          "audio": "十",
+          "q": "들린 숫자는?",
+          "choices": [
+            "10",
+            "4",
+            "7"
+          ],
+          "answer": "10",
+          "explain": "十 shí — 혀를 만 «스»에 올라가는 2성."
+        }
+      ]
+    },
+    {
+      "id": "zh-gram-2-2",
+      "title": "큰 수와 兩",
+      "items": [
+        {
+          "id": "zh-n-100",
+          "type": "vocab",
+          "term": "一百",
+          "reading": "yìbǎi",
+          "ko": "100",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-n-1000",
+          "type": "vocab",
+          "term": "一千",
+          "reading": "yìqiān",
+          "ko": "1,000",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-n-10000",
+          "type": "vocab",
+          "term": "一萬",
+          "reading": "yíwàn",
+          "ko": "10,000",
+          "tags": [
+            "TOCFL-A1"
+          ],
+          "note": "萬은 4성 → 一는 yí"
+        },
+        {
+          "id": "zh-n-liang",
+          "type": "vocab",
+          "term": "兩",
+          "reading": "liǎng",
+          "ko": "둘(개수를 셀 때)",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-n-ji",
+          "type": "vocab",
+          "term": "幾",
+          "reading": "jǐ",
+          "ko": "몇",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-g-liang",
+          "type": "grammar",
+          "title": "二 èr 과 兩 liǎng",
+          "body": "숫자로 읽을 때(번호·전화·12·20)는 **二**, **개수를 셀 때**(양사 앞)는 **兩**.\n\n- 二十二 èrshí'èr (22)\n- **兩**個人 (두 사람) · **兩**台機器 (기계 두 대)\n\n만 단위로 끊는 것은 한국어와 같다: 三萬五千 = 35,000.",
+          "examples": [
+            {
+              "t": "兩個人",
+              "r": "liǎng ge rén",
+              "ko": "두 사람"
+            },
+            {
+              "t": "二十二",
+              "r": "èrshí'èr",
+              "ko": "22"
+            }
+          ]
+        },
+        {
+          "id": "zh-f-liang",
+          "type": "fill",
+          "text": "___台機器 (기계 두 대)",
+          "answer": "兩",
+          "ko": "기계 두 대",
+          "choices": [
+            "兩",
+            "二",
+            "幾"
+          ],
+          "reading": "liǎng"
+        }
+      ]
+    },
+    {
+      "id": "zh-gram-2-3",
+      "title": "個 · 台 · 支",
+      "items": [
+        {
+          "id": "zh-g-mw",
+          "type": "grammar",
+          "title": "양사 — 무엇을 세나",
+          "body": "중국어는 숫자와 명사 사이에 **양사**가 꼭 들어간다(한국어 «개·대·자루»).\n\n- **個 ge** — 가장 넓게 쓰는 «개»: 一個人, 三個問題\n- **台 tái** — 기계·설비·차: 一台機器, 兩台電腦\n- **支 zhī** — 가늘고 긴 것(대만): 一支筆, 一支手機\n\n모를 때는 **個**를 쓰면 대부분 통한다. 설비는 **台**를 써야 자연스럽다.",
+          "examples": [
+            {
+              "t": "這裡有三台機台。",
+              "r": "zhèlǐ yǒu sān tái jītái.",
+              "ko": "여기에 설비가 세 대 있습니다."
+            },
+            {
+              "t": "我要一支筆。",
+              "r": "wǒ yào yì zhī bǐ.",
+              "ko": "펜 한 자루 주세요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "대만은 機台라고 하던데 機器랑 달라요?",
+              "a": "**機器**(jīqì)는 «기계» 일반. 대만 반도체 공장에서는 설비 한 대 한 대를 **機台**(jītái)라고 부르는 일이 많다: 這台機台停機了(이 설비가 멈췄다). 현장에서는 機台를 먼저 익히자."
+            }
+          ]
+        },
+        {
+          "id": "zh-v-ge",
+          "type": "vocab",
+          "term": "個",
+          "reading": "ge",
+          "ko": "개(가장 넓게 쓰는 양사)",
+          "tags": [
+            "TOCFL-A1"
+          ],
+          "note": "원래 성조 gè"
+        },
+        {
+          "id": "zh-v-tai",
+          "type": "vocab",
+          "term": "台",
+          "reading": "tái",
+          "ko": "대(기계를 세는 양사)",
+          "tags": [
+            "TOCFL-A2"
+          ]
+        },
+        {
+          "id": "zh-v-zhi",
+          "type": "vocab",
+          "term": "支",
+          "reading": "zhī",
+          "ko": "자루·개(가늘고 긴 것)",
+          "tags": [
+            "TOCFL-A2"
+          ]
+        },
+        {
+          "id": "zh-v-jiqi",
+          "type": "vocab",
+          "term": "機器",
+          "reading": "jīqì",
+          "ko": "기계",
+          "tags": [
+            "TOCFL-A2"
+          ]
+        },
+        {
+          "id": "zh-v-bi",
+          "type": "vocab",
+          "term": "筆",
+          "reading": "bǐ",
+          "ko": "펜",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-v-shouji",
+          "type": "vocab",
+          "term": "手機",
+          "reading": "shǒujī",
+          "ko": "휴대폰",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-f-tai",
+          "type": "fill",
+          "text": "兩___機器 (기계 두 대)",
+          "answer": "台",
+          "ko": "기계 두 대",
+          "choices": [
+            "台",
+            "支",
+            "個"
+          ],
+          "reading": "tái"
+        },
+        {
+          "id": "zh-f-zhi",
+          "type": "fill",
+          "text": "一___筆 (펜 한 자루)",
+          "answer": "支",
+          "ko": "펜 한 자루",
+          "choices": [
+            "支",
+            "台",
+            "個"
+          ],
+          "reading": "zhī"
+        },
+        {
+          "id": "zh-b-jitai",
+          "type": "build",
+          "ko": "여기에 설비가 세 대 있습니다.",
+          "tiles": [
+            "這裡",
+            "有",
+            "三台",
+            "機台"
+          ],
+          "sep": "",
+          "answer": "這裡有三台機台",
+          "extra": [
+            "三個"
+          ],
+          "reading": "zhèlǐ yǒu sān tái jītái"
+        },
+        {
+          "id": "zh-r-jitai",
+          "type": "read",
+          "prompt": "幾台？",
+          "q": "뜻은?",
+          "choices": [
+            "몇 대?",
+            "몇 개?",
+            "몇 시?"
+          ],
+          "answer": "몇 대?",
+          "reading": "jǐ tái?"
+        }
+      ]
+    }
+  ]
+}

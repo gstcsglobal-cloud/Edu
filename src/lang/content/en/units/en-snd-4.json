@@ -1,0 +1,86 @@
+{
+  "id": "en-snd-4",
+  "lang": "en",
+  "stage": "en-s1",
+  "title": "발음 4 — 긴 모음 · 짧은 모음",
+  "goal": "ship/sheep, full/fool을 구별한다",
+  "lessons": [
+    {
+      "id": "en-snd-4-1",
+      "title": "길이보다 «입 모양»",
+      "items": [
+        {
+          "id": "en-g-vowel",
+          "type": "grammar",
+          "title": "짧은 i와 긴 ee",
+          "body": "영어 모음은 길이와 함께 **입 모양**이 다르다.\n\n- **ee /iː/** — 입꼬리를 옆으로 당기고 길게: sheep, seat, leave\n- **i /ɪ/** — 힘을 빼고 짧게, «이»와 «에» 사이: ship, sit, live\n- **oo /uː/** — 입술을 내밀고 길게: fool, pool\n- **u /ʊ/** — 힘을 빼고 짧게: full, pull, look\n\n«짧은 i»를 한국어 «이»로 길게 말하면 다른 낱말이 된다.",
+          "examples": [
+            {
+              "t": "Please sit here.",
+              "ko": "여기 앉으세요."
+            },
+            {
+              "t": "Is this seat free?",
+              "ko": "이 자리 비었나요?"
+            }
+          ]
+        },
+        {
+          "id": "en-l-ship",
+          "type": "listen",
+          "audio": "ship",
+          "q": "들린 낱말은?",
+          "choices": [
+            "sheep",
+            "ship"
+          ],
+          "answer": "ship",
+          "explain": "ship — 짧고 힘을 뺀 /ɪ/."
+        },
+        {
+          "id": "en-l-leave",
+          "type": "listen",
+          "audio": "leave",
+          "q": "들린 낱말은?",
+          "choices": [
+            "leave",
+            "live"
+          ],
+          "answer": "leave",
+          "explain": "leave(떠나다) — 길게 /iː/."
+        },
+        {
+          "id": "en-l-full",
+          "type": "listen",
+          "audio": "full",
+          "q": "들린 낱말은?",
+          "choices": [
+            "fool",
+            "full"
+          ],
+          "answer": "full",
+          "explain": "full(가득 찬) — 짧은 /ʊ/."
+        },
+        {
+          "id": "en-l-seat",
+          "type": "listen",
+          "audio": "seat",
+          "q": "들린 낱말은?",
+          "choices": [
+            "seat",
+            "sit"
+          ],
+          "answer": "seat",
+          "explain": "seat(자리) — 긴 /iː/."
+        },
+        {
+          "id": "en-s-ship",
+          "type": "speak",
+          "text": "We will ship the parts this week.",
+          "ko": "이번 주에 부품을 보내겠습니다.",
+          "tip": "ship(보내다)은 짧게. 길게 말하면 sheep(양)이 된다."
+        }
+      ]
+    }
+  ]
+}

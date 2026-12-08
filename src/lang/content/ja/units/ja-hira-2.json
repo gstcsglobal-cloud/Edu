@@ -1,0 +1,213 @@
+{
+  "id": "ja-hira-2",
+  "lang": "ja",
+  "stage": "ja-s1",
+  "title": "히라가나 2 — た·な·は행",
+  "goal": "히라가나 15자를 더 읽는다",
+  "tags": [
+    "JLPT-N5"
+  ],
+  "lessons": [
+    {
+      "id": "ja-hira-2-1",
+      "title": "た행",
+      "items": [
+        {
+          "id": "ja-h-ta",
+          "type": "script",
+          "char": "た",
+          "answer": "ta",
+          "ko": "타/다",
+          "mnemonic": "왼쪽 +, 오른쪽 こ — 차에 «타»는 사람",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-chi",
+          "type": "script",
+          "char": "ち",
+          "answer": "chi",
+          "ko": "치/지",
+          "mnemonic": "숫자 5를 닮은 모양 — 5번 «치»즈",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-tsu",
+          "type": "script",
+          "char": "つ",
+          "answer": "tsu",
+          "ko": "츠(쯔)",
+          "mnemonic": "파도 하나 — 쓰나미(tsunami)의 첫 글자",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-te",
+          "type": "script",
+          "char": "て",
+          "answer": "te",
+          "ko": "테/데",
+          "mnemonic": "옆으로 뻗은 팔 — «테»니스 라켓을 내민 모양",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-to",
+          "type": "script",
+          "char": "と",
+          "answer": "to",
+          "ko": "토/도",
+          "mnemonic": "발가락(toe)에 가시가 박힌 모양 — «토»",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-r-tsu",
+          "type": "read",
+          "prompt": "つ",
+          "q": "한국어로 가장 가까운 소리는?",
+          "choices": [
+            "츠(쯔)",
+            "투",
+            "추"
+          ],
+          "answer": "츠(쯔)",
+          "explain": "つ는 혀끝을 윗니 뒤에 붙였다 떼며 «츠/쯔». «투»가 아니다."
+        }
+      ]
+    },
+    {
+      "id": "ja-hira-2-2",
+      "title": "な행",
+      "items": [
+        {
+          "id": "ja-h-na",
+          "type": "script",
+          "char": "な",
+          "answer": "na",
+          "ko": "나",
+          "mnemonic": "십자 옆에 매듭 — «나»비 매듭",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-ni",
+          "type": "script",
+          "char": "に",
+          "answer": "ni",
+          "ko": "니",
+          "mnemonic": "세로줄 옆에 こ — 무릎(knee) 옆 두 줄, «니»",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-nu",
+          "type": "script",
+          "char": "ぬ",
+          "answer": "nu",
+          "ko": "누",
+          "mnemonic": "국수(누들) 가닥이 꼬이고 끝에 고리 — «누»",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-ne",
+          "type": "script",
+          "char": "ね",
+          "answer": "ne",
+          "ko": "네",
+          "mnemonic": "고양이(네코) 꼬리가 말린 모양 — «네»",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-no",
+          "type": "script",
+          "char": "の",
+          "answer": "no",
+          "ko": "노",
+          "mnemonic": "«No» 금지 표지판처럼 한 바퀴 — «노»",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-l-neko",
+          "type": "listen",
+          "audio": "ねこ",
+          "q": "들린 말은?",
+          "choices": [
+            "ねこ",
+            "のこ",
+            "ねご"
+          ],
+          "answer": "ねこ",
+          "explain": "ねこ(고양이)."
+        }
+      ]
+    },
+    {
+      "id": "ja-hira-2-3",
+      "title": "は행",
+      "items": [
+        {
+          "id": "ja-h-ha",
+          "type": "script",
+          "char": "は",
+          "answer": "ha",
+          "ko": "하(조사일 때는 «와»)",
+          "mnemonic": "세로줄 옆에 ほ의 반쪽 — 웃음소리 «하하»",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-hi",
+          "type": "script",
+          "char": "ひ",
+          "answer": "hi",
+          "ko": "히",
+          "mnemonic": "히죽 웃는 입 모양 — «히»",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-fu",
+          "type": "script",
+          "char": "ふ",
+          "answer": "fu",
+          "ko": "후(입술을 살짝 모아 바람)",
+          "mnemonic": "후지산 꼭대기와 양옆 점 — «후»지",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-he",
+          "type": "script",
+          "char": "へ",
+          "answer": "he",
+          "ko": "헤(조사일 때는 «에»)",
+          "mnemonic": "언덕 하나 — 언덕을 «헤»치고 넘는다",
+          "set": "hira"
+        },
+        {
+          "id": "ja-h-ho",
+          "type": "script",
+          "char": "ほ",
+          "answer": "ho",
+          "ko": "호",
+          "mnemonic": "は에 가로줄 하나 더 — «호»",
+          "set": "hira"
+        },
+        {
+          "id": "ja-g-wa",
+          "type": "grammar",
+          "title": "조사로 쓰는 は·へ",
+          "body": "글자 **は**는 «하»지만, 문장 속 **조사**(은/는)로 쓰일 때는 **«와(wa)»**로 읽는다. **へ**도 조사(~로/~에)일 때는 **«에(e)»**.\n\n- わたし**は** → 와따시**와**\n- 会社**へ**行きます → 카이샤**에** 이키마스",
+          "examples": [
+            {
+              "t": "わたしはエンジニアです。",
+              "ko": "저는 엔지니어입니다."
+            },
+            {
+              "t": "こんにちは。",
+              "ko": "안녕하세요. (끝의 は도 «와»)"
+            }
+          ],
+          "whys": [
+            {
+              "q": "왜 글자와 소리가 달라요?",
+              "a": "옛날에는 소리도 «하»였는데 세월이 흐르며 소리만 «와»로 바뀌었다. 조사 표기는 옛 모양을 그대로 두기로 정해서 지금도 は로 쓴다 — 한국어 «-은/-는»처럼 자주 나오니 금방 익숙해진다."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "zh-field-1",
+  "lang": "zh",
+  "stage": "zh-field",
+  "title": "현장 1 — 안전",
+  "goal": "대만 공장의 안전 표지와 지시를 알아듣는다",
+  "lessons": [
+    {
+      "id": "zh-field-1-1",
+      "title": "안전 낱말",
+      "items": [
+        {
+          "id": "zh-f-anquan",
+          "type": "vocab",
+          "term": "安全",
+          "reading": "ānquán",
+          "ko": "안전",
+          "tags": [
+            "TOCFL-A2"
+          ]
+        },
+        {
+          "id": "zh-f-weixian",
+          "type": "vocab",
+          "term": "危險",
+          "reading": "wéixiǎn",
+          "ko": "위험",
+          "tags": [
+            "TOCFL-A2"
+          ]
+        },
+        {
+          "id": "zh-f-xiaoxin",
+          "type": "vocab",
+          "term": "小心",
+          "reading": "xiǎoxīn",
+          "ko": "조심하다",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-f-jinzhi",
+          "type": "vocab",
+          "term": "禁止進入",
+          "reading": "jìnzhǐ jìnrù",
+          "ko": "출입 금지"
+        },
+        {
+          "id": "zh-f-anquanmao",
+          "type": "vocab",
+          "term": "安全帽",
+          "reading": "ānquánmào",
+          "ko": "안전모"
+        },
+        {
+          "id": "zh-f-humujing",
+          "type": "vocab",
+          "term": "護目鏡",
+          "reading": "hùmùjìng",
+          "ko": "보안경"
+        },
+        {
+          "id": "zh-f-shoutao",
+          "type": "vocab",
+          "term": "手套",
+          "reading": "shǒutào",
+          "ko": "장갑",
+          "tags": [
+            "TOCFL-A2"
+          ]
+        },
+        {
+          "id": "zh-f-wuchenshi",
+          "type": "vocab",
+          "term": "無塵室",
+          "reading": "wúchénshì",
+          "ko": "클린룸"
+        },
+        {
+          "id": "zh-f-dai",
+          "type": "vocab",
+          "term": "戴",
+          "reading": "dài",
+          "ko": "(모자·장갑·안경을) 쓰다·끼다",
+          "tags": [
+            "TOCFL-A2"
+          ]
+        },
+        {
+          "id": "zh-r-jinzhi",
+          "type": "read",
+          "prompt": "禁止進入",
+          "q": "뜻은?",
+          "choices": [
+            "출입 금지",
+            "안전 제일",
+            "조심하세요"
+          ],
+          "answer": "출입 금지",
+          "reading": "jìnzhǐ jìnrù"
+        },
+        {
+          "id": "zh-l-xiaoxin",
+          "type": "listen",
+          "audio": "小心！",
+          "q": "들린 말의 뜻은?",
+          "choices": [
+            "조심해요!",
+            "고마워요!",
+            "괜찮아요!"
+          ],
+          "answer": "조심해요!"
+        }
+      ]
+    },
+    {
+      "id": "zh-field-1-2",
+      "title": "안전 지시",
+      "items": [
+        {
+          "id": "zh-f-qingdai",
+          "type": "vocab",
+          "term": "請戴安全帽",
+          "reading": "qǐng dài ānquánmào",
+          "ko": "안전모를 쓰세요",
+          "phrase": true
+        },
+        {
+          "id": "zh-f-xiaoxindi",
+          "type": "vocab",
+          "term": "小心地滑",
+          "reading": "xiǎoxīn dì huá",
+          "ko": "바닥 미끄럼 주의",
+          "phrase": true,
+          "note": "표지판 문구"
+        },
+        {
+          "id": "zh-f-kaishi",
+          "type": "vocab",
+          "term": "開始作業",
+          "reading": "kāishǐ zuòyè",
+          "ko": "작업을 시작하다",
+          "phrase": true
+        },
+        {
+          "id": "zh-b-dai",
+          "type": "build",
+          "ko": "안전모를 쓰세요.",
+          "tiles": [
+            "請",
+            "戴",
+            "安全帽"
+          ],
+          "sep": "",
+          "answer": "請戴安全帽",
+          "extra": [
+            "手套"
+          ],
+          "reading": "qǐng dài ānquánmào"
+        },
+        {
+          "id": "zh-f-dai2",
+          "type": "fill",
+          "text": "請___護目鏡。",
+          "answer": "戴",
+          "ko": "보안경을 쓰세요.",
+          "choices": [
+            "戴",
+            "穿",
+            "拿"
+          ],
+          "reading": "dài",
+          "explain": "모자·안경·장갑은 戴, 옷·신발은 穿(chuān)."
+        },
+        {
+          "id": "zh-s-xiaoxin",
+          "type": "speak",
+          "text": "小心，很危險！",
+          "reading": "xiǎoxīn, hěn wéixiǎn!",
+          "ko": "조심하세요, 위험해요!",
+          "tip": "小心은 3성+1성: 小를 낮게."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "en-field-2",
+  "lang": "en",
+  "stage": "en-field",
+  "title": "현장 2 — 출입과 작업 허가",
+  "goal": "출입·허가·장비 정지를 요청한다",
+  "lessons": [
+    {
+      "id": "en-field-2-1",
+      "title": "출입과 허가",
+      "items": [
+        {
+          "id": "en-f-permit",
+          "type": "vocab",
+          "term": "work permit",
+          "ko": "작업 허가(서)"
+        },
+        {
+          "id": "en-f-access",
+          "type": "vocab",
+          "term": "access",
+          "reading": "/ˈæksɛs/",
+          "ko": "출입(권한)"
+        },
+        {
+          "id": "en-f-badge",
+          "type": "vocab",
+          "term": "badge",
+          "ko": "출입증"
+        },
+        {
+          "id": "en-f-escort",
+          "type": "vocab",
+          "term": "escort",
+          "ko": "동행(안내)하다"
+        },
+        {
+          "id": "en-f-scheduled",
+          "type": "vocab",
+          "term": "I'm here for the scheduled maintenance.",
+          "ko": "예정된 정비 때문에 왔습니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-f-needpermit",
+          "type": "vocab",
+          "term": "Do I need a work permit?",
+          "ko": "작업 허가가 필요한가요?",
+          "phrase": true
+        },
+        {
+          "id": "en-f-whocontact",
+          "type": "vocab",
+          "term": "Who should I contact for access?",
+          "ko": "출입은 누구에게 문의해야 하나요?",
+          "phrase": true
+        },
+        {
+          "id": "en-b-permit",
+          "type": "build",
+          "ko": "작업 허가가 필요한가요?",
+          "tiles": [
+            "Do",
+            "I",
+            "need",
+            "a work permit?"
+          ],
+          "sep": " ",
+          "answer": "Do I need a work permit?",
+          "extra": [
+            "Am"
+          ]
+        },
+        {
+          "id": "en-f-escort2",
+          "type": "fill",
+          "text": "Could you ___ me to the sub-fab?",
+          "answer": "escort",
+          "ko": "서브팹까지 안내해 주시겠어요?",
+          "choices": [
+            "escort",
+            "access",
+            "permit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-field-2-2",
+      "title": "정지 요청과 시간 약속",
+      "items": [
+        {
+          "id": "en-f-needshutdown",
+          "type": "vocab",
+          "term": "I need to shut down the unit for about two hours.",
+          "ko": "장비를 두 시간쯤 정지해야 합니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-f-whencan",
+          "type": "vocab",
+          "term": "When can we start?",
+          "ko": "언제 시작할 수 있을까요?",
+          "phrase": true
+        },
+        {
+          "id": "en-f-lockout",
+          "type": "vocab",
+          "term": "lockout/tagout",
+          "ko": "잠금·표지(LOTO) — 에너지 차단 후 잠그고 표지 달기"
+        },
+        {
+          "id": "en-g-request",
+          "type": "grammar",
+          "title": "요청은 «이유 + 시간»을 함께",
+          "body": "장비 정지·출입을 요청할 때는 **무엇을 · 왜 · 얼마나**를 한 번에 말한다.\n\n- I need to shut down the unit **to replace the pump**, **for about two hours**.\n- Is it okay if we start **at 1 p.m.**?\n\n상대가 결정할 수 있게 **선택지**를 주면 빨리 끝난다: **Would 1 p.m. or 3 p.m. work better for you?**",
+          "examples": [
+            {
+              "t": "Would 1 p.m. or 3 p.m. work better for you?",
+              "ko": "오후 1시와 3시 중 언제가 더 좋으세요?"
+            }
+          ]
+        },
+        {
+          "id": "en-b-shut",
+          "type": "build",
+          "ko": "장비를 두 시간쯤 정지해야 합니다.",
+          "tiles": [
+            "I",
+            "need to",
+            "shut down",
+            "the unit",
+            "for about two hours"
+          ],
+          "sep": " ",
+          "answer": "I need to shut down the unit for about two hours",
+          "extra": [
+            "can"
+          ]
+        },
+        {
+          "id": "en-s-request",
+          "type": "speak",
+          "text": "I need to shut down the unit to replace the pump. It will take about two hours.",
+          "ko": "펌프를 교체하려고 장비를 정지해야 합니다. 두 시간쯤 걸립니다."
+        }
+      ]
+    }
+  ]
+}

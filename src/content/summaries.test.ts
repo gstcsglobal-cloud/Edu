@@ -1,38 +1,13 @@
-// 파트 요약 검사 — summaries/P*.json 을 fs 로 직접 읽는다(validate.test.ts 와 같은 방식).
+// 파트 요약 검사 — 모든 과목의 summaries/P*.json 을 fs 로 직접 읽는다(validate.test.ts 와 같은 방식).
 // 요약은 «레슨을 옮겨 적은 것»이어야 한다: 숫자·식은 레슨 글자 그대로, 자격증 연결은 퀴즈 cert 에서 나온 그대로.
+// 자리: 연소·화학 src/content/summaries/P<n>.json · 그 밖의 과목 src/content/subjects/<id>/summaries/P<n>.json
 import { describe, it, expect } from 'vitest';
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { normalizeGlossary, termsIn } from '../lib/glossary';
-import type { Lesson, PartSummary } from './schema';
+import { termsIn } from '../lib/glossary';
+import { CERTS } from './certs';
+import { SUBJECTS } from './subjects';
+import { allGlossary, lessonFiles, summaryFiles } from './contentFiles';
 
-// validate.test.ts 의 CERTS 사본 — 테스트 파일을 import 하면 그쪽 describe 가 한 번 더 돌므로 복사하고,
-// 아래 «사본 대조» 검사로 원본과 글자가 같은지 확인한다(한쪽만 고치면 붉게 뜬다).
-const CERTS = [
-  '위험물산업기사 · 일반화학', '가스산업기사 · 연소공학', '가스기사 · 연소공학', '에너지관리기사 · 연소공학',
-  '대기환경기사 · 연소공학', '대기환경기사 · 대기오염방지기술', '대기환경기사 · 대기오염공정시험기준',
-  '화공기사 · 공업합성/반응운전', '화공기사 · 단위공정관리', '화공기사 · 화공계측제어', '산업안전기사 · 화학설비 안전',
-  '대기관리기술사', '가스기술사', '화공안전기술사',
-];
-
-const SUM_DIR = new URL('./summaries/', import.meta.url);
-const LESSON_DIR = new URL('./lessons/', import.meta.url);
-const GLOSSARY = new URL('./glossary.json', import.meta.url);
-const PARTS_DIR = new URL('./glossary-parts/', import.meta.url);
-
-const lessons: Lesson[] = existsSync(LESSON_DIR)
-  ? readdirSync(LESSON_DIR).filter((f) => f.endsWith('.json')).sort()
-      .map((f) => JSON.parse(readFileSync(new URL(f, LESSON_DIR), 'utf8')) as Lesson)
-  : [];
-const summaries: { file: string; data: PartSummary }[] = existsSync(SUM_DIR)
-  ? readdirSync(SUM_DIR).filter((f) => /^P\d\.json$/.test(f)).sort()
-      .map((file) => ({ file, data: JSON.parse(readFileSync(new URL(file, SUM_DIR), 'utf8')) as PartSummary }))
-  : [];
-
-const glossarySources = [
-  ...(existsSync(GLOSSARY) ? [GLOSSARY] : []),
-  ...(existsSync(PARTS_DIR) ? readdirSync(PARTS_DIR).filter((f) => f.endsWith('.json')).sort().map((f) => new URL(f, PARTS_DIR)) : []),
-];
-const glossaryTerms = new Set(glossarySources.flatMap((u) => normalizeGlossary(JSON.parse(readFileSync(u, 'utf8')))).map((g) => g.term));
+const glossaryTerms = new Set(allGlossary().map((g) => g.term));
 
 /** 객체 안의 모든 문자열을 모은다(레슨 본문·풀이·퀴즈·출처 전부). */
 function strings(v: unknown): string[] {
@@ -44,27 +19,22 @@ function strings(v: unknown): string[] {
 /** 숫자·식 대조용 정규화: 공백(좁은 공백 포함)·천 단위 쉼표·마크다운 굵게(**)를 지운다. */
 const norm = (s: string) => s.replace(/\*\*/g, '').replace(/[\s   ,]/g, '');
 
-describe('summaries', () => {
-  it('CERTS copy matches validate.test.ts', () => {
-    const src = readFileSync(new URL('./validate.test.ts', import.meta.url), 'utf8');
-    const block = /const CERTS = \[([\s\S]*?)\];/.exec(src)?.[1] ?? '';
-    const original = [...block.matchAll(/'([^']+)'/g)].map((m) => m[1]);
-    expect(original.length, 'validate.test.ts 에서 CERTS 를 못 찾음').toBeGreaterThan(0);
-    expect(CERTS).toEqual(original);
-  });
+const summaries = SUBJECTS.flatMap((s) => summaryFiles(s.id).map((f) => ({ ...f, subj: s })));
 
+describe('summaries', () => {
   it('finds summary files (0 is allowed while content is arriving)', () => {
     if (summaries.length === 0) console.warn('[summaries] 요약 JSON 이 아직 없음 — 부분 검사');
     expect(Array.isArray(summaries)).toBe(true);
   });
 
-  for (const { file, data } of summaries) {
-    describe(file, () => {
+  for (const { subj, file, data } of summaries) {
+    const lessons = lessonFiles(subj.id).map((f) => f.data);
+    describe(subj.id === 'chem' ? file : `subjects/${subj.id}/summaries/${file}`, () => {
       const partLessons = lessons.filter((l) => l.part === data.part).sort((a, b) => a.no - b.no);
       const hay = norm(strings(partLessons).join('\n'));
 
       it('shape follows PartSummary', () => {
-        expect([1, 2, 3, 4]).toContain(data.part);
+        expect(subj.parts.map((p) => p.no), `part ${data.part} 가 subjects.ts 의 ${subj.id} parts 에 없음`).toContain(data.part);
         expect(file).toBe(`P${data.part}.json`);
         for (const k of ['title', 'oneLine'] as const) expect(typeof data[k] === 'string' && data[k].trim().length > 0, k).toBe(true);
         expect(Array.isArray(data.lessons)).toBe(true);
@@ -111,6 +81,7 @@ describe('summaries', () => {
         const ids = new Set(partLessons.map((l) => l.id));
         for (const e of data.exam) {
           expect(CERTS, e.cert).toContain(e.cert);
+          expect(subj.certs, `${e.cert}: ${subj.id} 과목 certs 에 없음`).toContain(e.cert);
           expect(e.lessons.length, e.cert).toBeGreaterThan(0);
           for (const id of e.lessons) {
             expect(ids.has(id), `${e.cert}: ${id} 는 이 파트 레슨이 아님`).toBe(true);

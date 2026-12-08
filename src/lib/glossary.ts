@@ -11,6 +11,7 @@ function asEntry(v: unknown, keyTerm?: string): GlossaryEntry | null {
   if (!term || !plain) return null;
   const e: GlossaryEntry = { term, plain };
   if (typeof o.lesson === 'string') e.lesson = o.lesson;
+  if (typeof o.subject === 'string' && o.subject.trim()) e.subject = o.subject.trim();
   return e;
 }
 

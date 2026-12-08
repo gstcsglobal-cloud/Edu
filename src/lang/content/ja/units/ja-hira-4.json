@@ -1,0 +1,293 @@
+{
+  "id": "ja-hira-4",
+  "lang": "ja",
+  "stage": "ja-s1",
+  "title": "히라가나 4 — 탁음·반탁음",
+  "goal": "゛와 ゜가 붙은 25자를 읽는다",
+  "tags": [
+    "JLPT-N5"
+  ],
+  "lessons": [
+    {
+      "id": "ja-hira-4-0",
+      "title": "점 둘과 동그라미",
+      "items": [
+        {
+          "id": "ja-g-daku",
+          "type": "grammar",
+          "title": "゛(탁점) · ゜(반탁점)",
+          "body": "글자 오른쪽 위의 **゛(점 둘)**은 «목이 울리는 소리(탁음)»로 바꾼다.\n\n- か → **が**(ga) · さ → **ざ**(za) · た → **だ**(da) · は → **ば**(ba)\n\n**゜(동그라미)**는 は행에만 붙어 **p** 소리가 된다: は → **ぱ**(pa).\n\n한국 사람은 첫소리 «가»와 «카»를 구별하는 데 익숙하지 않다. が는 «아가»의 «가»처럼 **목이 떨리는** 소리, か는 떨리지 않는 소리다.",
+          "examples": [
+            {
+              "t": "ガス",
+              "r": "がす",
+              "ko": "가스"
+            },
+            {
+              "t": "ぱん",
+              "ko": "빵"
+            }
+          ],
+          "whys": [
+            {
+              "q": "ず와 づ는 뭐가 달라요?",
+              "a": "지금 표준어에서 **소리는 같다**(zu). づ·ぢ는 つ·ち에서 나온 낱말(つづく 이어지다, はなぢ 코피)에만 쓰고, 나머지는 ず·じ로 쓴다. 쓰는 곳이 적으니 읽을 줄만 알면 된다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-hira-4-1",
+      "title": "が·ざ행",
+      "items": [
+        {
+          "id": "ja-h-ga",
+          "type": "script",
+          "char": "が",
+          "answer": "ga",
+          "ko": "가",
+          "set": "hira",
+          "mnemonic": "か + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-gi",
+          "type": "script",
+          "char": "ぎ",
+          "answer": "gi",
+          "ko": "기",
+          "set": "hira",
+          "mnemonic": "き + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-gu",
+          "type": "script",
+          "char": "ぐ",
+          "answer": "gu",
+          "ko": "구",
+          "set": "hira",
+          "mnemonic": "く + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-ge",
+          "type": "script",
+          "char": "げ",
+          "answer": "ge",
+          "ko": "게",
+          "set": "hira",
+          "mnemonic": "け + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-go",
+          "type": "script",
+          "char": "ご",
+          "answer": "go",
+          "ko": "고",
+          "set": "hira",
+          "mnemonic": "こ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-za",
+          "type": "script",
+          "char": "ざ",
+          "answer": "za",
+          "ko": "자(z)",
+          "set": "hira",
+          "mnemonic": "さ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-ji",
+          "type": "script",
+          "char": "じ",
+          "answer": "ji",
+          "ko": "지",
+          "set": "hira",
+          "mnemonic": "し + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-zu",
+          "type": "script",
+          "char": "ず",
+          "answer": "zu",
+          "ko": "즈(z)",
+          "set": "hira",
+          "mnemonic": "す + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-ze",
+          "type": "script",
+          "char": "ぜ",
+          "answer": "ze",
+          "ko": "제(z)",
+          "set": "hira",
+          "mnemonic": "せ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-zo",
+          "type": "script",
+          "char": "ぞ",
+          "answer": "zo",
+          "ko": "조(z)",
+          "set": "hira",
+          "mnemonic": "そ + ゛(점 둘) → 목이 울리는 소리"
+        }
+      ]
+    },
+    {
+      "id": "ja-hira-4-2",
+      "title": "だ·ば·ぱ행",
+      "items": [
+        {
+          "id": "ja-h-da",
+          "type": "script",
+          "char": "だ",
+          "answer": "da",
+          "ko": "다",
+          "set": "hira",
+          "mnemonic": "た + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-ji2",
+          "type": "script",
+          "char": "ぢ",
+          "answer": "ji",
+          "ko": "지(じ와 같은 소리)",
+          "set": "hira",
+          "mnemonic": "ち + ゛(점 둘) → 목이 울리는 소리 · 드물게 쓴다(예: はなぢ 코피, つづく 이어지다)",
+          "noListen": true
+        },
+        {
+          "id": "ja-h-zu2",
+          "type": "script",
+          "char": "づ",
+          "answer": "zu",
+          "ko": "즈(ず와 같은 소리)",
+          "set": "hira",
+          "mnemonic": "つ + ゛(점 둘) → 목이 울리는 소리 · 드물게 쓴다(예: はなぢ 코피, つづく 이어지다)",
+          "noListen": true
+        },
+        {
+          "id": "ja-h-de",
+          "type": "script",
+          "char": "で",
+          "answer": "de",
+          "ko": "데",
+          "set": "hira",
+          "mnemonic": "て + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-do",
+          "type": "script",
+          "char": "ど",
+          "answer": "do",
+          "ko": "도",
+          "set": "hira",
+          "mnemonic": "と + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-ba",
+          "type": "script",
+          "char": "ば",
+          "answer": "ba",
+          "ko": "바",
+          "set": "hira",
+          "mnemonic": "は + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-bi",
+          "type": "script",
+          "char": "び",
+          "answer": "bi",
+          "ko": "비",
+          "set": "hira",
+          "mnemonic": "ひ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-bu",
+          "type": "script",
+          "char": "ぶ",
+          "answer": "bu",
+          "ko": "부",
+          "set": "hira",
+          "mnemonic": "ふ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-be",
+          "type": "script",
+          "char": "べ",
+          "answer": "be",
+          "ko": "베",
+          "set": "hira",
+          "mnemonic": "へ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-bo",
+          "type": "script",
+          "char": "ぼ",
+          "answer": "bo",
+          "ko": "보",
+          "set": "hira",
+          "mnemonic": "ほ + ゛(점 둘) → 목이 울리는 소리"
+        },
+        {
+          "id": "ja-h-pa",
+          "type": "script",
+          "char": "ぱ",
+          "answer": "pa",
+          "ko": "파(빠)",
+          "set": "hira",
+          "mnemonic": "は + ゜(동그라미) → 입술을 터뜨리는 p"
+        },
+        {
+          "id": "ja-h-pi",
+          "type": "script",
+          "char": "ぴ",
+          "answer": "pi",
+          "ko": "피(삐)",
+          "set": "hira",
+          "mnemonic": "ひ + ゜(동그라미) → 입술을 터뜨리는 p"
+        },
+        {
+          "id": "ja-h-pu",
+          "type": "script",
+          "char": "ぷ",
+          "answer": "pu",
+          "ko": "푸(뿌)",
+          "set": "hira",
+          "mnemonic": "ふ + ゜(동그라미) → 입술을 터뜨리는 p"
+        },
+        {
+          "id": "ja-h-pe",
+          "type": "script",
+          "char": "ぺ",
+          "answer": "pe",
+          "ko": "페(뻬)",
+          "set": "hira",
+          "mnemonic": "へ + ゜(동그라미) → 입술을 터뜨리는 p"
+        },
+        {
+          "id": "ja-h-po",
+          "type": "script",
+          "char": "ぽ",
+          "answer": "po",
+          "ko": "포(뽀)",
+          "set": "hira",
+          "mnemonic": "ほ + ゜(동그라미) → 입술을 터뜨리는 p"
+        },
+        {
+          "id": "ja-h-l-pan",
+          "type": "listen",
+          "audio": "ぱん",
+          "q": "들린 말은?",
+          "choices": [
+            "ぱん",
+            "ばん",
+            "はん"
+          ],
+          "answer": "ぱん",
+          "explain": "ぱん(빵) — 입술을 터뜨리는 p."
+        }
+      ]
+    }
+  ]
+}

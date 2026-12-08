@@ -1,60 +1,79 @@
-import { CURRICULUM, CURRICULUM_COUNT, getLessonByNo, findQuiz, lessons } from '../content/load';
-import { autoChem } from '../components/Formula';
-import { setLevel, useProgress } from '../lib/storage';
-import { LEVELS, LEVEL_SETTING_LABEL } from '../lib/level';
+// 첫 화면 = 과목 고르기. 정해진 시작 순서는 없다 — 학습자가 고른다(사용자 결정).
+// 언어(영어·일본어·중국어)는 주 영역이라 맨 위, 그 아래 기술 과목 12개, 끝에 모든 과목을 가로지르는 복습·용어집·왜?·자격증.
+import { findQuiz, lessonsOf, lessonTotal } from '../content/load';
+import { LANGUAGES, SUBJECTS, subjectHref } from '../content/subjects';
+import { useProgress } from '../lib/storage';
 import { dueQuestions } from '../lib/srs';
-import { hasSummary } from '../lib/summaries';
+import { getLastSubject } from '../lib/lastSubject';
 
-// 도구는 한 묶음(2열 × 4줄) — 레슨 목록보다 위에서 자리를 덜 차지하게.
-const TOOLS: { href: string; name: string; ico: string }[] = [
-  { href: '#/calc', name: '연소 계산기', ico: '∑' },
-  { href: '#/sim', name: '화염 시뮬레이터', ico: '~' },
-  { href: '#/convert', name: '배기 변환기', ico: '⇄' },
-  { href: '#/pfc', name: 'PFC 처리 계산기', ico: 'F' },
+const GLOBAL_TOOLS: { href: string; name: string; ico: string }[] = [
   { href: '#/glossary', name: '용어집', ico: '가' },
   { href: '#/whys', name: '왜? 모아 보기', ico: '?' },
   { href: '#/cert', name: '자격증 연습', ico: '✎' },
-  { href: '#/game', name: '반응식 게임', ico: '⚖' },
 ];
 
 export function Home() {
   const progress = useProgress();
   const due = dueQuestions(progress.srs, Date.now()).filter((id) => findQuiz(id));
-  const doneCount = lessons.filter((l) => progress.completed[l.id]).length;
+  const last = getLastSubject();
 
   return (
     <main className="page">
       <header className="home-head">
-        <h1>연소 화학 교실</h1>
-        <p className="muted">원자부터 현장 트러블슈팅까지, 한 장씩.</p>
-        <p className="muted small">완료 {doneCount} / {CURRICULUM_COUNT} 레슨</p>
+        <h1>학습 어플리케이션</h1>
+        <p className="muted">배우고 싶은 과목을 골라 시작하세요.</p>
       </header>
 
-      <section className="level-set" aria-label="공부 깊이">
-        <div className="level-set-head">공부 깊이</div>
-        <div className="seg" role="radiogroup" aria-label="공부 깊이">
-          {LEVELS.map((lv) => (
-            <button key={lv} type="button" role="radio" aria-checked={progress.prefs.level === lv}
-              className={`seg-btn seg-${lv}${progress.prefs.level === lv ? ' on' : ''}`} onClick={() => setLevel(lv)}>
-              {LEVEL_SETTING_LABEL[lv]}
-            </button>
-          ))}
-        </div>
-        <p className="muted small level-hint">
-          {progress.prefs.level === 'basic' ? '처음이라면 기초만. 레슨 끝에서 심화 카드를 펼칠 수 있어요.'
-            : progress.prefs.level === 'deep' ? '자격증 필기 수준의 풀이 예제와 함정까지 보여요.'
-            : '가정·한계·현장 판단까지 모두 보여요.'}
-        </p>
-      </section>
+      {last && (
+        <a className="btn btn-wide continue-btn" href={last.href}>이어서 · {last.title} ›</a>
+      )}
 
       <a className={`btn btn-wide review-btn ${due.length ? 'btn-primary' : ''}`} href="#/review" aria-disabled={due.length === 0}>
-        복습 {due.length}개
+        복습 {due.length}개 <span className="btn-sub">모든 과목</span>
       </a>
 
-      <nav className="tools" aria-label="도구">
-        <div className="tools-head">도구</div>
+      <section className="subj-group" aria-labelledby="g-lang">
+        <h2 id="g-lang" className="group-title">언어</h2>
+        <div className="lang-grid">
+          {LANGUAGES.map((l) => (
+            <a key={l.id} className="subj-card lang-card" href={`#/lang/${l.id}`}>
+              <span className="subj-title">{l.title}</span>
+              <span className="subj-desc">{l.description}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+
+      <section className="subj-group" aria-labelledby="g-tech">
+        <h2 id="g-tech" className="group-title">기술</h2>
+        <div className="subj-grid">
+          {SUBJECTS.map((s) => {
+            const mine = lessonsOf(s.id);
+            const total = lessonTotal(s.id);
+            const done = mine.filter((l) => progress.completed[l.id]).length;
+            const ready = mine.length > 0;
+            return (
+              <a key={s.id} className={`subj-card${ready ? '' : ' subj-soon'}`} href={subjectHref(s.id)}>
+                <span className="subj-title">{s.title}</span>
+                <span className="subj-desc">{s.description}</span>
+                {ready ? (
+                  <span className="subj-meta">
+                    <span>{done} / {total} 레슨</span>
+                    <span className="bar" aria-hidden="true"><span className="bar-fill" style={{ width: `${total ? (done / total) * 100 : 0}%` }} /></span>
+                  </span>
+                ) : (
+                  <span className="subj-meta subj-meta-soon">준비 중</span>
+                )}
+              </a>
+            );
+          })}
+        </div>
+      </section>
+
+      <nav className="tools" aria-label="모든 과목 모아 보기">
+        <div className="tools-head">모든 과목 모아 보기</div>
         <div className="tool-grid">
-          {TOOLS.map((t) => (
+          {GLOBAL_TOOLS.map((t) => (
             <a key={t.href} className="tool-tile" href={t.href}>
               <span className="tool-ico" aria-hidden="true">{t.ico}</span>
               <span className="tool-name">{t.name}</span>
@@ -62,75 +81,6 @@ export function Home() {
           ))}
         </div>
       </nav>
-
-      {CURRICULUM.map((part) => (
-        <section key={part.part} className="part">
-          <div className="part-head">
-            <h2 className="part-title"><span className="part-no">Part {part.part}</span> {part.title}</h2>
-            <a className="sum-link" href={`#/summary/${part.part}`}>
-              한 장 요약{!hasSummary(part.part) && <span className="sum-link-sub"> · 준비 중</span>}
-            </a>
-          </div>
-          <ol className="lesson-list">
-            {part.items.map((it) => {
-              const lesson = getLessonByNo(it.no);
-              const id = lesson?.id;
-              const done = id ? !!progress.completed[id] : false;
-              const best = id ? progress.best[id] : undefined;
-              const title = lesson?.title ?? it.title;
-              if (!lesson) {
-                return (
-                  <li key={it.no} className="lesson-row locked" aria-disabled="true">
-                    <span className="l-no">{it.no}</span>
-                    <span className="l-title">{title}</span>
-                    <span className="l-meta">준비 중</span>
-                  </li>
-                );
-              }
-              return (
-                <li key={it.no}>
-                  <a className={`lesson-row${done ? ' done' : ''}`} href={`#/lesson/${lesson.id}`}>
-                    <span className="l-no">{it.no}</span>
-                    <span className="l-title">{title}<span className="l-min">{lesson.minutes}분</span></span>
-                    <span className="l-meta">
-                      {best && <span className="score">{best.correct}/{best.total}</span>}
-                      {done ? <span className="check" aria-label="완료">✓</span> : <span className="chev" aria-hidden="true">›</span>}
-                    </span>
-                  </a>
-                </li>
-              );
-            })}
-          </ol>
-          {(part.part === 2 || part.part === 3) && (
-            <a className="tool-row" href="#/calc">
-              <span className="tool-ico" aria-hidden="true">∑</span>
-              <span className="l-title">연소 계산기<span className="l-min">{autoChem('CH4 · O2 · CDA · N2 LPM → λ · kW · 배기 · 화염 온도')}</span></span>
-              <span className="chev" aria-hidden="true">›</span>
-            </a>
-          )}
-          {part.part === 3 && (
-            <a className="tool-row" href="#/sim">
-              <span className="tool-ico" aria-hidden="true">~</span>
-              <span className="l-title">화염 온도 시뮬레이터<span className="l-min">{autoChem('N2 · CH4 · CDA 유량을 밀며 단열 화염 온도·λ 그래프')}</span></span>
-              <span className="chev" aria-hidden="true">›</span>
-            </a>
-          )}
-          {part.part === 3 && (
-            <a className="tool-row" href="#/pfc">
-              <span className="tool-ico" aria-hidden="true">F</span>
-              <span className="l-title">PFC 처리 계산기<span className="l-min">{autoChem('CF4 등 PFC ppm · N2 유량별 필요 CH4 · CDA/O2 · HF 부하')}</span></span>
-              <span className="chev" aria-hidden="true">›</span>
-            </a>
-          )}
-          {part.part === 4 && (
-            <a className="tool-row" href="#/convert">
-              <span className="tool-ico" aria-hidden="true">⇄</span>
-              <span className="l-title">배기 농도 변환기<span className="l-min">{autoChem('ppm ↔ mg/Nm³ ↔ g/h · wet/dry · O2 보정')}</span></span>
-              <span className="chev" aria-hidden="true">›</span>
-            </a>
-          )}
-        </section>
-      ))}
     </main>
   );
 }

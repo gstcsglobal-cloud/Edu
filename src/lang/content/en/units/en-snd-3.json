@@ -1,0 +1,138 @@
+{
+  "id": "en-snd-3",
+  "lang": "en",
+  "stage": "en-s1",
+  "title": "발음 3 — TH",
+  "goal": "think/sink, three/tree를 구별한다",
+  "lessons": [
+    {
+      "id": "en-snd-3-1",
+      "title": "혀를 이 사이로",
+      "items": [
+        {
+          "id": "en-g-th",
+          "type": "grammar",
+          "title": "TH — 혀끝을 이 사이에",
+          "body": "TH는 **혀끝을 윗니와 아랫니 사이에 살짝 내밀고** 바람을 낸다.\n\n- 바람만: **θ** — think, three, thank, thread\n- 목을 울려: **ð** — this, that, the, they\n\n한국 사람은 θ를 ㅆ(sink)이나 ㅌ(tree)로, ð를 ㄷ(day)으로 바꾸기 쉽다. 거울을 보며 혀끝이 보이는지 확인하자.",
+          "examples": [
+            {
+              "t": "Thank you.",
+              "ko": "고맙습니다."
+            },
+            {
+              "t": "There are three threads.",
+              "ko": "나사산이 세 개 있습니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "원어민도 TH를 다 정확히 해요?",
+              "a": "지역에 따라 θ를 f나 t로 내는 사람도 있다. 그래도 **think를 sink로** 말하면 뜻이 바뀌므로, 적어도 θ와 s는 구별해 두는 것이 좋다."
+            }
+          ]
+        },
+        {
+          "id": "en-l-think",
+          "type": "listen",
+          "audio": "think",
+          "q": "들린 낱말은?",
+          "choices": [
+            "sink",
+            "think"
+          ],
+          "answer": "think",
+          "explain": "think — 혀끝이 이 사이로."
+        },
+        {
+          "id": "en-l-three",
+          "type": "listen",
+          "audio": "three",
+          "q": "들린 낱말은?",
+          "choices": [
+            "three",
+            "tree"
+          ],
+          "answer": "three",
+          "explain": "three — θ 다음에 r."
+        },
+        {
+          "id": "en-l-thank",
+          "type": "listen",
+          "audio": "thank",
+          "q": "들린 낱말은?",
+          "choices": [
+            "tank",
+            "thank"
+          ],
+          "answer": "thank",
+          "explain": "thank — θ."
+        },
+        {
+          "id": "en-l-mouth",
+          "type": "listen",
+          "audio": "mouth",
+          "q": "들린 낱말은?",
+          "choices": [
+            "mouse",
+            "mouth"
+          ],
+          "answer": "mouth",
+          "explain": "mouth(입) — 끝이 θ."
+        },
+        {
+          "id": "en-l-they",
+          "type": "listen",
+          "audio": "they",
+          "q": "들린 낱말은?",
+          "choices": [
+            "day",
+            "they"
+          ],
+          "answer": "they",
+          "explain": "they — 목이 울리는 ð."
+        }
+      ]
+    },
+    {
+      "id": "en-snd-3-2",
+      "title": "TH 낱말",
+      "items": [
+        {
+          "id": "en-v-thread",
+          "type": "vocab",
+          "term": "thread",
+          "reading": "/θrɛd/",
+          "ko": "나사산, 실"
+        },
+        {
+          "id": "en-v-thickness",
+          "type": "vocab",
+          "term": "thickness",
+          "reading": "/ˈθɪknəs/",
+          "ko": "두께"
+        },
+        {
+          "id": "en-v-thermometer",
+          "type": "vocab",
+          "term": "thermometer",
+          "reading": "/θɚˈmɑːmətɚ/",
+          "ko": "온도계"
+        },
+        {
+          "id": "en-v-through",
+          "type": "vocab",
+          "term": "through",
+          "reading": "/θruː/",
+          "ko": "~을 통해, ~을 지나"
+        },
+        {
+          "id": "en-s-th",
+          "type": "speak",
+          "text": "I think the thread is damaged.",
+          "ko": "나사산이 손상된 것 같습니다.",
+          "tip": "think·thread 둘 다 혀끝을 이 사이로. the는 목이 울리는 ð."
+        }
+      ]
+    }
+  ]
+}

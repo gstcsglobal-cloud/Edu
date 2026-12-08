@@ -1,0 +1,75 @@
+{
+  "lang": "zh",
+  "title": "중국어(대만)",
+  "native": "臺灣華語",
+  "tts": [
+    "zh-TW",
+    "zh-CN"
+  ],
+  "stages": [
+    {
+      "id": "zh-s1",
+      "title": "소리와 글자",
+      "goal": "성조·주음부호·병음·성조 변화",
+      "track": "main",
+      "units": [
+        "zh-snd-1",
+        "zh-snd-2",
+        "zh-snd-3",
+        "zh-snd-4",
+        "zh-snd-5"
+      ]
+    },
+    {
+      "id": "zh-s2",
+      "title": "생존 표현",
+      "goal": "인사·감사·사과·물건 사기·되묻기(대만식)",
+      "track": "main",
+      "units": [
+        "zh-surv-1",
+        "zh-surv-2"
+      ]
+    },
+    {
+      "id": "zh-s3",
+      "title": "기초 문법",
+      "goal": "是·嗎·의문사·숫자·양사",
+      "track": "main",
+      "units": [
+        "zh-gram-1",
+        "zh-gram-2"
+      ]
+    },
+    {
+      "id": "zh-s4",
+      "title": "일상 회화",
+      "goal": "식당·교통·숙소·잡담",
+      "track": "main",
+      "units": []
+    },
+    {
+      "id": "zh-s5",
+      "title": "업무 회화",
+      "goal": "회의·일정·전화·메시지",
+      "track": "main",
+      "units": []
+    },
+    {
+      "id": "zh-s6",
+      "title": "시험 대비 (TOCFL)",
+      "goal": "Band A → Band B 낱말·문법",
+      "track": "exam",
+      "units": []
+    },
+    {
+      "id": "zh-field",
+      "title": "현장 부록",
+      "goal": "대만 공장의 안전·설비 용어",
+      "track": "field",
+      "units": [
+        "zh-field-1",
+        "zh-field-2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": "zh-surv-2",
+  "lang": "zh",
+  "stage": "zh-s2",
+  "title": "이것·얼마·다시 말해 주세요",
+  "goal": "물건을 가리켜 묻고, 못 알아들으면 다시 묻는다",
+  "tags": [
+    "TOCFL-A1"
+  ],
+  "lessons": [
+    {
+      "id": "zh-surv-2-1",
+      "title": "이것 얼마예요?",
+      "items": [
+        {
+          "id": "zh-v-zhege",
+          "type": "vocab",
+          "term": "這個",
+          "reading": "zhège",
+          "ko": "이것",
+          "tags": [
+            "TOCFL-A1"
+          ],
+          "note": "대만에서는 zhèige로도 말한다"
+        },
+        {
+          "id": "zh-v-nage",
+          "type": "vocab",
+          "term": "那個",
+          "reading": "nàge",
+          "ko": "그것, 저것",
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-p-duoshaoqian",
+          "type": "vocab",
+          "term": "多少錢",
+          "reading": "duōshǎo qián",
+          "ko": "얼마예요?",
+          "phrase": true,
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-p-woyao",
+          "type": "vocab",
+          "term": "我要這個",
+          "reading": "wǒ yào zhège",
+          "ko": "이것으로 할게요",
+          "phrase": true,
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-p-taiguile",
+          "type": "vocab",
+          "term": "太貴了",
+          "reading": "tài guì le",
+          "ko": "너무 비싸요",
+          "phrase": true,
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-p-keyi",
+          "type": "vocab",
+          "term": "可以嗎",
+          "reading": "kěyǐ ma",
+          "ko": "돼요?(괜찮아요?)",
+          "phrase": true,
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-b-duoshao",
+          "type": "build",
+          "ko": "이것은 얼마예요?",
+          "tiles": [
+            "這個",
+            "多少錢"
+          ],
+          "sep": "",
+          "answer": "這個多少錢",
+          "extra": [
+            "那個"
+          ],
+          "reading": "zhège duōshǎo qián"
+        },
+        {
+          "id": "zh-l-woyao",
+          "type": "listen",
+          "audio": "我要這個。",
+          "q": "들린 말의 뜻은?",
+          "choices": [
+            "이것으로 할게요.",
+            "이것은 얼마예요?",
+            "너무 비싸요."
+          ],
+          "answer": "이것으로 할게요."
+        }
+      ]
+    },
+    {
+      "id": "zh-surv-2-2",
+      "title": "못 알아들었을 때",
+      "items": [
+        {
+          "id": "zh-p-tingbudong",
+          "type": "vocab",
+          "term": "聽不懂",
+          "reading": "tīng bù dǒng",
+          "ko": "(들어도) 못 알아듣겠어요",
+          "phrase": true,
+          "tags": [
+            "TOCFL-A2"
+          ]
+        },
+        {
+          "id": "zh-p-zaishuo",
+          "type": "vocab",
+          "term": "請再說一次",
+          "reading": "qǐng zài shuō yí cì",
+          "ko": "한 번 더 말해 주세요",
+          "phrase": true,
+          "tags": [
+            "TOCFL-A2"
+          ]
+        },
+        {
+          "id": "zh-p-man",
+          "type": "vocab",
+          "term": "請說慢一點",
+          "reading": "qǐng shuō màn yìdiǎn",
+          "ko": "천천히 말해 주세요",
+          "phrase": true,
+          "tags": [
+            "TOCFL-A2"
+          ]
+        },
+        {
+          "id": "zh-p-cesuo",
+          "type": "vocab",
+          "term": "廁所在哪裡",
+          "reading": "cèsuǒ zài nǎlǐ",
+          "ko": "화장실이 어디예요?",
+          "phrase": true,
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-p-buzhidao",
+          "type": "vocab",
+          "term": "我不知道",
+          "reading": "wǒ bù zhīdào",
+          "ko": "모르겠어요",
+          "phrase": true,
+          "tags": [
+            "TOCFL-A1"
+          ]
+        },
+        {
+          "id": "zh-p-xiexialai",
+          "type": "vocab",
+          "term": "請寫下來",
+          "reading": "qǐng xiě xiàlái",
+          "ko": "적어 주세요",
+          "phrase": true
+        },
+        {
+          "id": "zh-g-budong",
+          "type": "grammar",
+          "title": "聽不懂 — «들었지만 이해 못 함»",
+          "body": "**聽**(듣다) + **不**(못) + **懂**(이해하다) = 들어도 이해가 안 된다. 소리는 들렸는데 뜻을 모를 때 정확한 말이다.\n\n- 聽不**清楚**(qīngchǔ) — 소리가 잘 안 들린다(시끄러울 때)\n- 看不懂 — 봐도 모르겠다(글을 읽을 때)\n\n대만 현장은 기계 소리가 커서 **聽不清楚**도 자주 쓰게 된다.",
+          "examples": [
+            {
+              "t": "不好意思，我聽不懂。",
+              "r": "bù hǎoyìsi, wǒ tīng bù dǒng.",
+              "ko": "죄송해요, 못 알아듣겠어요."
+            }
+          ]
+        },
+        {
+          "id": "zh-b-man",
+          "type": "build",
+          "ko": "천천히 말해 주세요.",
+          "tiles": [
+            "請",
+            "說",
+            "慢",
+            "一點"
+          ],
+          "sep": "",
+          "answer": "請說慢一點",
+          "extra": [
+            "再"
+          ],
+          "reading": "qǐng shuō màn yìdiǎn"
+        },
+        {
+          "id": "zh-f-zaishuo",
+          "type": "fill",
+          "text": "請___說一次。",
+          "answer": "再",
+          "ko": "한 번 더 말해 주세요.",
+          "choices": [
+            "再",
+            "慢",
+            "不"
+          ],
+          "reading": "zài"
+        },
+        {
+          "id": "zh-s-tingbudong",
+          "type": "speak",
+          "text": "不好意思，我聽不懂。請說慢一點。",
+          "reading": "bù hǎoyìsi, wǒ tīng bù dǒng. qǐng shuō màn yìdiǎn.",
+          "ko": "죄송해요, 못 알아듣겠어요. 천천히 말해 주세요."
+        }
+      ]
+    }
+  ]
+}

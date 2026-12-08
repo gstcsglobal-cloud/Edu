@@ -1,40 +1,67 @@
-// 콘텐츠 검사 — 레슨 JSON 을 fs 로 직접 읽는다(빌드 도구와 무관하게 «파일 그대로»를 본다).
+// 콘텐츠 검사 — 모든 과목의 레슨 JSON 을 fs 로 직접 읽는다(빌드 도구와 무관하게 «파일 그대로»를 본다).
+// 같은 규칙을 과목마다 똑같이 건다: 연소·화학(lessons/) + subjects/<id>/lessons/ 전부.
 import { describe, it, expect } from 'vitest';
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { CARD_KINDS, VISUAL_IDS } from '../lib/kinds';
+import { termsIn } from '../lib/glossary';
+import type { Why } from './schema';
+import { CERTS } from './certs';
+import { SUBJECTS, getSubject, lessonIdFor, subjectOfLesson } from './subjects';
+import { allGlossary, allLessonFiles, subjectDirs } from './contentFiles';
 
-// CONTENT_GUIDE.md §3 의 목록과 같은 글자 — 시험 이름이 제각각 적히면 «자격증별 모아 보기»가 갈라진다.
-const CERTS = [
-  '위험물산업기사 · 일반화학', '가스산업기사 · 연소공학', '가스기사 · 연소공학', '에너지관리기사 · 연소공학',
-  '대기환경기사 · 연소공학', '대기환경기사 · 대기오염방지기술', '대기환경기사 · 대기오염공정시험기준', // 화공기사 옛 과목명 «반응공학» 은 2022 개편으로 «반응운전» — 쓰지 않는다
-  '화공기사 · 공업합성/반응운전', '화공기사 · 단위공정관리', '화공기사 · 화공계측제어', '산업안전기사 · 화학설비 안전',
-  '대기관리기술사', '가스기술사', '화공안전기술사',
-];
-import { normalizeGlossary, termsIn } from '../lib/glossary';
-import type { Lesson, Why } from './schema';
-
-const LESSON_DIR = new URL('./lessons/', import.meta.url);
-const GLOSSARY = new URL('./glossary.json', import.meta.url);
-
-const files = existsSync(LESSON_DIR) ? readdirSync(LESSON_DIR).filter((f) => f.endsWith('.json')).sort() : [];
-const lessons: { file: string; data: Lesson }[] = files.map((file) => ({
-  file,
-  data: JSON.parse(readFileSync(new URL(file, LESSON_DIR), 'utf8')) as Lesson,
-}));
-// 용어집 = glossary.json + glossary-parts/*.json (여러 작성자가 한 파일을 동시에 고쳐 서로 덮어쓰지 않게 나눠 쓴다)
-const PARTS_DIR = new URL('./glossary-parts/', import.meta.url);
-const glossarySources = [
-  ...(existsSync(GLOSSARY) ? [GLOSSARY] : []),
-  ...(existsSync(PARTS_DIR) ? readdirSync(PARTS_DIR).filter((f) => f.endsWith('.json')).sort().map((f) => new URL(f, PARTS_DIR)) : []),
-];
-const glossaryAll = glossarySources.flatMap((u) => normalizeGlossary(JSON.parse(readFileSync(u, 'utf8'))));
+const lessons = allLessonFiles();
+const glossaryAll = allGlossary();
 const glossaryTerms = new Set(glossaryAll.map((g) => g.term));
 
+const SUBJECT_IDS = ['math', 'chem', 'elec', 'inst', 'fluid', 'thermo', 'mech', 'draw', 'matl', 'semi', 'safety', 'maint'];
+const PREFIXES = ['MA', 'L', 'EL', 'IN', 'FL', 'TH', 'MD', 'DR', 'MT', 'SE', 'SF', 'MN'];
+
+describe('subjects registry', () => {
+  it('ids and lesson prefixes are exactly the fixed table (진도·복습 열쇠라 바꾸지 않는다)', () => {
+    expect(SUBJECTS.map((s) => s.id)).toEqual(SUBJECT_IDS);
+    expect(SUBJECTS.map((s) => s.prefix)).toEqual(PREFIXES);
+    for (const s of SUBJECTS) {
+      expect(s.title.trim().length, s.id).toBeGreaterThan(0);
+      expect(s.description.trim().length, s.id).toBeGreaterThan(0);
+    }
+  });
+
+  it('chem keeps its 35 planned lessons in Part 1–4 (7·10·11·7)', () => {
+    const chem = getSubject('chem')!;
+    expect(chem.parts.map((p) => p.no)).toEqual([1, 2, 3, 4]);
+    expect(chem.parts.map((p) => p.lessons.length)).toEqual([7, 10, 11, 7]);
+  });
+
+  it('part numbers are unique positive integers per subject', () => {
+    for (const s of SUBJECTS) {
+      const nos = s.parts.map((p) => p.no);
+      expect(new Set(nos).size, s.id).toBe(nos.length);
+      for (const n of nos) expect(Number.isInteger(n) && n >= 1, `${s.id} part ${n}`).toBe(true);
+    }
+  });
+
+  it('CERTS has no duplicates; every subject cert label is in CERTS', () => {
+    expect(new Set(CERTS).size, 'CERTS 중복').toBe(CERTS.length);
+    for (const s of SUBJECTS) for (const c of s.certs) expect(CERTS, `${s.id}: ${c}`).toContain(c);
+  });
+
+  it('every folder under src/content/subjects/ is a registered subject (chem 은 옛 자리 — 여기 두지 않는다)', () => {
+    for (const d of subjectDirs()) {
+      expect(SUBJECT_IDS, `모르는 과목 폴더 subjects/${d}`).toContain(d);
+      expect(d, 'chem 은 src/content/lessons 에 둔다').not.toBe('chem');
+    }
+  });
+});
+
 describe('glossary', () => {
-  it('no term is defined twice across glossary files', () => {
-    const seen = new Map<string, number>();
-    for (const g of glossaryAll) seen.set(g.term, (seen.get(g.term) ?? 0) + 1);
-    expect([...seen].filter(([, n]) => n > 1).map(([t]) => t), '중복 용어').toEqual([]);
+  it('no term is defined twice across glossary files of all subjects', () => {
+    const seen = new Map<string, string[]>();
+    for (const g of glossaryAll) seen.set(g.term, [...(seen.get(g.term) ?? []), g.file]);
+    expect([...seen].filter(([, f]) => f.length > 1).map(([t, f]) => `${t} (${f.join(', ')})`), '중복 용어').toEqual([]);
+  });
+
+  it('entry subject (if written) is a registered subject', () => {
+    const bad = glossaryAll.filter((g) => g.subject !== undefined && !SUBJECT_IDS.includes(g.subject)).map((g) => `${g.term}: ${g.subject}`);
+    expect(bad, '모르는 과목').toEqual([]);
   });
 });
 
@@ -44,25 +71,34 @@ describe('lesson content', () => {
     expect(Array.isArray(lessons)).toBe(true);
   });
 
-  it('lesson ids and quiz ids are unique; file name matches id', () => {
-    const ids = new Set<string>();
-    const qids = new Set<string>();
-    for (const { file, data } of lessons) {
-      expect(ids.has(data.id), `중복 레슨 id ${data.id}`).toBe(false);
-      ids.add(data.id);
-      expect(file, `파일 이름과 id 불일치`).toBe(`${data.id}.json`);
-      expect(data.id).toBe(`L${String(data.no).padStart(2, '0')}`);
+  it('lesson ids and quiz ids are unique across ALL subjects; file name matches id; quiz id = <lesson id>-…', () => {
+    const ids = new Map<string, string>();
+    const qids = new Map<string, string>();
+    for (const { subject, file, data } of lessons) {
+      const where = `${subject}/${file}`;
+      expect(ids.has(data.id), `중복 레슨 id ${data.id} (${ids.get(data.id)} · ${where})`).toBe(false);
+      ids.set(data.id, where);
+      expect(file, `파일 이름과 id 불일치 ${where}`).toBe(`${data.id}.json`);
       for (const q of data.quiz) {
-        expect(qids.has(q.id), `중복 문항 id ${q.id}`).toBe(false);
-        qids.add(q.id);
+        expect(qids.has(q.id), `중복 문항 id ${q.id} (${qids.get(q.id)} · ${where})`).toBe(false);
+        qids.set(q.id, where);
+        expect(q.id.startsWith(`${data.id}-`), `문항 id 는 «${data.id}-»로 시작 — ${q.id}`).toBe(true);
       }
     }
   });
 
-  for (const { file, data } of lessons) {
-    describe(file, () => {
+  for (const { subject: dir, file, data } of lessons) {
+    const subject = getSubject(dir);
+    describe(dir === 'chem' ? file : `subjects/${dir}/lessons/${file}`, () => {
+      it('belongs to its subject folder: prefix·number·part follow subjects.ts', () => {
+        expect(subject, `등록부에 없는 과목 ${dir}`).toBeDefined();
+        expect(subjectOfLesson(data.id)?.id, `${data.id} 머리글자가 ${dir} 과목(${subject?.prefix})이 아님`).toBe(dir);
+        expect(Number.isInteger(data.no) && data.no >= 1, 'no').toBe(true);
+        expect(data.id).toBe(lessonIdFor(subject!, data.no));
+        expect(subject!.parts.map((p) => p.no), `part ${data.part} 가 subjects.ts 의 ${dir} parts 에 없음`).toContain(data.part);
+      });
+
       it('basic shape', () => {
-        expect([1, 2, 3, 4]).toContain(data.part);
         expect(typeof data.title).toBe('string');
         expect(data.cards.length).toBeGreaterThan(0);
         expect(Array.isArray(data.newTerms)).toBe(true);
@@ -99,7 +135,10 @@ describe('lesson content', () => {
         }
         for (const q of data.quiz) {
           if (q.level !== undefined) expect(LV, q.id).toContain(q.level);
-          for (const c of q.cert ?? []) expect(CERTS, q.id).toContain(c);
+          for (const c of q.cert ?? []) {
+            expect(CERTS, q.id).toContain(c);
+            expect(subject?.certs ?? [], `${q.id}: «${c}» 는 subjects.ts 의 ${dir} certs 에 없음`).toContain(c);
+          }
         }
         // 심화·전문 층이 있는 레슨(Part 2부터)은 퀴즈도 층마다 있어야 한다 — 계단이 끊기지 않게.
         if (data.cards.some((c) => c.level === 'deep' || c.level === 'expert')) {
@@ -127,7 +166,7 @@ describe('lesson content', () => {
         expect(deepest, '가장 깊은 꼬리물기(3단계 이상)').toBeGreaterThanOrEqual(3);
       });
 
-      it('every [[term]] in bodies exists in glossary.json', () => {
+      it('every [[term]] in bodies exists in the (all-subject) glossary', () => {
         const whyText = (w: Why): string[] => [w.q, w.a, ...(w.more ?? []).flatMap(whyText)];
         const missing = data.cards.flatMap((c) => [c.body, ...(c.steps ?? []), ...(c.whys ?? []).flatMap(whyText)].flatMap(termsIn)).filter((t) => !glossaryTerms.has(t));
         expect([...new Set(missing)], `용어집에 없는 용어`).toEqual([]);

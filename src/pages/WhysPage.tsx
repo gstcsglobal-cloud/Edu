@@ -1,8 +1,10 @@
-// «왜?» 모아 보기 — #/whys. 모든 레슨 카드의 꼬리 질문을 레슨별로 모아 찾는다(용어집과 같은 찾기 규칙).
+// «왜?» 모아 보기 — #/whys(모든 과목) · #/whys/<과목>. 모든 레슨 카드의 꼬리 질문을 레슨별로 모아 찾는다(용어집과 같은 찾기 규칙).
 // 빈 검색이면 맨 위 질문만 보이고, 누르면 레슨 카드와 같은 꼬리물기 화면이 그 자리에서 열린다.
 import { useDeferredValue, useMemo, useState } from 'react';
-import { lessons } from '../content/load';
+import { lessons, lessonsOf } from '../content/load';
+import { getSubject, subjectOfLesson } from '../content/subjects';
 import { TopBar } from '../components/TopBar';
+import { SubjectChips } from '../components/SubjectChips';
 import { InlineText } from '../components/RichText';
 import { LevelChip } from '../components/Chips';
 import { WhyChain } from '../components/WhyChain';
@@ -13,10 +15,13 @@ import { useWhyRead } from '../lib/whyRead';
 
 const entryId = (e: WhyEntry) => `${e.lessonId}:${e.cardIndex}:${e.path.join('.')}`;
 
-export function WhysPage() {
+const subjectsWithWhys = new Set<string>(collectWhys(lessons).map((e) => subjectOfLesson(e.lessonId)?.id ?? ''));
+
+export function WhysPage({ subject }: { subject?: string }) {
+  const subj = getSubject(subject);
   const level = useProgress().prefs.level;
   const read = useWhyRead();
-  const all = useMemo(() => collectWhys(lessons), []);
+  const all = useMemo(() => collectWhys(subj ? lessonsOf(subj.id) : lessons), [subj]);
   const index = useMemo(() => indexWhys(all), [all]);
   const [q, setQ] = useState('');
   const dq = useDeferredValue(q);
@@ -28,7 +33,8 @@ export function WhysPage() {
 
   return (
     <main className="page">
-      <TopBar title="왜? 모아 보기" />
+      <TopBar title={subj ? `왜? · ${subj.title}` : '왜? 모아 보기'} back={subj ? `#/s/${subj.id}` : '#/'} />
+      <SubjectChips base="#/whys" current={subj?.id} has={(id) => subjectsWithWhys.has(id)} />
       <div className="gl-search">
         <label htmlFor="why-q" className="sr-only">질문 찾기</label>
         <input id="why-q" className="gl-input" type="search" inputMode="search" enterKeyHint="search" autoComplete="off"
@@ -49,7 +55,7 @@ export function WhysPage() {
           return (
             <section key={g.lessonId} className="why-group">
               <div className="why-group-head">
-                <h2>{autoChem(`${first.lessonNo}. ${first.lessonTitle}`)}</h2>
+                <h2>{autoChem(`${first.lessonNo}. ${first.lessonTitle}`)}{!subj && subjectsWithWhys.size > 1 && <span className="subj-tag">{subjectOfLesson(g.lessonId)?.title}</span>}</h2>
                 <a className="why-go" href={`#/lesson/${g.lessonId}`}>레슨으로 ›</a>
               </div>
               <ul className="why-list">

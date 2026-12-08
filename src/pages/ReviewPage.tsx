@@ -1,35 +1,42 @@
-// 복습 — 지금 때가 된 오답 문항을 레슨을 가리지 않고 모아 푼다. 시작 순간의 목록을 고정해 한 바퀴 돈다.
+// 복습 — 지금 때가 된 오답 문항을 레슨·과목을 가리지 않고 모아 푼다(#/review). #/review/<과목> 은 그 과목 것만.
+// 시작 순간의 목록을 고정해 한 바퀴 돈다.
 import { useState } from 'react';
 import { findQuiz } from '../content/load';
+import { getSubject, subjectOfLesson } from '../content/subjects';
+import { SubjectChips } from '../components/SubjectChips';
 import { getProgress, updateProgress } from '../lib/storage';
 import { dueQuestions, recordRight, recordWrong } from '../lib/srs';
 import { QuestionView } from '../components/QuestionView';
 import { TopBar } from '../components/TopBar';
 
-function snapshot(): string[] {
-  return dueQuestions(getProgress().srs, Date.now()).filter((id) => findQuiz(id));
+function snapshot(subject?: string): string[] {
+  return dueQuestions(getProgress().srs, Date.now()).filter((id) => findQuiz(id) && (!subject || subjectOfLesson(id)?.id === subject));
 }
 
-export function ReviewPage() {
-  const [queue, setQueue] = useState<string[]>(snapshot);
+export function ReviewPage({ subject }: { subject?: string }) {
+  const subj = getSubject(subject);
+  const back = subj ? `#/s/${subj.id}` : '#/';
+  const title = subj ? `복습 · ${subj.title}` : '복습';
+  const [queue, setQueue] = useState<string[]>(() => snapshot(subj?.id));
   const [i, setI] = useState(0);
   const [right, setRight] = useState(0);
 
   if (queue.length === 0) {
     return (
       <main className="page">
-        <TopBar title="복습" />
+        <TopBar title={title} back={back} />
+        <SubjectChips base="#/review" current={subj?.id} has={(id) => snapshot(id).length > 0} />
         <p className="empty">지금 복습할 문제가 없어요. 퀴즈에서 틀린 문제가 여기로 와요.</p>
-        <a className="btn btn-wide" href="#/">목록으로</a>
+        <a className="btn btn-wide" href={back}>목록으로</a>
       </main>
     );
   }
 
   if (i >= queue.length) {
-    const more = snapshot();
+    const more = snapshot(subj?.id);
     return (
       <main className="page">
-        <TopBar title="복습" />
+        <TopBar title={title} back={back} />
         <section className="result">
           <div className="result-score">{right} / {queue.length}</div>
           <p>맞힌 문제는 다음 복습 날짜가 뒤로 밀리고, 틀린 문제는 처음 칸으로 돌아가요.</p>
@@ -39,7 +46,7 @@ export function ReviewPage() {
                 틀린 {more.length}개 한 번 더
               </button>
             )}
-            <a className="btn btn-wide" href="#/">목록으로</a>
+            <a className="btn btn-wide" href={back}>목록으로</a>
           </div>
         </section>
       </main>
@@ -57,9 +64,10 @@ export function ReviewPage() {
 
   return (
     <main className="page">
-      <TopBar title="복습" />
+      <TopBar title={title} back={back} />
+      {i === 0 && <SubjectChips base="#/review" current={subj?.id} has={(id) => snapshot(id).length > 0} />}
       <div className="q-progress">
-        <span>{i + 1} / {queue.length} · {ref.lesson.no}. {ref.lesson.title}</span>
+        <span>{i + 1} / {queue.length} · {!subj && `${subjectOfLesson(ref.lesson.id)?.title ?? ''} · `}{ref.lesson.no}. {ref.lesson.title}</span>
         <div className="bar"><div className="bar-fill" style={{ width: `${(i / queue.length) * 100}%` }} /></div>
       </div>
       <QuestionView key={`${queue[i]}-${i}`} quiz={ref.quiz} onAnswer={onAnswer} onNext={() => { setI(i + 1); window.scrollTo(0, 0); }}

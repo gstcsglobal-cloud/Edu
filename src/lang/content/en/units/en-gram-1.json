@@ -1,0 +1,170 @@
+{
+  "id": "en-gram-1",
+  "lang": "en",
+  "stage": "en-s3",
+  "title": "기본 문장 — be동사와 일반동사",
+  "goal": "«~이다»와 «~하다» 문장을 만들고 묻는다",
+  "lessons": [
+    {
+      "id": "en-gram-1-1",
+      "title": "I am / I work",
+      "items": [
+        {
+          "id": "en-g-be",
+          "type": "grammar",
+          "title": "be동사 vs 일반동사",
+          "body": "영어 문장은 **주어 + 동사**가 먼저 온다(한국어는 동사가 끝).\n\n- **be동사**(am/is/are) = «~이다, ~에 있다»: I **am** an engineer. The pump **is** hot.\n- **일반동사** = 동작: I **work** in Korea. We **check** the units every week.\n\n둘을 겹쳐 쓰지 않는다: I am work (X) → I work (O).",
+          "examples": [
+            {
+              "t": "I am an engineer.",
+              "ko": "저는 엔지니어입니다."
+            },
+            {
+              "t": "I work for a semiconductor equipment company.",
+              "ko": "저는 반도체 장비 회사에서 일합니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "he·she 뒤에는 왜 -s가 붙어요?",
+              "a": "주어가 **나·너가 아닌 한 사람/한 개**(he, she, it, the pump)이고 현재 시제면 일반동사에 **-s**를 붙인다: She **works** here. The pump **makes** noise. 틀려도 뜻은 통하지만, 시험(OPIc·토익 스피킹)에서는 감점 요인이다."
+            }
+          ]
+        },
+        {
+          "id": "en-b-work",
+          "type": "build",
+          "ko": "저는 한국에서 일합니다.",
+          "tiles": [
+            "I",
+            "work",
+            "in",
+            "Korea"
+          ],
+          "sep": " ",
+          "answer": "I work in Korea",
+          "extra": [
+            "am"
+          ]
+        },
+        {
+          "id": "en-b-hot",
+          "type": "build",
+          "ko": "펌프가 뜨겁습니다.",
+          "tiles": [
+            "The",
+            "pump",
+            "is",
+            "hot"
+          ],
+          "sep": " ",
+          "answer": "The pump is hot",
+          "extra": [
+            "does"
+          ]
+        },
+        {
+          "id": "en-f-works",
+          "type": "fill",
+          "text": "She ___ in the maintenance team.",
+          "answer": "works",
+          "ko": "그녀는 정비팀에서 일합니다.",
+          "choices": [
+            "works",
+            "work",
+            "is work"
+          ]
+        },
+        {
+          "id": "en-f-am",
+          "type": "fill",
+          "text": "I ___ a field service engineer.",
+          "answer": "am",
+          "ko": "저는 현장 서비스 엔지니어입니다.",
+          "choices": [
+            "am",
+            "is",
+            "are"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-gram-1-2",
+      "title": "질문 만들기 — Are you / Do you",
+      "items": [
+        {
+          "id": "en-g-question",
+          "type": "grammar",
+          "title": "질문은 «앞으로 꺼내기»",
+          "body": "- be동사 문장: be동사를 **앞으로** — You are ready. → **Are** you ready?\n- 일반동사 문장: **Do/Does**를 앞에 — You work here. → **Do** you work here?\n- 의문사는 맨 앞: **Where** do you work? **What** is the problem?",
+          "examples": [
+            {
+              "t": "Is the unit running?",
+              "ko": "장비가 돌고 있나요?"
+            },
+            {
+              "t": "What is the problem?",
+              "ko": "무엇이 문제인가요?"
+            }
+          ]
+        },
+        {
+          "id": "en-b-areyou",
+          "type": "build",
+          "ko": "준비되셨나요?",
+          "tiles": [
+            "Are",
+            "you",
+            "ready?"
+          ],
+          "sep": " ",
+          "answer": "Are you ready?",
+          "extra": [
+            "Do"
+          ]
+        },
+        {
+          "id": "en-b-where",
+          "type": "build",
+          "ko": "어디에서 일하세요?",
+          "tiles": [
+            "Where",
+            "do",
+            "you",
+            "work?"
+          ],
+          "sep": " ",
+          "answer": "Where do you work?",
+          "extra": [
+            "are"
+          ]
+        },
+        {
+          "id": "en-f-does",
+          "type": "fill",
+          "text": "___ the pump make noise?",
+          "answer": "Does",
+          "ko": "펌프에서 소리가 나나요?",
+          "choices": [
+            "Does",
+            "Do",
+            "Is"
+          ]
+        },
+        {
+          "id": "en-r-running",
+          "type": "read",
+          "prompt": "Is the unit running?",
+          "q": "뜻은?",
+          "choices": [
+            "장비가 돌고 있나요?",
+            "장비가 멈췄나요?",
+            "장비를 옮기나요?"
+          ],
+          "answer": "장비가 돌고 있나요?"
+        }
+      ]
+    }
+  ]
+}

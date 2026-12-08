@@ -1,43 +1,14 @@
 // 레슨·용어집 읽기 — 파일이 하나도 없거나 일부만 있어도 화면이 떠야 한다.
 // import.meta.glob 은 «맞는 파일이 없으면 빈 객체»라서 용어집도 glob 으로 읽는다(파일이 없어도 빌드가 깨지지 않게).
+// 과목은 레슨 id 의 머리글자로 정한다(subjects.ts). 연소·화학은 옛 자리(./lessons), 다른 과목은 ./subjects/<id>/lessons.
 import type { GlossaryEntry, Lesson, Quiz } from './schema';
 import { normalizeGlossary } from '../lib/glossary';
+import {
+  SUBJECTS, getSubject, plannedCurriculum, plannedCount, subjectOfLesson,
+  type CurriculumItem, type CurriculumPart, type Subject,
+} from './subjects';
 
-export interface CurriculumItem { no: number; part: 1 | 2 | 3 | 4; title: string }
-export interface CurriculumPart { part: 1 | 2 | 3 | 4; title: string; items: CurriculumItem[] }
-
-const PART_TITLES: Record<1 | 2 | 3 | 4, string> = { 1: '기초', 2: '핵심', 3: '연소 공학', 4: '현장 적용' };
-
-const TITLES: string[] = [
-  // Part 1 (1–7)
-  '물질과 혼합물', '원자와 분자', '원소기호와 화학식', '물질의 상태', '물리 변화와 화학 변화', '질량 보존', '화학 반응식 맞추기',
-  // Part 2 (8–17)
-  '몰', '기체 법칙과 22.4 L', '부피비=분자수비(LPM)', '화학량론', '발열 반응과 결합 에너지', '열과 온도(비열·발열량)',
-  '반응 속도(아레니우스)', '평형과 해리', '산화·환원', '산과 염기',
-  // Part 3 (18–28)
-  '연소 삼각형과 3T', '발열량 HHV/LHV와 LNG 조성', '이론 산소량·이론 공기량', '공기비 λ와 당량비 φ',
-  '단열 화염 온도(공기 vs 순산소)', 'N2 희석', '불완전 연소와 CO', '연소 한계(LFL/UFL/LOC)',
-  '반응 메커니즘(GRI-Mech·CHEMKIN)', 'NOx', 'PFC(CF4·NF3) 분해',
-  // Part 4 (29–35)
-  'MFC와 단위(LPM·SLM·표준상태·영점)', '배기 측정(ppm·wet/dry·희석 보정)', '산소 기준 보정',
-  '사례: N2 200 LPM·저화력·CO 1000 ppm', '사례: CDA 차단 시 CO 감소', '안전(LNG 누설·LEL·리크 테스트·인터록)', '트러블슈팅 보고서 쓰기',
-];
-
-// 35강 확정(사용자 결정 — 처음 목록은 «34»라 했지만 Part 3 제목이 11개라 버리지 않고 35강으로 간다).
-// Part 3 = 18–28, Part 4 = 29–35. 레슨 JSON 의 no 가 다르면 그 레슨 제목이 그 자리에 우선 보인다.
-const PART_SIZES = [7, 10, 11, 7];
-function partOf(no: number): 1 | 2 | 3 | 4 {
-  let acc = 0;
-  for (let p = 0; p < PART_SIZES.length; p++) { acc += PART_SIZES[p]; if (no <= acc) return (p + 1) as 1 | 2 | 3 | 4; }
-  return 4;
-}
-export const CURRICULUM_COUNT = TITLES.length;
-
-export const CURRICULUM: CurriculumPart[] = ([1, 2, 3, 4] as const).map((part) => ({
-  part,
-  title: PART_TITLES[part],
-  items: TITLES.map((title, i) => ({ no: i + 1, part: partOf(i + 1), title })).filter((it) => it.part === part),
-}));
+export type { CurriculumItem, CurriculumPart };
 
 function isLessonLike(v: unknown): v is Lesson {
   if (!v || typeof v !== 'object') return false;
@@ -45,33 +16,84 @@ function isLessonLike(v: unknown): v is Lesson {
   return typeof o.id === 'string' && typeof o.no === 'number' && Array.isArray(o.cards) && Array.isArray(o.quiz);
 }
 
-const lessonMods = import.meta.glob('./lessons/*.json', { eager: true, import: 'default' }) as Record<string, unknown>;
+const lessonMods = import.meta.glob(['./lessons/*.json', './subjects/*/lessons/*.json'], { eager: true, import: 'default' }) as Record<string, unknown>;
 
-export const lessons: Lesson[] = Object.entries(lessonMods)
-  .filter(([path, v]) => {
-    if (isLessonLike(v)) return true;
-    console.warn(`[chem-lab] 레슨 형식이 아니어서 건너뜀: ${path}`);
-    return false;
-  })
-  .map(([, v]) => v as Lesson)
-  .sort((a, b) => a.no - b.no);
-
-const lessonById = new Map(lessons.map((l) => [l.id, l]));
-const lessonByNo = new Map(lessons.map((l) => [l.no, l]));
-
-export function getLesson(id: string): Lesson | undefined { return lessonById.get(id); }
-export function getLessonByNo(no: number): Lesson | undefined { return lessonByNo.get(no); }
-export function nextLesson(id: string): Lesson | undefined {
-  const i = lessons.findIndex((l) => l.id === id);
-  return i >= 0 ? lessons[i + 1] : undefined;
+/** 파일이 놓인 자리의 과목 id — ./lessons/* · ./glossary* = chem, ./subjects/<id>/… = <id> */
+function dirSubject(path: string): string {
+  const m = /\/subjects\/([^/]+)\//.exec(path);
+  return m ? m[1] : 'chem';
 }
 
-// 용어집은 glossary.json + glossary-parts/*.json 을 합친다(작성자별로 나눠 쓴 파일). 같은 용어는 먼저 나온 것이 이긴다.
-const glossaryMods = import.meta.glob(['./glossary.json', './glossary-parts/*.json'], { eager: true, import: 'default' }) as Record<string, unknown>;
+const subjectOrder = new Map<string, number>(SUBJECTS.map((s, i) => [s.id, i]));
+const orderOf = (l: Lesson) => subjectOrder.get(subjectOfLesson(l.id)?.id ?? '') ?? 99;
+
+/** 모든 과목의 레슨 — 과목 순서(subjects.ts) → 번호 순. */
+export const lessons: Lesson[] = Object.entries(lessonMods)
+  .filter(([path, v]) => {
+    if (!isLessonLike(v)) { console.warn(`[learn] 레슨 형식이 아니어서 건너뜀: ${path}`); return false; }
+    // 머리글자가 등록부에 없거나 다른 과목 폴더에 놓인 레슨은 진도 열쇠가 엉키므로 화면에 올리지 않는다(검사도 잡는다).
+    if (subjectOfLesson(v.id)?.id !== dirSubject(path)) { console.warn(`[learn] 과목과 맞지 않는 레슨이라 건너뜀: ${path}`); return false; }
+    return true;
+  })
+  .map(([, v]) => v as Lesson)
+  .sort((a, b) => orderOf(a) - orderOf(b) || a.no - b.no);
+
+const lessonById = new Map(lessons.map((l) => [l.id, l]));
+const lessonsBySubject = new Map<string, Lesson[]>(SUBJECTS.map((s) => [s.id, []]));
+for (const l of lessons) lessonsBySubject.get(subjectOfLesson(l.id)?.id ?? '')?.push(l);
+
+export function getLesson(id: string): Lesson | undefined { return lessonById.get(id); }
+/** 한 과목의 레슨(번호 순). 모르는 과목이면 빈 배열. */
+export function lessonsOf(subjectId: string): Lesson[] { return lessonsBySubject.get(subjectId) ?? []; }
+/** 과목 안의 번호로 찾기(기본 chem — 옛 호출 그대로) */
+export function getLessonByNo(no: number, subjectId = 'chem'): Lesson | undefined {
+  return lessonsOf(subjectId).find((l) => l.no === no);
+}
+/** 같은 과목 안의 다음 레슨 */
+export function nextLesson(id: string): Lesson | undefined {
+  const s = subjectOfLesson(id);
+  if (!s) return undefined;
+  const list = lessonsOf(s.id);
+  const i = list.findIndex((l) => l.id === id);
+  return i >= 0 ? list[i + 1] : undefined;
+}
+export function lessonSubject(id: string): Subject | undefined { return subjectOfLesson(id); }
+
+/** 과목 홈에 보일 목록 — 계획된 커리큘럼에 실제 레슨을 겹친다. 계획에 없는 번호의 레슨도 그 파트에 끼워 넣는다(버리지 않는다). */
+export function curriculumOf(subjectId: string): CurriculumPart[] {
+  const s = getSubject(subjectId);
+  if (!s) return [];
+  const parts = plannedCurriculum(s);
+  for (const l of lessonsOf(s.id)) {
+    let part = parts.find((p) => p.part === l.part);
+    if (!part) { part = { part: l.part, title: `Part ${l.part}`, items: [] }; parts.push(part); }
+    const it = part.items.find((x) => x.no === l.no);
+    if (it) it.title = l.title;
+    else part.items.push({ no: l.no, part: l.part, title: l.title });
+  }
+  for (const p of parts) p.items.sort((a, b) => a.no - b.no);
+  return parts.sort((a, b) => a.part - b.part);
+}
+
+/** 과목의 레슨 수(계획과 실제를 겹친 목록의 길이 — 홈의 «완료 n / N») */
+export function lessonTotal(subjectId: string): number {
+  return curriculumOf(subjectId).reduce((n, p) => n + p.items.length, 0);
+}
+
+// 연소·화학의 옛 이름들 — 여러 화면·검사가 쓰므로 그대로 둔다.
+export const CURRICULUM: CurriculumPart[] = curriculumOf('chem');
+export const CURRICULUM_COUNT = plannedCount(getSubject('chem')!);
+
+// 용어집 = (chem) glossary.json + glossary-parts/*.json + (그 밖의 과목) subjects/<id>/glossary/*.json.
+// 용어는 모든 과목을 통틀어 하나뿐이다([[용어]] 는 과목을 넘어 찾는다). 같은 용어는 먼저 나온 것이 이긴다(검사가 중복을 잡는다).
+const glossaryMods = import.meta.glob(['./glossary.json', './glossary-parts/*.json', './subjects/*/glossary/*.json'], { eager: true, import: 'default' }) as Record<string, unknown>;
+const glossaryRank = (k: string) => (k === './glossary.json' ? 0 : k.startsWith('./glossary-parts/') ? 1 : 2);
 export const glossaryList: GlossaryEntry[] = (() => {
-  const keys = Object.keys(glossaryMods).sort((a, b) => (a === './glossary.json' ? -1 : b === './glossary.json' ? 1 : a.localeCompare(b)));
+  const keys = Object.keys(glossaryMods).sort((a, b) => glossaryRank(a) - glossaryRank(b) || a.localeCompare(b));
   const seen = new Set<string>();
-  return keys.flatMap((k) => normalizeGlossary(glossaryMods[k])).filter((g) => (seen.has(g.term) ? false : (seen.add(g.term), true)));
+  return keys
+    .flatMap((k) => normalizeGlossary(glossaryMods[k]).map((g) => (g.subject ? g : { ...g, subject: dirSubject(k) })))
+    .filter((g) => (seen.has(g.term) ? false : (seen.add(g.term), true)));
 })();
 export const glossary: Map<string, GlossaryEntry> = new Map(glossaryList.map((g) => [g.term, g]));
 

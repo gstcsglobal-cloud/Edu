@@ -1,0 +1,181 @@
+{
+  "id": "en-surv-1",
+  "lang": "en",
+  "stage": "en-s2",
+  "title": "인사와 소개",
+  "goal": "처음 만난 사람에게 나를 소개한다",
+  "lessons": [
+    {
+      "id": "en-surv-1-1",
+      "title": "만났을 때",
+      "items": [
+        {
+          "id": "en-p-nice",
+          "type": "vocab",
+          "term": "Nice to meet you.",
+          "ko": "만나서 반갑습니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-p-howareyou",
+          "type": "vocab",
+          "term": "How are you?",
+          "ko": "잘 지내세요?(인사)",
+          "phrase": true,
+          "note": "대답은 짧게: Good, thanks. And you?"
+        },
+        {
+          "id": "en-p-good",
+          "type": "vocab",
+          "term": "Good, thanks. And you?",
+          "ko": "좋아요, 고마워요. 당신은요?",
+          "phrase": true
+        },
+        {
+          "id": "en-p-im",
+          "type": "vocab",
+          "term": "I'm Kim, from the service team.",
+          "ko": "저는 서비스팀의 김입니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-p-fse",
+          "type": "vocab",
+          "term": "I'm a field service engineer.",
+          "ko": "저는 현장 서비스 엔지니어입니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-p-thanksforhelp",
+          "type": "vocab",
+          "term": "Thank you for your help.",
+          "ko": "도와주셔서 고맙습니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-g-howareyou",
+          "type": "grammar",
+          "title": "How are you? 는 질문이 아니라 인사",
+          "body": "**How are you?**는 «안녕하세요» 정도의 인사라서 자세히 답하지 않는다.\n\n- Good, thanks. And you? (좋아요, 당신은요?)\n- Not bad. How about you?\n\n처음 만나면 **Nice to meet you.** — 상대는 **Nice to meet you, too.**로 받는다. 헤어질 때는 **Nice meeting you.**",
+          "examples": [
+            {
+              "t": "Nice to meet you, too.",
+              "ko": "저도 만나서 반갑습니다."
+            }
+          ]
+        },
+        {
+          "id": "en-d-meet",
+          "type": "dialogue",
+          "title": "현장 첫 만남",
+          "scene": "고객사 설비 엔지니어와 처음 인사한다.",
+          "role": "B",
+          "lines": [
+            {
+              "who": "A",
+              "t": "Hi, I'm Alex. I'm the equipment engineer here.",
+              "ko": "안녕하세요, 저는 알렉스예요. 여기 설비 엔지니어입니다."
+            },
+            {
+              "who": "B",
+              "t": "Nice to meet you, Alex. I'm Kim, from the service team.",
+              "ko": "만나서 반가워요, 알렉스. 저는 서비스팀의 김입니다."
+            },
+            {
+              "who": "A",
+              "t": "Nice to meet you, too. Thanks for coming.",
+              "ko": "저도 반가워요. 와 주셔서 고마워요."
+            },
+            {
+              "who": "B",
+              "t": "No problem. Can we look at the unit now?",
+              "ko": "별말씀을요. 지금 장비를 볼 수 있을까요?"
+            }
+          ]
+        },
+        {
+          "id": "en-b-fse",
+          "type": "build",
+          "ko": "저는 현장 서비스 엔지니어입니다.",
+          "tiles": [
+            "I'm",
+            "a",
+            "field",
+            "service",
+            "engineer"
+          ],
+          "sep": " ",
+          "answer": "I'm a field service engineer",
+          "extra": [
+            "an"
+          ]
+        },
+        {
+          "id": "en-s-nice",
+          "type": "speak",
+          "text": "Nice to meet you. I'm Kim, from the service team.",
+          "ko": "만나서 반갑습니다. 서비스팀의 김입니다.",
+          "tip": "meet you는 «미츄»처럼 이어서."
+        }
+      ]
+    },
+    {
+      "id": "en-surv-1-2",
+      "title": "고맙고 미안할 때",
+      "items": [
+        {
+          "id": "en-p-noproblem",
+          "type": "vocab",
+          "term": "No problem.",
+          "ko": "별말씀을요 / 문제없어요.",
+          "phrase": true
+        },
+        {
+          "id": "en-p-sorrylate",
+          "type": "vocab",
+          "term": "Sorry I'm late.",
+          "ko": "늦어서 죄송합니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-p-appreciate",
+          "type": "vocab",
+          "term": "I really appreciate it.",
+          "ko": "정말 감사합니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-p-excuseme",
+          "type": "vocab",
+          "term": "Excuse me.",
+          "ko": "실례합니다(부를 때·지나갈 때).",
+          "phrase": true
+        },
+        {
+          "id": "en-f-appreciate",
+          "type": "fill",
+          "text": "I really ___ it.",
+          "answer": "appreciate",
+          "ko": "정말 감사합니다.",
+          "choices": [
+            "appreciate",
+            "apologize",
+            "agree"
+          ]
+        },
+        {
+          "id": "en-l-excuseme",
+          "type": "listen",
+          "audio": "Excuse me.",
+          "q": "들린 말의 뜻은?",
+          "choices": [
+            "실례합니다.",
+            "늦어서 죄송합니다.",
+            "문제없어요."
+          ],
+          "answer": "실례합니다."
+        }
+      ]
+    }
+  ]
+}

@@ -1,15 +1,15 @@
-// 파트 한 장 요약 읽기 — src/content/summaries/P1.json … P4.json.
+// 파트 한 장 요약 읽기 — 연소·화학 src/content/summaries/P1.json … P4.json · 그 밖의 과목 src/content/subjects/<id>/summaries/P<n>.json.
 // 파일이 없거나(아직 집필 중) 형식이 어긋나도 화면은 떠야 한다: 없으면 undefined → «요약 준비 중».
 // 빠진 배열 필드는 빈 배열로 채워 화면이 한 칸이 비어도 나머지는 보이게 한다.
 import type { PartSummary } from '../content/schema';
 
-const mods = import.meta.glob('../content/summaries/P*.json', { eager: true, import: 'default' }) as Record<string, unknown>;
+const mods = import.meta.glob(['../content/summaries/P*.json', '../content/subjects/*/summaries/P*.json'], { eager: true, import: 'default' }) as Record<string, unknown>;
 
 const arr = <T>(v: unknown, ok: (x: unknown) => x is T): T[] => (Array.isArray(v) ? v.filter(ok) : []);
 const isStr = (x: unknown): x is string => typeof x === 'string';
 const isObj = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object';
 
-export function normalizeSummary(raw: unknown, part: 1 | 2 | 3 | 4): PartSummary | undefined {
+export function normalizeSummary(raw: unknown, part: number): PartSummary | undefined {
   if (!isObj(raw)) return undefined;
   const lessons = arr(raw.lessons, isObj)
     .filter((l) => isStr(l.id))
@@ -31,15 +31,16 @@ export function normalizeSummary(raw: unknown, part: 1 | 2 | 3 | 4): PartSummary
   };
 }
 
-const byPart = new Map<number, PartSummary>();
+// 열쇠 = "<과목 id>/<파트>" (chem 은 옛 자리 summaries/ 에서)
+const byKey = new Map<string, PartSummary>();
 for (const [path, v] of Object.entries(mods)) {
-  const m = /P(\d)\.json$/.exec(path);
-  const n = m ? Number(m[1]) : NaN;
-  if (n >= 1 && n <= 4) {
-    const s = normalizeSummary(v, n as 1 | 2 | 3 | 4);
-    if (s) byPart.set(n, s);
-  }
+  const m = /(?:\/subjects\/([^/]+))?\/summaries\/P(\d+)\.json$/.exec(path);
+  if (!m) continue;
+  const n = Number(m[2]);
+  if (!(n >= 1)) continue;
+  const s = normalizeSummary(v, n);
+  if (s) byKey.set(`${m[1] ?? 'chem'}/${n}`, s);
 }
 
-export function getSummary(part: number): PartSummary | undefined { return byPart.get(part); }
-export function hasSummary(part: number): boolean { return byPart.has(part); }
+export function getSummary(part: number, subjectId = 'chem'): PartSummary | undefined { return byKey.get(`${subjectId}/${part}`); }
+export function hasSummary(part: number, subjectId = 'chem'): boolean { return byKey.has(`${subjectId}/${part}`); }

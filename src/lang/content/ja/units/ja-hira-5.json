@@ -1,0 +1,404 @@
+{
+  "id": "ja-hira-5",
+  "lang": "ja",
+  "stage": "ja-s1",
+  "title": "히라가나 5 — 요음·작은 っ·장음",
+  "goal": "きゃ·しゅ·ちょ와 촉음·장음을 듣고 읽는다",
+  "tags": [
+    "JLPT-N5"
+  ],
+  "lessons": [
+    {
+      "id": "ja-hira-5-1",
+      "title": "요음 1 — き·し·ち·に·ひ",
+      "items": [
+        {
+          "id": "ja-h-kya",
+          "type": "script",
+          "char": "きゃ",
+          "answer": "kya",
+          "ko": "캬",
+          "set": "hira",
+          "mnemonic": "き + 작은 ゃ → 한 박자로 «캬»"
+        },
+        {
+          "id": "ja-h-kyu",
+          "type": "script",
+          "char": "きゅ",
+          "answer": "kyu",
+          "ko": "큐",
+          "set": "hira",
+          "mnemonic": "き + 작은 ゅ → 한 박자로 «큐»"
+        },
+        {
+          "id": "ja-h-kyo",
+          "type": "script",
+          "char": "きょ",
+          "answer": "kyo",
+          "ko": "쿄",
+          "set": "hira",
+          "mnemonic": "き + 작은 ょ → 한 박자로 «쿄»"
+        },
+        {
+          "id": "ja-h-sha",
+          "type": "script",
+          "char": "しゃ",
+          "answer": "sha",
+          "ko": "샤",
+          "set": "hira",
+          "mnemonic": "し + 작은 ゃ → 한 박자로 «샤»"
+        },
+        {
+          "id": "ja-h-shu",
+          "type": "script",
+          "char": "しゅ",
+          "answer": "shu",
+          "ko": "슈",
+          "set": "hira",
+          "mnemonic": "し + 작은 ゅ → 한 박자로 «슈»"
+        },
+        {
+          "id": "ja-h-sho",
+          "type": "script",
+          "char": "しょ",
+          "answer": "sho",
+          "ko": "쇼",
+          "set": "hira",
+          "mnemonic": "し + 작은 ょ → 한 박자로 «쇼»"
+        },
+        {
+          "id": "ja-h-cha",
+          "type": "script",
+          "char": "ちゃ",
+          "answer": "cha",
+          "ko": "챠",
+          "set": "hira",
+          "mnemonic": "ち + 작은 ゃ → 한 박자로 «챠»"
+        },
+        {
+          "id": "ja-h-chu",
+          "type": "script",
+          "char": "ちゅ",
+          "answer": "chu",
+          "ko": "츄",
+          "set": "hira",
+          "mnemonic": "ち + 작은 ゅ → 한 박자로 «츄»"
+        },
+        {
+          "id": "ja-h-cho",
+          "type": "script",
+          "char": "ちょ",
+          "answer": "cho",
+          "ko": "쵸",
+          "set": "hira",
+          "mnemonic": "ち + 작은 ょ → 한 박자로 «쵸»"
+        },
+        {
+          "id": "ja-h-nya",
+          "type": "script",
+          "char": "にゃ",
+          "answer": "nya",
+          "ko": "냐",
+          "set": "hira",
+          "mnemonic": "に + 작은 ゃ → 한 박자로 «냐»"
+        },
+        {
+          "id": "ja-h-nyu",
+          "type": "script",
+          "char": "にゅ",
+          "answer": "nyu",
+          "ko": "뉴",
+          "set": "hira",
+          "mnemonic": "に + 작은 ゅ → 한 박자로 «뉴»"
+        },
+        {
+          "id": "ja-h-nyo",
+          "type": "script",
+          "char": "にょ",
+          "answer": "nyo",
+          "ko": "뇨",
+          "set": "hira",
+          "mnemonic": "に + 작은 ょ → 한 박자로 «뇨»"
+        },
+        {
+          "id": "ja-h-hya",
+          "type": "script",
+          "char": "ひゃ",
+          "answer": "hya",
+          "ko": "햐",
+          "set": "hira",
+          "mnemonic": "ひ + 작은 ゃ → 한 박자로 «햐»"
+        },
+        {
+          "id": "ja-h-hyu",
+          "type": "script",
+          "char": "ひゅ",
+          "answer": "hyu",
+          "ko": "휴",
+          "set": "hira",
+          "mnemonic": "ひ + 작은 ゅ → 한 박자로 «휴»"
+        },
+        {
+          "id": "ja-h-hyo",
+          "type": "script",
+          "char": "ひょ",
+          "answer": "hyo",
+          "ko": "효",
+          "set": "hira",
+          "mnemonic": "ひ + 작은 ょ → 한 박자로 «효»"
+        }
+      ]
+    },
+    {
+      "id": "ja-hira-5-2",
+      "title": "요음 2 — み·り·ぎ·じ·び·ぴ",
+      "items": [
+        {
+          "id": "ja-h-mya",
+          "type": "script",
+          "char": "みゃ",
+          "answer": "mya",
+          "ko": "먀",
+          "set": "hira",
+          "mnemonic": "み + 작은 ゃ → 한 박자로 «먀»"
+        },
+        {
+          "id": "ja-h-myu",
+          "type": "script",
+          "char": "みゅ",
+          "answer": "myu",
+          "ko": "뮤",
+          "set": "hira",
+          "mnemonic": "み + 작은 ゅ → 한 박자로 «뮤»"
+        },
+        {
+          "id": "ja-h-myo",
+          "type": "script",
+          "char": "みょ",
+          "answer": "myo",
+          "ko": "묘",
+          "set": "hira",
+          "mnemonic": "み + 작은 ょ → 한 박자로 «묘»"
+        },
+        {
+          "id": "ja-h-rya",
+          "type": "script",
+          "char": "りゃ",
+          "answer": "rya",
+          "ko": "랴",
+          "set": "hira",
+          "mnemonic": "り + 작은 ゃ → 한 박자로 «랴»"
+        },
+        {
+          "id": "ja-h-ryu",
+          "type": "script",
+          "char": "りゅ",
+          "answer": "ryu",
+          "ko": "류",
+          "set": "hira",
+          "mnemonic": "り + 작은 ゅ → 한 박자로 «류»"
+        },
+        {
+          "id": "ja-h-ryo",
+          "type": "script",
+          "char": "りょ",
+          "answer": "ryo",
+          "ko": "료",
+          "set": "hira",
+          "mnemonic": "り + 작은 ょ → 한 박자로 «료»"
+        },
+        {
+          "id": "ja-h-gya",
+          "type": "script",
+          "char": "ぎゃ",
+          "answer": "gya",
+          "ko": "갸",
+          "set": "hira",
+          "mnemonic": "ぎ + 작은 ゃ → 한 박자로 «갸»"
+        },
+        {
+          "id": "ja-h-gyu",
+          "type": "script",
+          "char": "ぎゅ",
+          "answer": "gyu",
+          "ko": "규",
+          "set": "hira",
+          "mnemonic": "ぎ + 작은 ゅ → 한 박자로 «규»"
+        },
+        {
+          "id": "ja-h-gyo",
+          "type": "script",
+          "char": "ぎょ",
+          "answer": "gyo",
+          "ko": "교",
+          "set": "hira",
+          "mnemonic": "ぎ + 작은 ょ → 한 박자로 «교»"
+        },
+        {
+          "id": "ja-h-ja",
+          "type": "script",
+          "char": "じゃ",
+          "answer": "ja",
+          "ko": "쟈",
+          "set": "hira",
+          "mnemonic": "じ + 작은 ゃ → 한 박자로 «쟈»"
+        },
+        {
+          "id": "ja-h-ju",
+          "type": "script",
+          "char": "じゅ",
+          "answer": "ju",
+          "ko": "쥬",
+          "set": "hira",
+          "mnemonic": "じ + 작은 ゅ → 한 박자로 «쥬»"
+        },
+        {
+          "id": "ja-h-jo",
+          "type": "script",
+          "char": "じょ",
+          "answer": "jo",
+          "ko": "죠",
+          "set": "hira",
+          "mnemonic": "じ + 작은 ょ → 한 박자로 «죠»"
+        },
+        {
+          "id": "ja-h-bya",
+          "type": "script",
+          "char": "びゃ",
+          "answer": "bya",
+          "ko": "뱌",
+          "set": "hira",
+          "mnemonic": "び + 작은 ゃ → 한 박자로 «뱌»"
+        },
+        {
+          "id": "ja-h-byu",
+          "type": "script",
+          "char": "びゅ",
+          "answer": "byu",
+          "ko": "뷰",
+          "set": "hira",
+          "mnemonic": "び + 작은 ゅ → 한 박자로 «뷰»"
+        },
+        {
+          "id": "ja-h-byo",
+          "type": "script",
+          "char": "びょ",
+          "answer": "byo",
+          "ko": "뵤",
+          "set": "hira",
+          "mnemonic": "び + 작은 ょ → 한 박자로 «뵤»"
+        },
+        {
+          "id": "ja-h-pya",
+          "type": "script",
+          "char": "ぴゃ",
+          "answer": "pya",
+          "ko": "퍄",
+          "set": "hira",
+          "mnemonic": "ぴ + 작은 ゃ → 한 박자로 «퍄»"
+        },
+        {
+          "id": "ja-h-pyu",
+          "type": "script",
+          "char": "ぴゅ",
+          "answer": "pyu",
+          "ko": "퓨",
+          "set": "hira",
+          "mnemonic": "ぴ + 작은 ゅ → 한 박자로 «퓨»"
+        },
+        {
+          "id": "ja-h-pyo",
+          "type": "script",
+          "char": "ぴょ",
+          "answer": "pyo",
+          "ko": "표",
+          "set": "hira",
+          "mnemonic": "ぴ + 작은 ょ → 한 박자로 «표»"
+        }
+      ]
+    },
+    {
+      "id": "ja-hira-5-3",
+      "title": "작은 っ와 장음 — 박자 세기",
+      "items": [
+        {
+          "id": "ja-g-sokuon",
+          "type": "grammar",
+          "title": "작은 っ(촉음)와 장음",
+          "body": "**작은 っ**는 소리를 내지 않고 **한 박자 멈춘다**. 뒤 자음을 받침처럼 미리 막는다고 생각하면 된다.\n\n- きて(와요, 2박) ↔ き**っ**て(우표, 3박)\n\n**장음**은 모음을 한 박자 더 끈다. 히라가나는 모음 글자를 덧붙이고(おかあさん, こうかん), 가타카나는 **ー**를 쓴다(センサー).\n\n- おばさん(아주머니) ↔ おば**あ**さん(할머니)\n\n박자를 틀리면 다른 낱말이 되므로, 손가락으로 박자를 세며 말해 보자.",
+          "examples": [
+            {
+              "t": "きって",
+              "ko": "우표"
+            },
+            {
+              "t": "こうかん",
+              "ko": "교환"
+            },
+            {
+              "t": "センサー",
+              "r": "せんさー",
+              "ko": "센서"
+            }
+          ],
+          "whys": [
+            {
+              "q": "こう는 «코우»라고 읽어요?",
+              "a": "아니다. **おう·こう·そう**처럼 お단 뒤의 う는 «오»를 길게 끄는 표시다: こうかん → «코-깡». えい도 대개 «에-»로 길게 읽는다(せんせい → 센세-)."
+            }
+          ]
+        },
+        {
+          "id": "ja-h-l-kitte",
+          "type": "listen",
+          "audio": "きって",
+          "q": "들린 말은?",
+          "choices": [
+            "きって",
+            "きて"
+          ],
+          "answer": "きって",
+          "explain": "きって(우표) — き 다음에 한 박자 쉰다."
+        },
+        {
+          "id": "ja-h-l-obaasan",
+          "type": "listen",
+          "audio": "おばあさん",
+          "q": "들린 말은?",
+          "choices": [
+            "おばあさん",
+            "おばさん"
+          ],
+          "answer": "おばあさん",
+          "explain": "おばあさん(할머니) — ば를 길게."
+        },
+        {
+          "id": "ja-h-r-kouka",
+          "type": "read",
+          "prompt": "こうかん",
+          "q": "박자 수는?",
+          "choices": [
+            "4박",
+            "3박",
+            "2박"
+          ],
+          "answer": "4박",
+          "explain": "こ·う·か·ん — 장음 う와 ん도 각각 한 박자."
+        },
+        {
+          "id": "ja-h-r-shashin",
+          "type": "read",
+          "prompt": "しゃしん",
+          "q": "읽는 소리는?",
+          "choices": [
+            "shashin",
+            "shiyashin",
+            "sashin"
+          ],
+          "answer": "shashin",
+          "explain": "しゃ는 한 박자 «샤». しゃしん(사진)."
+        }
+      ]
+    }
+  ]
+}

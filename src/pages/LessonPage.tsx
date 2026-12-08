@@ -15,9 +15,13 @@ import { WorkedExample } from '../components/WorkedExample';
 import type { Level } from '../content/schema';
 import { WhyChain } from '../components/WhyChain';
 import { sanitizeWhys } from '../lib/whys';
+import { subjectOfLesson } from '../content/subjects';
 
 export function LessonPage({ id }: { id: string }) {
   const lesson = getLesson(id);
+  // «목록» = 이 레슨의 과목 홈. 모르는 id 면 과목 고르기로.
+  const subject = subjectOfLesson(id);
+  const home = subject ? `#/s/${subject.id}` : '#/';
   const [idx, setIdx] = useState(0);
   const globalLevel = useProgress().prefs.level;
   const [, bumpLocal] = useState(0);
@@ -45,9 +49,9 @@ export function LessonPage({ id }: { id: string }) {
   if (!lesson) {
     return (
       <main className="page">
-        <TopBar title="레슨" />
+        <TopBar title="레슨" back={home} kicker={subject?.title} />
         <p className="empty">이 레슨은 아직 준비 중이에요.</p>
-        <a className="btn btn-wide" href="#/">목록으로</a>
+        <a className="btn btn-wide" href={home}>목록으로</a>
       </main>
     );
   }
@@ -55,7 +59,7 @@ export function LessonPage({ id }: { id: string }) {
   if (total === 0) {
     return (
       <main className="page">
-        <TopBar title={`${lesson.no}. ${lesson.title}`} />
+        <TopBar title={`${lesson.no}. ${lesson.title}`} back={home} kicker={subject?.title} />
         <p className="empty">카드가 아직 없어요.</p>
       </main>
     );
@@ -95,7 +99,7 @@ export function LessonPage({ id }: { id: string }) {
 
   return (
     <main className="page lesson">
-      <TopBar title={`${lesson.no}. ${lesson.title}`} />
+      <TopBar title={`${lesson.no}. ${lesson.title}`} back={home} kicker={subject?.title} />
       <div className="dots" role="progressbar" aria-valuemin={1} aria-valuemax={total} aria-valuenow={cur + 1} aria-label={`카드 ${cur + 1} / ${total}`}>
         {cards.map((c, i) => (
           <button key={i} type="button" className={`dot${i === cur ? ' on' : i < cur ? ' past' : ''}${c.level && c.level !== 'basic' ? ` dot-${c.level}` : ''}`} onClick={() => setIdx(i)} aria-label={`${i + 1}번 카드${c.level && c.level !== 'basic' ? ` (${LEVEL_CHIP[c.level as Level] ?? ''})` : ''}`} />
@@ -133,7 +137,7 @@ export function LessonPage({ id }: { id: string }) {
             {hasQuiz ? (
               <a className="btn btn-primary btn-wide" href={`#/quiz/${lesson.id}`}>퀴즈 풀기</a>
             ) : (
-              <button type="button" className="btn btn-primary btn-wide" onClick={() => { markCompleted(lesson.id, 0, 0); location.hash = '#/'; }}>레슨 마치기</button>
+              <button type="button" className="btn btn-primary btn-wide" onClick={() => { markCompleted(lesson.id, 0, 0); location.hash = home; }}>레슨 마치기</button>
             )}
           </div>
         )}

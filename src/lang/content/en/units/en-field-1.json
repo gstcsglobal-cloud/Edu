@@ -1,0 +1,228 @@
+{
+  "id": "en-field-1",
+  "lang": "en",
+  "stage": "en-field",
+  "title": "현장 1 — 고장 설명하기",
+  "goal": "증상·원인·조치를 순서대로 말한다",
+  "lessons": [
+    {
+      "id": "en-field-1-1",
+      "title": "증상 말하기",
+      "items": [
+        {
+          "id": "en-f-noise",
+          "type": "vocab",
+          "term": "make a strange noise",
+          "ko": "이상한 소리가 나다",
+          "phrase": true,
+          "ex": {
+            "t": "The pump is making a strange noise.",
+            "ko": "펌프에서 이상한 소리가 납니다."
+          }
+        },
+        {
+          "id": "en-f-wentoff",
+          "type": "vocab",
+          "term": "The alarm went off.",
+          "ko": "알람이 울렸습니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-f-toohigh",
+          "type": "vocab",
+          "term": "The pressure is too high.",
+          "ko": "압력이 너무 높습니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-f-exhaust",
+          "type": "vocab",
+          "term": "exhaust",
+          "reading": "/ɪɡˈzɔːst/",
+          "ko": "배기"
+        },
+        {
+          "id": "en-f-shutdown",
+          "type": "vocab",
+          "term": "shut down",
+          "ko": "정지하다(셧다운)"
+        },
+        {
+          "id": "en-f-interlock",
+          "type": "vocab",
+          "term": "interlock",
+          "ko": "인터록(안전 연동 정지)"
+        },
+        {
+          "id": "en-f-rootcause",
+          "type": "vocab",
+          "term": "root cause",
+          "ko": "근본 원인"
+        },
+        {
+          "id": "en-f-troubleshoot",
+          "type": "vocab",
+          "term": "troubleshoot",
+          "ko": "고장 원인을 찾다"
+        },
+        {
+          "id": "en-g-fault",
+          "type": "grammar",
+          "title": "고장 보고 — 무엇이 · 언제부터 · 어떻게",
+          "body": "고장은 **증상 → 언제 → 한 일 → 다음 할 일** 순서로 말하면 짧고 정확하다.\n\n1. **What**: The unit shut down due to a high-pressure interlock.\n2. **When**: It happened at around 3 a.m.\n3. **Done**: We checked the exhaust line and found a leak.\n4. **Next**: We will replace the gasket and run a leak check.\n\n원인을 모를 때는 확신하는 말 대신 **It looks like ~ / We suspect ~**(~로 보입니다).",
+          "examples": [
+            {
+              "t": "It looks like the sensor is faulty.",
+              "ko": "센서 불량으로 보입니다."
+            },
+            {
+              "t": "We suspect a clogged filter.",
+              "ko": "필터 막힘이 의심됩니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "due to 와 because 는 어떻게 달라요?",
+              "a": "**due to** 뒤에는 명사(구), **because** 뒤에는 문장이 온다: shut down **due to** high pressure / shut down **because** the pressure was high. 둘 다 맞다 — 편한 쪽을 쓰자."
+            }
+          ]
+        },
+        {
+          "id": "en-b-shutdown",
+          "type": "build",
+          "ko": "장비가 고압 인터록으로 정지했습니다.",
+          "tiles": [
+            "The unit",
+            "shut down",
+            "due to",
+            "a high-pressure interlock"
+          ],
+          "sep": " ",
+          "answer": "The unit shut down due to a high-pressure interlock",
+          "extra": [
+            "because"
+          ]
+        },
+        {
+          "id": "en-f-looks",
+          "type": "fill",
+          "text": "It ___ like the sensor is faulty.",
+          "answer": "looks",
+          "ko": "센서 불량으로 보입니다.",
+          "choices": [
+            "looks",
+            "sees",
+            "watches"
+          ]
+        },
+        {
+          "id": "en-f-suspect",
+          "type": "fill",
+          "text": "We ___ a clogged filter.",
+          "answer": "suspect",
+          "ko": "필터 막힘이 의심됩니다.",
+          "choices": [
+            "suspect",
+            "expect",
+            "respect"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-field-1-2",
+      "title": "조치와 결과",
+      "items": [
+        {
+          "id": "en-f-replaced",
+          "type": "vocab",
+          "term": "We replaced the gasket.",
+          "ko": "개스킷을 교체했습니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-f-leakcheck",
+          "type": "vocab",
+          "term": "run a leak check",
+          "ko": "누설 점검을 하다",
+          "phrase": true
+        },
+        {
+          "id": "en-f-backtonormal",
+          "type": "vocab",
+          "term": "The unit is back to normal.",
+          "ko": "장비가 정상으로 돌아왔습니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-f-monitor",
+          "type": "vocab",
+          "term": "We will keep monitoring it.",
+          "ko": "계속 지켜보겠습니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-b-normal",
+          "type": "build",
+          "ko": "장비가 정상으로 돌아왔습니다.",
+          "tiles": [
+            "The unit",
+            "is",
+            "back",
+            "to normal"
+          ],
+          "sep": " ",
+          "answer": "The unit is back to normal",
+          "extra": [
+            "at"
+          ]
+        },
+        {
+          "id": "en-d-fault",
+          "type": "dialogue",
+          "title": "야간 정지 보고",
+          "scene": "밤사이 정지한 장비에 대해 고객사 엔지니어에게 보고한다.",
+          "role": "B",
+          "lines": [
+            {
+              "who": "A",
+              "t": "What happened to the unit last night?",
+              "ko": "어젯밤 장비에 무슨 일이 있었나요?"
+            },
+            {
+              "who": "B",
+              "t": "It shut down due to a high-pressure interlock at around 3 a.m.",
+              "ko": "새벽 3시쯤 고압 인터록으로 정지했습니다."
+            },
+            {
+              "who": "A",
+              "t": "Do you know the root cause?",
+              "ko": "근본 원인을 아세요?"
+            },
+            {
+              "who": "B",
+              "t": "We found a leak in the exhaust line. It looks like the gasket was damaged.",
+              "ko": "배기 라인에서 누설을 찾았습니다. 개스킷이 손상된 것으로 보입니다."
+            },
+            {
+              "who": "A",
+              "t": "Okay. When can it be back up?",
+              "ko": "알겠어요. 언제 다시 가동할 수 있나요?"
+            },
+            {
+              "who": "B",
+              "t": "We'll replace the gasket and run a leak check. It should take about two hours.",
+              "ko": "개스킷을 교체하고 누설 점검을 하겠습니다. 두 시간쯤 걸릴 겁니다."
+            }
+          ]
+        },
+        {
+          "id": "en-s-report",
+          "type": "speak",
+          "text": "We replaced the gasket. The unit is back to normal, and we'll keep monitoring it.",
+          "ko": "개스킷을 교체했습니다. 장비는 정상으로 돌아왔고, 계속 지켜보겠습니다."
+        }
+      ]
+    }
+  ]
+}
