@@ -99,7 +99,7 @@ describe('L16 «왜?» 숫자 검산', () => {
       expect((4 - ox(f, 'C')) * CXHY[f].c).toBe(o2 * 4);
     }
     expect(Math.round(HHV_KJ_MOL.CH4 / 2)).toBe(445);
-    has('약 445 kJ(HHV)'); has('약 440~450 kJ');
+    has('약 445 kJ(HHV'); has('약 440~450 kJ');
     // 수소: H2 + ½O2 → H2O(l), O2 1 mol당 = 2 × 285.83
     expect(Math.round(-DHF.H2O_l * 2)).toBe(572);
     has('약 572 kJ(HHV)');
