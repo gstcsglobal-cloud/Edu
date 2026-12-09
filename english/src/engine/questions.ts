@@ -123,7 +123,7 @@ export function letterQuestion(bank: Bank, it: Item, d: number, rng: Rng): GQ {
   }
   const up = mode === 'upper2lower';
   const { options, answer } = withShuffled(all.map((l) => ({ text: up ? l.lower : l.upper, say: l.upper })), 0, rng);
-  return { key: key(), itemId: it.id, kind: 'choice', hintKo: up ? '짝꿍 소문자를 골라요' : '짝꿍 대문자를 골라요', prompt: { text: up ? L.upper : L.lower, say: L.upper }, options, answer };
+  return { key: key(), itemId: it.id, kind: 'choice', hintKo: up ? '같은 글자의 작은 글자를 골라요' : '같은 글자의 큰 글자를 골라요', prompt: { text: up ? L.upper : L.lower, say: L.upper }, options, answer };
 }
 
 /** 손으로 쓴 확인 문제 → 게임 문제 */

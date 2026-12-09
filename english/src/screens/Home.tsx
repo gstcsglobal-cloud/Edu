@@ -40,7 +40,7 @@ export function Home() {
       <header className="home-top">
         <button className="me" onClick={() => go('#/')} aria-label="프로필 바꾸기">
           <span className="avatar-wrap"><Emoji e={profile.avatar} size={40} />{hat && <span className="hat">{hat}</span>}</span>
-          <b>{profile.name}</b>
+          <b className="me-name">{profile.name}</b>
         </button>
         <div className="wallet-mini">
           <span className={`flame ${st.atRisk ? 'risk' : ''}`} title="연속일">🔥 {st.count}{st.shieldLeft ? ' 🛡️' : ''}</span>
@@ -111,7 +111,7 @@ export function Home() {
         <Modal onClose={() => update((s) => ({ ...s, requests: s.requests.map((r) => (r.id === decided.id ? { ...r, seen: true } : r)) }))}>
           <div className="center col">
             <Emoji e={decided.status === 'approved' ? '🎉' : decided.status === 'held' ? '⏳' : '💌'} size={72} />
-            <h2>{decided.status === 'approved' ? `용돈 ${(decided.paidWon ?? decided.won).toLocaleString()}원 승인!` : decided.status === 'held' ? '용돈 요청 보류' : '이번에는 다음에'}</h2>
+            <h2>{decided.status === 'approved' ? `용돈 ${(decided.paidWon ?? decided.won).toLocaleString()}원 승인!` : decided.status === 'held' ? '조금만 기다려 줘' : '이번에는 다음에'}</h2>
             {decided.message && <div className="bubble who-B"><b>아빠·엄마:</b> {decided.message}</div>}
             <Btn big onClick={() => update((s) => ({ ...s, requests: s.requests.map((r) => (r.id === decided.id ? { ...r, seen: true } : r)) }))}>확인</Btn>
           </div>

@@ -114,7 +114,7 @@ export function speak(text: string, opts: { lang?: 'en' | 'ko'; rate?: number; i
 }
 
 /** 한국어 지시문 → 영어 순서로 이어 읽기(앞 문장이 끝나야 다음이 나온다) */
-export function speakSeq(parts: { text: string; lang: 'en' | 'ko' }[]) {
+export function speakSeq(parts: { text: string; lang: 'en' | 'ko'; rate?: number }[]) {
   play(parts);
 }
 
@@ -125,7 +125,7 @@ export function stopSpeech() {
 
 // ── 음성 인식(있으면) ──
 type Rec = { lang: string; interimResults: boolean; maxAlternatives: number; start(): void; abort(): void;
-  onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null; onerror: (() => void) | null; onend: (() => void) | null };
+  onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null; onerror: ((e?: { error?: string }) => void) | null; onend: (() => void) | null };
 
 function recCtor(): (new () => Rec) | null {
   const w = window as unknown as { SpeechRecognition?: new () => Rec; webkitSpeechRecognition?: new () => Rec };
@@ -133,13 +133,20 @@ function recCtor(): (new () => Rec) | null {
 }
 export const hasRecognition = () => { try { return !!recCtor(); } catch { return false; } };
 
-/** 한 번 듣고 후보 글자들을 돌려준다(실패하면 빈 배열) */
-export function listenOnce(timeoutMs = 6000): Promise<string[]> {
+/**
+ * 듣기 결과 — 실패도 «왜»를 나눈다(마이크가 막힌 것을 «틀린 발음»으로 보이지 않게).
+ * broken: 마이크·서비스를 쓸 수 없음(not-allowed·service-not-allowed·audio-capture·network·시작 실패) → 화면은 «말한 뒤 👍» 모드로
+ * quiet: 소리를 못 들음(no-speech·aborted·시간 초과) → 다시 해 보기(틀림으로 세지 않음)
+ */
+export type HearResult = { alts: string[]; error?: 'broken' | 'quiet'; code?: string };
+const BROKEN = new Set(['not-allowed', 'service-not-allowed', 'audio-capture', 'network', 'language-not-supported', 'bad-grammar']);
+
+export function listen(timeoutMs = 6000): Promise<HearResult> {
   return new Promise((resolve) => {
     const C = recCtor();
-    if (!C) return resolve([]);
+    if (!C) return resolve({ alts: [], error: 'broken', code: 'unsupported' });
     let done = false;
-    const finish = (v: string[]) => { if (!done) { done = true; resolve(v); } };
+    const finish = (v: HearResult) => { if (!done) { done = true; resolve(v); } };
     try {
       const r = new C();
       r.lang = 'en-US';
@@ -149,14 +156,19 @@ export function listenOnce(timeoutMs = 6000): Promise<string[]> {
         const out: string[] = [];
         const res = e.results[0];
         for (let i = 0; i < res.length; i++) out.push(res[i].transcript);
-        finish(out);
+        finish({ alts: out });
       };
-      r.onerror = () => finish([]);
-      r.onend = () => finish([]);
+      r.onerror = (e) => { const code = e?.error ?? 'unknown'; finish({ alts: [], error: BROKEN.has(code) ? 'broken' : 'quiet', code }); };
+      r.onend = () => finish({ alts: [], error: 'quiet', code: 'end' });
       r.start();
-      setTimeout(() => { try { r.abort(); } catch { /* */ } finish([]); }, timeoutMs);
-    } catch { finish([]); }
+      setTimeout(() => { try { r.abort(); } catch { /* */ } finish({ alts: [], error: 'quiet', code: 'timeout' }); }, timeoutMs);
+    } catch { finish({ alts: [], error: 'broken', code: 'start' }); }
   });
+}
+
+/** 한 번 듣고 후보 글자들을 돌려준다(실패하면 빈 배열) */
+export async function listenOnce(timeoutMs = 6000): Promise<string[]> {
+  return (await listen(timeoutMs)).alts;
 }
 
 /** 들은 말이 목표와 맞나 — 문장부호·대소문자 무시, 단어의 80 % 이상 */

@@ -62,6 +62,8 @@ export function Money() {
   const [made, setMade] = useState(false);
   if (!profile) return null;
   const avail = available(state, profile.id);
+  /** 기다리는 요청에 묶인 코인(위 «쓸 수 있는 코인»과 윗줄 🪙 이 같은 수가 되게 따로 보인다) */
+  const locked = Math.max(0, balance(state, profile.id) - avail);
   const open = openRequest(state, profile.id);
   const min = state.settings.minRequestCoins;
   const steps = [min, min * 2, min * 5, min * 10].filter((v, i, a) => a.indexOf(v) === i);
@@ -88,10 +90,10 @@ export function Money() {
     <div className="screen">
       <TopBar title="용돈" />
       <div className="wallet-big">
-        <div><Emoji e="🪙" size={44} /><b data-testid="coin-balance">{balance(state, profile.id)}</b><small>내 코인</small></div>
-        <div><b>{won(balance(state, profile.id)).toLocaleString()}원</b><small>어치</small></div>
+        <div><Emoji e="🪙" size={44} /><b data-testid="coin-balance">{avail}</b><small>쓸 수 있는 코인</small></div>
+        <div><b>{won(avail).toLocaleString()}원어치</b>{locked > 0 && <small data-testid="coin-locked">요청 중 {locked}코인</small>}</div>
       </div>
-      <div className="muted center small">오늘 익힘 코인 {cappedOn(state, profile.id, dayKey(new Date()))} / {state.settings.dailyCoinCap} · 환율 1코인 = {rateFor(state, profile.id)}원</div>
+      <div className="muted center small">오늘 익힘 코인 {cappedOn(state, profile.id, dayKey(new Date()))} / {state.settings.dailyCoinCap} · 1코인은 {rateFor(state, profile.id)}원이에요</div>
       {!state.pin && <div className="note warn" data-testid="no-pin">🔒 부모님이 먼저 PIN 을 정해요 — «부모 모드»에서 PIN 을 정하면 용돈을 요청할 수 있어요.</div>}
 
       {open ? (

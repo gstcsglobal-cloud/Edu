@@ -60,6 +60,10 @@ function fillProfile(raw: Record<string, unknown>): Profile {
   for (const k of ['unlocked', 'inventory', 'badges', 'recent', 'storiesRead'] as const) if (!Array.isArray(p[k])) (p as Record<string, unknown>)[k] = [];
   p.coinedKeys = Array.isArray(raw.coinedKeys) ? [...new Set(raw.coinedKeys.filter(isStr))] : [];
   if (!isObj(raw.storyLast)) delete p.storyLast;
+  if (Array.isArray(raw.bossDex)) p.bossDex = [...new Set(raw.bossDex.filter(isStr))]; else delete p.bossDex;
+  if (!isStr(raw.chestDay)) delete p.chestDay;
+  // 만든 날이 없으면(옛 자료) 비워 두고 화면은 «모름» — 1970년으로 보이지 않게
+  if (!isStr(raw.createdAt) || !raw.createdAt) p.createdAt = '';
   for (const k of ['wonPerCoin', 'payoutCapWon'] as const) {
     if (raw[k] === undefined || raw[k] === null) delete p[k];
     else p[k] = clampInt(raw[k], PROFILE_RANGE[k][0], PROFILE_RANGE[k][1], PROFILE_RANGE[k][0]);

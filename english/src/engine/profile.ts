@@ -6,10 +6,13 @@ import { dayKey } from './time';
 
 export const AVATARS = ['🦊', '🐼', '🐯', '🐰', '🐨', '🐸', '🦄', '🐧', '🐻', '🐵', '🦁', '🐹'];
 
+/** 이름 길이(윗줄에 별·코인과 같이 들어가게) */
+export const NAME_MAX = 8;
+
 export const defaultStartWorld = (grade: number) => (grade <= 3 ? 1 : grade <= 4 ? 2 : 3);
 
 export function newProfile(input: { name: string; avatar: string; grade: number; pet: PetKind; petName?: string }, now: Date, id = uid()): Profile {
-  const name = input.name.trim().slice(0, 12);
+  const name = input.name.trim().slice(0, NAME_MAX);
   if (!name) throw new Error('이름을 적어 주세요');
   const g = Math.max(1, Math.min(9, Math.round(input.grade)));
   return {

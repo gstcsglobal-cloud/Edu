@@ -74,6 +74,10 @@ export type Profile = {
   payoutCapWon?: number;
   /** 이야기 id → 마지막으로 읽은 날(같은 날 다시 읽으면 덤 별 없음) */
   storyLast?: Record<string, string>;
+  /** 이긴 보스 id(도감 «보스 카드») */
+  bossDex?: string[];
+  /** 깜짝 상자를 연 날 */
+  chestDay?: string;
 };
 
 /** audit = 코인 0 인 기록 줄(PIN 설정·시계 재설정·백업 가져옴) */

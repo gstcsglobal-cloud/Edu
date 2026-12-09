@@ -3,11 +3,12 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { GQ } from '../engine/questions';
 import type { Answer } from '../engine/round';
 import { QuizCard } from './QuizCard';
-import { Bar, Burst } from '../ui/kit';
+import { Bar, Burst, Emoji } from '../ui/kit';
+import { petEmoji } from '../engine/pet';
 import { sfx } from '../ui/sfx';
 import { useStore } from '../ui/store';
 
-export type GameResult = { answers: Answer[]; score: number; bonusStars: number; bossWon?: boolean };
+export type GameResult = { answers: Answer[]; score: number; bonusStars: number; bossWon?: boolean; bossId?: string };
 
 /** 문제가 뜬 뒤 이 시간 안의 누름은 받지 않는다(앞 문제를 누르던 손가락이 다음 문제를 «찍는» 것 막기) */
 export const INPUT_LOCK_MS = 250;
@@ -67,6 +68,10 @@ export function QuizRun({ questions, onDone, retryOnWrong, train, header, more, 
     if (!firstTry.current.has(q.key)) {
       firstTry.current.add(q.key);
       answers.current.push({ itemId: q.itemId, correct: ok, ms });
+    } else if (ok) {
+      // 다시 공격해서 맞힘 — 별 반쪽(SRS·코인은 첫 답 «틀림» 그대로)
+      const a = [...answers.current].reverse().find((x) => x.itemId === q.itemId && !x.correct);
+      if (a) a.retryOk = true;
     }
     if (ok) {
       correctN.current++;
@@ -102,11 +107,23 @@ export function QuizRun({ questions, onDone, retryOnWrong, train, header, more, 
         <Bar value={more ? 0 : i / list.length} label="진행" />
       )}
       {combo >= 3 && <div className="combo" key={combo}>🔥 {combo} 콤보!</div>}
+      {profile && <PetCheer emoji={petEmoji(profile.pet)} combo={combo} hit={lastHit} />}
       <div className="quiz-wrap">
         <Burst trigger={burst} />
         <QuizCard q={q} onAnswer={onAnswer} koHints={!!profile?.prefs.koHints} showKo={!!profile?.prefs.showKo}
           difficulty={profile?.difficulty ?? 2} retryOnWrong={retryOnWrong} train={train} />
       </div>
+    </div>
+  );
+}
+
+const CHEERS = ['잘한다!', '최고야!', '멋져!', '계속 가자!', '대단해!'];
+/** 펫이 옆에서 응원 — 맞힐 때 폴짝, 콤보(3 이상)면 말풍선 */
+export function PetCheer({ emoji, combo, hit }: { emoji: string; combo: number; hit: number }) {
+  return (
+    <div className={`pet-cheer ${combo >= 3 ? 'combo-on' : ''}`} aria-hidden>
+      {combo >= 3 && <span className="cheer-bubble" key={`b${combo}`}>{CHEERS[combo % CHEERS.length]}</span>}
+      <span className={hit ? 'cheer-jump' : ''} key={`j${hit}`}><Emoji e={emoji} size={combo >= 3 ? 44 : 36} /></span>
     </div>
   );
 }

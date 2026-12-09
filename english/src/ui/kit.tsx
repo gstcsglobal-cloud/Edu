@@ -26,7 +26,7 @@ export function SayBtn({ text, lang = 'en', label, size = 'md', slow }: { text: 
   return (
     <span className="saybox">
       <button className={`say say-${size}`} aria-label={label ?? `듣기: ${text}`} onClick={() => speak(text, { lang })} data-testid="say">
-        🔊<span className="say-t">{size === 'lg' ? '듣기' : ''}</span>
+        🔊<span className="say-t">듣기</span>
       </button>
       {slow && (
         <button className="say say-slow" aria-label={`천천히 듣기: ${text}`} onClick={() => speak(text, { lang, rate: 0.6 })} data-testid="say-slow">
@@ -56,11 +56,11 @@ export function Hint({ ko, en }: { ko: string; en?: string }) {
   );
 }
 
-export function TopBar({ title, back = '#/home', right }: { title?: string; back?: string | null; right?: ReactNode }) {
+export function TopBar({ title, back = '#/home', right, onBack }: { title?: string; back?: string | null; right?: ReactNode; onBack?: () => void }) {
   const { state, profile } = useStore();
   return (
     <header className="topbar">
-      {back !== null ? <button className="iconbtn" aria-label="뒤로" onClick={() => go(back)}>←</button> : <span className="iconbtn-space" />}
+      {back !== null ? <button className="iconbtn" aria-label="뒤로" onClick={() => (onBack ? onBack() : go(back))} data-testid="back">←</button> : <span className="iconbtn-space" />}
       <div className="topbar-title">{title}</div>
       {right ?? (profile && (
         <div className="wallet-mini">

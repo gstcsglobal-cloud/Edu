@@ -15,7 +15,8 @@ import { dueIds } from './srs';
 import { dayKey, weekKey, daysBetween, isSunday } from './time';
 
 /** selfCheck: 아이가 스스로 «말했어요»를 누른 답(음성 인식이 확인한 것이 아님) — 별만, SRS·코인에는 들어가지 않는다 */
-export type Answer = { itemId: string; correct: boolean; ms?: number; selfCheck?: boolean };
+/** retryOk: 첫 답은 틀렸지만 다시 해서 찾음 — 별 반쪽(두 개에 별 1), SRS·코인에는 «틀림» 그대로 */
+export type Answer = { itemId: string; correct: boolean; ms?: number; selfCheck?: boolean; retryOk?: boolean };
 export type RoundKind = GameId | 'warmup' | 'learn' | 'review' | 'weekly';
 export type RoundInput = {
   kind: RoundKind;
@@ -25,6 +26,10 @@ export type RoundInput = {
   /** 게임 점수(개인 최고 기록) — 게임만 */
   score?: number;
   bossWon?: boolean;
+  /** 이긴 보스(도감 «보스 카드») */
+  bossId?: string;
+  /** 끝까지 한 판(중간에 나간 판이 아님) — 끝낸 판은 별을 적어도 1개 */
+  completed?: boolean;
   /** false 면 SRS 를 건드리지 않는다(이야기 퀴즈 등) */
   srs?: boolean;
   /** SRS 열쇠 → 월드(문제 은행). 주면 아이 수준(시작 월드·학년 기본 중 큰 쪽) 아래 월드는 익힘 코인 없음 · 모르는 열쇠도 없음 */
@@ -74,7 +79,9 @@ export function applyRound(s0: AppState, pid: string, r: RoundInput, now: Date):
   // 2) 별 — 정답마다 1 + 덤(상한: 답 수)
   const correct = r.answers.filter((a) => a.correct).length;
   const bonus = Math.max(0, Math.min(Math.max(3, r.answers.length), Math.floor(r.bonusStars ?? 0)));
-  const stars = correct + bonus + (r.bossWon ? 5 : 0);
+  const retryStars = Math.floor(r.answers.filter((a) => !a.correct && a.retryOk).length / 2);
+  let stars = correct + bonus + (r.bossWon ? 5 : 0) + retryStars;
+  if (r.completed && r.answers.length && stars < 1) stars = 1;
   p = {
     ...p, stars: p.stars + stars, starsTotal: p.starsTotal + stars,
     starsWeek: p.starsWeek.week === week ? { week, n: p.starsWeek.n + stars } : { week, n: stars }
@@ -90,7 +97,7 @@ export function applyRound(s0: AppState, pid: string, r: RoundInput, now: Date):
     newBest = true;
     p = { ...p, bests: { ...p.bests, [g]: r.score } };
   }
-  if (r.bossWon) p = { ...p, bossesBeaten: p.bossesBeaten + 1 };
+  if (r.bossWon) p = { ...p, bossesBeaten: p.bossesBeaten + 1, ...(r.bossId && !(p.bossDex ?? []).includes(r.bossId) ? { bossDex: [...(p.bossDex ?? []), r.bossId] } : {}) };
   const ms = r.answers.reduce((a, x) => a + Math.min(60000, x.ms ?? 4000), 0);
   p = bumpDay(p, today, { answered: r.kind === 'learn' ? 0 : r.answers.length, correct: r.kind === 'learn' ? 0 : correct, learned: newlyMastered.length, newSeen, ms, stars });
 
@@ -213,6 +220,9 @@ export function startWeekly(s: AppState, pid: string, now: Date): AppState {
   return updateProfile(s, pid, (p) => (p.weeklyChallenge?.week === week ? p : { ...p, weeklyChallenge: { week, score: 0, passed: false, done: false } }));
 }
 
+/** 코인을 못 받은 까닭(통과했는데 코인이 없을 때 화면에 말해 준다) */
+export type WeeklyNoCoin = 'fast' | 'already' | 'day' | 'clock' | 'cap';
+
 /** 주간 도전(일요일 20문제) — 80 % 이상이면 주 1회 50코인 */
 export function completeWeekly(s0: AppState, pid: string, correct: number, total: number, now: Date, flagged: boolean) {
   const today = dayKey(now);
@@ -220,13 +230,57 @@ export function completeWeekly(s0: AppState, pid: string, correct: number, total
   const passed = total >= WEEKLY_N && correct / total >= WEEKLY_PASS;
   let s = updateProfile(s0, pid, (p) => ({ ...p, weeklyChallenge: { week, score: correct, done: true, passed: passed || (p.weeklyChallenge?.week === week && p.weeklyChallenge.passed) } }));
   let coins = 0;
-  if (passed && !flagged && isSunday(today) && !earnedReasonInWeek(s, pid, week, 'weekly')) {
-    const a = awardCoins(s, pid, 'weekly', COIN.weekly, now);
-    s = a.state; coins = a.granted;
+  let reason: WeeklyNoCoin | undefined;
+  if (passed) {
+    if (flagged) reason = 'fast';
+    else if (!isSunday(today)) reason = 'day';
+    else if (earnedReasonInWeek(s, pid, week, 'weekly')) reason = 'already';
+    else {
+      const a = awardCoins(s, pid, 'weekly', COIN.weekly, now);
+      s = a.state; coins = a.granted;
+      if (!coins) reason = a.untrusted ? 'clock' : 'cap';
+    }
   }
   const ev = evaluateBadges(getProfile(s, pid)!);
   s = observeClock(updateProfile(s, pid, () => ev.profile), now);
-  return { state: s, passed, coins };
+  return { state: s, passed, coins, reason };
+}
+
+/** 모험이 끝난 뒤 하루 한 번 «깜짝 상자» — 별 경제 안에서만(코인 없음). 7일 도장판은 stats 의 adventure 로 그린다. */
+export type ChestPrize = { kind: 'stars'; n: number } | { kind: 'item'; id: string } | { kind: 'snack'; xp: number };
+export const CHEST_ITEMS = ['hat-cap', 'hat-bow', 'hat-top', 'theme-mint', 'theme-peach', 'theme-grape', 'theme-sun'];
+export const chestReady = (p: Profile, today: string) => !!dayStat(p, today).adventure && p.chestDay !== today;
+
+export function openChest(s: AppState, pid: string, today: string, roll: number): { state: AppState; prize: ChestPrize | null } {
+  const p = getProfile(s, pid);
+  if (!p || !chestReady(p, today)) return { state: s, prize: null };
+  const notOwned = CHEST_ITEMS.filter((id) => !p.inventory.includes(id));
+  let prize: ChestPrize;
+  let np: Profile = { ...p, chestDay: today };
+  if (roll < 0.15 && notOwned.length) {
+    prize = { kind: 'item', id: notOwned[Math.floor((roll / 0.15) * notOwned.length) % notOwned.length] };
+    np = { ...np, inventory: [...np.inventory, prize.id] };
+  } else if (roll < 0.35) {
+    prize = { kind: 'snack', xp: 15 };
+    np = { ...np, pet: addPetXp(np.pet, 15).pet };
+  } else {
+    const n = 5 + Math.floor(roll * 100) % 11; // 5–15
+    prize = { kind: 'stars', n };
+    np = { ...np, stars: np.stars + n, starsTotal: np.starsTotal + n };
+  }
+  return { state: updateProfile(s, pid, () => np), prize };
+}
+
+/** 최근 7일 도장판(오늘 포함, 오래된 날부터) */
+export function stampWeek(p: Profile, today: string): { day: string; done: boolean }[] {
+  const out: { day: string; done: boolean }[] = [];
+  const base = new Date(`${today}T12:00:00`);
+  for (let k = 6; k >= 0; k--) {
+    const d = new Date(base.getTime() - k * 86400000);
+    const day = dayKey(d);
+    out.push({ day, done: !!dayStat(p, day).adventure });
+  }
+  return out;
 }
 
 /** 같은 날 다시 읽은 이야기인가(덤 별을 줄인다) */

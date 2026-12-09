@@ -3,10 +3,10 @@ import { useMemo, useRef, useState } from 'react';
 import { useStore } from '../ui/store';
 import { Btn, Emoji, TopBar } from '../ui/kit';
 import { go } from '../ui/router';
-import { AVATARS, newProfile, addProfile, updateProfile } from '../engine/profile';
+import { AVATARS, NAME_MAX, newProfile, addProfile, updateProfile } from '../engine/profile';
 import { PET_KINDS, petEmoji } from '../engine/pet';
 import type { PetKind } from '../engine/types';
-import { buildPlacement, scorePlacement } from '../engine/progress';
+import { buildPlacement, scorePlacement, type PlacementResult } from '../engine/progress';
 import { makeRng } from '../engine/rng';
 import { QuizCard } from '../games/QuizCard';
 import { WORLDS } from '../engine/bank';
@@ -72,7 +72,7 @@ export function NewProfile() {
       <TopBar title="새 친구" back="#/" right={<span />} />
       <div className="form">
         <label>이름(별명도 좋아요)
-          <input value={name} maxLength={12} onChange={(e) => setName(e.target.value)} placeholder="예: Mina" data-testid="name" />
+          <input value={name} maxLength={NAME_MAX} onChange={(e) => setName(e.target.value)} placeholder="예: Mina" data-testid="name" />
         </label>
         <div className="label">학년</div>
         <div className="chips">
@@ -104,7 +104,7 @@ export function Placement() {
   const qs = useMemo(() => buildPlacement(bank, rng), []); // eslint-disable-line react-hooks/exhaustive-deps
   const [phase, setPhase] = useState<'intro' | 'quiz' | 'result'>('intro');
   const [i, setI] = useState(0);
-  const results = useRef<{ level: number; correct: boolean }[]>([]);
+  const results = useRef<PlacementResult[]>([]);
   const [world, setWorld] = useState(1);
   if (!profile) return null;
   const done = (w: number) => {
@@ -146,12 +146,12 @@ export function Placement() {
       {cur && (
         <QuizCard q={cur.q} koHints={profile.prefs.koHints} showKo={profile.prefs.showKo} difficulty={2}
           onAnswer={(ok) => {
-            results.current.push({ level: cur.level, correct: ok });
-            if (i + 1 >= qs.length) done(scorePlacement(results.current));
+            results.current.push({ level: cur.level, correct: ok, sentence: cur.sentence });
+            if (i + 1 >= qs.length) done(scorePlacement(results.current, profile.grade));
             else setI(i + 1);
           }} />
       )}
-      <div className="center"><Btn variant="ghost" onClick={() => done(scorePlacement(results.current))}>여기까지 할래요</Btn></div>
+      <div className="center"><Btn variant="ghost" onClick={() => done(scorePlacement(results.current, profile.grade))}>여기까지 할래요</Btn></div>
     </div>
   );
 }

@@ -102,7 +102,7 @@ function StoryReader({ story }: { story: Story }) {
     update((st) => {
       // 같은 날 같은 이야기를 다시 읽으면 덤 별은 없다(정답 별만)
       const again = storyReadOn(profile, story.id, today);
-      const o = applyRound(markStoryRead(st, profile.id, story.id, today), profile.id, { kind: 'story', answers: r.answers, bonusStars: again ? 0 : 3, score: r.score, srs: false }, new Date());
+      const o = applyRound(markStoryRead(st, profile.id, story.id, today), profile.id, { kind: 'story', answers: r.answers, bonusStars: again ? 0 : 3, score: r.score, srs: false, completed: true }, new Date());
       s = o.summary;
       return o.state;
     });
@@ -119,7 +119,7 @@ function StoryReader({ story }: { story: Story }) {
           <button className="page-en" onClick={() => speak(p.en)}>{p.en}</button>
           {showKo && <div className="page-ko">{p.ko}</div>}
           <div className="row center">
-            <SayBtn text={p.en} size="lg" />
+            <SayBtn text={p.en} size="lg" slow />
             <Btn variant="ghost" onClick={() => setShowKo(!showKo)}>{showKo ? '뜻 숨기기' : '뜻 보기'}</Btn>
           </div>
           {p.choices?.length ? (

@@ -2,11 +2,12 @@
 // 밤 여부·«오늘»은 시작할 때 한 번 정한다(도중에 21:30·자정을 넘겨도 계획이 바뀌지 않는다). 중간에 나가면 그때까지의 답도 기록한다.
 import { useMemo, useRef, useState } from 'react';
 import { useStore, roundCtx } from '../ui/store';
-import { TopBar, Btn, Emoji } from '../ui/kit';
+import { TopBar, Btn, Emoji, Modal } from '../ui/kit';
 import { go } from '../ui/router';
 import { planAdventure, playItems } from '../engine/progress';
 import { questionForKey, type GQ } from '../engine/questions';
-import { applyRound, completeAdventure, type RoundSummary, type AdventureSummary, type RoundKind } from '../engine/round';
+import { applyRound, completeAdventure, chestReady, openChest, stampWeek, type RoundSummary, type AdventureSummary, type RoundKind, type ChestPrize } from '../engine/round';
+import { shopItem } from '../engine/shop';
 import { itemKeys } from '../engine/bank';
 import { adventureVoid } from '../engine/wallet';
 import { makeRng } from '../engine/rng';
@@ -38,6 +39,8 @@ export function Adventure() {
   const flags = useRef<boolean[]>([]);
   const totals = useRef<RoundSummary>({ stars: 0, coins: 0, coinsVoided: false, capped: false, untrusted: false, newlyMastered: [], newBest: false, evolved: false, badges: [], family: false, correct: 0, total: 0 });
   const [adv, setAdv] = useState<AdventureSummary | null>(null);
+  const [asking, setAsking] = useState(false);
+  const [prize, setPrize] = useState<ChestPrize | null>(null);
 
   const warmQs = useMemo<GQ[]>(() => (plan && profile ? plan.warmup.map((k) => questionForKey(bank, k, profile.difficulty, rng)).filter((q): q is GQ => !!q) : []), []); // eslint-disable-line react-hooks/exhaustive-deps
   const gameItems = useMemo(() => {
@@ -54,7 +57,7 @@ export function Adventure() {
     let out: ReturnType<typeof applyRound> | null = null;
     // 변경 함수는 다른 창과 겹치면 한 번 더 돌 수 있다 — 안에서는 대입만, 누적은 밖에서
     update((s) => {
-      out = applyRound(s, profile.id, { kind, answers: r.answers, bonusStars: r.bonusStars, score: kind === 'battle' ? undefined : r.score, bossWon: r.bossWon, ...roundCtx(bank) }, new Date());
+      out = applyRound(s, profile.id, { kind, answers: r.answers, bonusStars: r.bonusStars, score: kind === 'battle' ? undefined : r.score, bossWon: r.bossWon, bossId: r.bossId, completed: !partial, ...roundCtx(bank) }, new Date());
       return out.state;
     });
     const o = out as ReturnType<typeof applyRound> | null;
@@ -63,7 +66,8 @@ export function Adventure() {
     if (kind !== 'learn' && m.total > 0) flags.current.push(m.coinsVoided);
     const t = totals.current;
     totals.current = {
-      stars: t.stars + m.stars, coins: t.coins + m.coins, coinsVoided: t.coinsVoided || m.coinsVoided, capped: t.capped || m.capped, untrusted: t.untrusted || m.untrusted,
+      // 판마다의 «빨랐나»는 flags 로 따로 센다 — 합계의 coinsVoided 는 쓰지 않는다(완주 코인과 어긋나 보인다)
+      stars: t.stars + m.stars, coins: t.coins + m.coins, coinsVoided: false, capped: t.capped || m.capped, untrusted: t.untrusted || m.untrusted,
       newlyMastered: [...t.newlyMastered, ...m.newlyMastered], newBest: t.newBest || m.newBest, evolved: t.evolved || m.evolved,
       badges: [...t.badges, ...m.badges], family: t.family || m.family, correct: t.correct + m.correct, total: t.total + m.total
     };
@@ -136,17 +140,36 @@ export function Adventure() {
   }
 
   if (step === 'done') {
+    const fastRounds = flags.current.filter(Boolean).length;
+    const today = startDay;
+    const me = state.profiles.find((x) => x.id === profile.id) ?? profile;
+    const canChest = !night && chestReady(me, today);
+    const open = () => {
+      let got: ChestPrize | null = null;
+      update((s) => { const o = openChest(s, profile.id, today, Math.random()); got = o.prize; return o.state; });
+      setPrize(got);
+    };
     return (
       <div className="screen">
         <TopBar title="오늘의 모험" back={null} />
         {stepBar}
         <RoundEnd summary={totals.current} title={night ? '복습 끝!' : '모험 완주! 🏁'}
+          fast={{ rounds: fastRounds, all: adventureVoid(flags.current), finishCoins: !!adv && adv.coins > 0 }}
           extra={adv && (
             <div className="streak-box">
               <div className="flame">🔥 {adv.streak}일 연속</div>
+              <div className="stamps" data-testid="stamps">
+                {stampWeek(me, today).map((d) => <span key={d.day} className={`stampday ${d.done ? 'on' : ''}`} title={d.day}>{d.done ? '⭐' : '·'}<small>{'일월화수목금토'[new Date(`${d.day}T12:00:00`).getDay()]}</small></span>)}
+              </div>
               {adv.shieldUsed && <div className="note">🛡️ 방패로 연속 기록을 지켰어요</div>}
               {adv.streakBonus && <div className="note good">🌟 7일 연속 보너스 +30코인!</div>}
               {night && <div className="note">🌙 밤 복습도 연속일로 쳐요(코인은 낮에)</div>}
+              {canChest && !prize && <Btn big variant="ok" onClick={open} data-testid="chest-open">🎁 깜짝 상자 열기</Btn>}
+              {prize && (
+                <div className="note good chest pop-in" data-testid="chest-prize">
+                  🎁 {prize.kind === 'stars' ? `별 ⭐ +${prize.n}!` : prize.kind === 'snack' ? `${me.pet.name}에게 간식! 🍪 (펫 성장 +${prize.xp})` : `${shopItem(prize.id)?.emoji ?? '🎀'} ${shopItem(prize.id)?.name ?? ''}을(를) 얻었어요! 상점에서 «쓰기»`}
+                </div>
+              )}
               <div className="muted">내일은 복습이 기다려요 — 또 만나요!</div>
             </div>
           )}
@@ -160,8 +183,21 @@ export function Adventure() {
 
   return (
     <div className="screen">
-      <TopBar title="오늘의 모험" back="#/home" />
+      <TopBar title="오늘의 모험" onBack={() => setAsking(true)} />
       {stepBar}
+      {asking && (
+        <Modal onClose={() => setAsking(false)}>
+          <div className="center col">
+            <Emoji e="🤔" size={64} />
+            <h3>그만할까요?</h3>
+            <p className="muted">지금까지 한 것은 저장돼요.</p>
+            <div className="row center">
+              <Btn variant="soft" onClick={() => setAsking(false)} data-testid="quit-no">계속할래요</Btn>
+              <Btn onClick={() => go('#/home')} data-testid="quit-yes">그만할래요</Btn>
+            </div>
+          </div>
+        </Modal>
+      )}
       {step === 'warmup' && (
         <QuizRun key="warm" questions={warmQs} onQuit={quit('warmup')} onDone={(r) => { record('warmup', r); advance('warmup'); }} />
       )}

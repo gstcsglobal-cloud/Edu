@@ -9,7 +9,8 @@ import { distractors, questionFor, questionForKey, wordQuestion, orderQuestions,
 import { optionCount } from '../engine/adaptive';
 import { QuizRun, useAnswerLog, INPUT_LOCK_MS, type GameResult } from './QuizRun';
 import { Bar, Btn, Burst, Emoji, Hint, PicOrText, SayBtn, SoundHelp } from '../ui/kit';
-import { speak, hasRecognition, listenOnce, speechMatches } from '../ui/speech';
+import { speak, speakSeq, hasRecognition, listen, speechMatches } from '../ui/speech';
+import { segment } from '../engine/phonemes';
 import { sfx } from '../ui/sfx';
 import { tc, useStore } from '../ui/store';
 
@@ -46,6 +47,12 @@ export const gameFilter: Record<GameId, (it: Item) => boolean> = {
   story: () => false
 };
 
+/** 첫 답은 틀렸지만 다시 찾았다 — 별 반쪽(SRS·코인은 «틀림» 그대로) */
+function markRetry(list: Answer[]) {
+  const last = list[list.length - 1];
+  if (last && !last.correct) last.retryOk = true;
+}
+
 const answerOf = (it: Item, correct: boolean, ms?: number, selfCheck?: boolean): Answer => ({ itemId: itemKeys(it)[0], correct, ms, ...(selfCheck ? { selfCheck } : {}) });
 
 // ───────────── 풍선 팡팡 ─────────────
@@ -54,6 +61,7 @@ export function PopGame({ items, bank, difficulty, rng, onDone, onQuit }: GamePr
   const [r, setR] = useState(0);
   const [popped, setPopped] = useState<string | null>(null);
   const [shake, setShake] = useState<string | null>(null);
+  const [wob, setWob] = useState<string | null>(null);
   const [burst, setBurst] = useState(0);
   const { answers, finished } = useAnswerLog(onQuit);
   const tried = useRef(false);
@@ -77,10 +85,12 @@ export function PopGame({ items, bank, difficulty, rng, onDone, onQuit }: GamePr
 
   if (!target) return null;
   const tap = (it: Item) => {
-    if (popped || performance.now() - t0.current < INPUT_LOCK_MS) return;
+    if (popped) return;
+    if (performance.now() - t0.current < INPUT_LOCK_MS) { setWob(it.id); setTimeout(() => setWob(null), 300); return; }
     const ok = it.id === target.id;
     if (!tried.current) { tried.current = true; answers.current.push(answerOf(target, ok, performance.now() - t0.current)); }
     if (!ok) { sfx.wrong(); setShake(it.id); setTimeout(() => setShake(null), 400); return; }
+    markRetry(answers.current);
     sfx.pop(); setPopped(it.id); setBurst((b) => b + 1);
     if (r + 1 >= rounds.length) finished.current = true;
     setTimeout(() => {
@@ -97,7 +107,7 @@ export function PopGame({ items, bank, difficulty, rng, onDone, onQuit }: GamePr
       <div className="sky">
         <Burst trigger={burst} emojis={['💥', '⭐', '🎉']} />
         {balloons.map(({ it, k, color, delay }) => (
-          <button key={`${r}-${k}`} className={`balloon ${popped === it.id ? 'popped' : ''} ${shake === it.id ? 'shake' : ''}`}
+          <button key={`${r}-${k}`} className={`balloon ${popped === it.id ? 'popped' : ''} ${shake === it.id ? 'shake' : ''} ${wob === it.id ? 'wobble' : ''}`}
             style={{ left: `calc(${balloons.length > 1 ? (k * 100) / (balloons.length - 1) : 50}% * 0.74 + 13%)`, background: color, animationDelay: `${delay}s` }}
             onClick={() => tap(it)} data-testid="balloon" {...tc(it.id === target.id)}>
             {showPic ? <Emoji e={it.emoji} size={40} label={it.en} /> : <span className="balloon-t">{it.type === 'letter' ? it.letter!.lower : it.en}</span>}
@@ -191,6 +201,7 @@ export function BingoGame({ items, bank, difficulty, rng, onDone, onQuit }: Game
   const [ci, setCi] = useState(0);
   const [marked, setMarked] = useState<number[]>([]);
   const [shake, setShake] = useState<number | null>(null);
+  const [wob, setWob] = useState<number | null>(null);
   const [bingo, setBingo] = useState(false);
   const { answers, finished } = useAnswerLog(onQuit);
   const tried = useRef(false);
@@ -204,10 +215,12 @@ export function BingoGame({ items, bank, difficulty, rng, onDone, onQuit }: Game
   }, [ci]); // eslint-disable-line react-hooks/exhaustive-deps
   const finish = () => onDone({ answers: answers.current, score: answers.current.filter((a) => a.correct).length, bonusStars: bingo ? 3 : 0 });
   const tap = (i: number) => {
-    if (bingo || marked.includes(i) || cur === undefined || performance.now() - t0.current < INPUT_LOCK_MS) return;
+    if (bingo || marked.includes(i) || cur === undefined) return;
+    if (performance.now() - t0.current < INPUT_LOCK_MS) { setWob(i); setTimeout(() => setWob(null), 300); return; }
     const ok = i === cur;
     if (!tried.current) { tried.current = true; answers.current.push(answerOf(grid[cur], ok, performance.now() - t0.current)); }
     if (!ok) { sfx.wrong(); setShake(i); setTimeout(() => setShake(null), 400); return; }
+    markRetry(answers.current);
     sfx.correct();
     const m = [...marked, i];
     setMarked(m);
@@ -224,7 +237,7 @@ export function BingoGame({ items, bank, difficulty, rng, onDone, onQuit }: Game
       {bingo && <div className="bigword">BINGO! 🎉</div>}
       <div className={`grid g${n}`}>
         {grid.map((it, i) => (
-          <button key={i} className={`cell ${marked.includes(i) ? 'marked' : ''} ${shake === i ? 'shake' : ''}`} onClick={() => tap(i)} data-testid="cell" {...tc(i === cur)}>
+          <button key={i} className={`cell ${marked.includes(i) ? 'marked' : ''} ${shake === i ? 'shake' : ''} ${wob === i ? 'wobble' : ''}`} onClick={() => tap(i)} data-testid="cell" {...tc(i === cur)}>
             {it.type === 'letter' ? <span className="cell-t">{it.letter!.lower}</span> : difficulty <= 2 ? <PicOrText emoji={it.emoji} text={it.en} size={38} /> : <span className="cell-t">{it.en}</span>}
             {marked.includes(i) && <span className="stamp">⭐</span>}
           </button>
@@ -293,26 +306,30 @@ export function PhonicsGame({ items, bank, rng, onDone, onQuit }: GameProps) {
       else setR(r + 1);
     }, ok ? 900 : 1500);
   };
-  const letters = round.it.en.toLowerCase().split('');
+  // 글자 «이름»(bee, see…)이 아니라 «소리» 조각(sh·igh·마법의 e) — 표는 engine/phonemes
+  const segs = segment(round.it.en);
+  const sounds = segs.filter((g) => g.say);
   return (
     <div className="game phonics">
       {round.mode === 'blend' ? (
         <>
           <Hint ko="소리 조각을 하나씩 눌러 보고, 이어 읽은 그림을 골라요" />
           <div className="pieces">
-            {letters.map((c, i) => (
-              <button key={i} className={`piece ${heard.includes(i) ? 'heard' : ''}`} onClick={() => { speak(c, { rate: 0.6 }); setHeard((h) => [...h, i]); }}>{c}</button>
+            {segs.map((g, i) => (
+              <button key={i} className={`piece ${g.kind} ${heard.includes(i) ? 'heard' : ''}`} data-testid="piece" data-say={g.say}
+                onClick={() => { if (g.say) speak(g.say, { rate: 0.7 }); setHeard((h) => [...h, i]); }}
+                aria-label={g.say ? `소리 ${g.g}` : `${g.g} (소리 없음)`}>{g.g}{!g.say && <small className="silent-mark">쉿</small>}</button>
             ))}
           </div>
           <div className="row center">
-            <Btn variant="soft" onClick={() => speak(letters.join(' '), { rate: 0.55 })}>🐢 천천히</Btn>
-            <Btn variant="soft" onClick={() => speak(round.it.say)}>🐇 이어서</Btn>
+            <Btn variant="soft" onClick={() => speakSeq(sounds.map((g) => ({ text: g.say, lang: 'en' as const, rate: 0.6 })))} data-testid="blend-slow">🐢 천천히</Btn>
+            <Btn variant="soft" onClick={() => speak(round.it.say)} data-testid="blend-fast">🐇 이어서</Btn>
           </div>
         </>
       ) : (
         <>
           <Hint ko="이 단어는 어떤 글자로 시작할까요?" />
-          <div className="prompt"><Emoji e={round.it.emoji} size={84} /><SayBtn text={round.it.say} size="lg" /></div>
+          <div className="prompt"><Emoji e={round.it.emoji} size={84} /><SayBtn text={round.it.say} size="lg" slow /></div>
         </>
       )}
       <div className="options pics">
@@ -335,13 +352,15 @@ export function SpeakGame({ items, onDone, onQuit }: GameProps) {
     return { it, en: m?.en ?? it.en, ko: m?.ko ?? it.ko, emoji: it.type === 'word' ? it.emoji : it.emoji };
   }), [items]);
   const [r, setR] = useState(0);
-  const [state, setState] = useState<'idle' | 'listening' | 'ok' | 'again'>('idle');
+  const [state, setState] = useState<'idle' | 'listening' | 'ok' | 'again' | 'quiet'>('idle');
   const [heard, setHeard] = useState('');
+  /** 마이크를 쓸 수 없으면(권한·서비스·네트워크) «말한 뒤 👍» 모드로 — 틀린 발음처럼 보이지 않게 */
+  const [micBroken, setMicBroken] = useState(false);
   const tries = useRef(0);
   const { answers, finished } = useAnswerLog(onQuit);
-  const rec = hasRecognition();
+  const rec = hasRecognition() && !micBroken;
   const cur = rounds[r];
-  useEffect(() => { if (cur) { setState('idle'); setHeard(''); tries.current = 0; setTimeout(() => speak(cur.en), 300); } }, [r]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (cur) { setState('idle'); setHeard(''); tries.current = 0; const t = setTimeout(() => speak(cur.en), 300); return () => clearTimeout(t); } }, [r]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!cur) return null;
   /** self: 아이가 스스로 «말했어요»(음성 인식이 확인하지 않음) — 별만, SRS·코인에는 들어가지 않는다(검토 I) */
   const next = (ok: boolean, self: boolean) => {
@@ -355,9 +374,11 @@ export function SpeakGame({ items, onDone, onQuit }: GameProps) {
   };
   const mic = async () => {
     setState('listening');
-    const got = await listenOnce();
-    setHeard(got[0] ?? '');
-    if (speechMatches(got, cur.en)) { setState('ok'); next(true, false); }
+    const got = await listen();
+    if (got.error === 'broken') { setMicBroken(true); setState('idle'); return; }
+    if (got.error === 'quiet') { setState('quiet'); return; } // 못 들음 — 틀림으로 세지 않는다
+    setHeard(got.alts[0] ?? '');
+    if (speechMatches(got.alts, cur.en)) { setState('ok'); next(true, false); }
     else { tries.current++; setState('again'); if (tries.current >= 2) next(false, true); } // 인식 실패는 발음·마이크 탓일 수 있어 SRS 를 내리지 않는다
   };
   return (
@@ -367,29 +388,68 @@ export function SpeakGame({ items, onDone, onQuit }: GameProps) {
         {cur.emoji && <Emoji e={cur.emoji} size={84} />}
         <div className="prompt-text">{cur.en}</div>
         <div className="prompt-ko">{cur.ko}</div>
-        <SayBtn text={cur.en} size="lg" />
+        <SayBtn text={cur.en} size="lg" slow />
+        <SoundHelp />
       </div>
+      {micBroken && <div className="note warn" data-testid="mic-broken">🎤 마이크를 쓸 수 없어요 — 소리 내어 말한 뒤 👍 를 눌러요</div>}
       {rec ? (
         <div className="center col">
-          <button className={`mic ${state === 'listening' ? 'on' : ''}`} onClick={mic} disabled={state === 'listening' || state === 'ok'} aria-label="말하기">🎤</button>
+          <button className={`mic ${state === 'listening' ? 'on' : ''}`} onClick={mic} disabled={state === 'listening' || state === 'ok'} aria-label="말하기" data-testid="mic">🎤</button>
           {state === 'listening' && <div className="muted">듣고 있어요…</div>}
           {state === 'ok' && <div className="good">완벽해요! 👏</div>}
           {state === 'again' && <div className="muted">«{heard || '…'}» 로 들렸어요. 한 번 더!</div>}
+          {state === 'quiet' && <div className="muted">잘 안 들렸어요. 마이크 가까이에서 한 번 더! 🎤</div>}
           <Btn variant="ghost" onClick={() => next(true, true)}>말했어요(넘어가기)</Btn>
         </div>
       ) : (
         <div className="row center">
           <Btn variant="ok" big onClick={() => next(true, true)} data-testid="said">👍 말했어요</Btn>
-          <Btn variant="soft" onClick={() => speak(cur.en, { rate: 0.6 })}>🐢 천천히 다시</Btn>
         </div>
       )}
+      <VoiceRecorder key={r} />
       <div className="muted center">{r + 1} / {rounds.length}</div>
     </div>
   );
 }
 
+/** 내 목소리 녹음해서 들어 보기(있는 기기에서만 · 저장하지 않는다) */
+function VoiceRecorder() {
+  const [st, setSt] = useState<'idle' | 'rec' | 'done'>('idle');
+  const [url, setUrl] = useState('');
+  const mr = useRef<MediaRecorder | null>(null);
+  useEffect(() => () => { if (url) URL.revokeObjectURL(url); try { mr.current?.stop(); } catch { /* */ } }, [url]);
+  const can = typeof window !== 'undefined' && typeof window.MediaRecorder !== 'undefined' && !!navigator.mediaDevices?.getUserMedia;
+  if (!can) return null;
+  const start = async () => {
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      const chunks: Blob[] = [];
+      const m = new MediaRecorder(stream);
+      mr.current = m;
+      m.ondataavailable = (e) => chunks.push(e.data);
+      m.onstop = () => { stream.getTracks().forEach((t) => t.stop()); setUrl(URL.createObjectURL(new Blob(chunks, { type: m.mimeType }))); setSt('done'); };
+      m.start();
+      setSt('rec');
+      setTimeout(() => { if (m.state === 'recording') m.stop(); }, 4000);
+    } catch { setSt('idle'); }
+  };
+  return (
+    <div className="row center recorder">
+      {st !== 'rec'
+        ? <Btn variant="soft" onClick={start} data-testid="rec-start">⏺️ 내 목소리 녹음</Btn>
+        : <Btn variant="danger" onClick={() => mr.current?.stop()}>⏹️ 그만</Btn>}
+      {st === 'done' && url && <Btn variant="soft" onClick={() => { void new Audio(url).play(); }} data-testid="rec-play">▶️ 내 목소리 듣기</Btn>}
+    </div>
+  );
+}
+
 // ───────────── 몬스터 배틀(보스전) ─────────────
-const MONSTERS = ['👾', '🤖', '🐙', '🦖', '🦀', '🐌', '🦑', '🐲'];
+/** 보스 — 이름이 있는 몬스터(이기면 도감 «보스 카드») */
+export const BOSSES: { id: string; emoji: string; name: string }[] = [
+  { id: 'b-blob', emoji: '👾', name: '삐뚤 외계인' }, { id: 'b-bolt', emoji: '🤖', name: '틀려봇' }, { id: 'b-octo', emoji: '🐙', name: '헷갈문어' },
+  { id: 'b-rex', emoji: '🦖', name: '깜빡사우루스' }, { id: 'b-crab', emoji: '🦀', name: '옆걸음 게' }, { id: 'b-snail', emoji: '🐌', name: '느릿 달팽이' },
+  { id: 'b-squid', emoji: '🦑', name: '먹물 오징어' }, { id: 'b-dragon', emoji: '🐲', name: '단어 먹는 용' }
+];
 export function BattleGame({ items, bank, difficulty, rng, onDone, keys, onQuit }: GameProps) {
   const qs = useMemo(() => {
     const list = keys?.length
@@ -397,19 +457,26 @@ export function BattleGame({ items, bank, difficulty, rng, onDone, keys, onQuit 
       : items.slice(0, 6).map((it) => questionFor(bank, it, difficulty, rng));
     return list.slice(0, 8);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
-  const monster = useMemo(() => pick(MONSTERS, rng), []); // eslint-disable-line react-hooks/exhaustive-deps
+  const boss = useMemo(() => pick(BOSSES, rng), []); // eslint-disable-line react-hooks/exhaustive-deps
+  const [down, setDown] = useState(false);
   const hp = qs.length;
   return (
     <div className="game battle">
-      <QuizRun questions={qs} retryOnWrong onQuit={onQuit} onDone={(r) => onDone({ ...r, bossWon: true, score: r.answers.filter((a) => a.correct).length })}
+      <QuizRun questions={qs} retryOnWrong onQuit={onQuit} onDone={(r) => {
+        // 쓰러지는 모습을 잠깐 보여 주고 넘어간다
+        setDown(true); sfx.win();
+        setTimeout(() => onDone({ ...r, bossWon: true, bossId: boss.id, score: r.answers.filter((a) => a.correct).length }), 900);
+      }}
         header={({ correct, combo, lastHit, lastMiss }) => (
-          <div className="arena">
-            <div className={`monster ${lastHit ? 'hit' : ''}`} key={`h${lastHit}`}>
-              <Emoji e={monster} size={correct >= hp ? 40 : 96} />
-              {lastHit > 0 && <span className="dmg" key={lastHit}>-{combo >= 3 ? 2 : 1}</span>}
+          <div className={`arena ${down ? 'won' : ''}`} data-testid="arena">
+            <div className="boss-name">{boss.emoji} {boss.name}</div>
+            <div className={`monster ${lastHit ? 'hit' : ''} ${down ? 'defeated' : ''}`} key={`h${lastHit}`}>
+              <Emoji e={boss.emoji} size={96} />
+              {lastHit > 0 && !down && <span className="dmg" key={lastHit}>-{combo >= 3 ? 2 : 1}</span>}
             </div>
-            <div className="hp"><span>보스 HP</span><Bar value={(hp - correct) / hp} color="#ff6b6b" /></div>
-            {lastMiss > 0 && <div className="retry" key={`m${lastMiss}`}>다시 공격! 💪</div>}
+            {down && <div className="ko-text" data-testid="boss-down">쓰러뜨렸다! 🎉</div>}
+            <div className={`hp ${lastHit ? 'hp-hit' : ''}`} key={`hp${lastHit}`}><span>HP</span><Bar value={Math.max(0, hp - correct) / hp} color="#ff6b6b" /></div>
+            {lastMiss > 0 && !down && <div className="retry" key={`m${lastMiss}`}>다시 공격! 💪</div>}
           </div>
         )} />
     </div>

@@ -105,32 +105,55 @@ export function planAdventure(p: Profile, bank: Bank, today: string, rng: Rng, o
   return { warmup, learn, game, boss, night };
 }
 
-/** 수준 확인 퀴즈 — 레벨 1–6 에서 2문제씩(있는 만큼) */
-export type PlacementQ = { level: number; q: GQ };
+/** 수준 확인 퀴즈 — 레벨 1–3 은 2문제, 4–6 은 3문제(그중 «문장»(패턴·문법) 1개 이상 — 단어만 알아서는 위로 못 간다) */
+export type PlacementQ = { level: number; q: GQ; sentence?: boolean };
+export type PlacementResult = { level: number; correct: boolean; sentence?: boolean };
+const isSentence = (it: Item) => it.type === 'pattern' || it.type === 'grammar';
 
 export function buildPlacement(bank: Bank, rng: Rng, perLevel = 2): PlacementQ[] {
   const out: PlacementQ[] = [];
   for (let lv = 1; lv <= 6; lv++) {
     const items = worldItems(bank, lv).filter((i) => i.type !== 'word' || i.emoji || lv > 2);
-    for (const it of sample(items, perLevel, rng)) {
+    const n = lv >= 4 ? perLevel + 1 : perLevel;
+    const sent = lv >= 4 ? sample(items.filter(isSentence), 1, rng) : [];
+    const rest = sample(items.filter((i) => !sent.includes(i) && !isSentence(i)), n - sent.length, rng);
+    const picked = [...sent, ...rest];
+    // 단어가 모자라면 문장으로 채운다
+    if (picked.length < n) picked.push(...sample(items.filter((i) => !picked.includes(i)), n - picked.length, rng));
+    for (const it of shuffle(picked, rng)) {
       let q = questionFor(bank, it, 2, rng);
       if (q.kind === 'spell') q = questionFor(bank, it, 1, rng);
-      out.push({ level: lv, q });
+      out.push({ level: lv, q, sentence: isSentence(it) });
     }
   }
   return out;
 }
 
-/** 시작 월드: 아래 레벨부터 2/3 이상 맞힌 곳까지 «통과», 처음 막힌 레벨이 시작점(최대 6) */
-export function scorePlacement(results: { level: number; correct: boolean }[]): number {
+/** 학년 바닥·천장 — 5학년 이상은 W2 아래로 내려가지 않고, 4학년 이하는 «문장» 문제를 W5 이상에서 맞히지 않으면 W5 까지 */
+export const PLACEMENT_FLOOR = (grade: number) => (grade >= 5 ? 2 : 1);
+export const PLACEMENT_YOUNG_MAX = 5;
+
+/**
+ * 시작 월드: 아래 레벨부터 2/3 이상 맞힌 곳까지 «통과», 처음 막힌 레벨이 시작점(최대 6).
+ * 레벨 4 이상은 그 레벨에 문장 문제가 있었으면 그중 하나는 맞혀야 통과(단어만으로 W6 에 가지 않게).
+ */
+export function scorePlacement(results: PlacementResult[], grade?: number): number {
   let passed = 0;
   for (let lv = 1; lv <= 6; lv++) {
     const rs = results.filter((r) => r.level === lv);
     if (!rs.length) { if (passed === lv - 1) passed = lv; continue; } // 그 레벨 문제가 없으면 건너뜀
-    if (rs.filter((r) => r.correct).length / rs.length >= 2 / 3) passed = lv;
+    const ratio = rs.filter((r) => r.correct).length / rs.length;
+    const sents = rs.filter((r) => r.sentence);
+    const sentOk = lv < 4 || !sents.length || sents.some((r) => r.correct);
+    if (ratio >= 2 / 3 && sentOk) passed = lv;
     else break;
   }
-  return Math.max(1, Math.min(6, passed + 1));
+  let w = Math.max(1, Math.min(6, passed + 1));
+  if (grade !== undefined) {
+    if (grade <= 4 && w > PLACEMENT_YOUNG_MAX && !results.some((r) => r.sentence && r.correct && r.level >= 5)) w = PLACEMENT_YOUNG_MAX;
+    w = Math.max(PLACEMENT_FLOOR(grade), w);
+  }
+  return w;
 }
 
 /** 놀이터에서 쓸 항목 — 오늘 복습 → 아직 덜 익힌 것 → 익힌 것 → 현재 월드의 새것 몇 개(열린 월드 안에서만) */

@@ -10,6 +10,15 @@ import { shuffle } from '../engine/rng';
 import { decoyLetters } from '../engine/adaptive';
 import { INPUT_LOCK_MS } from './QuizRun';
 
+/** 같은 한국어 지시문을 문제마다 되풀이하지 않는다(1분이 지나면 다시) */
+let lastHint = { text: '', at: 0 };
+function newHint(text: string): boolean {
+  const now = Date.now();
+  const fresh = text !== lastHint.text || now - lastHint.at > 60000;
+  lastHint = { text, at: now };
+  return fresh;
+}
+
 export type QuizCardProps = {
   q: GQ;
   onAnswer: (correct: boolean, ms: number) => void;
@@ -28,13 +37,16 @@ export function QuizCard({ q, onAnswer, koHints, showKo, difficulty, retryOnWron
   const [locked, setLocked] = useState(false);
   const [wrongs, setWrongs] = useState<number[]>([]);
 
+  const [wob, setWob] = useState<number | null>(null);
+
   useEffect(() => {
     t0.current = performance.now();
     setPicked(null); setLocked(false); setWrongs([]);
+    // 영어 소리가 먼저(한국어 지시문 때문에 기다리지 않게) — 한국어 지시문은 «새 지시문»일 때만 영어 뒤에
     const parts: { text: string; lang: 'en' | 'ko' }[] = [];
-    if (koHints) parts.push({ text: q.hintKo, lang: 'ko' });
-    if (q.prompt.say && (q.kind === 'listen' || q.kind === 'spell' || koHints)) parts.push({ text: q.prompt.say, lang: 'en' });
-    else if (q.kind === 'listen' || q.kind === 'spell') parts.push({ text: q.prompt.say ?? '', lang: 'en' });
+    const listenKind = q.kind === 'listen' || q.kind === 'spell';
+    if (q.prompt.say && (listenKind || koHints)) parts.push({ text: q.prompt.say, lang: 'en' });
+    if (koHints && newHint(q.hintKo)) parts.push({ text: q.hintKo, lang: 'ko' });
     const t = setTimeout(() => speakSeq(parts), 150);
     return () => clearTimeout(t);
   }, [q.key]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -47,7 +59,9 @@ export function QuizCard({ q, onAnswer, koHints, showKo, difficulty, retryOnWron
   };
 
   const choose = (i: number) => {
-    if (locked || wrongs.includes(i) || performance.now() - t0.current < INPUT_LOCK_MS) return;
+    if (locked || wrongs.includes(i)) return;
+    // 너무 빠른 누름은 받지 않는다 — 대신 살짝 흔들어 «눌렸는데 아직»을 보여 준다
+    if (performance.now() - t0.current < INPUT_LOCK_MS) { setWob(i); setTimeout(() => setWob(null), 300); return; }
     const ok = i === q.answer;
     const o = q.options?.[i];
     if (o?.say && q.kind !== 'listen') speak(o.say);
@@ -73,7 +87,7 @@ export function QuizCard({ q, onAnswer, koHints, showKo, difficulty, retryOnWron
           {q.options.map((o, i) => {
             const state = locked && i === q.answer ? 'right' : picked === i && i !== q.answer ? 'wrong' : wrongs.includes(i) ? 'wrong gone' : '';
             return (
-              <button key={i} className={`opt ${state}`} onClick={() => choose(i)} disabled={locked} data-testid="opt" {...tc(i === q.answer)}>
+              <button key={i} className={`opt ${state} ${wob === i ? 'wobble' : ''}`} onClick={() => choose(i)} disabled={locked} data-testid="opt" {...tc(i === q.answer)}>
                 {o.emoji && <Emoji e={o.emoji} size={o.text ? 34 : 52} label={o.say} />}
                 {o.text && <span className="opt-t">{o.text}</span>}
               </button>

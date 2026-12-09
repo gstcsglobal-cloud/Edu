@@ -52,6 +52,21 @@ try {
   // ── 1. 처음 실행 → 프로필 ──
   await page.goto(BASE);
   await tid('new-profile').click();
+  /** 390px 폰에서 가로로 넘치지 않나(넘치면 버튼이 가려진다) */
+  const noOverflow = async (where) => {
+    // 잘라 숨기기(overflow-x: clip)로 가려진 넘침도 잡게 — 요소마다 오른쪽 끝을 잰다(효과 조각 .burst 는 빼고)
+    const w = await page.evaluate(() => {
+      let max = 0; let who = '';
+      for (const el of document.querySelectorAll('#root *')) {
+        if (el.closest('.burst')) continue;
+        const r = el.getBoundingClientRect();
+        if (r.width && r.right > max) { max = r.right; who = `${el.tagName.toLowerCase()}.${el.className}`; }
+      }
+      return { max: Math.round(max), who };
+    });
+    if (w.max > 391) fail(`${where}: 가로로 넘침(${w.max}px > 390 · ${w.who})`);
+  };
+  await noOverflow('새 친구');
   await tid('name').fill('Mina');
   await tid('grade-3').click();
   await tid('create').click();
@@ -101,7 +116,16 @@ try {
   if (!(await tid('round-end').count())) fail('모험이 보상 화면까지 가지 않음');
   const coinsText = await tid('round-end').innerText();
   log('모험 완주 —', coinsText.replace(/\s+/g, ' ').slice(0, 120));
+  if (/잘했어요!/.test(coinsText) && /0 \/ \d+ 맞힘/.test(coinsText)) fail('0점 판인데 «잘했어요!»');
+  if (/\+\d+\s*코인/.test(coinsText) && /이번 판 코인 없음/.test(coinsText)) fail('보상 화면이 «+코인»과 «코인 없음»을 같이 말함');
+  // 깜짝 상자(별만) — 하루 한 번
+  await tid('chest-open').click();
+  const prize = await tid('chest-prize').innerText();
+  if (/코인|🪙/.test(prize)) fail(`깜짝 상자가 코인을 줌: ${prize}`);
+  if ((await tid('stamps').locator('.stampday.on').count()) < 1) fail('도장판에 오늘 도장이 없음');
+  log('깜짝 상자 —', prize.replace(/\s+/g, ' '));
   await tid('adv-home').click();
+  await noOverflow('내 섬');
   const coins = Number((await tid('coins').innerText()).replace(/\D/g, ''));
   if (coins < 10) fail(`완주 코인이 없음(코인 ${coins})`);
   log('코인', coins);
@@ -121,6 +145,14 @@ try {
   if (!/^[A-Z0-9]{4}-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(rcode.trim())) fail(`복구 코드 모양이 이상함: ${rcode}`);
   await tid('recovery-ok').click();
   await tid('ptab-set').click();
+  // 숫자 칸: 지우고 «20» 을 치면 20(치는 중에 범위로 바꿔 «120» 이 되던 문제)
+  await tid('set-minRequestCoins').click();
+  await tid('set-minRequestCoins').press('Control+A');
+  await page.keyboard.press('Backspace');
+  await page.keyboard.type('20');
+  await tid('set-minRequestCoins').press('Enter');
+  const capNow = await page.evaluate(() => JSON.parse(localStorage.getItem('eq.v1') ?? '{}').settings?.minRequestCoins);
+  if (capNow !== 20) fail(`요청 최소 단위 칸에 20 을 쳤는데 ${capNow}`);
   await tid('set-minRequestCoins').fill('10');
   await tid('parent-exit').click();
   const stored0 = await page.evaluate(() => localStorage.getItem('eq.v1') ?? '');

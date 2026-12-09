@@ -25,7 +25,7 @@ export function Parent() {
   return parentOk ? <ParentPanel /> : <PinGate />;
 }
 
-const fmtDate = (iso?: string) => (iso ? new Date(iso).toLocaleDateString('ko-KR') : '-');
+const fmtDate = (iso?: string) => { const d = iso ? new Date(iso) : null; return d && !Number.isNaN(d.getTime()) && d.getFullYear() > 1970 ? d.toLocaleDateString('ko-KR') : '모름'; };
 
 /** PIN 문 — 처음이면 정하기(+복구 코드 한 번 보여 줌), 아니면 확인. onOk 를 주면 부모 모드 대신 그 일만 연다(새 친구 만들기 등). */
 export function PinGate({ onOk, title = '부모 모드', back = '#/', why }: { onOk?: () => void; title?: string; back?: string; why?: string }) {
@@ -331,6 +331,23 @@ function Kids() {
   );
 }
 
+/**
+ * 숫자 칸 — 치는 동안은 글자 그대로 두고(지우고 «20»을 치면 «120»이 되던 문제), 칸을 떠나거나 Enter 일 때 범위로 맞춰 저장한다.
+ */
+export function NumField({ value, min, max, step = 1, testid, onCommit, width = 100 }: { value: number; min: number; max: number; step?: number; testid?: string; onCommit: (v: number) => void; width?: number }) {
+  const [draft, setDraft] = useState<string | null>(null);
+  const commit = () => {
+    if (draft === null) return;
+    const v = Number(draft);
+    if (draft.trim() !== '' && Number.isFinite(v)) onCommit(Math.max(min, Math.min(max, Math.round(v))));
+    setDraft(null);
+  };
+  return (
+    <input type="number" inputMode="numeric" min={min} max={max} step={step} value={draft ?? String(value)} data-testid={testid} style={{ width }}
+      onChange={(e) => setDraft(e.target.value)} onBlur={commit} onKeyDown={(e) => { if (e.key === 'Enter') { commit(); (e.target as HTMLInputElement).blur(); } }} />
+  );
+}
+
 function SettingsForm() {
   const { state, update, clock } = useStore();
   const s = state.settings;
@@ -343,8 +360,7 @@ function SettingsForm() {
     const [min, max] = SETTING_RANGE[key];
     return (
       <label className="row between">{label}
-        <span><input type="number" min={min} max={max} step={step} value={s[key]} data-testid={`set-${key}`}
-          onChange={(e) => { const v = Number(e.target.value); if (Number.isFinite(v)) set({ [key]: Math.max(min, Math.min(max, Math.round(v))) } as Partial<Settings>); }} style={{ width: 100 }} /> {unit}</span>
+        <span><NumField value={s[key]} min={min} max={max} step={step} testid={`set-${key}`} onCommit={(v) => set({ [key]: v } as Partial<Settings>)} /> {unit}</span>
       </label>
     );
   };
