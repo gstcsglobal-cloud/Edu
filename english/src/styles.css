@@ -53,7 +53,12 @@ h1, h2, h3 { margin: .3em 0; }
 .iconbtn { width: var(--tap); height: var(--tap); border-radius: 50%; border: none; background: #fff; font-size: 24px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
 .iconbtn-space { width: var(--tap); }
 .say { border: none; background: #fff3d6; border-radius: 50%; width: var(--tap); height: var(--tap); font-size: 24px; box-shadow: 0 3px 0 #f2d48b; flex: none; }
-.say-lg { width: 76px; height: 76px; font-size: 36px; }
+.say-lg { width: auto; min-width: 132px; height: 72px; padding: 0 22px; border-radius: 36px; font-size: 30px; display: inline-flex; align-items: center; gap: 8px; }
+.say-t { font-size: 22px; font-weight: 800; color: #6b4a00; }
+.saybox { display: inline-flex; gap: 10px; align-items: center; justify-content: center; flex-wrap: wrap; }
+.say-slow { width: auto; height: 56px; padding: 0 16px; border-radius: 28px; font-size: 22px; display: inline-flex; align-items: center; gap: 6px; background: #e9f6ff; box-shadow: 0 3px 0 #b9dcf2; }
+.say-slow .say-t { font-size: 17px; color: #1d5a80; }
+.soundhelp { margin-top: 8px; font-size: 14px; color: #8a5a00; background: #fff7e0; border-radius: 12px; padding: 8px 12px; text-align: center; }
 .say-sm { width: 40px; height: 40px; font-size: 18px; box-shadow: none; background: transparent; }
 
 /* 윗줄 */

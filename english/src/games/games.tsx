@@ -8,7 +8,7 @@ import { type Rng, shuffle, sample, pick } from '../engine/rng';
 import { distractors, questionFor, questionForKey, wordQuestion, orderQuestions, type GQ } from '../engine/questions';
 import { optionCount } from '../engine/adaptive';
 import { QuizRun, useAnswerLog, INPUT_LOCK_MS, type GameResult } from './QuizRun';
-import { Bar, Btn, Burst, Emoji, Hint, PicOrText, SayBtn } from '../ui/kit';
+import { Bar, Btn, Burst, Emoji, Hint, PicOrText, SayBtn, SoundHelp } from '../ui/kit';
 import { speak, hasRecognition, listenOnce, speechMatches } from '../ui/speech';
 import { sfx } from '../ui/sfx';
 import { tc, useStore } from '../ui/store';
@@ -92,7 +92,8 @@ export function PopGame({ items, bank, difficulty, rng, onDone, onQuit }: GamePr
   return (
     <div className="game pop">
       <Hint ko="소리를 듣고 맞는 풍선을 터뜨려요!" />
-      <div className="row center"><SayBtn text={target.say} size="lg" /><span className="muted">{r + 1} / {rounds.length}</span></div>
+      <div className="row center"><SayBtn text={target.say} size="lg" slow /><span className="muted">{r + 1} / {rounds.length}</span></div>
+      <SoundHelp />
       <div className="sky">
         <Burst trigger={burst} emojis={['💥', '⭐', '🎉']} />
         {balloons.map(({ it, k, color, delay }) => (
@@ -219,7 +220,7 @@ export function BingoGame({ items, bank, difficulty, rng, onDone, onQuit }: Game
   return (
     <div className="game bingo">
       <Hint ko="불러 주는 단어 칸을 찍어요. 한 줄이면 빙고!" />
-      <div className="row center">{cur !== undefined && <SayBtn text={grid[cur].say} size="lg" />}</div>
+      <div className="row center">{cur !== undefined && <SayBtn text={grid[cur].say} size="lg" slow />}</div>
       {bingo && <div className="bigword">BINGO! 🎉</div>}
       <div className={`grid g${n}`}>
         {grid.map((it, i) => (

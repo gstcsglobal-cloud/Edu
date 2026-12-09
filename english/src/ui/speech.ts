@@ -34,31 +34,92 @@ export const hasSpeech = () => !!synth();
 let rate = 0.9;
 export function setRate(r: number) { rate = Math.max(0.5, Math.min(1.3, r)); }
 
-export function speak(text: string, opts: { lang?: 'en' | 'ko'; rate?: number; interrupt?: boolean } = {}) {
+// ── 잘 안 나오던 이유와 대책 ──
+// ① 모바일(특히 iOS·안드로이드 크롬)은 «사람이 누른 순간»에 한 번 말해 본 적이 없으면 자동 재생을 막는다
+//    → 첫 터치 때 소리 없는 짧은 발화로 «잠금 해제»해 둔다.
+// ② 크롬은 cancel() 바로 뒤의 speak() 를 가끔 삼킨다 → 취소 뒤 잠깐 쉬고 말한다.
+// ③ 발화 객체가 가비지 수집되면 onend 가 안 와서 이어 읽기가 멈춘다 → 살아 있는 동안 붙잡아 둔다.
+// ④ 크롬은 가끔 «일시정지» 상태로 굳는다 → 말하기 전에 resume().
+let unlocked = false;
+const alive = new Set<SpeechSynthesisUtterance>();
+let gen = 0; // 새 말하기가 시작되면 앞의 예약을 무효로
+let lastStartOk = true;
+const listeners = new Set<(ok: boolean) => void>();
+/** 소리가 실제로 시작됐는지(아니면 «무음 모드 확인» 안내를 띄우려고) */
+export function onSpeechHealth(f: (ok: boolean) => void) { listeners.add(f); return () => { listeners.delete(f); }; }
+const report = (ok: boolean) => { lastStartOk = ok; listeners.forEach((f) => f(ok)); };
+export const speechLooksOk = () => lastStartOk;
+
+function unlock() {
   const s = synth();
-  if (!s || !text) return;
+  if (!s || unlocked) return;
+  unlocked = true;
   try {
-    if (opts.interrupt !== false) s.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    const lang = opts.lang ?? 'en';
-    u.lang = lang === 'ko' ? 'ko-KR' : 'en-US';
-    const v = bestVoice(lang);
-    if (v) u.voice = v;
-    u.rate = lang === 'ko' ? 1 : opts.rate ?? rate;
-    u.pitch = 1.05;
+    const u = new SpeechSynthesisUtterance(' ');
+    u.volume = 0;
+    u.lang = 'en-US';
     s.speak(u);
-  } catch { /* 무시 */ }
+  } catch { /* */ }
+  refresh();
+}
+if (typeof window !== 'undefined') {
+  const h = () => unlock();
+  window.addEventListener('pointerdown', h, { capture: true, passive: true });
+  window.addEventListener('touchend', h, { capture: true, passive: true });
+  window.addEventListener('keydown', h, { capture: true });
 }
 
-/** 한국어 지시문 → 영어 순서로 이어 읽기 */
-export function speakSeq(parts: { text: string; lang: 'en' | 'ko' }[]) {
+type Part = { text: string; lang: 'en' | 'ko'; rate?: number };
+
+function utter(p: Part): SpeechSynthesisUtterance {
+  const u = new SpeechSynthesisUtterance(p.text);
+  u.lang = p.lang === 'ko' ? 'ko-KR' : 'en-US';
+  const v = bestVoice(p.lang);
+  if (v) u.voice = v;
+  u.rate = p.lang === 'ko' ? 1 : p.rate ?? rate;
+  u.pitch = 1.05;
+  u.volume = 1;
+  return u;
+}
+
+function play(parts: Part[]) {
   const s = synth();
-  if (!s) return;
-  try { s.cancel(); } catch { /* */ }
-  parts.filter((p) => p.text).forEach((p) => speak(p.text, { lang: p.lang, interrupt: false }));
+  if (!s) { report(false); return; }
+  const my = ++gen;
+  try { if (s.speaking || s.pending) s.cancel(); } catch { /* */ }
+  const list = parts.filter((p) => p.text && p.text.trim());
+  if (!list.length) return;
+  let i = 0;
+  let started = false;
+  const next = () => {
+    if (my !== gen || i >= list.length) return;
+    const u = utter(list[i++]);
+    alive.add(u);
+    u.onstart = () => { if (!started) { started = true; report(true); } };
+    const done = () => { alive.delete(u); if (my === gen) setTimeout(next, 120); };
+    u.onend = done;
+    u.onerror = done;
+    try { s.resume(); } catch { /* */ }
+    try { s.speak(u); } catch { done(); }
+  };
+  // ② 취소 직후 바로 말하면 크롬이 삼킨다
+  setTimeout(next, 80);
+  // 1.8초 안에 소리가 시작되지 않으면 «안 들릴 수 있음»을 알린다(무음 모드·볼륨·음성 미설치)
+  setTimeout(() => { if (my === gen && !started) report(false); }, 1800);
+}
+
+export function speak(text: string, opts: { lang?: 'en' | 'ko'; rate?: number; interrupt?: boolean } = {}) {
+  if (!text) return;
+  play([{ text, lang: opts.lang ?? 'en', rate: opts.rate }]);
+}
+
+/** 한국어 지시문 → 영어 순서로 이어 읽기(앞 문장이 끝나야 다음이 나온다) */
+export function speakSeq(parts: { text: string; lang: 'en' | 'ko' }[]) {
+  play(parts);
 }
 
 export function stopSpeech() {
+  gen++;
   try { synth()?.cancel(); } catch { /* */ }
 }
 

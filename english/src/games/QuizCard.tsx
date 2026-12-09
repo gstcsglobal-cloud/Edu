@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { GQ } from '../engine/questions';
 import { checkSpell } from '../engine/questions';
 import { isOrderCorrect } from '../engine/order';
-import { Emoji, Hint, SayBtn, Btn } from '../ui/kit';
+import { Emoji, Hint, SayBtn, Btn, SoundHelp } from '../ui/kit';
 import { speak, speakSeq } from '../ui/speech';
 import { tc } from '../ui/store';
 import { shuffle } from '../engine/rng';
@@ -65,7 +65,8 @@ export function QuizCard({ q, onAnswer, koHints, showKo, difficulty, retryOnWron
         {q.prompt.emoji && <Emoji e={q.prompt.emoji} size={84} className="pop-in" />}
         {q.prompt.text && <div className={`prompt-text ${q.kind === 'blank' ? 'blank' : ''}`}>{q.prompt.text}</div>}
         {showPromptKo && <div className="prompt-ko">{q.prompt.ko}</div>}
-        {q.prompt.say && <SayBtn text={q.prompt.say} size={q.kind === 'listen' ? 'lg' : 'md'} />}
+        {q.prompt.say && <SayBtn text={q.prompt.say} size={q.kind === 'listen' || q.kind === 'spell' ? 'lg' : 'md'} slow={q.kind === 'listen' || q.kind === 'spell'} />}
+        {(q.kind === 'listen' || q.kind === 'spell') && <SoundHelp />}
       </div>
       {q.options && (
         <div className={`options ${q.options.length > 4 ? 'many' : ''} ${q.options.every((o) => o.emoji && !o.text) ? 'pics' : ''}`}>

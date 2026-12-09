@@ -2,7 +2,7 @@
 import { useEffect, useState, type ReactNode, type ButtonHTMLAttributes } from 'react';
 import { useStore } from './store';
 import { available } from '../engine/wallet';
-import { speak, speakSeq } from './speech';
+import { speak, speakSeq, onSpeechHealth, speechLooksOk, hasSpeech } from './speech';
 import { sfx } from './sfx';
 import { go } from './router';
 
@@ -21,12 +21,29 @@ export function Btn({ variant = 'primary', big, className = '', onClick, ...rest
   return <button className={`btn btn-${variant} ${big ? 'btn-big' : ''} ${className}`} onClick={(e) => { sfx.tap(); onClick?.(e); }} {...rest} />;
 }
 
-export function SayBtn({ text, lang = 'en', label, size = 'md' }: { text: string; lang?: 'en' | 'ko'; label?: string; size?: 'md' | 'lg' }) {
+export function SayBtn({ text, lang = 'en', label, size = 'md', slow }: { text: string; lang?: 'en' | 'ko'; label?: string; size?: 'md' | 'lg'; slow?: boolean }) {
+  // 아이가 «여기를 누르면 들린다»를 바로 알게 — 아이콘만이 아니라 글자로 «듣기»
   return (
-    <button className={`say say-${size}`} aria-label={label ?? `듣기: ${text}`} onClick={() => speak(text, { lang })}>
-      🔊
-    </button>
+    <span className="saybox">
+      <button className={`say say-${size}`} aria-label={label ?? `듣기: ${text}`} onClick={() => speak(text, { lang })} data-testid="say">
+        🔊<span className="say-t">{size === 'lg' ? '듣기' : ''}</span>
+      </button>
+      {slow && (
+        <button className="say say-slow" aria-label={`천천히 듣기: ${text}`} onClick={() => speak(text, { lang, rate: 0.6 })} data-testid="say-slow">
+          🐢<span className="say-t">천천히</span>
+        </button>
+      )}
+    </span>
   );
+}
+
+/** 소리가 시작되지 않으면 한 줄 안내(무음 모드·볼륨) */
+export function SoundHelp() {
+  const [bad, setBad] = useState(!speechLooksOk());
+  useEffect(() => onSpeechHealth((ok) => setBad(!ok)), []);
+  if (!hasSpeech()) return <div className="soundhelp">🔇 이 브라우저는 소리 읽기를 못 해요 — 크롬이나 사파리로 열어 주세요</div>;
+  if (!bad) return null;
+  return <div className="soundhelp">🔈 소리가 안 들리면: 무음(진동) 모드를 끄고 볼륨을 올린 뒤 <b>🔊 듣기</b>를 눌러요</div>;
 }
 
 /** 한국어 지시문 + 읽어 주기 버튼 */
