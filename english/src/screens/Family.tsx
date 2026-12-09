@@ -80,8 +80,8 @@ function Login() {
     const c = on.client!;
     if (!okEmail) { setMsg({ kind: 'warn', text: '이메일 주소를 확인해 주세요.' }); return; }
     if (mode === 'reset') {
-      await c.resetPassword(email.trim(), redirectUrl('reset'));
-      setMsg({ kind: 'good', text: '📧 비밀번호 재설정 메일을 보냈어요. 메일함의 링크를 «이 기기»에서 눌러 새 비밀번호를 정해 주세요(스팸함도 확인).' });
+      // 재설정 메일 링크는 서버 주소 설정(대시보드) 없이는 이 앱으로 돌아오지 않는다 — 로그인된 다른 기기에서 바꾸게 안내한다.
+      setMsg({ kind: 'warn', text: '비밀번호를 잊었다면: 이미 로그인된 다른 기기(아이 폰 등)에서 «가족 계정 → 🔑 비밀번호 바꾸기»로 새로 정해 주세요. 로그인된 기기가 하나도 없으면 개발 담당에게 알려 주세요.' });
       return;
     }
     if (pw.length < 8) { setMsg({ kind: 'warn', text: '비밀번호는 8자 이상이에요.' }); return; }
@@ -89,7 +89,10 @@ function Login() {
       if (pw !== pw2) { setMsg({ kind: 'warn', text: '두 번 적은 비밀번호가 달라요.' }); return; }
       const r = await c.signUp(email.trim(), pw, redirectUrl('confirm'));
       if (r.needsConfirm) {
-        setMsg({ kind: 'good', text: '📧 확인 메일을 보냈어요. 메일함의 확인 링크를 누르세요. 링크를 누른 뒤 여기서 «로그인» 하면 돼요(메일이 안 보이면 스팸함 확인).' });
+        // 서버가 가입 즉시 확인 처리한다(마이그레이션 04) — 메일 링크를 기다리지 않고 바로 로그인한다.
+        // 확인 메일이 와도 누르지 않아도 된다.
+        try { await c.signIn(email.trim(), pw); return; } catch { /* 아래 안내로 */ }
+        setMsg({ kind: 'good', text: '가입했어요. «로그인» 탭에서 같은 이메일·비밀번호로 로그인해 주세요(확인 메일은 누르지 않아도 돼요).' });
         setMode('in'); setPw2('');
       }
       return;
@@ -132,7 +135,7 @@ function Login() {
   );
 }
 
-function NewPassword() {
+function NewPassword({ onDone }: { onDone?: () => void } = {}) {
   const on = useOnline();
   const [pw, setPw] = useState('');
   const [pw2, setPw2] = useState('');
@@ -146,7 +149,7 @@ function NewPassword() {
       const c = on.client ?? (await on.start());
       await c!.updatePassword(pw);
       setMsg({ kind: 'good', text: '✅ 새 비밀번호로 바꿨어요.' });
-      setTimeout(() => on.clearRecovery(), 1200);
+      setTimeout(() => (onDone ? onDone() : on.clearRecovery()), 1200);
     } catch (e) { setMsg({ kind: 'warn', text: authMessage(e) }); } finally { setBusy(false); }
   };
   return (
@@ -169,6 +172,7 @@ function FamilyHome() {
   const [msg, setMsg] = useState<{ kind: 'good' | 'warn'; text: string } | null>(null);
   const [busy, setBusy] = useState(false);
   const [uploading, setUploading] = useState(false);
+  const [changingPw, setChangingPw] = useState(false);
   const ov = on.overview;
   const kids = ov?.profiles ?? [];
   const linked = on.meta.linked;
@@ -190,10 +194,12 @@ function FamilyHome() {
     if (!confirm('이 기기의 연결을 끊을까요? 이 기기 안의 기록은 그대로 남고, 서버로 보내지 않은 것은 다음에 다시 이을 때 보내지지 않아요.')) return;
     on.setMeta({ ...freshMeta(), linked: false });
   };
+  if (changingPw) return <NewPassword onDone={() => setChangingPw(false)} />;
   return (
     <Shell>
       <div className="row between">
         <span className="small">로그인: <b>{on.email}</b></span>
+        <Btn variant="ghost" onClick={() => setChangingPw(true)} data-testid="change-pw">🔑 비밀번호 바꾸기</Btn>
         <Btn variant="ghost" onClick={() => { if (confirm('이 기기에서 로그아웃할까요? 이 기기의 기록은 남아요.')) void on.client?.signOut(); }} data-testid="logout">로그아웃</Btn>
       </div>
       <button className="card parent-entry" onClick={() => go('#/family/parent')} data-testid="family-parent">
