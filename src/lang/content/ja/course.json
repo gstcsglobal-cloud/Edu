@@ -76,9 +76,16 @@
     {
       "id": "ja-s6",
       "title": "시험 대비 (JLPT)",
-      "goal": "N5 → N4 → N3 낱말·문법 정리",
+      "goal": "N5 → N4 → N3 문자·어휘·문법·독해·청해 — 시험 형식으로 정리",
       "track": "exam",
-      "units": []
+      "units": [
+        "ja-jlpt-1",
+        "ja-jlpt-2",
+        "ja-jlpt-3",
+        "ja-jlpt-4",
+        "ja-jlpt-5",
+        "ja-jlpt-6"
+      ]
     },
     {
       "id": "ja-field",

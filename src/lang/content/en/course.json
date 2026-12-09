@@ -74,10 +74,16 @@
     {
       "id": "en-exam",
       "title": "시험 대비 (OPIc · TOEIC Speaking)",
-      "goal": "자기소개·직업·하루·의견 말하기",
+      "goal": "OPIc 자기소개·묘사·습관·경험·롤플레이·비교 · TOEIC Speaking 읽기·사진·질문·정보·의견",
       "track": "exam",
       "units": [
-        "en-opic-1"
+        "en-opic-1",
+        "en-opic-2",
+        "en-opic-3",
+        "en-opic-4",
+        "en-toeic-1",
+        "en-toeic-2",
+        "en-toeic-3"
       ]
     },
     {

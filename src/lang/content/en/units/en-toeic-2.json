@@ -1,0 +1,274 @@
+{
+  "id": "en-toeic-2",
+  "lang": "en",
+  "stage": "en-exam",
+  "title": "TOEIC Speaking — 질문에 답하기",
+  "goal": "짧은 질문에 15·30초로 바로 답하고, 일정표를 읽고 정보를 찾아 답하며 잘못 알고 있는 내용을 바로잡는다",
+  "tags": [
+    "TOEIC-S",
+    "CEFR-B1"
+  ],
+  "lessons": [
+    {
+      "id": "en-toeic-2-1",
+      "title": "Respond to Questions — 첫 문장에 답을",
+      "items": [
+        {
+          "id": "en-ts-g-respond",
+          "type": "grammar",
+          "title": "질문에 답하기 — 준비 3초 · 답 15·15·30초",
+          "body": "어떤 주제(취미·쇼핑·출퇴근 등)에 대해 전화 설문·지인과의 통화 같은 상황에서 질문 셋에 답한다. 준비는 3초뿐이다.\n\n- **첫 문장에 질문 낱말을 그대로 받아** 답한다: How often do you eat out? → **I eat out** about twice a week.\n- 15초 문제: **답 + 이유/덧붙임** 두 문장.\n- 30초 문제: 답 → 이유 둘 → 예 하나.\n- 질문이 둘을 물으면(when and where) **둘 다** 답한다.",
+          "examples": [
+            {
+              "t": "I eat out about twice a week, usually with my coworkers.",
+              "ko": "일주일에 두 번쯤 외식해요. 보통 동료들과요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "3초 만에 무슨 말을 해요?",
+              "a": "고민할 시간이 없으니 **질문을 그대로 돌려 말하면서** 생각할 시간을 번다. «How long does it take …?» → «It takes about …». 첫 문장이 나오면 다음 문장은 쉽다."
+            },
+            {
+              "q": "사실대로 답해야 해요?",
+              "a": "아니다. 진짜 경험이 아니어도 된다. **말하기 쉬운 답**을 고른다 — 사실이지만 설명이 복잡한 답보다, 지어냈지만 쉽게 이어지는 답이 낫다."
+            }
+          ]
+        },
+        {
+          "id": "en-ts-twice",
+          "type": "vocab",
+          "term": "twice a month",
+          "ko": "한 달에 두 번",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-lasttime",
+          "type": "vocab",
+          "term": "The last time I … was …",
+          "ko": "마지막으로 …한 건 …였어요",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-commute",
+          "type": "vocab",
+          "term": "commute",
+          "ko": "통근(하다)"
+        },
+        {
+          "id": "en-ts-f-twice",
+          "type": "fill",
+          "text": "Q: How often do you eat out?  A: I eat out about ___ a week.",
+          "answer": "twice",
+          "ko": "일주일에 두 번쯤 외식해요.",
+          "choices": [
+            "twice",
+            "two",
+            "second",
+            "double"
+          ],
+          "explain": "횟수: once(한 번) · twice(두 번) · three times(세 번)."
+        },
+        {
+          "id": "en-ts-f-lasttime",
+          "type": "fill",
+          "text": "Q: When was the last time you bought a book?  A: The last time I bought a book ___ two weeks ago.",
+          "answer": "was",
+          "ko": "마지막으로 책을 산 건 2주 전이었어요.",
+          "choices": [
+            "was",
+            "is",
+            "has",
+            "did"
+          ],
+          "explain": "질문의 was 를 그대로 받는다. two weeks ago → 과거."
+        },
+        {
+          "id": "en-ts-f-at",
+          "type": "fill",
+          "text": "Q: Where do you usually buy groceries?  A: I usually buy them ___ a supermarket near my home.",
+          "answer": "at",
+          "ko": "보통 집 근처 슈퍼마켓에서 사요.",
+          "choices": [
+            "at",
+            "on",
+            "to",
+            "for"
+          ],
+          "explain": "가게 «에서» = at."
+        },
+        {
+          "id": "en-ts-r-firstline",
+          "type": "read",
+          "prompt": "Q: What kind of music do you listen to when you're working?",
+          "q": "가장 좋은 첫 문장은?",
+          "choices": [
+            "When I'm working, I usually listen to calm piano music.",
+            "Music is very popular in Korea.",
+            "Yes, I do.",
+            "I listened to music yesterday."
+          ],
+          "answer": "When I'm working, I usually listen to calm piano music.",
+          "explain": "질문 낱말(when you are working · listen to)을 받아 바로 답한다. Yes/No 는 What 질문의 답이 아니다."
+        },
+        {
+          "id": "en-ts-l-commute",
+          "type": "listen",
+          "audio": "How long does it take you to get to work?",
+          "q": "알맞은 대답은?",
+          "choices": [
+            "It takes about thirty minutes by subway.",
+            "I work for a semiconductor company.",
+            "I usually get up at six.",
+            "It was very long."
+          ],
+          "answer": "It takes about thirty minutes by subway.",
+          "explain": "How long does it take → It takes about + 시간."
+        },
+        {
+          "id": "en-ts-p-exercise",
+          "type": "prompt",
+          "exam": "TOEIC Speaking",
+          "q": "A health magazine is doing a phone survey in your area, and you agreed to answer some questions about exercise. Question: What are the advantages of exercising in the morning?",
+          "qko": "건강 잡지가 당신이 사는 지역에서 전화 설문을 하고 있고, 당신은 운동에 관한 질문에 답하기로 했습니다. 질문: 아침에 운동하면 어떤 점이 좋은가요?",
+          "model": "I think there are two big advantages of exercising in the morning. First, it gives me more energy for the day. When I go jogging before work, I feel awake and focused during morning meetings. Second, it's easier to keep a regular schedule. In the evening, I often have to work late or meet customers, so I skip my workout. But in the morning, nothing gets in the way. For these reasons, I prefer exercising in the morning.",
+          "modelKo": "아침 운동에는 큰 장점이 두 가지 있다고 생각합니다. 첫째, 하루를 보낼 힘이 생깁니다. 출근 전에 조깅을 하면 오전 회의 내내 정신이 맑고 집중이 잘됩니다. 둘째, 규칙적인 일정을 지키기 쉽습니다. 저녁에는 야근을 하거나 고객을 만나야 할 때가 많아서 운동을 빼먹게 됩니다. 하지만 아침에는 방해하는 것이 없습니다. 이런 이유로 저는 아침 운동을 선호합니다.",
+          "structure": [
+            "답: I think there are two big advantages of …",
+            "First, … + 내 예",
+            "Second, … + 대비(In the evening …, But in the morning …)",
+            "For these reasons, …"
+          ],
+          "tips": [
+            "30초 문제는 이유 둘이면 충분하다 — 셋을 시도하다 끊기는 것보다 낫다.",
+            "질문 낱말(advantages of exercising in the morning)을 첫 문장에 그대로 쓴다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-toeic-2-2",
+      "title": "Respond Using Information — 일정표 읽고 답하기",
+      "items": [
+        {
+          "id": "en-ts-g-info",
+          "type": "grammar",
+          "title": "정보 보고 답하기 — 표를 먼저 45초, 질문 셋",
+          "body": "일정표·안내문 같은 **정보를 먼저 읽고**(45초), 그 내용을 묻는 질문 셋에 답한다(15·15·30초).\n\n- 45초 동안 **시간·장소·사람·변경(canceled·moved)**에 눈도장을 찍는다.\n- 질문하는 사람이 **틀린 정보를 말하며 확인**하는 질문이 나올 수 있다 → «**Actually,** … has been canceled / moved to …»로 바로잡는다.\n- 마지막 30초 문제는 **여러 항목을 묶어** 말한다: There are two sessions after lunch. First, … Then, …",
+          "examples": [
+            {
+              "t": "Actually, the emergency drill has been canceled.",
+              "ko": "사실 비상 훈련은 취소됐어요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "표를 그대로 읽으면 안 돼요?",
+              "a": "표는 낱말 조각이라 그대로 읽으면 문장이 안 된다. **주어 + 동사**를 붙여 말한다: «9:30 Chemical Handling — Mr. Patel» → «At nine thirty, Mr. Patel will lead a session on chemical handling.»"
+            },
+            {
+              "q": "잘못된 정보를 바로잡을 때 무례하지 않아요?",
+              "a": "«Actually, …» 와 «I'm afraid …» 가 부드럽게 만든다. «No, you're wrong»처럼 말하지 말고, 맞는 정보를 그대로 알려 주면 된다."
+            }
+          ]
+        },
+        {
+          "id": "en-ts-actually",
+          "type": "vocab",
+          "term": "Actually, …",
+          "ko": "사실은…(정정할 때)",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-session",
+          "type": "vocab",
+          "term": "session",
+          "ko": "(교육·회의의) 시간·세션"
+        },
+        {
+          "id": "en-ts-belead",
+          "type": "vocab",
+          "term": "will be led by …",
+          "ko": "…가 진행할 예정이다",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-r-drill",
+          "type": "read",
+          "prompt": "Safety Training — Room 203 | 9:00 Welcome (Ms. Ortega) | 9:30 Chemical Handling (Mr. Patel) | 11:00 Lunch | 1:00 Emergency Drill — CANCELED | 2:00 Q&A",
+          "q": "질문: 'The emergency drill is at one, right?' — 알맞은 답은?",
+          "choices": [
+            "Actually, the emergency drill has been canceled.",
+            "Yes, it starts at one in Room 203.",
+            "No, it starts at two.",
+            "It's led by Mr. Patel."
+          ],
+          "answer": "Actually, the emergency drill has been canceled.",
+          "explain": "표의 CANCELED 를 놓치지 않는다. 틀린 정보를 확인하는 질문 → Actually, … 로 바로잡기."
+        },
+        {
+          "id": "en-ts-r-morning",
+          "type": "read",
+          "prompt": "Safety Training — Room 203 | 9:00 Welcome (Ms. Ortega) | 9:30 Chemical Handling (Mr. Patel) | 11:00 Lunch | 1:00 Emergency Drill — CANCELED | 2:00 Q&A",
+          "q": "질문: 'What happens in the morning?' — 알맞은 답은?",
+          "choices": [
+            "There are two sessions: a welcome by Ms. Ortega at nine, and chemical handling with Mr. Patel at nine thirty.",
+            "There is an emergency drill at nine.",
+            "Lunch is at nine thirty in Room 203.",
+            "Mr. Patel will lead the Q&A at two."
+          ],
+          "answer": "There are two sessions: a welcome by Ms. Ortega at nine, and chemical handling with Mr. Patel at nine thirty.",
+          "explain": "오전 항목 둘을 묶어 «There are two sessions: …»로."
+        },
+        {
+          "id": "en-ts-l-where",
+          "type": "listen",
+          "audio": "Hi, I'm attending the safety training tomorrow. Where will it be held?",
+          "q": "표(Room 203)를 보고 알맞은 대답은?",
+          "choices": [
+            "It will be held in Room 203.",
+            "It starts at nine.",
+            "Ms. Ortega will lead it.",
+            "It was canceled."
+          ],
+          "answer": "It will be held in Room 203.",
+          "explain": "Where → 장소로 답한다. 질문 낱말(be held)을 받아 It will be held in …."
+        },
+        {
+          "id": "en-ts-f-ledby",
+          "type": "fill",
+          "text": "The session on chemical handling will be ___ by Mr. Patel.",
+          "answer": "led",
+          "ko": "화학물질 취급 세션은 파텔 씨가 진행합니다.",
+          "choices": [
+            "led",
+            "lead",
+            "leading",
+            "leaded"
+          ],
+          "explain": "will be + 과거분사(수동). lead → led."
+        },
+        {
+          "id": "en-ts-p-afternoon",
+          "type": "prompt",
+          "exam": "TOEIC Speaking",
+          "q": "[Schedule] Safety Training — Room 203 | 9:00 Welcome (Ms. Ortega) | 9:30 Chemical Handling (Mr. Patel) | 11:00 Lunch | 1:00 Emergency Drill — CANCELED | 2:00 Q&A (Ms. Ortega). Question: Could you tell me about everything that is scheduled after lunch?",
+          "qko": "[일정표] 안전 교육 — 203호 | 9:00 환영(오르테가) | 9:30 화학물질 취급(파텔) | 11:00 점심 | 1:00 비상 훈련 — 취소 | 2:00 질의응답(오르테가). 질문: 점심 이후 일정을 모두 알려 주시겠어요?",
+          "model": "Sure. After lunch, there was originally going to be an emergency drill at one o'clock, but I'm afraid it has been canceled. So, the only session in the afternoon is the Q&A at two o'clock. It will be led by Ms. Ortega in Room 203. You can ask any questions about the morning sessions then. So you'll have some free time between lunch and two o'clock.",
+          "modelKo": "네. 점심 이후 원래 1시에 비상 훈련이 있을 예정이었는데, 아쉽게도 취소됐습니다. 그래서 오후 일정은 2시 질의응답 하나뿐입니다. 203호에서 오르테가 씨가 진행합니다. 그때 오전 세션에 대해 무엇이든 질문하시면 됩니다. 그러니 점심과 2시 사이에 자유 시간이 있겠습니다.",
+          "structure": [
+            "시작: Sure. After lunch, …",
+            "변경: … was originally going to be …, but I'm afraid it has been canceled.",
+            "남은 일정: So, the only session … is …",
+            "It will be led by … in …",
+            "덧붙임: So you will have …"
+          ],
+          "tips": [
+            "취소된 항목도 빼지 말고 «취소됐다»고 알려 준다 — 정보를 다 전하는 것이 이 문제의 핵심.",
+            "표의 조각을 문장으로: 시간 + 무엇 + 누가 + 어디서."
+          ]
+        }
+      ]
+    }
+  ]
+}

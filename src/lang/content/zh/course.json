@@ -73,9 +73,16 @@
     {
       "id": "zh-s6",
       "title": "시험 대비 (TOCFL)",
-      "goal": "Band A → Band B 낱말·문법",
+      "goal": "A2 → B1 낱말·문법·聽力·閱讀 — 시험 형식으로 정리",
       "track": "exam",
-      "units": []
+      "units": [
+        "zh-tocfl-1",
+        "zh-tocfl-2",
+        "zh-tocfl-3",
+        "zh-tocfl-4",
+        "zh-tocfl-5",
+        "zh-tocfl-6"
+      ]
     },
     {
       "id": "zh-field",

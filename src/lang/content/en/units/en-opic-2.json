@@ -1,0 +1,383 @@
+{
+  "id": "en-opic-2",
+  "lang": "en",
+  "stage": "en-exam",
+  "title": "OPIc 묘사·습관 — 장소와 루틴",
+  "goal": "내 집·자주 가는 곳을 «큰 그림 → 위치 → 세부 → 느낌»으로 묘사하고, 평소 습관을 빈도 표현으로 1분 넘게 말한다",
+  "tags": [
+    "OPIc",
+    "CEFR-B1"
+  ],
+  "lessons": [
+    {
+      "id": "en-opic-2-1",
+      "title": "장소 묘사 — 내 집·자주 가는 곳",
+      "items": [
+        {
+          "id": "en-ts-g-describe",
+          "type": "grammar",
+          "title": "묘사 답변의 네 칸 — 큰 그림 → 위치 → 세부 셋 → 느낌",
+          "body": "OPIc 은 시작 전 **설문(Background Survey)**에서 고른 주제(사는 곳·취미·운동·여행 등)로 질문이 나온다. 묘사 문제의 첫 질문은 대개 «~을 묘사해 주세요»다.\n\n1. **큰 그림**: I live in a two-bedroom apartment in the suburbs.\n2. **위치**: It's located … / It's within walking distance of …\n3. **세부 셋**: There is/are … · On the left side, … · My favorite spot is …\n4. **느낌**: What I like most about it is … / It's small but cozy.\n\n현재 시제로 말한다. 쉬운 형용사(spacious, cozy, quiet, bright)를 두세 개 섞으면 묘사가 살아난다.",
+          "examples": [
+            {
+              "t": "It's located on the fifteenth floor, so the view is great.",
+              "ko": "15층에 있어서 전망이 아주 좋아요."
+            },
+            {
+              "t": "What I like most about it is the big window in the living room.",
+              "ko": "가장 좋은 점은 거실의 큰 창문이에요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "설문에서 고른 주제가 정말 나와요?",
+              "a": "설문에서 고른 주제를 바탕으로 질문이 나오는 것이 OPIc 의 공개된 진행 방식이다. 그래서 **말하기 쉬운 주제를 고르고 그 주제의 묘사·습관·경험 답을 미리 준비**하는 것이 기본 전략이다. 설문에 없는 «돌발» 주제가 섞일 수 있다는 것도 알고 들어가자."
+            },
+            {
+              "q": "집이 평범해서 할 말이 없으면요?",
+              "a": "평범한 것이 오히려 쉽다. **방 하나씩 돌아다니듯** 말하면 된다: 현관 → 거실 → 부엌 → 내 방. 각 방에 물건 하나와 느낌 하나만 붙여도 1분이 넘는다."
+            }
+          ]
+        },
+        {
+          "id": "en-ts-located",
+          "type": "vocab",
+          "term": "It's located …",
+          "ko": "~에 위치해 있어요",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-spacious",
+          "type": "vocab",
+          "term": "spacious",
+          "reading": "/ˈspeɪʃəs/",
+          "ko": "넓은(공간이 넉넉한)"
+        },
+        {
+          "id": "en-ts-cozy",
+          "type": "vocab",
+          "term": "cozy",
+          "ko": "아늑한"
+        },
+        {
+          "id": "en-ts-walking",
+          "type": "vocab",
+          "term": "within walking distance",
+          "ko": "걸어서 갈 수 있는 거리에",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-likemost",
+          "type": "vocab",
+          "term": "What I like most about it is …",
+          "ko": "가장 좋은 점은 …예요",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-f-located",
+          "type": "fill",
+          "text": "My apartment is ___ on the fifteenth floor.",
+          "answer": "located",
+          "ko": "제 아파트는 15층에 있어요.",
+          "choices": [
+            "located",
+            "locate",
+            "location",
+            "locating"
+          ],
+          "explain": "be located = ~에 위치해 있다(수동형)."
+        },
+        {
+          "id": "en-ts-f-thereare",
+          "type": "fill",
+          "text": "There ___ two bedrooms and a small kitchen.",
+          "answer": "are",
+          "ko": "방 두 개와 작은 부엌이 있어요.",
+          "choices": [
+            "are",
+            "is",
+            "have",
+            "has"
+          ],
+          "explain": "뒤의 two bedrooms(복수)에 맞춰 are. There have 는 쓰지 않는다."
+        },
+        {
+          "id": "en-ts-f-distance",
+          "type": "fill",
+          "text": "The park is within walking ___ of my house.",
+          "answer": "distance",
+          "ko": "공원은 우리 집에서 걸어서 갈 수 있는 거리예요.",
+          "choices": [
+            "distance",
+            "far",
+            "long",
+            "way"
+          ],
+          "explain": "within walking distance of ~ 는 한 덩어리로 외운다."
+        },
+        {
+          "id": "en-ts-f-about",
+          "type": "fill",
+          "text": "What I like most ___ my neighborhood is that it is quiet.",
+          "answer": "about",
+          "ko": "우리 동네에서 가장 좋은 점은 조용하다는 거예요.",
+          "choices": [
+            "about",
+            "for",
+            "with",
+            "to"
+          ],
+          "explain": "What I like about ~ = ~의 좋은 점."
+        },
+        {
+          "id": "en-ts-b-walking",
+          "type": "build",
+          "ko": "우리 집에서 걸어서 갈 수 있는 거리예요.",
+          "tiles": [
+            "It's",
+            "within",
+            "walking",
+            "distance",
+            "of",
+            "my",
+            "house"
+          ],
+          "extra": [
+            "far"
+          ],
+          "sep": " ",
+          "answer": "It's within walking distance of my house"
+        },
+        {
+          "id": "en-ts-p-home",
+          "type": "prompt",
+          "exam": "OPIc",
+          "q": "You indicated in the survey that you live in an apartment. Please describe your home. What does it look like, and what is your favorite part of it?",
+          "qko": "설문에서 아파트에 산다고 답하셨습니다. 집을 묘사해 주세요. 어떻게 생겼고, 가장 좋아하는 곳은 어디인가요?",
+          "model": "Sure. I live in a two-bedroom apartment in a quiet neighborhood. It's located on the fifteenth floor, so the view is really nice, especially at night. When you come in, the living room is on the right. There's a big sofa, a TV, and a large window. The kitchen is small, but it's clean and bright. My bedroom is at the end of the hall. It's not very spacious, but it's cozy. To be honest, I'm away on business trips a lot, so I don't spend much time at home. But what I like most about my apartment is the view from the living room. When I sit by the window after a long trip, I feel really relaxed. So, that's my home.",
+          "modelKo": "네. 저는 조용한 동네의 방 두 개짜리 아파트에 삽니다. 15층에 있어서 특히 밤에 전망이 정말 좋습니다. 들어오면 오른쪽에 거실이 있습니다. 큰 소파와 TV, 커다란 창문이 있어요. 부엌은 작지만 깨끗하고 밝습니다. 제 침실은 복도 끝에 있습니다. 아주 넓지는 않지만 아늑합니다. 솔직히 출장이 많아서 집에 있는 시간은 많지 않아요. 그래도 우리 집에서 가장 좋은 점은 거실 전망입니다. 긴 출장 뒤에 창가에 앉아 있으면 정말 편안해집니다. 이게 우리 집이에요.",
+          "structure": [
+            "큰 그림: I live in a … in a … neighborhood.",
+            "위치: It's located on …, so …",
+            "세부 1: When you come in, … is on the right.",
+            "세부 2: The kitchen is …, but it's …",
+            "세부 3: My bedroom is … It's not …, but it's …",
+            "느낌: What I like most about … is …",
+            "마무리: So, that's my home."
+          ],
+          "tips": [
+            "«들어오면 오른쪽에…»처럼 **동선을 따라** 말하면 순서가 저절로 생긴다.",
+            "형용사를 but 으로 묶으면(small, but clean) 문장이 길어지고 자연스럽다.",
+            "내 생활(출장)과 이어 붙이면 외운 답처럼 들리지 않는다."
+          ]
+        },
+        {
+          "id": "en-ts-s-cozy",
+          "type": "speak",
+          "text": "It's not very spacious, but it's really cozy.",
+          "ko": "아주 넓지는 않지만 정말 아늑해요.",
+          "tip": "but 앞에서 살짝 쉬고, cozy 를 힘 있게."
+        }
+      ]
+    },
+    {
+      "id": "en-opic-2-2",
+      "title": "습관·루틴 — 주말·운동·출장 준비",
+      "items": [
+        {
+          "id": "en-ts-g-routine",
+          "type": "grammar",
+          "title": "습관 답변 — 빈도 표현으로 «평소»를 말한다",
+          "body": "«What do you usually do …?», «Tell me about your routine» 은 **현재 시제 + 빈도 표현**으로 답한다.\n\n- 빈도부사: always > usually > often > sometimes > rarely > never\n- 횟수: once a week · twice a month · every other day\n- 조건: **Whenever** I travel, I … / On weekdays, … but on weekends, …\n- 경향: I **tend to** … (~하는 편이에요)\n\n자리: 빈도부사는 **일반동사 앞, be동사 뒤** — I usually go · She is never late.",
+          "examples": [
+            {
+              "t": "I usually go jogging in the morning.",
+              "ko": "저는 보통 아침에 조깅을 해요."
+            },
+            {
+              "t": "Whenever I travel abroad, I pack a power adapter.",
+              "ko": "해외 출장 갈 때마다 전원 어댑터를 챙겨요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "습관 질문에 지난주 이야기를 해도 돼요?",
+              "a": "예시로 **한두 문장**은 좋다(For example, last weekend I …). 하지만 답의 중심은 «평소»이니 현재 시제로 돌아온다. 습관 → 예시(과거) → 다시 습관의 순서가 자연스럽다."
+            },
+            {
+              "q": "usually 만 계속 쓰면 단조롭지 않아요?",
+              "a": "그렇다. **usually · tend to · most of the time · once in a while** 를 돌려 쓰고, 평일/주말을 대비(On weekdays …, but on weekends …)하면 같은 내용도 훨씬 풍부하게 들린다."
+            }
+          ]
+        },
+        {
+          "id": "en-ts-onceaweek",
+          "type": "vocab",
+          "term": "once a week",
+          "ko": "일주일에 한 번",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-whenever",
+          "type": "vocab",
+          "term": "whenever",
+          "ko": "~할 때마다"
+        },
+        {
+          "id": "en-ts-tendto",
+          "type": "vocab",
+          "term": "tend to",
+          "ko": "~하는 편이다",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-weekdays",
+          "type": "vocab",
+          "term": "on weekdays",
+          "ko": "평일에",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-pack",
+          "type": "vocab",
+          "term": "pack",
+          "ko": "(짐을) 싸다·챙기다"
+        },
+        {
+          "id": "en-ts-f-usually",
+          "type": "fill",
+          "text": "I ___ go jogging in the morning.",
+          "answer": "usually",
+          "ko": "저는 보통 아침에 조깅을 해요.",
+          "choices": [
+            "usually",
+            "usual",
+            "use",
+            "used"
+          ],
+          "explain": "일반동사(go) 앞의 빈도부사. used 는 used to go 처럼 to 가 있어야 한다."
+        },
+        {
+          "id": "en-ts-f-never",
+          "type": "fill",
+          "text": "She is ___ late for meetings.",
+          "answer": "never",
+          "ko": "그녀는 회의에 절대 늦지 않아요.",
+          "choices": [
+            "never",
+            "ever",
+            "none",
+            "no"
+          ],
+          "explain": "be동사 뒤 빈도부사. ever 는 긍정문에서 혼자 쓰지 않는다."
+        },
+        {
+          "id": "en-ts-f-whenever",
+          "type": "fill",
+          "text": "___ I travel abroad, I pack a power adapter.",
+          "answer": "Whenever",
+          "ko": "해외 출장 갈 때마다 전원 어댑터를 챙겨요.",
+          "choices": [
+            "Whenever",
+            "Whichever",
+            "Whatever",
+            "Whoever"
+          ],
+          "explain": "~할 때마다 = whenever."
+        },
+        {
+          "id": "en-ts-f-tendto",
+          "type": "fill",
+          "text": "I tend ___ eat out on weekends.",
+          "answer": "to",
+          "ko": "저는 주말에 외식하는 편이에요.",
+          "choices": [
+            "to",
+            "for",
+            "on",
+            "at"
+          ],
+          "explain": "tend to + 동사원형."
+        },
+        {
+          "id": "en-ts-b-gym",
+          "type": "build",
+          "ko": "저는 일주일에 한 번 헬스장에 가요.",
+          "tiles": [
+            "I",
+            "go",
+            "to",
+            "the",
+            "gym",
+            "once",
+            "a",
+            "week"
+          ],
+          "extra": [
+            "one"
+          ],
+          "sep": " ",
+          "answer": "I go to the gym once a week",
+          "alts": [
+            [
+              "once",
+              "a",
+              "week",
+              "I",
+              "go",
+              "to",
+              "the",
+              "gym"
+            ]
+          ]
+        },
+        {
+          "id": "en-ts-p-weekend",
+          "type": "prompt",
+          "exam": "OPIc",
+          "q": "What do you usually do on weekends? Tell me about your typical weekend routine.",
+          "qko": "주말에는 보통 무엇을 하나요? 평소 주말을 어떻게 보내는지 말해 주세요.",
+          "model": "Well, my weekdays are really busy, so I try to relax on weekends. On Saturday mornings, I usually sleep in until about nine. Then I go to the gym near my apartment. I tend to lift weights for a while and then run on the treadmill for thirty minutes. In the afternoon, I often meet my friends for lunch, or I just stay home and watch a movie. On Sundays, I clean my apartment and do the laundry, because I'm often away on business trips during the week. For example, last Sunday I packed for a trip to Taiwan. Sunday evening is my quiet time. I make a simple dinner and get ready for the week. So that's my typical weekend.",
+          "modelKo": "평일이 정말 바빠서 주말에는 쉬려고 합니다. 토요일 아침에는 보통 9시쯤까지 늦잠을 잡니다. 그다음 아파트 근처 헬스장에 가요. 웨이트를 한동안 하고 러닝머신에서 30분 달리는 편입니다. 오후에는 친구들과 점심을 먹는 일이 많고, 아니면 그냥 집에서 영화를 봅니다. 일요일에는 집 청소와 빨래를 하는데, 주중에 출장으로 집을 비우는 일이 많기 때문입니다. 예를 들어 지난 일요일에는 대만 출장 짐을 쌌어요. 일요일 저녁은 조용히 보내는 시간이에요. 간단히 저녁을 만들어 먹고 한 주를 준비합니다. 이게 제 평소 주말입니다.",
+          "structure": [
+            "도입: Well, my weekdays are …, so on weekends I …",
+            "토요일 아침: On Saturday mornings, I usually …",
+            "이어서: Then I … / I tend to …",
+            "오후: In the afternoon, I often … or …",
+            "일요일: On Sundays, I …, because …",
+            "예시(과거): For example, last Sunday I …",
+            "마무리: So that's my typical weekend."
+          ],
+          "tips": [
+            "요일·시간대(Saturday morning → afternoon → Sunday)로 나누면 길이가 저절로 늘어난다.",
+            "빈도 표현을 문장마다 바꿔 쓴다: usually · tend to · often · sometimes.",
+            "과거 예시는 한 문장이면 충분하다 — 다시 현재로 돌아오자."
+          ]
+        },
+        {
+          "id": "en-ts-p-trip",
+          "type": "prompt",
+          "exam": "OPIc",
+          "q": "Tell me about what you usually do to prepare for a business trip. What do you do first, and what do you always bring?",
+          "qko": "출장 준비를 보통 어떻게 하는지 말해 주세요. 무엇을 먼저 하고, 무엇을 꼭 챙기나요?",
+          "model": "Sure. I travel for work quite often, so I have my own routine. First, I check the schedule with the customer and book my flight and hotel. I usually choose a hotel near the factory, because the work often starts early. Then, a day before the trip, I pack my bag. I always bring my laptop, my safety shoes, and a power adapter. I also print the work permit and the customer's contact list, just in case my phone dies. Whenever I go to Taiwan or Japan, I download a translation app and a subway map. On the day of the flight, I tend to get to the airport about two hours early. Overall, good preparation makes the trip much less stressful.",
+          "modelKo": "네. 업무로 출장을 꽤 자주 가서 저만의 순서가 있습니다. 먼저 고객사와 일정을 확인하고 항공편과 호텔을 예약합니다. 일이 일찍 시작하는 경우가 많아서 보통 공장 근처 호텔을 고릅니다. 그다음 출장 하루 전에 짐을 쌉니다. 노트북, 안전화, 전원 어댑터는 꼭 챙깁니다. 휴대폰이 꺼질 때를 대비해 작업 허가서와 고객 연락처도 출력합니다. 대만이나 일본에 갈 때마다 번역 앱과 지하철 노선도를 내려받습니다. 비행 당일에는 공항에 두 시간쯤 일찍 가는 편입니다. 전반적으로, 준비를 잘하면 출장이 훨씬 덜 힘듭니다.",
+          "structure": [
+            "도입: I travel …, so I have my own routine.",
+            "First, I … / I usually …, because …",
+            "Then, a day before …, I …",
+            "I always bring …, …, and …",
+            "Whenever I go to …, I …",
+            "On the day of …, I tend to …",
+            "마무리: Overall, …"
+          ],
+          "tips": [
+            "순서 말(First → Then → On the day of …)이 «습관» 질문의 뼈대다.",
+            "«always bring» 다음에는 물건 셋을 나열 — A, B, and C.",
+            "just in case(혹시 모르니)는 이유를 붙이기 좋은 표현이다."
+          ]
+        }
+      ]
+    }
+  ]
+}

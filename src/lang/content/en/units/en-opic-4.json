@@ -1,0 +1,497 @@
+{
+  "id": "en-opic-4",
+  "lang": "en",
+  "stage": "en-exam",
+  "title": "OPIc 롤플레이·비교",
+  "goal": "질문자에게 질문 3~4개를 하고, 문제 상황을 설명하며 대안을 내고, 예전과 지금을 비교해 말한다",
+  "tags": [
+    "OPIc",
+    "CEFR-B1"
+  ],
+  "lessons": [
+    {
+      "id": "en-opic-4-1",
+      "title": "롤플레이 ① — 질문 서너 개 하기",
+      "items": [
+        {
+          "id": "en-ts-g-roleplay",
+          "type": "grammar",
+          "title": "롤플레이 — 인사·상황 → 질문 서너 개 → 마무리",
+          "body": "OPIc 롤플레이에는 «상황을 주고 **질문 서너 개를 해 보라**»는 문제가 대표적이다(호텔·가게·여행사에 전화하기 등).\n\n1. **인사·상황**: Hi, I'm calling because I'm planning to …\n2. **질문 서너 개**: 공손한 질문 꼴을 돌려 쓴다.\n   - Could you tell me **what time the shuttle leaves**? (간접의문문: 주어 + 동사)\n   - **I was wondering if** you have …\n   - **Do you know whether** …?\n   - **Is there any way** I could …?\n3. **마무리**: Thank you so much. That's very helpful.",
+          "examples": [
+            {
+              "t": "Could you tell me what time the shuttle leaves?",
+              "ko": "셔틀이 몇 시에 출발하는지 알려 주시겠어요?"
+            },
+            {
+              "t": "I was wondering if you have any rooms available next week.",
+              "ko": "다음 주에 빈방이 있는지 궁금해서요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "질문만 네 번 하면 너무 짧지 않아요?",
+              "a": "질문마다 **이유를 한 마디** 붙인다: «Is there a gym? I usually work out in the morning.» 질문 + 이유 네 쌍이면 1분이 넘는다."
+            },
+            {
+              "q": "Could you tell me what time does the shuttle leave? 는 왜 틀려요?",
+              "a": "Could you tell me 뒤에 들어간 질문은 **평서문 어순**(주어 + 동사)으로 바뀐다: what time **the shuttle leaves**. does 를 빼야 한다. 5단계의 간접의문문이 롤플레이에서 그대로 쓰인다."
+            }
+          ]
+        },
+        {
+          "id": "en-ts-wondering",
+          "type": "vocab",
+          "term": "I was wondering if …",
+          "ko": "…인지 궁금해서요(공손한 질문)",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-anyway",
+          "type": "vocab",
+          "term": "Is there any way …?",
+          "ko": "혹시 …할 방법이 있을까요?",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-onemore",
+          "type": "vocab",
+          "term": "One more thing,",
+          "ko": "하나 더요,",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-helpful",
+          "type": "vocab",
+          "term": "That's very helpful.",
+          "ko": "정말 도움이 됐어요.",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-f-indirect",
+          "type": "fill",
+          "text": "Could you tell me what time ___?",
+          "answer": "the shuttle leaves",
+          "ko": "셔틀이 몇 시에 출발하는지 알려 주시겠어요?",
+          "choices": [
+            "the shuttle leaves",
+            "does the shuttle leave",
+            "leaves the shuttle",
+            "the shuttle leave"
+          ],
+          "explain": "간접의문문은 주어 + 동사 어순, 3인칭 -s 도 그대로."
+        },
+        {
+          "id": "en-ts-f-if",
+          "type": "fill",
+          "text": "I was wondering ___ you have any rooms available.",
+          "answer": "if",
+          "ko": "빈방이 있는지 궁금해서요.",
+          "choices": [
+            "if",
+            "that",
+            "what",
+            "which"
+          ],
+          "explain": "~인지(예/아니오) = if·whether."
+        },
+        {
+          "id": "en-ts-f-whether",
+          "type": "fill",
+          "text": "Do you know ___ the gym is open on Sundays?",
+          "answer": "whether",
+          "ko": "헬스장이 일요일에 여는지 아세요?",
+          "choices": [
+            "whether",
+            "what",
+            "which",
+            "how"
+          ],
+          "explain": "예/아니오로 답할 내용 = whether(또는 if)."
+        },
+        {
+          "id": "en-ts-b-ask",
+          "type": "build",
+          "ko": "몇 가지 여쭤봐도 될까요?",
+          "tiles": [
+            "Could",
+            "I",
+            "ask",
+            "you",
+            "a",
+            "few",
+            "questions?"
+          ],
+          "extra": [
+            "asking"
+          ],
+          "sep": " ",
+          "answer": "Could I ask you a few questions?"
+        },
+        {
+          "id": "en-ts-p-hotel",
+          "type": "prompt",
+          "exam": "OPIc",
+          "q": "Let's try a role-play. You are going on a business trip and need a hotel near the factory. Call the hotel and ask three or four questions about the room and the services.",
+          "qko": "롤플레이를 해 봅시다. 출장을 가는데 공장 근처 호텔이 필요합니다. 호텔에 전화해서 방과 서비스에 대해 질문을 서너 개 하세요.",
+          "model": "Hi, I'm calling because I'm going to be in the area on a business trip next week, from Monday to Thursday. I was wondering if you have a single room available for those dates. Also, could you tell me how far the hotel is from the industrial park? I have to be at a factory there by eight every morning. Is there a shuttle bus, or should I take a taxi? One more thing, do you know whether breakfast is included? I usually leave very early, so I'd like to know what time breakfast starts. And lastly, is there any way I could get a receipt in English for my company? Okay, thank you so much. That's very helpful.",
+          "modelKo": "안녕하세요, 다음 주 월요일부터 목요일까지 출장으로 그 지역에 가게 되어 전화드렸습니다. 그 날짜에 1인실이 있는지 궁금합니다. 그리고 호텔이 산업단지에서 얼마나 먼지 알려 주시겠어요? 매일 아침 8시까지 그곳 공장에 가야 해서요. 셔틀버스가 있나요, 아니면 택시를 타야 하나요? 하나 더요, 아침 식사가 포함되는지 아세요? 제가 보통 아주 일찍 나가서 아침 식사가 몇 시에 시작하는지 알고 싶어요. 마지막으로, 회사 제출용 영수증을 영어로 받을 방법이 있을까요? 네, 정말 감사합니다. 많은 도움이 됐어요.",
+          "structure": [
+            "인사·상황: Hi, I'm calling because …",
+            "질문 1: I was wondering if …",
+            "질문 2: Could you tell me how far …? + 이유",
+            "질문 3: Is there …, or should I …?",
+            "One more thing, do you know whether …? + 이유",
+            "Lastly, is there any way I could …?",
+            "마무리: Thank you so much. That's very helpful."
+          ],
+          "tips": [
+            "질문 꼴을 네 가지로 돌려 쓰면(was wondering if · could you tell me · do you know whether · is there any way) 같은 질문도 수준이 높게 들린다.",
+            "질문 하나에 이유 하나 — 롤플레이 길이가 저절로 맞는다.",
+            "상대 대답은 없다고 생각하고 혼자 이어 말한다."
+          ]
+        },
+        {
+          "id": "en-ts-s-wondering",
+          "type": "speak",
+          "text": "I was wondering if you have a single room available.",
+          "ko": "1인실이 있는지 궁금해서요."
+        }
+      ]
+    },
+    {
+      "id": "en-opic-4-2",
+      "title": "롤플레이 ② — 문제를 설명하고 대안 내기",
+      "items": [
+        {
+          "id": "en-ts-g-alternative",
+          "type": "grammar",
+          "title": "문제 해결 롤플레이 — 사정 설명 + 대안 둘 이상",
+          "body": "«약속을 못 지키게 됐다·산 물건이 고장 났다 — 상대에게 전화해 상황을 설명하고 **대안을 두세 가지** 제시하라»는 롤플레이도 자주 나온다.\n\n1. 사과·상황: I'm really sorry, but **something came up** at work.\n2. 이유: I have to …, so I can't …\n3. 대안 1: **Would it be possible to** … instead?\n4. 대안 2: **If that doesn't work,** how about …?\n5. 마무리: **I'd appreciate it if** you could let me know. / Again, I'm sorry.",
+          "examples": [
+            {
+              "t": "If that doesn't work, we could meet online instead.",
+              "ko": "그게 안 되면 대신 온라인으로 만나도 돼요."
+            },
+            {
+              "t": "I'd appreciate it if you could call me back.",
+              "ko": "다시 전화 주시면 감사하겠습니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "대안은 몇 개를 내요?",
+              "a": "**둘 이상**. 첫 안이 안 될 때를 대비한 둘째 안까지 말해야 «문제를 해결하는» 답이 된다. If that doesn't work, … 가 두 안을 잇는 가장 쉬운 다리다."
+            },
+            {
+              "q": "5단계 «사과와 설명»과 같은 거예요?",
+              "a": "같은 뼈대다(사과 → 아는 것 → 다음 단계). 롤플레이에서는 상대가 친구일 수도 있으니 **I'm really sorry · something came up** 처럼 조금 편한 말투로 바꾸면 된다."
+            }
+          ]
+        },
+        {
+          "id": "en-ts-cameup",
+          "type": "vocab",
+          "term": "Something came up.",
+          "ko": "일이 좀 생겼어요.",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-unfortunately",
+          "type": "vocab",
+          "term": "Unfortunately,",
+          "ko": "안타깝게도",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-ifnotwork",
+          "type": "vocab",
+          "term": "If that doesn't work, …",
+          "ko": "그게 안 되면 …",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-instead",
+          "type": "vocab",
+          "term": "instead",
+          "ko": "대신에"
+        },
+        {
+          "id": "en-ts-appreciate",
+          "type": "vocab",
+          "term": "I'd appreciate it if …",
+          "ko": "…해 주시면 감사하겠습니다",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-f-work",
+          "type": "fill",
+          "text": "If that doesn't ___, we can meet online.",
+          "answer": "work",
+          "ko": "그게 안 되면 온라인으로 만나도 돼요.",
+          "choices": [
+            "work",
+            "works",
+            "working",
+            "worked"
+          ],
+          "explain": "doesn't 뒤에는 동사원형."
+        },
+        {
+          "id": "en-ts-f-appreciate",
+          "type": "fill",
+          "text": "I'd appreciate it ___ you could call me back.",
+          "answer": "if",
+          "ko": "다시 전화 주시면 감사하겠습니다.",
+          "choices": [
+            "if",
+            "that",
+            "when",
+            "so"
+          ],
+          "explain": "I'd appreciate it if … 는 한 덩어리."
+        },
+        {
+          "id": "en-ts-f-instead",
+          "type": "fill",
+          "text": "Could we meet on Friday ___?",
+          "answer": "instead",
+          "ko": "대신 금요일에 만날 수 있을까요?",
+          "choices": [
+            "instead",
+            "instant",
+            "install",
+            "insist"
+          ],
+          "explain": "instead = 대신에. 철자가 닮은 낱말이 함정."
+        },
+        {
+          "id": "en-ts-d-dinner",
+          "type": "dialogue",
+          "title": "저녁 약속 바꾸기",
+          "scene": "친구 제이슨과 오늘 저녁 약속이 있는데 회사에 일이 생겼다. 전화해서 사정을 말하고 대안을 낸다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "Jason",
+              "t": "Hey! Are we still on for dinner tonight?",
+              "ko": "안녕! 오늘 저녁 약속 그대로지?"
+            },
+            {
+              "who": "나",
+              "t": "I'm really sorry, but something came up at work. A machine at a customer's site broke down, and I have to go there now.",
+              "ko": "정말 미안한데 회사에 일이 생겼어. 고객사 장비가 고장 나서 지금 거기 가야 해."
+            },
+            {
+              "who": "Jason",
+              "t": "Oh no. That's too bad.",
+              "ko": "아, 저런. 아쉽다."
+            },
+            {
+              "who": "나",
+              "t": "Would it be possible to meet tomorrow evening instead? I can book the same restaurant.",
+              "ko": "대신 내일 저녁에 만나는 건 어때? 같은 식당 예약할게."
+            },
+            {
+              "who": "Jason",
+              "t": "Tomorrow I have a meeting until eight.",
+              "ko": "내일은 8시까지 회의가 있어."
+            },
+            {
+              "who": "나",
+              "t": "If that doesn't work, how about lunch on Saturday? It's on me this time.",
+              "ko": "그게 안 되면 토요일 점심은? 이번엔 내가 살게."
+            },
+            {
+              "who": "Jason",
+              "t": "Saturday lunch sounds great.",
+              "ko": "토요일 점심 좋아."
+            }
+          ]
+        },
+        {
+          "id": "en-ts-p-cancel",
+          "type": "prompt",
+          "exam": "OPIc",
+          "q": "Here is a problem for you to solve. You made dinner plans with a friend, but something came up at work and you cannot go. Call your friend, explain the situation, and offer two or three alternatives.",
+          "qko": "해결할 문제가 있습니다. 친구와 저녁 약속을 했는데 회사에 일이 생겨 갈 수 없습니다. 친구에게 전화해 상황을 설명하고 대안을 두세 가지 제시하세요.",
+          "model": "Hi, Jason, it's me. I'm really sorry, but I can't make it to dinner tonight. Something came up at work. One of our machines at a customer's factory broke down, and they need me there right away. I know we planned this a long time ago, so I feel really bad. Would it be possible to meet tomorrow evening instead? I can book the same restaurant. If that doesn't work, how about lunch on Saturday? It's on me this time. Or, if you're busy this weekend, we could just meet for coffee next week. I'd appreciate it if you could text me which day is good for you. Again, I'm so sorry.",
+          "modelKo": "제이슨, 나야. 정말 미안한데 오늘 저녁 못 갈 것 같아. 회사에 일이 생겼어. 고객사 공장에 있는 우리 장비 하나가 고장 나서 지금 바로 와 달래. 오래전에 잡은 약속이라 정말 미안해. 대신 내일 저녁에 만날 수 있을까? 같은 식당으로 예약할게. 그게 안 되면 토요일 점심은 어때? 이번엔 내가 살게. 아니면 이번 주말에 바쁘면 다음 주에 커피라도 마시자. 어느 날이 좋은지 문자 주면 고맙겠어. 다시 한번 정말 미안해.",
+          "structure": [
+            "사과: I'm really sorry, but I can't make it to …",
+            "Something came up … + 구체적 이유",
+            "감정: I know …, so I feel really bad.",
+            "Would it be possible to … instead?",
+            "If that doesn't work, how about …?",
+            "Or, if …, we could …",
+            "I'd appreciate it if you could …",
+            "마무리: Again, I'm so sorry."
+          ],
+          "tips": [
+            "대안은 «더 좋은 조건»을 붙이면 설득력이 생긴다(It's on me this time).",
+            "세 번째 대안은 Or, if … 로 가볍게.",
+            "끝에 상대가 할 일(문자로 알려 주기)을 부탁하며 닫는다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-opic-4-3",
+      "title": "비교·변화 — 예전과 지금",
+      "items": [
+        {
+          "id": "en-ts-g-compare",
+          "type": "grammar",
+          "title": "비교·변화 답변 — used to · much + 비교급 · compared to",
+          "body": "OPIc 뒤쪽 문제에는 «예전과 지금을 비교해 보라», «어떻게 바뀌었나»가 자주 나온다.\n\n- 예전: I **used to** take the bus. (지금은 안 한다)\n- 지금: **These days,** I drive to work.\n- 비교: Phones are **much smarter than** they were ten years ago. (much = 훨씬)\n- 대비: **Compared to** ten years ago, … / **While** …, …\n- 변화: It **has become** much easier to …",
+          "examples": [
+            {
+              "t": "I used to take the bus, but these days I drive to work.",
+              "ko": "예전에는 버스를 탔는데 요즘은 차로 출근해요."
+            },
+            {
+              "t": "Compared to ten years ago, people shop online much more.",
+              "ko": "10년 전에 비해 사람들이 온라인 쇼핑을 훨씬 많이 해요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "used to 와 be used to 는 어떻게 달라요?",
+              "a": "**used to + 동사원형** = 예전에 ~했다(지금은 아니다). **be used to + -ing/명사** = ~에 익숙하다. I used to work at night(예전엔 밤에 일했다) / I'm used to working at night(밤 근무에 익숙하다)."
+            },
+            {
+              "q": "비교 답은 어떤 순서로 해요?",
+              "a": "«예전 → 지금 → 바뀐 이유 → 내 생각» 네 칸. 이유에 기술(스마트폰·인터넷)이나 생활(일·가족)을 붙이고, 끝에 좋아진 점과 아쉬운 점을 하나씩 말하면 균형이 잡힌다."
+            }
+          ]
+        },
+        {
+          "id": "en-ts-usedto",
+          "type": "vocab",
+          "term": "used to",
+          "ko": "예전에는 ~했다",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-thesedays",
+          "type": "vocab",
+          "term": "these days",
+          "ko": "요즘"
+        },
+        {
+          "id": "en-ts-comparedto",
+          "type": "vocab",
+          "term": "compared to",
+          "ko": "~에 비해",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-hasbecome",
+          "type": "vocab",
+          "term": "has become",
+          "ko": "~하게 되었다(변화)",
+          "phrase": true
+        },
+        {
+          "id": "en-ts-f-usedto",
+          "type": "fill",
+          "text": "I ___ to take the bus, but now I drive.",
+          "answer": "used",
+          "ko": "예전에는 버스를 탔는데 지금은 운전해요.",
+          "choices": [
+            "used",
+            "use",
+            "was used",
+            "using"
+          ],
+          "explain": "예전 습관 = used to + 동사원형."
+        },
+        {
+          "id": "en-ts-f-smarter",
+          "type": "fill",
+          "text": "Phones are much ___ than they were ten years ago.",
+          "answer": "smarter",
+          "ko": "휴대폰은 10년 전보다 훨씬 똑똑해졌어요.",
+          "choices": [
+            "smarter",
+            "smart",
+            "more smart",
+            "smartest"
+          ],
+          "explain": "짧은 형용사의 비교급 = -er. much 는 비교급을 강조(훨씬)."
+        },
+        {
+          "id": "en-ts-f-compared",
+          "type": "fill",
+          "text": "___ to ten years ago, people shop online much more.",
+          "answer": "Compared",
+          "ko": "10년 전에 비해 사람들이 온라인 쇼핑을 훨씬 많이 해요.",
+          "choices": [
+            "Compared",
+            "Compare",
+            "Comparable",
+            "Comparison"
+          ],
+          "explain": "Compared to ~ = ~에 비해(굳은 표현)."
+        },
+        {
+          "id": "en-ts-f-usedtoing",
+          "type": "fill",
+          "text": "I'm used to ___ in a clean room.",
+          "answer": "working",
+          "ko": "저는 클린룸에서 일하는 데 익숙해요.",
+          "choices": [
+            "working",
+            "work",
+            "worked",
+            "works"
+          ],
+          "explain": "be used to + -ing(익숙하다). used to + 원형과 구별."
+        },
+        {
+          "id": "en-ts-b-busier",
+          "type": "build",
+          "ko": "제 일은 예전보다 훨씬 바빠졌어요.",
+          "tiles": [
+            "My",
+            "job",
+            "has",
+            "become",
+            "much",
+            "busier",
+            "than",
+            "before"
+          ],
+          "extra": [
+            "more"
+          ],
+          "sep": " ",
+          "answer": "My job has become much busier than before"
+        },
+        {
+          "id": "en-ts-p-tech",
+          "type": "prompt",
+          "exam": "OPIc",
+          "q": "Compare the technology people used ten years ago with the technology they use today. How has it changed, and how has it affected your life?",
+          "qko": "10년 전 사람들이 쓰던 기술과 오늘날 쓰는 기술을 비교해 보세요. 어떻게 바뀌었고, 당신의 생활에 어떤 영향을 주었나요?",
+          "model": "Well, technology has changed a lot in the last ten years. Ten years ago, I used to carry a paper map and a thick manual whenever I went to a customer's site. If I had a question, I had to call the head office and wait. These days, everything is on my phone and tablet. I can check the manual, send photos of a problem, and even join a video call from the sub-fab. Compared to the past, it has become much easier to solve problems quickly. On the other hand, people expect faster answers now, so the job can be more stressful. Overall, I think technology has made my work better, but I sometimes miss the slower days.",
+          "modelKo": "지난 10년 동안 기술은 정말 많이 바뀌었습니다. 10년 전에는 고객사 현장에 갈 때마다 종이 지도와 두꺼운 매뉴얼을 들고 다녔습니다. 궁금한 것이 있으면 본사에 전화하고 기다려야 했어요. 요즘은 모든 것이 휴대폰과 태블릿 안에 있습니다. 매뉴얼을 확인하고, 문제 사진을 보내고, 서브팹에서 화상 통화에 들어갈 수도 있습니다. 예전에 비해 문제를 빨리 해결하기가 훨씬 쉬워졌습니다. 반면에 사람들이 이제 더 빠른 답을 기대해서 일이 더 스트레스가 될 수도 있어요. 전반적으로 기술이 제 일을 더 좋게 만들었다고 생각하지만, 가끔은 느긋했던 시절이 그립습니다.",
+          "structure": [
+            "도입: Well, … has changed a lot in the last …",
+            "Ten years ago, I used to …",
+            "If …, I had to …",
+            "These days, … / I can …",
+            "Compared to the past, it has become much …",
+            "On the other hand, …",
+            "Overall, I think …, but …"
+          ],
+          "tips": [
+            "예전(used to · had to) ↔ 지금(these days · can)을 짝지어 말한다.",
+            "On the other hand 로 아쉬운 점을 하나 넣으면 답이 균형 있고 길어진다.",
+            "«기술» 같은 큰 주제도 내 일(현장·매뉴얼)로 좁히면 말할 거리가 생긴다."
+          ]
+        }
+      ]
+    }
+  ]
+}
