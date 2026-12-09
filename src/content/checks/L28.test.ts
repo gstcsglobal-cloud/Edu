@@ -6,7 +6,7 @@ import { balanced } from './_p3c';
 const { lesson, text } = load('L28');
 // 생성 엔탈피 kJ/mol (NIST-JANAF·CODATA, 298.15 K)
 const H = { CF4: -933.2, C: 716.68, F: 79.38, NF3: -132.09, N: 472.68, Hat: 217.998, CH4: -74.87, CO2: -393.51, H2Og: -241.826, HF: -273.3, HF_janaf: -272.546 };
-const GWP = { CF4: 7380, C2F6: 12400, NF3: 17400, SF6: 24300 }; // IPCC AR6 100년
+const GWP = { CF4: 7380, C2F6: 12400, NF3: 17400, SF6: 25200 }; // IPCC AR6 100년
 const M_CF4 = 12.011 + 4 * 18.998;
 
 describe('L28 PFC 분해 — 숫자 검산', () => {

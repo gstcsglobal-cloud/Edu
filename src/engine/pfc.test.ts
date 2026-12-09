@@ -31,7 +31,7 @@ describe('PFC 표 — 몰질량·GWP·참고 온도', () => {
     expect(pfcOf('CF4').gwp100).toBe(7380);
     expect(pfcOf('C2F6').gwp100).toBe(12400);
     expect(pfcOf('NF3').gwp100).toBe(17400);
-    expect(pfcOf('SF6').gwp100).toBe(24300);
+    expect(pfcOf('SF6').gwp100).toBe(25200);
   });
 
   it('CF4 참고 범위는 L28 의 «대략 1,200~1,400 °C» · 나머지는 숫자를 지어내지 않는다', () => {

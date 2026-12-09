@@ -27,7 +27,8 @@ export default defineConfig({
       },
       // 오프라인에서도 모든 강의가 열리도록 과목별 콘텐츠 묶음까지 미리 받아 둔다(첫 화면은 기다리지 않는다 — 서비스 워커가 뒤에서 받는다).
       // 상한은 묶음 하나의 크기 — 과목 하나가 2 MiB 를 넘을 수 있어 넉넉히 둔다.
-      workbox: { globPatterns: ['**/*.{js,css,html,svg,json,png}'], maximumFileSizeToCacheInBytes: 16 * 1024 * 1024 }
+      // english/ 는 따로 빌드되는 독립 앱(자기 서비스 워커) — 이 앱의 워커가 그 주소를 가로채 학습 앱 첫 화면을 내주지 않게 막는다.
+      workbox: { globPatterns: ['**/*.{js,css,html,svg,json,png}'], maximumFileSizeToCacheInBytes: 16 * 1024 * 1024, navigateFallbackDenylist: [/\/english(\/|$)/] }
     })
   ],
   build: {
@@ -47,5 +48,6 @@ export default defineConfig({
     },
     chunkSizeWarningLimit: 4096,
   },
-  test: { environment: 'node' }
+  // english/ 는 자기 vitest 로 따로 돈다(독립 앱)
+  test: { environment: 'node', exclude: ['**/node_modules/**', 'english/**', 'dist/**'] }
 });

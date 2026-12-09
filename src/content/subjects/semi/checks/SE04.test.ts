@@ -6,7 +6,7 @@ const L = load('SE04');
 const AW = { Si: 28.085, O: 15.999, H: 1.008, F: 18.998, C: 12.011 };
 const M_HF = AW.H + AW.F, M_SiO2 = AW.Si + 2 * AW.O, M_CF4 = AW.C + 4 * AW.F;
 const VM0 = 22.414;
-const GWP = { CF4: 7380, C2F6: 12400, CHF3: 14600, NF3: 17400, SF6: 24300 };
+const GWP = { CF4: 7380, C2F6: 12400, CHF3: 14600, NF3: 17400, SF6: 25200 };
 
 describe('SE04 식각 배기', () => {
   it('풀이 ①: SiF4 0.05 SLM × 1 h → HF 10.7 g · SiO2 8.04 g', () => {

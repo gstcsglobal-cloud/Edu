@@ -32,7 +32,7 @@ export interface PfcGas {
   atoms: PfcAtoms;
   /**
    * IPCC AR6 GWP-100. 출처: IPCC AR6 WG1 7장 보충자료 Table 7.SM.7
-   * (L28 과 같은 표 — CF4 7,380 · C2F6 12,400 · NF3 17,400 · SF6 24,300 은 L28 본문 그대로).
+   * (L28 과 같은 표 — CF4 7,380 · C2F6 12,400 · NF3 17,400 · SF6 25,200 은 L28 본문 그대로).
    * C3F8 9,290 · c-C4F8 10,200 · CHF3(HFC-23) 14,600 도 같은 표.
    */
   gwp100: number;
@@ -66,7 +66,7 @@ export const PFC_GASES: readonly PfcGas[] = [
   { id: 'c-C4F8', label: 'c-C4F8 팔불화사이클로부탄', atoms: { C: 4, H: 0, F: 8, N: 0, S: 0 }, gwp100: 10200, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
   { id: 'CHF3', label: 'CHF3 삼불화메탄(HFC-23)', atoms: { C: 1, H: 1, F: 3, N: 0, S: 0 }, gwp100: 14600, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
   { id: 'NF3', label: 'NF3 삼불화질소', atoms: { C: 0, H: 0, F: 3, N: 1, S: 0 }, gwp100: 17400, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
-  { id: 'SF6', label: 'SF6 육불화황', atoms: { C: 0, H: 0, F: 6, N: 0, S: 1 }, gwp100: 24300, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
+  { id: 'SF6', label: 'SF6 육불화황', atoms: { C: 0, H: 0, F: 6, N: 0, S: 1 }, gwp100: 25200, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
 ];
 
 /**

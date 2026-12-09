@@ -397,7 +397,7 @@
   "sources": [
     "N2 희석 화염 온도(메탄 10 + CDA 95.24 LPM, N2 0~200 LPM), 폭발 하한 혼합물(메탄 5 %) 단열 온도, 배기 O2: 이 앱 엔진 combustion·adiabaticFlame(해리 무시, NASA 7계수 다항식 GRI-Mech 3.0) — src/content/checks/L23.test.ts",
     "메탄 저위발열량 802.3 kJ/mol: NIST-JANAF 생성 엔탈피 · 몰부피 22.414 L/mol(0 °C, 101.325 kPa)",
-    "표준산소 보정식 C = Ca × (21 − Os)/(21 − Oa): 대기오염공정시험기준(환경부 고시)",
+    "표준산소 보정식 C = Ca × (21 − Os)/(21 − Oa): 대기오염공정시험기준(국립환경과학원 고시)",
     "메탄 폭발 하한 약 5 vol%, 한계 산소 농도 약 12 vol%(N2 희석): Zabetakis, U.S. Bureau of Mines Bulletin 627(1965) · NFPA 69",
     "다므쾰러 수·화염 날림: Turns, An Introduction to Combustion(3rd ed.) · Law, Combustion Physics(Cambridge, 2006)"
   ]

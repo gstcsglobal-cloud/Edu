@@ -532,7 +532,7 @@
     "λ·화력·단열 화염 온도·배기 유량·건배기 O2: 이 앱 엔진 combustion(해리 무시, NASA 7계수 다항식, CH4 LHV 802.3 kJ/mol) — src/content/checks/L32.test.ts",
     "CO 생성 엔탈피 −110.53 kJ/mol, CO2 −393.51 kJ/mol → CO 연소열 282.98 kJ/mol: NIST-JANAF Thermochemical Tables(4th ed., 1998)",
     "CO 몰질량 28.01 g/mol(IUPAC 2021 원자량) · 0 °C·1 atm 몰부피 22.414 L/mol",
-    "표준산소 보정식(21 기준): 대기오염공정시험기준(환경부 고시)",
+    "표준산소 보정식(21 기준): 대기오염공정시험기준(국립환경과학원 고시)",
     "CO 산화 동결 온도(약 900~1,000 K)와 OH 경로: L24 · Turns, An Introduction to Combustion(3rd ed.) · 소각 850 °C·2초: EU 산업배출지침 2010/75/EU 제50조",
     "반응기 망·유한 속도 화학 계산: GRI-Mech 3.0(Smith 외) · Cantera(Goodwin 외)"
   ]

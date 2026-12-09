@@ -481,6 +481,6 @@
     "CO + OH → CO2 + H 속도 상수(A = 4.76×10⁷, b = 1.228, Ea = 70 cal/mol): GRI-Mech 3.0(Smith 외)",
     "메탄-공기 양론 소염 거리 약 2 mm: Turns, An Introduction to Combustion(3rd ed.)",
     "소각 850 °C·2초: EU Industrial Emissions Directive 2010/75/EU 제50조",
-    "표준산소 보정식(21 기준): 대기오염공정시험기준(환경부 고시) · λ별 단열 온도: 이 앱 엔진 adiabaticFlame — src/content/checks/L24.test.ts"
+    "표준산소 보정식(21 기준): 대기오염공정시험기준(국립환경과학원 고시) · λ별 단열 온도: 이 앱 엔진 adiabaticFlame — src/content/checks/L24.test.ts"
   ]
 }

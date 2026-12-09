@@ -430,7 +430,7 @@
   "sources": [
     "모든 수치는 예시 데이터(버너형 스크러버 B, 가상의 장비)이며 실제 장비·사이트와 무관하다",
     "λ·단열 화염 온도·배기 유량·건배기 O2·농후 근사 생성물: 이 앱 엔진 combustion·adiabaticFlame·flameCurve(해리 무시, 반응 속도 없음) — src/content/checks/L33.test.ts",
-    "CO 몰질량 28.01 g/mol(IUPAC 2021 원자량) · 0 °C·1 atm 몰부피 22.414 L/mol · 표준산소 보정식(21 기준): 대기오염공정시험기준(환경부 고시)",
+    "CO 몰질량 28.01 g/mol(IUPAC 2021 원자량) · 0 °C·1 atm 몰부피 22.414 L/mol · 표준산소 보정식(21 기준): 대기오염공정시험기준(국립환경과학원 고시)",
     "CO–공기비 U자 경향·CO + OH 경로: L24 · Turns, An Introduction to Combustion(3rd ed.)",
     "반응기 망·유한 속도 화학 계산: GRI-Mech 3.0(Smith 외) · Cantera(Goodwin 외)"
   ]

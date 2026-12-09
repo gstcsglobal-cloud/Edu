@@ -437,7 +437,7 @@
     "표준상태 0 °C·1 atm 몰부피 22.414 L/mol · 공기 몰질량 28.96 g/mol: CONTENT_GUIDE §4(CODATA 2018/SI 2019 R 기반)",
     "0 °C = 273.15 K(SI 정의)",
     "물 밀도 20 °C 998.2 · 60 °C 983.2 kg/m³: IAPWS-95(NIST Chemistry WebBook)",
-    "배출가스 유량 측정의 다점 측정: 대기오염공정시험기준(환경부 고시) 배출가스 유속 및 유량 측정",
+    "배출가스 유량 측정의 다점 측정: 대기오염공정시험기준(국립환경과학원 고시) 배출가스 유속 및 유량 측정",
     "연속 방정식·속도 분포(층류 최대 = 평균의 2배): White, Fluid Mechanics · Çengel & Cimbala, Fluid Mechanics: Fundamentals and Applications",
     "모든 계산: src/content/subjects/fluid/checks/FL04.test.ts"
   ]
