@@ -61,9 +61,17 @@
     {
       "id": "ja-s5",
       "title": "업무 회화",
-      "goal": "회의·메일·전화·일정 조율",
+      "goal": "자기소개·일정·점검 보고·견적·안전·전화·사과 — 고객사 업무 일본어",
       "track": "main",
-      "units": []
+      "units": [
+        "ja-biz-1",
+        "ja-biz-2",
+        "ja-biz-3",
+        "ja-biz-4",
+        "ja-biz-5",
+        "ja-biz-6",
+        "ja-biz-7"
+      ]
     },
     {
       "id": "ja-s6",

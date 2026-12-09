@@ -59,9 +59,17 @@
     {
       "id": "en-s5",
       "title": "업무 회화",
-      "goal": "회의·이메일·전화·발표",
+      "goal": "자기소개·일정·점검 보고·견적·안전·전화·사과 — 고객사 업무 영어",
       "track": "main",
-      "units": []
+      "units": [
+        "en-biz-1",
+        "en-biz-2",
+        "en-biz-3",
+        "en-biz-4",
+        "en-biz-5",
+        "en-biz-6",
+        "en-biz-7"
+      ]
     },
     {
       "id": "en-exam",

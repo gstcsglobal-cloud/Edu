@@ -1,0 +1,451 @@
+{
+  "id": "zh-biz-3",
+  "lang": "zh",
+  "stage": "zh-s5",
+  "title": "현장 점검 보고",
+  "goal": "무엇이 어떻게 고장 났는지 말하고, 원인을 단정하지 않고 추정하고, 조치와 다음 단계를 보고한다",
+  "tags": [
+    "TOCFL-B1"
+  ],
+  "lessons": [
+    {
+      "id": "zh-biz-3-1",
+      "title": "고장 증상 — 已經/還沒 · 被",
+      "items": [
+        {
+          "id": "zh-bz-guzhang",
+          "type": "vocab",
+          "term": "故障",
+          "reading": "gùzhàng",
+          "ko": "고장(나다)"
+        },
+        {
+          "id": "zh-bz-yiyin",
+          "type": "vocab",
+          "term": "異音",
+          "reading": "yìyīn",
+          "ko": "이상한 소리"
+        },
+        {
+          "id": "zh-bz-loushui",
+          "type": "vocab",
+          "term": "漏水",
+          "reading": "lòushuǐ",
+          "ko": "물이 새다"
+        },
+        {
+          "id": "zh-bz-dusai",
+          "type": "vocab",
+          "term": "堵塞",
+          "reading": "dǔsè",
+          "ko": "막히다",
+          "note": "말로는 塞住(sāizhù)·堵住(dǔzhù)도 많이 쓴다"
+        },
+        {
+          "id": "zh-bz-jingbao",
+          "type": "vocab",
+          "term": "警報",
+          "reading": "jǐngbào",
+          "ko": "경보·알람"
+        },
+        {
+          "id": "zh-bz-tingji",
+          "type": "vocab",
+          "term": "停機",
+          "reading": "tíngjī",
+          "ko": "(장비가) 멈추다·정지"
+        },
+        {
+          "id": "zh-bz-yali",
+          "type": "vocab",
+          "term": "壓力",
+          "reading": "yālì",
+          "ko": "압력"
+        },
+        {
+          "id": "zh-bz-bangpu",
+          "type": "vocab",
+          "term": "幫浦",
+          "reading": "bāngpǔ",
+          "ko": "펌프",
+          "note": "대만 말(pump 음역). 대륙은 泵"
+        },
+        {
+          "id": "zh-bz-gancqi",
+          "type": "vocab",
+          "term": "感測器",
+          "reading": "gǎncèqì",
+          "ko": "센서",
+          "note": "대만 말. 대륙은 傳感器"
+        },
+        {
+          "id": "zh-bz-g-yijing",
+          "type": "grammar",
+          "title": "已經…了 · 還沒… · 피해의 被",
+          "body": "**已經 + 동사 + 了** = 이미 ~했다 / **還沒 + 동사** = 아직 ~ 안 했다(了 없음).\n\n- 警報**已經**響了三次。 알람이 벌써 세 번 울렸어요.\n- 三號機**還沒**恢復。 3호기는 아직 복구 안 됐어요.\n\n**被** = (안 좋은 일을) 당하다. 고장 보고에 자주 나온다.\n\n- 濾網**被**灰塵堵住了。 필터가 먼지로 막혔어요.\n- 管子**被**壓扁了。 배관이 눌려 찌그러졌어요.",
+          "examples": [
+            {
+              "t": "機台從昨天晚上開始有異音。",
+              "r": "jītái cóng zuótiān wǎnshàng kāishǐ yǒu yìyīn.",
+              "ko": "장비에서 어젯밤부터 이상한 소리가 나요."
+            },
+            {
+              "t": "壓力太高，所以機台自動停機了。",
+              "r": "yālì tài gāo, suǒyǐ jītái zìdòng tíngjī le.",
+              "ko": "압력이 너무 높아서 장비가 자동으로 멈췄어요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "還沒 뒤에 了 를 붙여도 돼요?",
+              "a": "붙이지 않는다. 了는 «변화가 일어났다»는 표시인데 還沒는 «아직 일어나지 않았다»라 서로 맞지 않는다. 還沒恢復(○) / 還沒恢復了(✕). 대답만 할 때는 **還沒**(아직요) 두 글자로 충분하다."
+            },
+            {
+              "q": "被 는 언제 써요? 다 수동으로 바꿔도 돼요?",
+              "a": "중국어의 被는 주로 **안 좋은 일을 당했을 때** 쓴다(막혔다·눌렸다·도둑맞았다). 좋은 일·중립적인 일은 수동 없이 말한다: 零件換好了(부품 다 바꿨어요). 한국어 «~되었다»를 모두 被로 옮기면 어색하다."
+            }
+          ],
+          "tags": [
+            "TOCFL-B1"
+          ]
+        },
+        {
+          "id": "zh-bz-f-yijing",
+          "type": "fill",
+          "text": "警報___響了三次。",
+          "answer": "已經",
+          "ko": "알람이 벌써 세 번 울렸어요.",
+          "choices": [
+            "已經",
+            "還沒",
+            "正在"
+          ],
+          "reading": "yǐjīng"
+        },
+        {
+          "id": "zh-bz-f-bei",
+          "type": "fill",
+          "text": "濾網___灰塵堵住了。",
+          "answer": "被",
+          "ko": "필터가 먼지로 막혔어요.",
+          "choices": [
+            "被",
+            "把",
+            "對"
+          ],
+          "reading": "bèi"
+        },
+        {
+          "id": "zh-bz-b-yiyin",
+          "type": "build",
+          "ko": "장비에서 어젯밤부터 이상한 소리가 나요.",
+          "tiles": [
+            "機台",
+            "從昨天晚上",
+            "開始",
+            "有異音"
+          ],
+          "extra": [
+            "被"
+          ],
+          "sep": "",
+          "answer": "機台從昨天晚上開始有異音",
+          "reading": "jītái cóng zuótiān wǎnshàng kāishǐ yǒu yìyīn"
+        },
+        {
+          "id": "zh-bz-l-huifu",
+          "type": "listen",
+          "audio": "三號機的幫浦還沒恢復。",
+          "q": "들은 내용은?",
+          "choices": [
+            "3호기 펌프가 아직 복구되지 않았다",
+            "3호기 펌프는 이미 복구됐다",
+            "3호기 펌프를 새것으로 바꿨다"
+          ],
+          "answer": "3호기 펌프가 아직 복구되지 않았다"
+        },
+        {
+          "id": "zh-bz-r-tingji",
+          "type": "read",
+          "prompt": "壓力太高，所以機台自動停機了。",
+          "reading": "yālì tài gāo, suǒyǐ jītái zìdòng tíngjī le.",
+          "q": "무슨 일?",
+          "choices": [
+            "압력이 너무 높아 장비가 자동으로 멈췄다",
+            "온도가 너무 낮아 장비가 멈췄다",
+            "작업자가 장비를 껐다"
+          ],
+          "answer": "압력이 너무 높아 장비가 자동으로 멈췄다"
+        },
+        {
+          "id": "zh-bz-d-zhuangkuang",
+          "type": "dialogue",
+          "title": "증상 듣기",
+          "scene": "린 과장이 장비 상태를 설명한다. 듣고 묻는다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "린 과장",
+              "t": "三號機從昨天晚上開始壓力很高，警報已經響了兩次。",
+              "r": "sān hào jī cóng zuótiān wǎnshàng kāishǐ yālì hěn gāo, jǐngbào yǐjīng xiǎng le liǎng cì.",
+              "ko": "3호기가 어젯밤부터 압력이 높아요. 알람이 벌써 두 번 울렸어요."
+            },
+            {
+              "who": "나",
+              "t": "現在機台停機了嗎？",
+              "r": "xiànzài jītái tíngjī le ma?",
+              "ko": "지금 장비는 멈췄나요?"
+            },
+            {
+              "who": "린 과장",
+              "t": "還沒，還在生產。",
+              "r": "hái méi, hái zài shēngchǎn.",
+              "ko": "아직요, 아직 생산 중이에요."
+            },
+            {
+              "who": "나",
+              "t": "有沒有異音或漏水？",
+              "r": "yǒu méi yǒu yìyīn huò lòushuǐ?",
+              "ko": "이상한 소리나 누수는 있나요?"
+            },
+            {
+              "who": "린 과장",
+              "t": "沒有。可是濾網好像被堵住了。",
+              "r": "méi yǒu. kěshì lǜwǎng hǎoxiàng bèi dǔzhù le.",
+              "ko": "없어요. 그런데 필터가 막힌 것 같아요."
+            },
+            {
+              "who": "나",
+              "t": "好，我先檢查一下濾網和管路。",
+              "r": "hǎo, wǒ xiān jiǎnchá yíxià lǜwǎng hé guǎnlù.",
+              "ko": "네, 먼저 필터와 배관을 점검해 보겠습니다."
+            }
+          ]
+        },
+        {
+          "id": "zh-bz-s-yiyin",
+          "type": "speak",
+          "text": "機台從昨天晚上開始有異音。",
+          "reading": "jītái cóng zuótiān wǎnshàng kāishǐ yǒu yìyīn.",
+          "ko": "장비에서 어젯밤부터 이상한 소리가 나요."
+        }
+      ]
+    },
+    {
+      "id": "zh-biz-3-2",
+      "title": "원인·조치·다음 단계 — 把 · 可能是 · 預計",
+      "items": [
+        {
+          "id": "zh-bz-yuanyin",
+          "type": "vocab",
+          "term": "原因",
+          "reading": "yuányīn",
+          "ko": "원인"
+        },
+        {
+          "id": "zh-bz-kenengshi",
+          "type": "vocab",
+          "term": "可能是",
+          "reading": "kěnéng shì",
+          "ko": "~일 수도 있다·아마 ~인 것 같다",
+          "phrase": true
+        },
+        {
+          "id": "zh-bz-chubu",
+          "type": "vocab",
+          "term": "初步判斷",
+          "reading": "chūbù pànduàn",
+          "ko": "1차 판단",
+          "phrase": true
+        },
+        {
+          "id": "zh-bz-genghuan",
+          "type": "vocab",
+          "term": "更換",
+          "reading": "gēnghuàn",
+          "ko": "교체하다"
+        },
+        {
+          "id": "zh-bz-qingjie",
+          "type": "vocab",
+          "term": "清潔",
+          "reading": "qīngjié",
+          "ko": "청소하다·청결"
+        },
+        {
+          "id": "zh-bz-guancha",
+          "type": "vocab",
+          "term": "觀察",
+          "reading": "guānchá",
+          "ko": "(경과를) 지켜보다"
+        },
+        {
+          "id": "zh-bz-yuji",
+          "type": "vocab",
+          "term": "預計",
+          "reading": "yùjì",
+          "ko": "~할 예정이다·예상하다"
+        },
+        {
+          "id": "zh-bz-zhengchang",
+          "type": "vocab",
+          "term": "恢復正常",
+          "reading": "huīfù zhèngcháng",
+          "ko": "정상으로 돌아오다",
+          "phrase": true
+        },
+        {
+          "id": "zh-bz-g-ba",
+          "type": "grammar",
+          "title": "把 문장 — 무엇을 어떻게 처리했나",
+          "body": "**把 + 목적어 + 동사 + 결과** = «(목적어)를 ~해서 (결과)로 만들었다». 조치 보고에 딱 맞다.\n\n- 我們已經**把**舊的感測器換**掉**了。 이전 센서를 떼어 바꿨습니다.\n- 我**把**濾網清**乾淨**了。 필터를 깨끗하게 청소했습니다.\n\n동사 뒤에 결과(掉·好·乾淨·完)가 꼭 붙는다. 把 + 목적어 + 동사 하나로 끝나면 어색하다.\n\n원인은 확인 전까지 **可能是… / 初步判斷是…**, 다음 단계는 **預計 + 때**.",
+          "examples": [
+            {
+              "t": "我們已經把舊的感測器換掉了。",
+              "r": "wǒmen yǐjīng bǎ jiù de gǎncèqì huàndiào le.",
+              "ko": "이전 센서를 이미 교체했습니다."
+            },
+            {
+              "t": "預計明天下午可以恢復正常。",
+              "r": "yùjì míngtiān xiàwǔ kěyǐ huīfù zhèngcháng.",
+              "ko": "내일 오후에는 정상으로 돌아올 것으로 예상합니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "把 를 안 쓰고 我們換了感測器 라고 해도 돼요?",
+              "a": "뜻은 통한다. 하지만 «무엇을 어떤 상태로 만들었나»를 보고할 때는 **把 문장**이 자연스럽다. 我們換了感測器는 «센서를 바꿨다»는 사실, 我們把感測器換好了는 «센서 교체를 끝내 놓았다»는 결과까지 말한다."
+            },
+            {
+              "q": "原因是… 라고 딱 말하면 안 돼요?",
+              "a": "확인이 끝났으면 말해도 된다. 처음 본 판단을 原因是感測器故障로 단정했다가 다른 원인이 나오면 회사 간 책임 문제로 번진다. 확인 전에는 **可能是 / 初步判斷**, 확인 뒤에는 **確認是…**(…로 확인됐습니다)."
+            }
+          ],
+          "tags": [
+            "TOCFL-B1"
+          ]
+        },
+        {
+          "id": "zh-bz-f-ba",
+          "type": "fill",
+          "text": "我們已經___舊的感測器換掉了。",
+          "answer": "把",
+          "ko": "이전 센서를 이미 교체했습니다.",
+          "choices": [
+            "把",
+            "被",
+            "讓"
+          ],
+          "reading": "bǎ"
+        },
+        {
+          "id": "zh-bz-f-yuji",
+          "type": "fill",
+          "text": "___明天下午可以恢復正常。",
+          "answer": "預計",
+          "ko": "내일 오후에는 정상으로 돌아올 것으로 예상합니다.",
+          "choices": [
+            "預計",
+            "已經",
+            "因為"
+          ],
+          "reading": "yùjì"
+        },
+        {
+          "id": "zh-bz-b-keneng",
+          "type": "build",
+          "ko": "원인은 센서 고장일 수도 있습니다.",
+          "tiles": [
+            "原因",
+            "可能是",
+            "感測器",
+            "故障"
+          ],
+          "extra": [
+            "被"
+          ],
+          "sep": "",
+          "answer": "原因可能是感測器故障",
+          "reading": "yuányīn kěnéng shì gǎncèqì gùzhàng"
+        },
+        {
+          "id": "zh-bz-l-guancha",
+          "type": "listen",
+          "audio": "今天先觀察一下，明天再檢查一次。",
+          "q": "다음 단계는?",
+          "choices": [
+            "오늘은 지켜보고 내일 다시 점검한다",
+            "오늘 바로 부품을 교체한다",
+            "내일 장비를 멈춘다"
+          ],
+          "answer": "오늘은 지켜보고 내일 다시 점검한다"
+        },
+        {
+          "id": "zh-bz-r-chubu",
+          "type": "read",
+          "prompt": "初步判斷是濾網堵塞造成的。",
+          "reading": "chūbù pànduàn shì lǜwǎng dǔsè zàochéng de.",
+          "q": "뜻은?",
+          "choices": [
+            "1차 판단으로는 필터 막힘 때문이다",
+            "필터 막힘이 원인으로 최종 확인됐다",
+            "필터는 원인이 아니다"
+          ],
+          "answer": "1차 판단으로는 필터 막힘 때문이다"
+        },
+        {
+          "id": "zh-bz-d-baogao",
+          "type": "dialogue",
+          "title": "점검 결과 보고",
+          "scene": "점검을 마치고 린 과장에게 보고한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "나",
+              "t": "林課長，我跟您報告一下檢查結果。",
+              "r": "Lín kèzhǎng, wǒ gēn nín bàogào yíxià jiǎnchá jiéguǒ.",
+              "ko": "린 과장님, 점검 결과를 보고드리겠습니다."
+            },
+            {
+              "who": "나",
+              "t": "濾網被粉塵堵住了，我已經把濾網清乾淨了。現在壓力已經恢復正常。",
+              "r": "lǜwǎng bèi fěnchén dǔzhù le, wǒ yǐjīng bǎ lǜwǎng qīng gānjìng le. xiànzài yālì yǐjīng huīfù zhèngcháng.",
+              "ko": "필터가 분진으로 막혀 있어서 깨끗이 청소했습니다. 지금 압력은 정상으로 돌아왔습니다."
+            },
+            {
+              "who": "린 과장",
+              "t": "原因是什麼？",
+              "r": "yuányīn shì shénme?",
+              "ko": "원인은 뭐예요?"
+            },
+            {
+              "who": "나",
+              "t": "初步判斷可能是粉塵量變多了，不過還要再確認。",
+              "r": "chūbù pànduàn kěnéng shì fěnchén liàng biàn duō le, búguò hái yào zài quèrèn.",
+              "ko": "1차 판단으로는 분진 양이 늘었을 수 있습니다. 다만 더 확인해야 합니다."
+            },
+            {
+              "who": "린 과장",
+              "t": "那接下來呢？",
+              "r": "nà jiēxiàlái ne?",
+              "ko": "그럼 다음엔요?"
+            },
+            {
+              "who": "나",
+              "t": "今天先觀察，明天再檢查一次。如果還是一樣，就更換濾網。",
+              "r": "jīntiān xiān guānchá, míngtiān zài jiǎnchá yí cì. rúguǒ háishì yíyàng, jiù gēnghuàn lǜwǎng.",
+              "ko": "오늘은 우선 지켜보고 내일 다시 점검하겠습니다. 그래도 같으면 필터를 교체하겠습니다."
+            }
+          ]
+        },
+        {
+          "id": "zh-bz-s-ba",
+          "type": "speak",
+          "text": "我已經把濾網清乾淨了。",
+          "reading": "wǒ yǐjīng bǎ lǜwǎng qīng gānjìng le.",
+          "ko": "필터를 이미 깨끗이 청소했습니다."
+        }
+      ]
+    }
+  ]
+}

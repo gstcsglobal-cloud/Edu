@@ -1,0 +1,451 @@
+{
+  "id": "zh-biz-4",
+  "lang": "zh",
+  "stage": "zh-s5",
+  "title": "부품·납기·견적 문의",
+  "goal": "부품 재고와 납기를 묻고 답하고, 견적 조건(수량·단가·세금·유효기간)을 확인한다",
+  "tags": [
+    "TOCFL-B1"
+  ],
+  "lessons": [
+    {
+      "id": "zh-biz-4-1",
+      "title": "재고·납기 — 有沒有 · 最快 · 預計…到貨",
+      "items": [
+        {
+          "id": "zh-bz-lingjian",
+          "type": "vocab",
+          "term": "零件",
+          "reading": "língjiàn",
+          "ko": "부품"
+        },
+        {
+          "id": "zh-bz-liaohao",
+          "type": "vocab",
+          "term": "料號",
+          "reading": "liàohào",
+          "ko": "부품 번호(품번)",
+          "note": "대만 회사에서 흔한 말"
+        },
+        {
+          "id": "zh-bz-kucun",
+          "type": "vocab",
+          "term": "庫存",
+          "reading": "kùcún",
+          "ko": "재고"
+        },
+        {
+          "id": "zh-bz-jiaoqi",
+          "type": "vocab",
+          "term": "交期",
+          "reading": "jiāoqí",
+          "ko": "납기",
+          "note": "대만 발음 qí"
+        },
+        {
+          "id": "zh-bz-xiadan",
+          "type": "vocab",
+          "term": "下單",
+          "reading": "xiàdān",
+          "ko": "주문하다(발주)"
+        },
+        {
+          "id": "zh-bz-daohuo",
+          "type": "vocab",
+          "term": "到貨",
+          "reading": "dàohuò",
+          "ko": "(물건이) 도착하다·입고"
+        },
+        {
+          "id": "zh-bz-diaohuo",
+          "type": "vocab",
+          "term": "調貨",
+          "reading": "diàohuò",
+          "ko": "(다른 곳에서) 물건을 끌어오다"
+        },
+        {
+          "id": "zh-bz-jijian",
+          "type": "vocab",
+          "term": "急件",
+          "reading": "jíjiàn",
+          "ko": "급한 건"
+        },
+        {
+          "id": "zh-bz-zuikuai",
+          "type": "vocab",
+          "term": "最快",
+          "reading": "zuìkuài",
+          "ko": "가장 빨리"
+        },
+        {
+          "id": "zh-bz-g-youmeiyou",
+          "type": "grammar",
+          "title": "有沒有…? · 最快 · 預計…到貨",
+          "body": "재고는 **有沒有 + 명사**(있어요, 없어요?)로 묻는다.\n\n- 這個零件現在**有沒有**庫存？ 이 부품 지금 재고 있어요?\n\n납기는 **最快**(가장 빨리)를 붙이면 상대가 가능한 가장 이른 날을 말해 준다.\n\n- **最快**什麼時候可以到貨？ 가장 빠르면 언제 도착해요?\n- **預計**下禮拜三到貨。 다음 주 수요일 도착 예정입니다.",
+          "examples": [
+            {
+              "t": "這個料號現在有沒有庫存？",
+              "r": "zhège liàohào xiànzài yǒu méi yǒu kùcún?",
+              "ko": "이 품번 지금 재고 있어요?"
+            },
+            {
+              "t": "沒有庫存的話，最快兩個禮拜。",
+              "r": "méi yǒu kùcún de huà, zuìkuài liǎng ge lǐbài.",
+              "ko": "재고가 없으면 가장 빨라도 2주예요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "有沒有 와 有…嗎 는 뭐가 달라요?",
+              "a": "뜻은 같다. **有沒有…?**는 «있어요, 없어요?»를 함께 물어 답을 재촉하는 느낌이 조금 있고, **有…嗎?**는 조금 부드럽다. 업무에서는 둘 다 흔하다. 답은 **有** 또는 **沒有**."
+            },
+            {
+              "q": "交期 와 到貨 는 어떻게 달라요?",
+              "a": "**交期**는 계약상 «넘겨주는 기한»(납기)이라는 명사, **到貨**는 «물건이 실제로 도착하다»라는 동사. 交期是十號 / 預計十號到貨."
+            }
+          ],
+          "tags": [
+            "TOCFL-B1"
+          ]
+        },
+        {
+          "id": "zh-bz-f-kucun",
+          "type": "fill",
+          "text": "這個零件現在有沒有___？",
+          "answer": "庫存",
+          "ko": "이 부품 지금 재고 있어요?",
+          "choices": [
+            "庫存",
+            "交期",
+            "報價"
+          ],
+          "reading": "kùcún"
+        },
+        {
+          "id": "zh-bz-f-zuikuai",
+          "type": "fill",
+          "text": "___什麼時候可以到貨？",
+          "answer": "最快",
+          "ko": "가장 빠르면 언제 도착해요?",
+          "choices": [
+            "最快",
+            "最好",
+            "最多"
+          ],
+          "reading": "zuìkuài"
+        },
+        {
+          "id": "zh-bz-b-yuji",
+          "type": "build",
+          "ko": "다음 주 수요일 도착 예정입니다.",
+          "tiles": [
+            "預計",
+            "下禮拜三",
+            "到貨"
+          ],
+          "extra": [
+            "已經"
+          ],
+          "sep": "",
+          "answer": "預計下禮拜三到貨",
+          "reading": "yùjì xià lǐbàisān dàohuò"
+        },
+        {
+          "id": "zh-bz-l-diaohuo",
+          "type": "listen",
+          "audio": "這個料號沒有庫存，要從國外調貨，大概兩個禮拜。",
+          "q": "납기는?",
+          "choices": [
+            "재고가 없어 해외에서 들여와야 하고 2주쯤 걸린다",
+            "재고가 있어 내일 도착한다",
+            "재고가 없어 2일 걸린다"
+          ],
+          "answer": "재고가 없어 해외에서 들여와야 하고 2주쯤 걸린다"
+        },
+        {
+          "id": "zh-bz-r-jijian",
+          "type": "read",
+          "prompt": "這是急件，麻煩盡快處理。",
+          "reading": "zhè shì jíjiàn, máfán jǐnkuài chǔlǐ.",
+          "q": "뜻은?",
+          "choices": [
+            "급한 건이니 최대한 빨리 처리해 달라",
+            "급한 건은 아니니 천천히 해도 된다",
+            "이 건은 이미 처리됐다"
+          ],
+          "answer": "급한 건이니 최대한 빨리 처리해 달라"
+        },
+        {
+          "id": "zh-bz-d-kucun",
+          "type": "dialogue",
+          "title": "부품 문의 받기",
+          "scene": "린 과장이 교체용 밸브 재고를 묻는다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "린 과장",
+              "t": "這個閥門的備品用完了，你們有沒有庫存？",
+              "r": "zhège fámén de bèipǐn yòngwán le, nǐmen yǒu méi yǒu kùcún?",
+              "ko": "이 밸브 예비품을 다 썼는데, 재고 있어요?"
+            },
+            {
+              "who": "나",
+              "t": "可以給我看一下料號嗎？",
+              "r": "kěyǐ gěi wǒ kàn yíxià liàohào ma?",
+              "ko": "품번 좀 보여 주시겠어요?"
+            },
+            {
+              "who": "린 과장",
+              "t": "在這裡。最快什麼時候可以到？",
+              "r": "zài zhèlǐ. zuìkuài shénme shíhòu kěyǐ dào?",
+              "ko": "여기요. 가장 빠르면 언제 올 수 있어요?"
+            },
+            {
+              "who": "나",
+              "t": "我先問一下總公司。有庫存的話，大概一個禮拜。",
+              "r": "wǒ xiān wèn yíxià zǒnggōngsī. yǒu kùcún de huà, dàgài yí ge lǐbài.",
+              "ko": "먼저 본사에 물어보겠습니다. 재고가 있으면 일주일 정도입니다."
+            },
+            {
+              "who": "린 과장",
+              "t": "月底以前一定要到，可以嗎？",
+              "r": "yuèdǐ yǐqián yídìng yào dào, kěyǐ ma?",
+              "ko": "월말 전에는 꼭 와야 하는데, 될까요?"
+            },
+            {
+              "who": "나",
+              "t": "我今天確認以後回覆您。",
+              "r": "wǒ jīntiān quèrèn yǐhòu huífù nín.",
+              "ko": "오늘 확인한 뒤 답을 드리겠습니다."
+            }
+          ]
+        },
+        {
+          "id": "zh-bz-s-zuikuai",
+          "type": "speak",
+          "text": "最快什麼時候可以到貨？",
+          "reading": "zuìkuài shénme shíhòu kěyǐ dàohuò?",
+          "ko": "가장 빠르면 언제 도착해요?"
+        }
+      ]
+    },
+    {
+      "id": "zh-biz-4-2",
+      "title": "견적 — 如果…就… · 含稅/未稅",
+      "items": [
+        {
+          "id": "zh-bz-baojiadan",
+          "type": "vocab",
+          "term": "報價單",
+          "reading": "bàojiàdān",
+          "ko": "견적서"
+        },
+        {
+          "id": "zh-bz-danjia",
+          "type": "vocab",
+          "term": "單價",
+          "reading": "dānjià",
+          "ko": "단가"
+        },
+        {
+          "id": "zh-bz-shuliang",
+          "type": "vocab",
+          "term": "數量",
+          "reading": "shùliàng",
+          "ko": "수량"
+        },
+        {
+          "id": "zh-bz-yunfei",
+          "type": "vocab",
+          "term": "運費",
+          "reading": "yùnfèi",
+          "ko": "운송비"
+        },
+        {
+          "id": "zh-bz-hanshui",
+          "type": "vocab",
+          "term": "含稅",
+          "reading": "hánshuì",
+          "ko": "세금 포함",
+          "note": "세금 별도는 未稅(wèishuì)"
+        },
+        {
+          "id": "zh-bz-zhekou",
+          "type": "vocab",
+          "term": "折扣",
+          "reading": "zhékòu",
+          "ko": "할인"
+        },
+        {
+          "id": "zh-bz-youxiao",
+          "type": "vocab",
+          "term": "有效期限",
+          "reading": "yǒuxiào qíxiàn",
+          "ko": "유효 기간"
+        },
+        {
+          "id": "zh-bz-kaolu",
+          "type": "vocab",
+          "term": "考慮",
+          "reading": "kǎolǜ",
+          "ko": "고려하다·생각해 보다"
+        },
+        {
+          "id": "zh-bz-g-ruguo",
+          "type": "grammar",
+          "title": "如果…就… · 打九折",
+          "body": "조건과 결과는 **如果 A，就 B**(A 라면 B).\n\n- **如果**數量超過十個，**就**可以打九折。 수량이 10개를 넘으면 10% 할인해 드릴 수 있어요.\n- **如果**今天下單，**就**能趕上月底。 오늘 주문하면 월말에 맞출 수 있어요.\n\n**打 N 折** = 정가의 N 할만 받는다: 打九折 = 10% 할인, 打八折 = 20% 할인.\n\n대만 견적서는 **含稅/未稅**(세금 포함/별도)를 꼭 적는다(영업세 5%).",
+          "examples": [
+            {
+              "t": "如果數量超過十個，就可以打九折。",
+              "r": "rúguǒ shùliàng chāoguò shí ge, jiù kěyǐ dǎ jiǔ zhé.",
+              "ko": "수량이 10개를 넘으면 10% 할인해 드릴 수 있어요."
+            },
+            {
+              "t": "這個價格是含稅還是未稅？",
+              "r": "zhège jiàgé shì hánshuì háishì wèishuì?",
+              "ko": "이 가격은 세금 포함인가요, 별도인가요?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "如果 문장에서 就 는 꼭 필요해요?",
+              "a": "말로는 빠지기도 하지만 **就**가 있으면 «그러면 곧»이라는 연결이 분명해진다. 조건을 내걸고 협상할 때는 넣는 편이 또렷하다. 如果 대신 **…的話**도 많이 쓴다: 十個以上的話，就打九折."
+            },
+            {
+              "q": "打九折 가 왜 10% 할인이에요?",
+              "a": "折는 «정가의 몇 할을 받는다»는 뜻이다. 九折 = 9할 = 90% 가격 = **10% 할인**. 한국어 «9할 할인»으로 오해하면 큰일 난다."
+            },
+            {
+              "q": "含稅/未稅 는 왜 꼭 확인해요?",
+              "a": "대만은 기업 거래에서 세금 별도 가격을 자주 쓴다. 같은 숫자라도 含稅인지 未稅인지에 따라 실제 금액이 5% 달라지니, 견적을 받으면 첫 질문으로 확인하자."
+            }
+          ],
+          "tags": [
+            "TOCFL-B1"
+          ]
+        },
+        {
+          "id": "zh-bz-f-jiu",
+          "type": "fill",
+          "text": "如果數量超過十個，___可以打九折。",
+          "answer": "就",
+          "ko": "수량이 10개를 넘으면 10% 할인해 드릴 수 있어요.",
+          "choices": [
+            "就",
+            "把",
+            "被"
+          ],
+          "reading": "jiù"
+        },
+        {
+          "id": "zh-bz-f-weishui",
+          "type": "fill",
+          "text": "這個價格是含稅還是___？",
+          "answer": "未稅",
+          "ko": "이 가격은 세금 포함인가요, 별도인가요?",
+          "choices": [
+            "未稅",
+            "運費",
+            "單價"
+          ],
+          "reading": "wèishuì"
+        },
+        {
+          "id": "zh-bz-b-baojia",
+          "type": "build",
+          "ko": "견적서 한 부 부탁드립니다.",
+          "tiles": [
+            "麻煩您",
+            "給我們",
+            "一份",
+            "報價單"
+          ],
+          "extra": [
+            "一台"
+          ],
+          "sep": "",
+          "answer": "麻煩您給我們一份報價單",
+          "reading": "máfán nín gěi wǒmen yí fèn bàojiàdān"
+        },
+        {
+          "id": "zh-bz-l-danjia",
+          "type": "listen",
+          "audio": "單價是三千元，運費另計。",
+          "q": "들은 내용은?",
+          "choices": [
+            "단가 3천 대만달러, 운송비 별도",
+            "단가 3천 대만달러, 운송비 포함",
+            "3개에 천 대만달러"
+          ],
+          "answer": "단가 3천 대만달러, 운송비 별도"
+        },
+        {
+          "id": "zh-bz-r-youxiao",
+          "type": "read",
+          "prompt": "這份報價的有效期限是三十天。",
+          "reading": "zhè fèn bàojià de yǒuxiào qíxiàn shì sānshí tiān.",
+          "q": "뜻은?",
+          "choices": [
+            "이 견적은 30일 동안 유효하다",
+            "30일 뒤에 견적을 보내겠다",
+            "30개까지 이 가격이다"
+          ],
+          "answer": "이 견적은 30일 동안 유효하다"
+        },
+        {
+          "id": "zh-bz-d-baojia",
+          "type": "dialogue",
+          "title": "견적 요청 받기",
+          "scene": "구매 담당 천 씨가 교체 부품 견적을 요청한다. 조건을 확인한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "천 씨",
+              "t": "金先生，麻煩您給我們一份感測器的報價單。",
+              "r": "Jīn xiānshēng, máfán nín gěi wǒmen yí fèn gǎncèqì de bàojiàdān.",
+              "ko": "김 선생님, 센서 견적서 한 부 부탁드려요."
+            },
+            {
+              "who": "나",
+              "t": "好的。請問數量是幾個？",
+              "r": "hǎo de. qǐngwèn shùliàng shì jǐ ge?",
+              "ko": "네. 수량은 몇 개인가요?"
+            },
+            {
+              "who": "천 씨",
+              "t": "先五個。如果價格可以，下次會再多買。",
+              "r": "xiān wǔ ge. rúguǒ jiàgé kěyǐ, xià cì huì zài duō mǎi.",
+              "ko": "우선 다섯 개요. 가격이 괜찮으면 다음에 더 살 거예요."
+            },
+            {
+              "who": "나",
+              "t": "了解。報價是未稅的，運費另計，可以嗎？",
+              "r": "liǎojiě. bàojià shì wèishuì de, yùnfèi lìngjì, kěyǐ ma?",
+              "ko": "알겠습니다. 견적은 세금 별도, 운송비 별도인데 괜찮으세요?"
+            },
+            {
+              "who": "천 씨",
+              "t": "可以。有效期限也請寫清楚。",
+              "r": "kěyǐ. yǒuxiào qíxiàn yě qǐng xiě qīngchǔ.",
+              "ko": "네. 유효 기간도 분명히 적어 주세요."
+            },
+            {
+              "who": "나",
+              "t": "沒問題，我跟總公司確認以後，明天寄給您。",
+              "r": "méi wèntí, wǒ gēn zǒnggōngsī quèrèn yǐhòu, míngtiān jì gěi nín.",
+              "ko": "네, 본사와 확인한 뒤 내일 보내 드리겠습니다."
+            }
+          ]
+        },
+        {
+          "id": "zh-bz-s-hanshui",
+          "type": "speak",
+          "text": "這個價格是含稅還是未稅？",
+          "reading": "zhège jiàgé shì hánshuì háishì wèishuì?",
+          "ko": "이 가격은 세금 포함인가요, 별도인가요?"
+        }
+      ]
+    }
+  ]
+}

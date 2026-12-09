@@ -1,0 +1,456 @@
+{
+  "id": "zh-biz-6",
+  "lang": "zh",
+  "stage": "zh-s5",
+  "title": "전화·화상회의 — 되묻기·확인·정리",
+  "goal": "전화·화상회의에서 정중하게 되묻고, 들은 내용을 확인하고, 할 일을 정리한다",
+  "tags": [
+    "TOCFL-B1"
+  ],
+  "lessons": [
+    {
+      "id": "zh-biz-6-1",
+      "title": "전화·화상회의에서 되묻기 — 再說一次 · 您是說…嗎",
+      "items": [
+        {
+          "id": "zh-bz-wei",
+          "type": "vocab",
+          "term": "喂",
+          "reading": "wéi",
+          "ko": "여보세요",
+          "note": "대만에서는 2성 wéi 로 많이 말한다"
+        },
+        {
+          "id": "zh-bz-zaima",
+          "type": "vocab",
+          "term": "請問林課長在嗎？",
+          "reading": "qǐngwèn Lín kèzhǎng zài ma?",
+          "ko": "린 과장님 계세요?",
+          "note": "請問 + 사람 + 在嗎 — 전화로 사람 찾기",
+          "phrase": true
+        },
+        {
+          "id": "zh-bz-weizi",
+          "type": "vocab",
+          "term": "他不在位子上",
+          "reading": "tā bú zài wèizi shàng",
+          "ko": "자리에 안 계십니다",
+          "phrase": true
+        },
+        {
+          "id": "zh-bz-huidian",
+          "type": "vocab",
+          "term": "回電",
+          "reading": "huídiàn",
+          "ko": "(나중에) 다시 전화하다"
+        },
+        {
+          "id": "zh-bz-zhuanjie",
+          "type": "vocab",
+          "term": "轉接",
+          "reading": "zhuǎnjiē",
+          "ko": "(전화를) 돌려 주다"
+        },
+        {
+          "id": "zh-bz-fenji",
+          "type": "vocab",
+          "term": "分機",
+          "reading": "fēnjī",
+          "ko": "내선 번호"
+        },
+        {
+          "id": "zh-bz-shouxun",
+          "type": "vocab",
+          "term": "收訊不好",
+          "reading": "shōuxùn bù hǎo",
+          "ko": "신호가 안 좋다(통화 감도)",
+          "phrase": true
+        },
+        {
+          "id": "zh-bz-duanxu",
+          "type": "vocab",
+          "term": "斷斷續續",
+          "reading": "duànduàn xùxù",
+          "ko": "끊겼다 이어졌다 하다"
+        },
+        {
+          "id": "zh-bz-yingmu",
+          "type": "vocab",
+          "term": "分享螢幕",
+          "reading": "fēnxiǎng yíngmù",
+          "ko": "화면을 공유하다",
+          "note": "화면은 대만에서 螢幕",
+          "phrase": true
+        },
+        {
+          "id": "zh-bz-g-zaishuo",
+          "type": "grammar",
+          "title": "되묻기 세 가지 — 다시 · 천천히 · 확인",
+          "body": "- **다시**: 不好意思，可以請您**再說一次**嗎？\n- **천천히**: 您可以說**慢一點**嗎？\n- **확인**: 您是說**十號**嗎？ / 是**十**還是**四**？\n\n숫자·이름은 꼭 되풀이해 확인한다. 소리가 끊기면: 不好意思，您的聲音**斷斷續續**的。",
+          "examples": [
+            {
+              "t": "不好意思，可以請您再說一次嗎？",
+              "r": "bù hǎoyìsi, kěyǐ qǐng nín zài shuō yí cì ma?",
+              "ko": "죄송하지만 한 번 더 말씀해 주시겠어요?"
+            },
+            {
+              "t": "您是說星期四，對嗎？",
+              "r": "nín shì shuō xīngqísì, duì ma?",
+              "ko": "목요일이라고 하신 거죠?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "喂 를 회사 전화 받을 때도 써요?",
+              "a": "받을 때 **喂，您好**도 흔하지만, 회사 대표 번호는 보통 **您好，設備部**처럼 부서 이름으로 받는다. 거는 쪽에서는 喂，您好，請問林課長在嗎? 가 자연스럽다."
+            },
+            {
+              "q": "十 과 四 를 전화로 어떻게 구별해요?",
+              "a": "대만 사람끼리도 헷갈린다(대만 발음은 sh 를 s 처럼 내는 일이 많다). 그래서 **是十還是四?**(10이에요 4예요?)라고 되묻는 것이 전혀 실례가 아니다. 날짜·수량·품번은 메시지로 한 번 더 받아 두자."
+            }
+          ],
+          "tags": [
+            "TOCFL-B1"
+          ]
+        },
+        {
+          "id": "zh-bz-f-ci",
+          "type": "fill",
+          "text": "不好意思，可以請您再說一___嗎？",
+          "answer": "次",
+          "ko": "죄송하지만 한 번 더 말씀해 주시겠어요?",
+          "choices": [
+            "次",
+            "個",
+            "張"
+          ],
+          "reading": "cì"
+        },
+        {
+          "id": "zh-bz-f-weizi",
+          "type": "fill",
+          "text": "林課長現在不在___上。",
+          "answer": "位子",
+          "ko": "린 과장님은 지금 자리에 안 계십니다.",
+          "choices": [
+            "位子",
+            "桌子",
+            "電話"
+          ],
+          "reading": "wèizi"
+        },
+        {
+          "id": "zh-bz-b-man",
+          "type": "build",
+          "ko": "조금 천천히 말씀해 주시겠어요?",
+          "tiles": [
+            "您",
+            "可以",
+            "說",
+            "慢一點",
+            "嗎"
+          ],
+          "extra": [
+            "快一點"
+          ],
+          "sep": "",
+          "answer": "您可以說慢一點嗎",
+          "reading": "nín kěyǐ shuō màn yìdiǎn ma"
+        },
+        {
+          "id": "zh-bz-l-duanxu",
+          "type": "listen",
+          "audio": "不好意思，您的聲音斷斷續續的。",
+          "q": "무슨 상황?",
+          "choices": [
+            "상대 목소리가 끊겼다 이어졌다 한다",
+            "화면이 보이지 않는다",
+            "회의가 끝났다"
+          ],
+          "answer": "상대 목소리가 끊겼다 이어졌다 한다"
+        },
+        {
+          "id": "zh-bz-r-huidian",
+          "type": "read",
+          "prompt": "他回來以後，我請他回電給您。",
+          "reading": "tā huílái yǐhòu, wǒ qǐng tā huídiàn gěi nín.",
+          "q": "뜻은?",
+          "choices": [
+            "그분이 돌아오면 다시 전화드리라고 하겠다",
+            "지금 바로 그분께 돌려 드리겠다",
+            "나중에 다시 걸어 달라"
+          ],
+          "answer": "그분이 돌아오면 다시 전화드리라고 하겠다"
+        },
+        {
+          "id": "zh-bz-d-dianhua",
+          "type": "dialogue",
+          "title": "고객사에 전화하기",
+          "scene": "설비부에 전화를 건다. 린 과장은 자리에 없다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "직원",
+              "t": "您好，設備部。",
+              "r": "nín hǎo, shèbèi bù.",
+              "ko": "안녕하세요, 설비부입니다."
+            },
+            {
+              "who": "나",
+              "t": "喂，您好，我是韓國總公司的金工程師。請問林課長在嗎？",
+              "r": "wéi, nín hǎo, wǒ shì Hánguó zǒnggōngsī de Jīn gōngchéngshī. qǐngwèn Lín kèzhǎng zài ma?",
+              "ko": "여보세요, 안녕하세요. 한국 본사의 김 엔지니어입니다. 린 과장님 계세요?"
+            },
+            {
+              "who": "직원",
+              "t": "他現在不在位子上，四點以後會回來。",
+              "r": "tā xiànzài bú zài wèizi shàng, sì diǎn yǐhòu huì huílái.",
+              "ko": "지금 자리에 안 계세요. 4시 이후에 돌아오실 거예요."
+            },
+            {
+              "who": "나",
+              "t": "不好意思，是四點還是十點？",
+              "r": "bù hǎoyìsi, shì sì diǎn háishì shí diǎn?",
+              "ko": "죄송한데 4시예요, 10시예요?"
+            },
+            {
+              "who": "직원",
+              "t": "下午四點。要請他回電給您嗎？",
+              "r": "xiàwǔ sì diǎn. yào qǐng tā huídiàn gěi nín ma?",
+              "ko": "오후 4시요. 다시 전화드리라고 할까요?"
+            },
+            {
+              "who": "나",
+              "t": "好，麻煩您。謝謝！",
+              "r": "hǎo, máfán nín. xièxie!",
+              "ko": "네, 부탁드립니다. 감사합니다!"
+            }
+          ]
+        },
+        {
+          "id": "zh-bz-s-zaishuo",
+          "type": "speak",
+          "text": "不好意思，可以請您再說一次嗎？",
+          "reading": "bù hǎoyìsi, kěyǐ qǐng nín zài shuō yí cì ma?",
+          "ko": "죄송하지만 한 번 더 말씀해 주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": "zh-biz-6-2",
+      "title": "확인·정리 — 確認一下 · 也就是說 · 整理一下",
+      "items": [
+        {
+          "id": "zh-bz-querenyixia",
+          "type": "vocab",
+          "term": "確認一下",
+          "reading": "quèrèn yíxià",
+          "ko": "좀 확인하다",
+          "phrase": true
+        },
+        {
+          "id": "zh-bz-yejiushishuo",
+          "type": "vocab",
+          "term": "也就是說",
+          "reading": "yě jiù shì shuō",
+          "ko": "다시 말해·그러니까",
+          "phrase": true
+        },
+        {
+          "id": "zh-bz-zhengli",
+          "type": "vocab",
+          "term": "我整理一下",
+          "reading": "wǒ zhěnglǐ yíxià",
+          "ko": "제가 정리해 보겠습니다",
+          "phrase": true
+        },
+        {
+          "id": "zh-bz-jilu",
+          "type": "vocab",
+          "term": "會議記錄",
+          "reading": "huìyì jìlù",
+          "ko": "회의록"
+        },
+        {
+          "id": "zh-bz-daiban",
+          "type": "vocab",
+          "term": "待辦事項",
+          "reading": "dàibàn shìxiàng",
+          "ko": "할 일(액션 아이템)"
+        },
+        {
+          "id": "zh-bz-fuzeren",
+          "type": "vocab",
+          "term": "負責人",
+          "reading": "fùzérén",
+          "ko": "담당자"
+        },
+        {
+          "id": "zh-bz-qixian",
+          "type": "vocab",
+          "term": "期限",
+          "reading": "qíxiàn",
+          "ko": "기한"
+        },
+        {
+          "id": "zh-bz-buchong",
+          "type": "vocab",
+          "term": "補充",
+          "reading": "bǔchōng",
+          "ko": "보충하다·덧붙이다"
+        },
+        {
+          "id": "zh-bz-g-queren",
+          "type": "grammar",
+          "title": "확인·정리 문형",
+          "body": "- 내 말로 되풀이: **也就是說**，零件下禮拜才會到，對嗎？ 그러니까 부품은 다음 주에야 온다는 거죠?\n- 확인: 我**確認一下**，是下午一點開始，對嗎？\n- 정리: 最後我**整理一下**：第一…，第二…。\n- 덧붙일 것 묻기: 大家還有沒有要**補充**的？\n\n**由 + 사람 + 負責** = (누가) 맡는다 — 這件事**由**陳工程師**負責**.",
+          "examples": [
+            {
+              "t": "我確認一下，明天下午一點開始，對嗎？",
+              "r": "wǒ quèrèn yíxià, míngtiān xiàwǔ yì diǎn kāishǐ, duì ma?",
+              "ko": "확인하겠습니다. 내일 오후 1시 시작, 맞죠?"
+            },
+            {
+              "t": "最後我整理一下今天的重點。",
+              "r": "zuìhòu wǒ zhěnglǐ yíxià jīntiān de zhòngdiǎn.",
+              "ko": "마지막으로 오늘 요점을 정리하겠습니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "對嗎 와 是嗎 는 어떻게 달라요?",
+              "a": "**對嗎?** = «제가 이해한 게 맞죠?»(확인). **是嗎?** = «아 그래요?»(놀람·맞장구). 내용을 확인할 때는 對嗎·對不對·沒錯吧."
+            },
+            {
+              "q": "一下 는 왜 자꾸 붙여요?",
+              "a": "동사 + 一下 는 «잠깐·좀»이라 말이 부드러워진다. 確認一下, 看一下, 等一下. 업무 대화에서 一下를 빼면 지시처럼 딱딱하게 들리기 쉽다."
+            }
+          ],
+          "tags": [
+            "TOCFL-B1"
+          ]
+        },
+        {
+          "id": "zh-bz-f-shi",
+          "type": "fill",
+          "text": "也就___說，零件下禮拜才會到？",
+          "answer": "是",
+          "ko": "그러니까 부품은 다음 주에야 온다는 거죠?",
+          "choices": [
+            "是",
+            "會",
+            "要"
+          ],
+          "reading": "shì"
+        },
+        {
+          "id": "zh-bz-f-zhengli",
+          "type": "fill",
+          "text": "最後我___一下今天的重點。",
+          "answer": "整理",
+          "ko": "마지막으로 오늘 요점을 정리하겠습니다.",
+          "choices": [
+            "整理",
+            "準備",
+            "負責"
+          ],
+          "reading": "zhěnglǐ"
+        },
+        {
+          "id": "zh-bz-b-queren",
+          "type": "build",
+          "ko": "내일 시간을 확인하겠습니다.",
+          "tiles": [
+            "我",
+            "確認一下",
+            "明天的",
+            "時間"
+          ],
+          "extra": [
+            "被"
+          ],
+          "sep": "",
+          "answer": "我確認一下明天的時間",
+          "reading": "wǒ quèrèn yíxià míngtiān de shíjiān"
+        },
+        {
+          "id": "zh-bz-l-jilu",
+          "type": "listen",
+          "audio": "會議記錄我今天下午寄給大家。",
+          "q": "들은 내용은?",
+          "choices": [
+            "회의록을 오늘 오후에 모두에게 보낸다",
+            "회의록은 내일 보낸다",
+            "회의록은 쓰지 않는다"
+          ],
+          "answer": "회의록을 오늘 오후에 모두에게 보낸다"
+        },
+        {
+          "id": "zh-bz-r-you",
+          "type": "read",
+          "prompt": "這件事由陳工程師負責，期限是星期五。",
+          "reading": "zhè jiàn shì yóu Chén gōngchéngshī fùzé, qíxiàn shì xīngqíwǔ.",
+          "q": "뜻은?",
+          "choices": [
+            "이 일은 천 엔지니어가 맡고 기한은 금요일이다",
+            "천 엔지니어가 금요일에 온다",
+            "이 일은 금요일에 시작한다"
+          ],
+          "answer": "이 일은 천 엔지니어가 맡고 기한은 금요일이다"
+        },
+        {
+          "id": "zh-bz-d-zhengli",
+          "type": "dialogue",
+          "title": "화상회의 정리",
+          "scene": "고객사와의 화상회의를 마치며 할 일을 정리한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "나",
+              "t": "最後我整理一下今天的重點。",
+              "r": "zuìhòu wǒ zhěnglǐ yíxià jīntiān de zhòngdiǎn.",
+              "ko": "마지막으로 오늘 요점을 정리하겠습니다."
+            },
+            {
+              "who": "나",
+              "t": "第一，感測器下禮拜三到貨，禮拜四更換。第二，工作許可由林課長申請。",
+              "r": "dì yī, gǎncèqì xià lǐbàisān dàohuò, lǐbàisì gēnghuàn. dì èr, gōngzuò xǔkě yóu Lín kèzhǎng shēnqǐng.",
+              "ko": "첫째, 센서는 다음 주 수요일 입고, 목요일 교체. 둘째, 작업 허가는 린 과장님이 신청."
+            },
+            {
+              "who": "린 과장",
+              "t": "對。禮拜四下午比較好。",
+              "r": "duì. lǐbàisì xiàwǔ bǐjiào hǎo.",
+              "ko": "맞아요. 목요일은 오후가 더 좋아요."
+            },
+            {
+              "who": "나",
+              "t": "我確認一下，禮拜四下午一點開始，對嗎？",
+              "r": "wǒ quèrèn yíxià, lǐbàisì xiàwǔ yì diǎn kāishǐ, duì ma?",
+              "ko": "확인하겠습니다. 목요일 오후 1시 시작, 맞죠?"
+            },
+            {
+              "who": "린 과장",
+              "t": "沒錯。",
+              "r": "méi cuò.",
+              "ko": "맞아요."
+            },
+            {
+              "who": "나",
+              "t": "好的。大家還有沒有要補充的？沒有的話，會議記錄我今天寄給大家。",
+              "r": "hǎo de. dàjiā hái yǒu méi yǒu yào bǔchōng de? méi yǒu de huà, huìyì jìlù wǒ jīntiān jì gěi dàjiā.",
+              "ko": "네. 더 보충하실 것 있으세요? 없으면 회의록은 오늘 모두에게 보내겠습니다."
+            }
+          ]
+        },
+        {
+          "id": "zh-bz-s-zhengli",
+          "type": "speak",
+          "text": "最後我整理一下今天的重點。",
+          "reading": "zuìhòu wǒ zhěnglǐ yíxià jīntiān de zhòngdiǎn.",
+          "ko": "마지막으로 오늘 요점을 정리하겠습니다."
+        }
+      ]
+    }
+  ]
+}

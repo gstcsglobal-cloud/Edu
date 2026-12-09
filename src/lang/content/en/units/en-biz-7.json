@@ -1,0 +1,404 @@
+{
+  "id": "en-biz-7",
+  "lang": "en",
+  "stage": "en-s5",
+  "title": "문제 상황 — 사과와 설명",
+  "goal": "불편을 끼친 일은 정중히 사과하되, 원인·책임·비용은 확인 전에 단정하지 않고 다음 연락을 약속한다",
+  "tags": [
+    "CEFR-B1"
+  ],
+  "lessons": [
+    {
+      "id": "en-biz-7-1",
+      "title": "사과하기 — I apologize for … · We're sorry for the inconvenience",
+      "items": [
+        {
+          "id": "en-bz-apologize",
+          "type": "vocab",
+          "term": "I apologize for the delay.",
+          "ko": "지연에 대해 사과드립니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-inconvenience",
+          "type": "vocab",
+          "term": "We're sorry for the inconvenience.",
+          "ko": "불편을 드려 죄송합니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-patience",
+          "type": "vocab",
+          "term": "Thank you for your patience.",
+          "ko": "기다려 주셔서 감사합니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-concern",
+          "type": "vocab",
+          "term": "I understand your concern.",
+          "ko": "걱정하시는 점 이해합니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-lookinginto",
+          "type": "vocab",
+          "term": "We're looking into it.",
+          "ko": "조사하고 있습니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-updated",
+          "type": "vocab",
+          "term": "I'll keep you updated.",
+          "ko": "계속 상황을 알려 드리겠습니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-asap",
+          "type": "vocab",
+          "term": "as soon as possible",
+          "ko": "가능한 한 빨리",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-delay",
+          "type": "vocab",
+          "term": "delay",
+          "ko": "지연"
+        },
+        {
+          "id": "en-bz-g-apologize",
+          "type": "grammar",
+          "title": "사과 표현 — apologize for · sorry for/about · 사과 ≠ 책임 인정",
+          "body": "- **I apologize for** + 명사/-ing: I apologize **for** the delay. / I apologize **for** keeping you waiting.\n- **apologize to** + 사람: I apologize **to** you and your team.\n- **We're sorry for the inconvenience.** — 상대가 겪은 불편에 대한 사과.\n\n사과 뒤에는 **사실 + 다음 행동**: We're looking into the cause, and I'll update you by 5 p.m.\n\n**사과 ≠ 책임 인정.** «It's our fault»는 원인이 확인되기 전에는 하지 않는다.",
+          "examples": [
+            {
+              "t": "I apologize for the delay. Our flight was late.",
+              "ko": "늦어서 죄송합니다. 비행기가 늦었습니다."
+            },
+            {
+              "t": "We're sorry for the inconvenience. We're looking into the cause.",
+              "ko": "불편을 드려 죄송합니다. 원인을 조사하고 있습니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "I'm sorry 를 자주 말하면 안 좋아요?",
+              "a": "영어권 업무에서도 사과는 중요하지만, 모든 문장에 I'm sorry 를 붙이면 자신 없어 보인다. 한 번 분명히 사과하고, 나머지는 **Thank you for your patience** 처럼 감사로 바꾸면 훨씬 프로답다."
+            },
+            {
+              "q": "sorry for 와 sorry about 은 달라요?",
+              "a": "거의 같다. **sorry for** + 내가 일으킨 일(sorry for the delay), **sorry about** + 상황(sorry about the noise). 둘 다 들리니 너무 걱정하지 말자."
+            }
+          ],
+          "tags": [
+            "CEFR-B1"
+          ]
+        },
+        {
+          "id": "en-bz-f-apologizefor",
+          "type": "fill",
+          "text": "I apologize ___ the delay.",
+          "answer": "for",
+          "ko": "지연에 대해 사과드립니다.",
+          "choices": [
+            "for",
+            "to",
+            "with"
+          ]
+        },
+        {
+          "id": "en-bz-f-patience",
+          "type": "fill",
+          "text": "Thank you for your ___.",
+          "answer": "patience",
+          "ko": "기다려 주셔서 감사합니다.",
+          "choices": [
+            "patience",
+            "patient",
+            "patients"
+          ]
+        },
+        {
+          "id": "en-bz-b-inconvenience",
+          "type": "build",
+          "ko": "이 일로 불편을 드려 죄송합니다.",
+          "tiles": [
+            "We're sorry",
+            "for the inconvenience",
+            "this has caused"
+          ],
+          "extra": [
+            "about it"
+          ],
+          "sep": " ",
+          "answer": "We're sorry for the inconvenience this has caused"
+        },
+        {
+          "id": "en-bz-l-flight",
+          "type": "listen",
+          "audio": "Our flight was delayed, so I'll be about an hour late. I apologize.",
+          "q": "들은 내용은?",
+          "choices": [
+            "비행기가 늦어 한 시간쯤 늦는다",
+            "비행기가 취소되어 내일 온다",
+            "한 시간 일찍 도착한다"
+          ],
+          "answer": "비행기가 늦어 한 시간쯤 늦는다"
+        },
+        {
+          "id": "en-bz-r-update",
+          "type": "read",
+          "prompt": "We're looking into the cause and will update you by 5 p.m.",
+          "q": "뜻은?",
+          "choices": [
+            "원인을 조사 중이고 오후 5시까지 알려 주겠다",
+            "원인을 찾았고 오후 5시에 고친다",
+            "오후 5시까지는 연락이 어렵다"
+          ],
+          "answer": "원인을 조사 중이고 오후 5시까지 알려 주겠다"
+        },
+        {
+          "id": "en-bz-d-late",
+          "type": "dialogue",
+          "title": "늦은 도착 사과",
+          "scene": "비행기 지연으로 약속보다 늦게 도착했다. 리사에게 사과한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "나",
+              "t": "Lisa, I apologize for the delay. My flight was an hour late.",
+              "ko": "리사, 늦어서 죄송합니다. 비행기가 한 시간 늦었어요."
+            },
+            {
+              "who": "리사",
+              "t": "Don't worry. Flights are like that.",
+              "ko": "걱정 마세요. 비행기가 원래 그렇죠."
+            },
+            {
+              "who": "나",
+              "t": "Thank you for your patience. I'll do my best to finish the PM today.",
+              "ko": "기다려 주셔서 감사합니다. 오늘 정비를 끝내도록 최선을 다하겠습니다."
+            },
+            {
+              "who": "리사",
+              "t": "Please don't rush. Safety first.",
+              "ko": "서두르지 마세요. 안전이 먼저예요."
+            },
+            {
+              "who": "나",
+              "t": "Of course. I'll keep you updated.",
+              "ko": "물론이죠. 계속 상황을 알려 드리겠습니다."
+            }
+          ]
+        },
+        {
+          "id": "en-bz-s-apologize",
+          "type": "speak",
+          "text": "We're sorry for the inconvenience. We're looking into the cause.",
+          "ko": "불편을 드려 죄송합니다. 원인을 조사하고 있습니다."
+        }
+      ]
+    },
+    {
+      "id": "en-biz-7-2",
+      "title": "설명하되 넘지 않기 — At this point · whether · as soon as",
+      "items": [
+        {
+          "id": "en-bz-atthispoint",
+          "type": "vocab",
+          "term": "At this point, …",
+          "ko": "현재로서는",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-cantconfirm",
+          "type": "vocab",
+          "term": "We can't confirm yet whether …",
+          "ko": "~인지 아직 확인할 수 없습니다",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-position",
+          "type": "vocab",
+          "term": "I'm not in a position to …",
+          "ko": "저는 ~할 수 있는 위치가 아닙니다(권한 밖)",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-warranty",
+          "type": "vocab",
+          "term": "warranty",
+          "ko": "보증(워런티)"
+        },
+        {
+          "id": "en-bz-covered",
+          "type": "vocab",
+          "term": "covered under warranty",
+          "ko": "보증 적용을 받는",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-checkwith",
+          "type": "vocab",
+          "term": "I'll need to check with our head office.",
+          "ko": "본사에 확인해야 합니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-soonasknow",
+          "type": "vocab",
+          "term": "as soon as we know",
+          "ko": "알게 되는 대로",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-sofar",
+          "type": "vocab",
+          "term": "Here's what we know so far.",
+          "ko": "지금까지 파악된 내용은 이렇습니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-g-whether",
+          "type": "grammar",
+          "title": "아는 것과 모르는 것 — whether · as soon as + 현재형 · not in a position to",
+          "body": "현장 엔지니어 혼자 정할 수 없는 것(원인 확정·보증·비용)은 **«아직 모른다 + 누가 확인 + 언제 연락»**.\n\n- **At this point, we can't confirm whether** the part was defective.\n- **Whether** it's covered under warranty is something I **need to check with our head office**.\n- **As soon as** we **know** the cause, we'll let you know. (as soon as 뒤는 현재형)\n- **I'm not in a position to** promise a refund today. 오늘 환불을 약속드릴 권한이 제게 없습니다.",
+          "examples": [
+            {
+              "t": "At this point, we can't confirm whether the part was defective.",
+              "ko": "현재로서는 부품 불량이었는지 확인할 수 없습니다."
+            },
+            {
+              "t": "As soon as we know the cause, we'll let you know.",
+              "ko": "원인을 알게 되는 대로 알려 드리겠습니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "It's our fault 라고 먼저 말하면 더 성의 있어 보이지 않아요?",
+              "a": "성의는 보이지만, 확인 전에 책임을 인정하면 보증·비용·계약을 **개인이 약속한 셈**이 된다. 성의는 **빠른 사과 + 지금까지의 사실 + 다음 연락 시각**으로: We're sorry for the inconvenience. Here's what we know so far … I'll update you by noon tomorrow."
+            },
+            {
+              "q": "as soon as we will know 라고 하면 틀려요?",
+              "a": "틀린다. as soon as·when·if·before·after 같은 «때·조건» 접속사 뒤에서는 미래라도 **현재형**: as soon as we **know**, when the part **arrives**."
+            }
+          ],
+          "tags": [
+            "CEFR-B1"
+          ]
+        },
+        {
+          "id": "en-bz-f-whether",
+          "type": "fill",
+          "text": "At this point, we can't confirm ___ the part was defective.",
+          "answer": "whether",
+          "ko": "현재로서는 부품 불량이었는지 확인할 수 없습니다.",
+          "choices": [
+            "whether",
+            "what",
+            "which"
+          ]
+        },
+        {
+          "id": "en-bz-f-know",
+          "type": "fill",
+          "text": "As soon as we ___ the cause, we'll let you know.",
+          "answer": "know",
+          "ko": "원인을 알게 되는 대로 알려 드리겠습니다.",
+          "choices": [
+            "know",
+            "will know",
+            "knew"
+          ]
+        },
+        {
+          "id": "en-bz-b-position",
+          "type": "build",
+          "ko": "저는 그 결정을 내릴 수 있는 위치가 아닙니다.",
+          "tiles": [
+            "I'm not",
+            "in a position",
+            "to make",
+            "that decision"
+          ],
+          "extra": [
+            "making"
+          ],
+          "sep": " ",
+          "answer": "I'm not in a position to make that decision"
+        },
+        {
+          "id": "en-bz-l-warranty",
+          "type": "listen",
+          "audio": "Whether it's covered under warranty is something I need to check with our head office.",
+          "q": "보증에 대한 답은?",
+          "choices": [
+            "보증 적용 여부는 본사에 확인해야 한다",
+            "보증 적용이 된다",
+            "보증 적용이 안 된다"
+          ],
+          "answer": "보증 적용 여부는 본사에 확인해야 한다"
+        },
+        {
+          "id": "en-bz-r-sofar",
+          "type": "read",
+          "prompt": "Here's what we know so far.",
+          "q": "뜻은?",
+          "choices": [
+            "지금까지 파악된 내용은 이렇습니다.",
+            "원인을 모두 알아냈습니다.",
+            "더 이상 알려 드릴 것이 없습니다."
+          ],
+          "answer": "지금까지 파악된 내용은 이렇습니다."
+        },
+        {
+          "id": "en-bz-d-explain",
+          "type": "dialogue",
+          "title": "책임을 묻는 고객",
+          "scene": "교체한 지 한 달 된 밸브가 또 고장 났다. 리사가 비용을 묻는다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "리사",
+              "t": "We replaced this valve just last month. Isn't this a problem with your part?",
+              "ko": "이 밸브 지난달에 바꿨잖아요. 그쪽 부품 문제 아니에요?"
+            },
+            {
+              "who": "나",
+              "t": "I understand your concern, and I'm sorry for the inconvenience. At this point, we can't confirm whether the part was defective.",
+              "ko": "걱정하시는 점 이해하고, 불편을 드려 죄송합니다. 현재로서는 부품 불량이었는지 확인할 수 없습니다."
+            },
+            {
+              "who": "리사",
+              "t": "So who will pay for this?",
+              "ko": "그럼 비용은 누가 내죠?"
+            },
+            {
+              "who": "나",
+              "t": "Whether it's covered under warranty is something I need to check with our head office. We'll send the old valve back for analysis.",
+              "ko": "보증 적용 여부는 본사에 확인해야 합니다. 떼어 낸 밸브는 분석을 위해 본사로 보내겠습니다."
+            },
+            {
+              "who": "리사",
+              "t": "When will we know?",
+              "ko": "언제 알 수 있어요?"
+            },
+            {
+              "who": "나",
+              "t": "I'll update you by noon tomorrow, and as soon as we know the cause, I'll send you a full report.",
+              "ko": "내일 정오까지 우선 알려 드리고, 원인을 알게 되는 대로 전체 보고서를 보내 드리겠습니다."
+            }
+          ]
+        },
+        {
+          "id": "en-bz-s-whether",
+          "type": "speak",
+          "text": "At this point, we can't confirm whether the part was defective.",
+          "ko": "현재로서는 부품 불량이었는지 확인할 수 없습니다."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "id": "en-biz-6",
+  "lang": "en",
+  "stage": "en-s5",
+  "title": "전화·화상회의 — 되묻기·확인·정리",
+  "goal": "안 들릴 때 정중하게 되묻고, 숫자를 확인하고, 들은 내용을 간접화법으로 정리한다",
+  "tags": [
+    "CEFR-B1"
+  ],
+  "lessons": [
+    {
+      "id": "en-biz-6-1",
+      "title": "전화·화상회의에서 되묻기",
+      "items": [
+        {
+          "id": "en-bz-breakingup",
+          "type": "vocab",
+          "term": "You're breaking up.",
+          "ko": "소리가 끊겨요.",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-repeat",
+          "type": "vocab",
+          "term": "Could you repeat that?",
+          "ko": "다시 말씀해 주시겠어요?",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-slower",
+          "type": "vocab",
+          "term": "Could you speak a little more slowly?",
+          "ko": "조금 더 천천히 말씀해 주시겠어요?",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-spell",
+          "type": "vocab",
+          "term": "Could you spell that?",
+          "ko": "철자를 불러 주시겠어요?",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-putthrough",
+          "type": "vocab",
+          "term": "I'll put you through.",
+          "ko": "연결해 드리겠습니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-desk",
+          "type": "vocab",
+          "term": "She's not at her desk right now.",
+          "ko": "지금 자리에 안 계십니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-callback",
+          "type": "vocab",
+          "term": "call back",
+          "ko": "다시 전화하다",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-mute",
+          "type": "vocab",
+          "term": "You're on mute.",
+          "ko": "음소거 상태세요.",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-share",
+          "type": "vocab",
+          "term": "share my screen",
+          "ko": "화면을 공유하다",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-g-clarify",
+          "type": "grammar",
+          "title": "되묻기 세 가지 — 다시 · 천천히 · 확인",
+          "body": "- **다시**: Sorry, **could you repeat that?** / Sorry, I didn't catch the last part.\n- **천천히**: **Could you speak a little more slowly?**\n- **확인**: **Did you say** fifteen or fifty? / **Could you spell** the part number?\n\n화상회의: You're **breaking up**(끊겨요) · You're **on mute**(음소거예요) · Let me **share my screen**.\n\n숫자는 강세로 구별한다: fif**TEEN** /fɪfˈtiːn/ ↔ **FIF**ty /ˈfɪfti/.",
+          "examples": [
+            {
+              "t": "Sorry, you're breaking up. Could you repeat that?",
+              "ko": "죄송한데 소리가 끊겨요. 다시 말씀해 주시겠어요?"
+            },
+            {
+              "t": "Did you say fifteen or fifty?",
+              "ko": "15라고 하셨어요, 50이라고 하셨어요?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "Pardon? 이나 What? 만 해도 돼요?",
+              "a": "**Pardon?** 은 정중하지만 짧아서 무엇을 놓쳤는지 상대가 모른다. **What?** 은 무례하게 들릴 수 있다. **Sorry, could you repeat the date?** 처럼 놓친 부분을 짚으면 상대도 정확히 다시 말해 준다."
+            },
+            {
+              "q": "fifteen 과 fifty 를 어떻게 구별해요?",
+              "a": "**-teen** 은 끝에 강세와 긴 «틴», **-ty** 는 앞에 강세와 짧은 «티». 그래도 헷갈리면 **one-five or five-zero?** 처럼 숫자를 하나씩 불러 확인하는 것이 현장 표준이다."
+            }
+          ],
+          "tags": [
+            "CEFR-B1"
+          ]
+        },
+        {
+          "id": "en-bz-f-up",
+          "type": "fill",
+          "text": "Sorry, you're breaking ___. Could you say that again?",
+          "answer": "up",
+          "ko": "죄송한데 소리가 끊겨요. 다시 말씀해 주시겠어요?",
+          "choices": [
+            "up",
+            "down",
+            "out"
+          ]
+        },
+        {
+          "id": "en-bz-f-onmute",
+          "type": "fill",
+          "text": "I think you're ___ mute.",
+          "answer": "on",
+          "ko": "음소거 상태이신 것 같아요.",
+          "choices": [
+            "on",
+            "in",
+            "at"
+          ]
+        },
+        {
+          "id": "en-bz-b-slowly",
+          "type": "build",
+          "ko": "조금 더 천천히 말씀해 주시겠어요?",
+          "tiles": [
+            "Could you",
+            "speak",
+            "a little",
+            "more slowly"
+          ],
+          "extra": [
+            "slow"
+          ],
+          "sep": " ",
+          "answer": "Could you speak a little more slowly"
+        },
+        {
+          "id": "en-bz-l-fifteen",
+          "type": "listen",
+          "audio": "Did you say fifteen or fifty?",
+          "q": "무엇을 확인하나?",
+          "choices": [
+            "15인지 50인지",
+            "15일인지 16일인지",
+            "5시인지 6시인지"
+          ],
+          "answer": "15인지 50인지"
+        },
+        {
+          "id": "en-bz-r-putthrough",
+          "type": "read",
+          "prompt": "I'll put you through to the maintenance team.",
+          "q": "뜻은?",
+          "choices": [
+            "정비팀으로 연결해 드리겠다",
+            "정비팀에 메모를 남기겠다",
+            "정비팀이 다시 전화할 것이다"
+          ],
+          "answer": "정비팀으로 연결해 드리겠다"
+        },
+        {
+          "id": "en-bz-d-call",
+          "type": "dialogue",
+          "title": "고객사에 전화하기",
+          "scene": "고객사 설비팀에 전화를 건다. 리사는 자리에 없다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "직원",
+              "t": "Equipment team, this is Tom speaking.",
+              "ko": "설비팀 톰입니다."
+            },
+            {
+              "who": "나",
+              "t": "Hi, this is Minsu Kim from ABC Tech. Could I speak to Lisa Chen, please?",
+              "ko": "안녕하세요, ABC 테크의 김민수입니다. 리사 첸 씨와 통화할 수 있을까요?"
+            },
+            {
+              "who": "직원",
+              "t": "I'm sorry, she's not at her desk right now. She'll be back around four.",
+              "ko": "죄송한데 지금 자리에 안 계세요. 4시쯤 돌아오실 거예요."
+            },
+            {
+              "who": "나",
+              "t": "Sorry, did you say four or two?",
+              "ko": "죄송한데 4시라고 하셨어요, 2시라고 하셨어요?"
+            },
+            {
+              "who": "직원",
+              "t": "Four. Would you like her to call you back?",
+              "ko": "4시요. 다시 전화드리라고 할까요?"
+            },
+            {
+              "who": "나",
+              "t": "Yes, please. She has my number. Thank you.",
+              "ko": "네, 부탁드립니다. 리사 씨가 제 번호를 알고 있습니다. 감사합니다."
+            }
+          ]
+        },
+        {
+          "id": "en-bz-s-repeat",
+          "type": "speak",
+          "text": "Sorry, you're breaking up. Could you repeat that?",
+          "ko": "죄송한데 소리가 끊겨요. 다시 말씀해 주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": "en-biz-6-2",
+      "title": "확인·정리 — 간접화법 기초",
+      "items": [
+        {
+          "id": "en-bz-justconfirm",
+          "type": "vocab",
+          "term": "Just to confirm, …",
+          "ko": "확인차 말씀드리면",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-saying",
+          "type": "vocab",
+          "term": "So what you're saying is …",
+          "ko": "그러니까 말씀하신 건 ~라는 거죠",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-sumup",
+          "type": "vocab",
+          "term": "To sum up, …",
+          "ko": "요약하면",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-actionitem",
+          "type": "vocab",
+          "term": "action item",
+          "ko": "할 일(후속 조치 항목)"
+        },
+        {
+          "id": "en-bz-minutes",
+          "type": "vocab",
+          "term": "minutes",
+          "ko": "회의록"
+        },
+        {
+          "id": "en-bz-deadline",
+          "type": "vocab",
+          "term": "deadline",
+          "ko": "마감·기한"
+        },
+        {
+          "id": "en-bz-recap",
+          "type": "vocab",
+          "term": "send a recap",
+          "ko": "요약을 보내다",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-g-reported",
+          "type": "grammar",
+          "title": "간접화법 기초 — She said (that) …",
+          "body": "들은 말을 전할 때는 시제를 한 칸 뒤로(backshift):\n\n- \"The part **will** arrive on Friday.\" → She said the part **would** arrive on Friday.\n- \"We **can** start at one.\" → He said they **could** start at one.\n- \"The tool **is** ready.\" → She told me the tool **was** ready.\n\n**say** 는 바로 내용, **tell** 은 사람이 먼저: She **said** (that) … / She **told me** (that) …",
+          "examples": [
+            {
+              "t": "Ms. Chen said the permit would be ready by Thursday.",
+              "ko": "첸 씨가 허가는 목요일까지 준비된다고 했습니다."
+            },
+            {
+              "t": "To sum up, we will replace the valve on Thursday.",
+              "ko": "요약하면, 목요일에 밸브를 교체합니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "시제를 꼭 바꿔야 해요?",
+              "a": "말한 내용이 **지금도 사실**이면 바꾸지 않아도 된다: She said the part **will** arrive on Friday(아직 금요일 전). 하지만 기본은 한 칸 뒤로 — 회의록·보고서에서는 would 가 무난하다."
+            },
+            {
+              "q": "say 와 tell 을 바꿔 쓰면 틀려요?",
+              "a": "**She said me** (✕) — say 뒤에 바로 사람을 못 쓴다. **She told me** (○) / **She said to me** (○, 덜 흔함). tell 은 거의 항상 «누구에게»가 따라온다."
+            }
+          ],
+          "tags": [
+            "CEFR-B1"
+          ]
+        },
+        {
+          "id": "en-bz-f-would",
+          "type": "fill",
+          "text": "Ms. Lin said the part ___ arrive on Friday.",
+          "answer": "would",
+          "ko": "린 씨가 부품은 금요일에 도착한다고 했습니다.",
+          "choices": [
+            "would",
+            "does",
+            "is"
+          ]
+        },
+        {
+          "id": "en-bz-f-told",
+          "type": "fill",
+          "text": "She ___ me that the tool was ready.",
+          "answer": "told",
+          "ko": "그녀가 장비가 준비됐다고 말해 주었습니다.",
+          "choices": [
+            "told",
+            "said",
+            "spoke"
+          ]
+        },
+        {
+          "id": "en-bz-b-saying",
+          "type": "build",
+          "ko": "그러니까 장비를 금요일까지 돌릴 수 있다는 말씀이죠?",
+          "tiles": [
+            "So what you're saying is",
+            "the tool",
+            "can run",
+            "until Friday"
+          ],
+          "extra": [
+            "by"
+          ],
+          "sep": " ",
+          "answer": "So what you're saying is the tool can run until Friday"
+        },
+        {
+          "id": "en-bz-l-sumup",
+          "type": "listen",
+          "audio": "To sum up, we'll replace the valve on Thursday, and Lisa will arrange the permit.",
+          "q": "정리된 내용은?",
+          "choices": [
+            "목요일 밸브 교체, 허가는 리사가 준비",
+            "목요일 밸브 주문, 허가는 김이 준비",
+            "금요일 밸브 교체, 허가는 필요 없음"
+          ],
+          "answer": "목요일 밸브 교체, 허가는 리사가 준비"
+        },
+        {
+          "id": "en-bz-r-actionitem",
+          "type": "read",
+          "prompt": "Action item: Minsu to send the service report by Wednesday.",
+          "q": "뜻은?",
+          "choices": [
+            "할 일: 민수가 수요일까지 서비스 보고서를 보낸다",
+            "할 일: 민수가 수요일에 방문한다",
+            "민수가 수요일까지 보고서를 받는다"
+          ],
+          "answer": "할 일: 민수가 수요일까지 서비스 보고서를 보낸다"
+        },
+        {
+          "id": "en-bz-d-wrapup",
+          "type": "dialogue",
+          "title": "화상회의 정리",
+          "scene": "고객사와의 화상회의를 마무리하며 할 일을 정리한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "나",
+              "t": "Before we finish, let me sum up the action items.",
+              "ko": "마치기 전에 할 일을 정리하겠습니다."
+            },
+            {
+              "who": "나",
+              "t": "The sensor will arrive next Wednesday, and I'll replace it on Thursday. Lisa will arrange the work permit.",
+              "ko": "센서는 다음 주 수요일에 도착하고, 목요일에 제가 교체합니다. 작업 허가는 리사가 준비합니다."
+            },
+            {
+              "who": "리사",
+              "t": "Right. Thursday afternoon would be better for us.",
+              "ko": "맞아요. 목요일은 오후가 저희에게 더 좋아요."
+            },
+            {
+              "who": "나",
+              "t": "Just to confirm, we start at 1 p.m. on Thursday, correct?",
+              "ko": "확인차 말씀드리면, 목요일 오후 1시 시작, 맞죠?"
+            },
+            {
+              "who": "리사",
+              "t": "That's correct.",
+              "ko": "맞아요."
+            },
+            {
+              "who": "나",
+              "t": "Great. I'll send a recap and the minutes by email today.",
+              "ko": "좋습니다. 오늘 요약과 회의록을 메일로 보내 드리겠습니다."
+            }
+          ]
+        },
+        {
+          "id": "en-bz-s-confirm",
+          "type": "speak",
+          "text": "Just to confirm, we start at 1 p.m. on Thursday, correct?",
+          "ko": "확인차 말씀드리면, 목요일 오후 1시 시작, 맞죠?"
+        }
+      ]
+    }
+  ]
+}

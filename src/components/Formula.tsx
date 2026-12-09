@@ -58,7 +58,9 @@ export function autoChem(s: string, keyPrefix = 'c'): ReactNode[] {
   let m: RegExpExecArray | null;
   let k = 0;
   while ((m = re.exec(s)) !== null) {
-    const tok = m[0];
+    let tok = m[0];
+    // 본문 괄호를 닫는 «)»(예: «(SF11)»)는 낱말 일부가 아니다 — 짝 없는 닫는 괄호는 떼어 낸다.
+    while (tok.endsWith(')') && (tok.match(/\)/g)?.length ?? 0) > (tok.match(/\(/g)?.length ?? 0)) tok = tok.slice(0, -1);
     // 앞뒤가 영문·숫자로 이어지면 낱말 일부이므로 건너뛴다.
     const before = s[m.index - 1] ?? '';
     if (/[A-Za-z0-9]/.test(before) || !isChemToken(tok)) continue;

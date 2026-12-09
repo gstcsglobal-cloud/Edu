@@ -1,0 +1,410 @@
+{
+  "id": "en-biz-2",
+  "lang": "en",
+  "stage": "en-s5",
+  "title": "일정 조율·약속 변경",
+  "goal": "방문 일정을 정중하게 제안하고, 사정이 생기면 이유를 들어 바꾸고, 이메일·메신저로 알린다",
+  "tags": [
+    "CEFR-B1"
+  ],
+  "lessons": [
+    {
+      "id": "en-biz-2-1",
+      "title": "일정 잡기 — Would … work for you? · on/at/in",
+      "items": [
+        {
+          "id": "en-bz-work",
+          "type": "vocab",
+          "term": "Would Tuesday work for you?",
+          "ko": "화요일 괜찮으세요?",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-available",
+          "type": "vocab",
+          "term": "available",
+          "ko": "(시간이) 되는·비어 있는"
+        },
+        {
+          "id": "en-bz-howabout",
+          "type": "vocab",
+          "term": "How about …?",
+          "ko": "~는 어때요?",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-slot",
+          "type": "vocab",
+          "term": "time slot",
+          "ko": "(일정의) 시간대"
+        },
+        {
+          "id": "en-bz-tentative",
+          "type": "vocab",
+          "term": "tentative",
+          "ko": "잠정적인"
+        },
+        {
+          "id": "en-bz-pencil",
+          "type": "vocab",
+          "term": "pencil in",
+          "ko": "(일정을) 일단 잡아 두다",
+          "ex": {
+            "t": "Let's pencil in Thursday at ten.",
+            "ko": "일단 목요일 10시로 잡아 두죠."
+          },
+          "phrase": true
+        },
+        {
+          "id": "en-bz-anytime",
+          "type": "vocab",
+          "term": "any time after the 10th",
+          "ko": "10일 이후 아무 때나",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-g-time",
+          "type": "grammar",
+          "title": "일정 묻기 · 시간 전치사 on / at / in",
+          "body": "- **Would** Tuesday **work for you?** — 가장 무난한 제안.\n- **Are you available** on Wednesday morning? — 시간 되시는지.\n- **How about** Thursday at ten? — 다른 안 내기.\n\n전치사: **on** + 요일·날짜(on Tuesday, on the 15th) · **at** + 시각(at 10 a.m.) · **in** + 오전/오후·달(in the morning, in March).\n\n요일과 오전을 합치면 전치사 하나로: **on Tuesday morning**.",
+          "examples": [
+            {
+              "t": "Would Wednesday at ten work for you?",
+              "ko": "수요일 10시 괜찮으세요?"
+            },
+            {
+              "t": "I'm available any time after the 10th.",
+              "ko": "저는 10일 이후 아무 때나 됩니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "in the morning on Tuesday 라고 해도 돼요?",
+              "a": "틀리진 않지만 길다. **on Tuesday morning** 이 자연스럽다. 요일이 붙으면 morning 앞의 in 은 사라진다."
+            },
+            {
+              "q": "until 과 by 는 어떻게 달라요?",
+              "a": "**by** Friday = 금요일까지(그 안에 한 번 — 마감). **until** Friday = 금요일까지(계속). Please send it **by** Friday / I'm here **until** Friday."
+            }
+          ],
+          "tags": [
+            "CEFR-B1"
+          ]
+        },
+        {
+          "id": "en-bz-f-on",
+          "type": "fill",
+          "text": "Are you available ___ Wednesday morning?",
+          "answer": "on",
+          "ko": "수요일 오전에 시간 되세요?",
+          "choices": [
+            "on",
+            "at",
+            "in"
+          ]
+        },
+        {
+          "id": "en-bz-f-work",
+          "type": "fill",
+          "text": "Would 2 p.m. ___ for you?",
+          "answer": "work",
+          "ko": "오후 2시 괜찮으세요?",
+          "choices": [
+            "work",
+            "fine",
+            "good"
+          ]
+        },
+        {
+          "id": "en-bz-b-schedule",
+          "type": "build",
+          "ko": "다음 주에 회의 일정을 잡을 수 있을까요?",
+          "tiles": [
+            "Could we",
+            "schedule",
+            "a meeting",
+            "for next week"
+          ],
+          "extra": [
+            "at"
+          ],
+          "sep": " ",
+          "answer": "Could we schedule a meeting for next week"
+        },
+        {
+          "id": "en-bz-l-anytime",
+          "type": "listen",
+          "audio": "I'm free any time after the tenth.",
+          "q": "상대가 되는 때는?",
+          "choices": [
+            "10일 이후 아무 때나",
+            "10일 전까지만",
+            "10일 하루만"
+          ],
+          "answer": "10일 이후 아무 때나"
+        },
+        {
+          "id": "en-bz-r-pencil",
+          "type": "read",
+          "prompt": "Let's pencil in Thursday at ten.",
+          "q": "뜻은?",
+          "choices": [
+            "일단 목요일 10시로 잡아 두죠(나중에 바뀔 수 있음).",
+            "목요일 10시로 최종 확정이에요.",
+            "목요일 10시는 안 돼요."
+          ],
+          "answer": "일단 목요일 10시로 잡아 두죠(나중에 바뀔 수 있음)."
+        },
+        {
+          "id": "en-bz-d-schedule",
+          "type": "dialogue",
+          "title": "방문 일정 잡기",
+          "scene": "다음 정기 정비 날짜를 리사와 정한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "나",
+              "t": "About the next PM visit — would Tuesday work for you?",
+              "ko": "다음 정기 정비 방문 건인데요, 화요일 괜찮으세요?"
+            },
+            {
+              "who": "리사",
+              "t": "Tuesday's difficult. The line is running at full capacity. How about Wednesday?",
+              "ko": "화요일은 어려워요. 라인이 풀가동이라서요. 수요일은 어때요?"
+            },
+            {
+              "who": "나",
+              "t": "Wednesday is fine. What time would be best?",
+              "ko": "수요일 좋습니다. 몇 시가 제일 좋으세요?"
+            },
+            {
+              "who": "리사",
+              "t": "I'm available in the morning. Nine o'clock?",
+              "ko": "오전에 시간이 돼요. 9시 어때요?"
+            },
+            {
+              "who": "나",
+              "t": "Perfect. Let's pencil in Wednesday at nine, and I'll confirm by email.",
+              "ko": "좋습니다. 일단 수요일 9시로 잡아 두고 메일로 확정하겠습니다."
+            }
+          ]
+        },
+        {
+          "id": "en-bz-s-work",
+          "type": "speak",
+          "text": "Would Wednesday at ten work for you?",
+          "ko": "수요일 10시 괜찮으세요?"
+        }
+      ]
+    },
+    {
+      "id": "en-biz-2-2",
+      "title": "일정 변경·이메일과 메신저 — I'm afraid … · Would it be possible …?",
+      "items": [
+        {
+          "id": "en-bz-reschedule",
+          "type": "vocab",
+          "term": "reschedule",
+          "ko": "일정을 다시 잡다"
+        },
+        {
+          "id": "en-bz-postpone",
+          "type": "vocab",
+          "term": "postpone",
+          "ko": "연기하다"
+        },
+        {
+          "id": "en-bz-pushback",
+          "type": "vocab",
+          "term": "push back",
+          "ko": "(일정을) 뒤로 미루다",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-afraid",
+          "type": "vocab",
+          "term": "I'm afraid …",
+          "ko": "죄송하지만 ~(좋지 않은 소식 앞에)",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-possible",
+          "type": "vocab",
+          "term": "Would it be possible to …?",
+          "ko": "~하는 것이 가능할까요?",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-writing",
+          "type": "vocab",
+          "term": "I'm writing to …",
+          "ko": "~하려고 메일 드립니다",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-attached",
+          "type": "vocab",
+          "term": "Please find attached …",
+          "ko": "~를 첨부합니다",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-shortnotice",
+          "type": "vocab",
+          "term": "Sorry for the short notice.",
+          "ko": "갑작스럽게 연락드려 죄송합니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-noted",
+          "type": "vocab",
+          "term": "Noted, thanks.",
+          "ko": "확인했습니다, 감사합니다.(메신저)",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-g-email",
+          "type": "grammar",
+          "title": "일정 변경 메일의 뼈대",
+          "body": "1. **인사**: Hi Lisa, / Dear Ms. Chen,\n2. **목적**: I'm writing to ask about rescheduling tomorrow's visit.\n3. **이유**: I'm afraid the replacement part hasn't arrived yet.\n4. **부탁**: **Would it be possible to** move the visit to Friday?\n5. **첨부·마무리**: Please find attached the updated schedule. Please let me know if Friday works for you.\n6. **맺음**: Best regards, / Kind regards, + 이름\n\n메신저에서는 짧게: Sorry for the short notice — could we push tomorrow's work back to Friday?",
+          "examples": [
+            {
+              "t": "I'm afraid we need to reschedule tomorrow's visit.",
+              "ko": "죄송하지만 내일 방문 일정을 다시 잡아야 할 것 같습니다."
+            },
+            {
+              "t": "Would it be possible to move the visit to Friday?",
+              "ko": "방문을 금요일로 옮길 수 있을까요?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "Dear Sir/Madam 이라고 써야 격식 있어요?",
+              "a": "상대 이름을 알면 이름을 쓴다. **Dear Ms. Chen,** 이 격식, 몇 번 주고받은 뒤에는 **Hi Lisa,** 가 보통이다. Dear Sir/Madam 은 받는 사람을 모를 때만 쓴다."
+            },
+            {
+              "q": "push back 은 «거절하다» 아니에요?",
+              "a": "일정에서 **push back** = 뒤로 미루다(push the meeting back to Friday). **push back on** + 의견 = 반대하다·이의를 제기하다. on 이 붙느냐로 뜻이 갈린다."
+            },
+            {
+              "q": "I'm afraid 는 «두렵다»는 뜻 아니에요?",
+              "a": "여기서는 «유감이지만·죄송하지만». 안 좋은 소식을 부드럽게 꺼내는 업무 표현이다. I'm afraid I can't make it(죄송하지만 못 갈 것 같아요)."
+            }
+          ],
+          "tags": [
+            "CEFR-B1"
+          ]
+        },
+        {
+          "id": "en-bz-f-reschedule",
+          "type": "fill",
+          "text": "I'm afraid we need to ___ tomorrow's visit.",
+          "answer": "reschedule",
+          "ko": "죄송하지만 내일 방문 일정을 다시 잡아야 할 것 같습니다.",
+          "choices": [
+            "reschedule",
+            "remind",
+            "review"
+          ]
+        },
+        {
+          "id": "en-bz-f-attached",
+          "type": "fill",
+          "text": "Please find ___ the updated schedule.",
+          "answer": "attached",
+          "ko": "수정된 일정을 첨부합니다.",
+          "choices": [
+            "attached",
+            "attach",
+            "attaching"
+          ]
+        },
+        {
+          "id": "en-bz-b-possible",
+          "type": "build",
+          "ko": "방문을 금요일로 옮길 수 있을까요?",
+          "tiles": [
+            "Would it be possible",
+            "to move",
+            "the visit",
+            "to Friday"
+          ],
+          "extra": [
+            "moving"
+          ],
+          "sep": " ",
+          "answer": "Would it be possible to move the visit to Friday"
+        },
+        {
+          "id": "en-bz-l-shortnotice",
+          "type": "listen",
+          "audio": "Sorry for the short notice, but the part hasn't arrived yet.",
+          "q": "들은 내용은?",
+          "choices": [
+            "갑작스러워 죄송하지만 부품이 아직 안 왔다",
+            "부품이 도착해서 바로 작업할 수 있다",
+            "공지를 짧게 하겠다"
+          ],
+          "answer": "갑작스러워 죄송하지만 부품이 아직 안 왔다"
+        },
+        {
+          "id": "en-bz-r-pushback",
+          "type": "read",
+          "prompt": "Due to a shipping delay, we have to push back the installation by two days.",
+          "q": "뜻은?",
+          "choices": [
+            "배송 지연으로 설치를 이틀 미뤄야 한다",
+            "배송이 빨라져서 설치를 이틀 당긴다",
+            "설치를 이틀 만에 끝낸다"
+          ],
+          "answer": "배송 지연으로 설치를 이틀 미뤄야 한다"
+        },
+        {
+          "id": "en-bz-d-chat",
+          "type": "dialogue",
+          "title": "메신저로 일정 바꾸기",
+          "scene": "부품이 늦어 내일 작업을 미뤄야 한다. 리사에게 메시지를 보낸다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "나",
+              "t": "Hi Lisa, sorry for the short notice. I'm afraid the replacement valve hasn't arrived yet.",
+              "ko": "리사, 갑작스럽게 연락드려 죄송해요. 교체용 밸브가 아직 도착하지 않았어요."
+            },
+            {
+              "who": "나",
+              "t": "Would it be possible to push tomorrow's work back to Friday?",
+              "ko": "내일 작업을 금요일로 미룰 수 있을까요?"
+            },
+            {
+              "who": "리사",
+              "t": "Friday should be OK. What time?",
+              "ko": "금요일은 괜찮을 거예요. 몇 시요?"
+            },
+            {
+              "who": "나",
+              "t": "How about 10 a.m.?",
+              "ko": "오전 10시는 어떠세요?"
+            },
+            {
+              "who": "리사",
+              "t": "Noted, thanks. See you on Friday at ten.",
+              "ko": "확인했어요, 고마워요. 금요일 10시에 봐요."
+            },
+            {
+              "who": "나",
+              "t": "Thank you. I'll send you an updated schedule by email.",
+              "ko": "감사합니다. 수정된 일정을 메일로 보내 드리겠습니다."
+            }
+          ]
+        },
+        {
+          "id": "en-bz-s-possible",
+          "type": "speak",
+          "text": "Would it be possible to push tomorrow's work back to Friday?",
+          "ko": "내일 작업을 금요일로 미룰 수 있을까요?"
+        }
+      ]
+    }
+  ]
+}

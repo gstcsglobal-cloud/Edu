@@ -1,0 +1,399 @@
+{
+  "id": "en-biz-5",
+  "lang": "en",
+  "stage": "en-s5",
+  "title": "안전 브리핑·작업 허가",
+  "goal": "안전 교육의 must / must not / don't have to 를 정확히 알아듣고, 전원 차단·작업 허가를 정중히 요청한다",
+  "tags": [
+    "CEFR-B1"
+  ],
+  "lessons": [
+    {
+      "id": "en-biz-5-1",
+      "title": "안전 교육 — must · have to · must not · don't have to",
+      "items": [
+        {
+          "id": "en-bz-briefing",
+          "type": "vocab",
+          "term": "safety briefing",
+          "ko": "안전 교육·안전 설명"
+        },
+        {
+          "id": "en-bz-ppe",
+          "type": "vocab",
+          "term": "PPE",
+          "ko": "개인 보호구(personal protective equipment)"
+        },
+        {
+          "id": "en-bz-glasses",
+          "type": "vocab",
+          "term": "safety glasses",
+          "ko": "보안경"
+        },
+        {
+          "id": "en-bz-restricted",
+          "type": "vocab",
+          "term": "restricted area",
+          "ko": "출입 제한 구역"
+        },
+        {
+          "id": "en-bz-escort",
+          "type": "vocab",
+          "term": "escort",
+          "ko": "동행(하다)·안내자"
+        },
+        {
+          "id": "en-bz-assembly",
+          "type": "vocab",
+          "term": "assembly point",
+          "ko": "(비상) 집합 장소"
+        },
+        {
+          "id": "en-bz-evac",
+          "type": "vocab",
+          "term": "evacuation route",
+          "ko": "대피 경로"
+        },
+        {
+          "id": "en-bz-badge",
+          "type": "vocab",
+          "term": "visitor badge",
+          "ko": "방문자 출입증"
+        },
+        {
+          "id": "en-bz-g-must",
+          "type": "grammar",
+          "title": "의무·금지·불필요 — must / have to · must not · don't have to",
+          "body": "- **must / have to** = 해야 한다: You **must** wear safety glasses at all times.\n- **must not** = 하면 안 된다(금지): Visitors **must not** enter without an escort.\n- **don't have to** = 할 필요 없다: You **don't have to** wear a gown in the office.\n\n**must not** 과 **don't have to** 는 모양은 비슷해도 뜻이 정반대에 가깝다. 안전 교육에서 가장 조심해서 들을 곳.",
+          "examples": [
+            {
+              "t": "You must wear safety glasses at all times.",
+              "ko": "항상 보안경을 써야 합니다."
+            },
+            {
+              "t": "Visitors must not enter the cleanroom without an escort.",
+              "ko": "방문객은 동행자 없이 클린룸에 들어가면 안 됩니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "must not 과 don't have to 를 헷갈리면 어떻게 돼요?",
+              "a": "«You **must not** touch this valve»(이 밸브는 만지면 안 된다)를 «만질 필요 없다»로 알아들으면 사고가 난다. not 이 must 뒤에 붙으면 **금지**, do 와 함께 have to 앞에 붙으면 **불필요**."
+            },
+            {
+              "q": "have to 와 must 는 어떻게 달라요?",
+              "a": "말로는 **have to** 가 더 흔하고, **must** 는 규칙·표지판·문서에 많다. 뜻 차이는 거의 없다. 과거는 둘 다 **had to**."
+            }
+          ],
+          "tags": [
+            "CEFR-B1"
+          ]
+        },
+        {
+          "id": "en-bz-f-mustnot",
+          "type": "fill",
+          "text": "Visitors ___ enter the cleanroom without an escort.",
+          "answer": "must not",
+          "ko": "방문객은 동행자 없이 클린룸에 들어가면 안 됩니다.",
+          "choices": [
+            "must not",
+            "don't have to",
+            "have to"
+          ]
+        },
+        {
+          "id": "en-bz-f-donthave",
+          "type": "fill",
+          "text": "You ___ wear a gown in the office area.",
+          "answer": "don't have to",
+          "ko": "사무실 구역에서는 방진복을 입을 필요가 없습니다.",
+          "choices": [
+            "don't have to",
+            "must not",
+            "must"
+          ]
+        },
+        {
+          "id": "en-bz-b-glasses",
+          "type": "build",
+          "ko": "항상 보안경을 써야 합니다.",
+          "tiles": [
+            "You",
+            "must wear",
+            "safety glasses",
+            "at all times"
+          ],
+          "extra": [
+            "don't"
+          ],
+          "sep": " ",
+          "answer": "You must wear safety glasses at all times"
+        },
+        {
+          "id": "en-bz-l-assembly",
+          "type": "listen",
+          "audio": "If the alarm sounds, stop work and go to the assembly point by the north gate.",
+          "q": "경보가 울리면?",
+          "choices": [
+            "작업을 멈추고 북문 옆 집합 장소로 간다",
+            "작업을 마치고 사무실로 간다",
+            "남문 옆 주차장으로 간다"
+          ],
+          "answer": "작업을 멈추고 북문 옆 집합 장소로 간다"
+        },
+        {
+          "id": "en-bz-r-authorized",
+          "type": "read",
+          "prompt": "Authorized personnel only.",
+          "q": "표지판의 뜻은?",
+          "choices": [
+            "허가받은 사람만 출입",
+            "누구나 출입 가능",
+            "직원 휴게실"
+          ],
+          "answer": "허가받은 사람만 출입"
+        },
+        {
+          "id": "en-bz-d-briefing",
+          "type": "dialogue",
+          "title": "안전 교육",
+          "scene": "안전 담당 마크가 공장 출입 규칙을 설명한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "마크",
+              "t": "You must wear your visitor badge where people can see it.",
+              "ko": "방문자 출입증은 보이는 곳에 달아야 합니다."
+            },
+            {
+              "who": "마크",
+              "t": "And you must not take photos inside the fab.",
+              "ko": "그리고 팹 안에서는 사진을 찍으면 안 됩니다."
+            },
+            {
+              "who": "나",
+              "t": "What if I need photos of the tool for my service report?",
+              "ko": "서비스 보고서에 장비 사진이 필요하면 어떻게 하죠?"
+            },
+            {
+              "who": "마크",
+              "t": "You have to request permission first, and someone from our team has to escort you.",
+              "ko": "먼저 허가를 신청해야 하고, 저희 팀원이 동행해야 합니다."
+            },
+            {
+              "who": "나",
+              "t": "Understood. Do I have to wear safety glasses in the office too?",
+              "ko": "알겠습니다. 사무실에서도 보안경을 써야 하나요?"
+            },
+            {
+              "who": "마크",
+              "t": "No, you don't have to. Only on the production floor.",
+              "ko": "아니요, 그럴 필요 없어요. 생산 구역에서만요."
+            }
+          ]
+        },
+        {
+          "id": "en-bz-s-glasses",
+          "type": "speak",
+          "text": "You must wear safety glasses at all times.",
+          "ko": "항상 보안경을 써야 합니다."
+        }
+      ]
+    },
+    {
+      "id": "en-biz-5-2",
+      "title": "작업 허가 요청 — May I …? · Would it be OK if I …?",
+      "items": [
+        {
+          "id": "en-bz-permit",
+          "type": "vocab",
+          "term": "work permit",
+          "ko": "작업 허가(서)"
+        },
+        {
+          "id": "en-bz-hotwork",
+          "type": "vocab",
+          "term": "hot work",
+          "ko": "화기 작업(용접·절단 등)"
+        },
+        {
+          "id": "en-bz-loto",
+          "type": "vocab",
+          "term": "lockout/tagout (LOTO)",
+          "ko": "잠금·꼬리표 조치"
+        },
+        {
+          "id": "en-bz-shutoff",
+          "type": "vocab",
+          "term": "shut off the power",
+          "ko": "전원을 차단하다",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-signoff",
+          "type": "vocab",
+          "term": "sign off on",
+          "ko": "(서류에) 승인 서명하다",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-approve",
+          "type": "vocab",
+          "term": "approve",
+          "ko": "승인하다"
+        },
+        {
+          "id": "en-bz-supervisor",
+          "type": "vocab",
+          "term": "supervisor",
+          "ko": "감독자·관리자"
+        },
+        {
+          "id": "en-bz-okif",
+          "type": "vocab",
+          "term": "Would it be OK if I …?",
+          "ko": "제가 ~해도 괜찮을까요?",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-g-permission",
+          "type": "grammar",
+          "title": "허락 구하기의 사다리",
+          "body": "1. **Can I** shut off the power? — 편한 사이.\n2. **Could I / May I** shut off the power? — 고객에게 무난.\n3. **Would it be OK if I** shut off the power at 1 p.m.? — 상대 일정에 영향을 주는 일.\n4. **Do you mind if I** start a little early? — «괜찮으시면».\n\n**Would it be OK if I** 뒤에는 보통 **과거형**: Would it be OK if I **started** at 1 p.m.? (가정이라 한 걸음 물러선 느낌)",
+          "examples": [
+            {
+              "t": "Would it be OK if I turned off the power to Tool 3 at 1 p.m.?",
+              "ko": "오후 1시에 3번 장비 전원을 꺼도 괜찮을까요?"
+            },
+            {
+              "t": "I'd like to request a hot work permit for tomorrow.",
+              "ko": "내일 화기 작업 허가를 신청하고 싶습니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "Would it be OK if I start 라고 현재형으로 말하면 틀려요?",
+              "a": "말로는 현재형도 흔히 들린다. 하지만 would 와 짝을 맞춘 **과거형(started)** 이 더 정중하고 문법적으로도 안전하다. Is it OK if I start? 처럼 is 로 물으면 현재형이 맞다."
+            },
+            {
+              "q": "Do you mind if I …? 에는 어떻게 답해요?",
+              "a": "mind = 꺼리다. 허락할 때는 **No, go ahead.** / **Not at all.** 안 될 때는 **Actually, I'd rather you didn't.**(사실은 안 하셨으면 해요)."
+            }
+          ],
+          "tags": [
+            "CEFR-B1"
+          ]
+        },
+        {
+          "id": "en-bz-f-turned",
+          "type": "fill",
+          "text": "Would it be OK if I ___ off the power to the tool?",
+          "answer": "turned",
+          "ko": "장비 전원을 꺼도 괜찮을까요?",
+          "choices": [
+            "turned",
+            "turning",
+            "will turn"
+          ]
+        },
+        {
+          "id": "en-bz-f-sign",
+          "type": "fill",
+          "text": "Who needs to ___ off on the permit?",
+          "answer": "sign",
+          "ko": "허가서에 누가 승인 서명을 해야 하나요?",
+          "choices": [
+            "sign",
+            "write",
+            "take"
+          ]
+        },
+        {
+          "id": "en-bz-b-permit",
+          "type": "build",
+          "ko": "내일 화기 작업 허가를 신청하고 싶습니다.",
+          "tiles": [
+            "I'd like to",
+            "request",
+            "a hot work permit",
+            "for tomorrow"
+          ],
+          "extra": [
+            "requesting"
+          ],
+          "sep": " ",
+          "answer": "I'd like to request a hot work permit for tomorrow"
+        },
+        {
+          "id": "en-bz-l-approved",
+          "type": "listen",
+          "audio": "Your permit hasn't been approved yet, so please don't start.",
+          "q": "들은 내용은?",
+          "choices": [
+            "허가가 아직 승인되지 않아 시작하면 안 된다",
+            "허가가 승인되어 바로 시작해도 된다",
+            "허가를 아직 신청하지 않았다"
+          ],
+          "answer": "허가가 아직 승인되지 않아 시작하면 안 된다"
+        },
+        {
+          "id": "en-bz-r-loto",
+          "type": "read",
+          "prompt": "Lock out and tag out the breaker before you open the panel.",
+          "q": "뜻은?",
+          "choices": [
+            "패널을 열기 전에 차단기에 잠금·꼬리표 조치를 하라",
+            "패널을 연 뒤에 차단기를 켜라",
+            "차단기를 교체하라"
+          ],
+          "answer": "패널을 열기 전에 차단기에 잠금·꼬리표 조치를 하라"
+        },
+        {
+          "id": "en-bz-d-permit",
+          "type": "dialogue",
+          "title": "작업 허가 받기",
+          "scene": "정비 시작 전에 리사에게 장비 정지와 전원 차단을 요청한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "나",
+              "t": "Lisa, may I check a few things with you before I start?",
+              "ko": "리사, 시작하기 전에 몇 가지 확인해도 될까요?"
+            },
+            {
+              "who": "리사",
+              "t": "Sure, go ahead.",
+              "ko": "네, 말씀하세요."
+            },
+            {
+              "who": "나",
+              "t": "Would it be OK if I shut down Tool 3 at 1 p.m.? I'll turn off the power and apply LOTO.",
+              "ko": "오후 1시에 3번 장비를 세워도 괜찮을까요? 전원을 끄고 잠금·꼬리표 조치를 하겠습니다."
+            },
+            {
+              "who": "리사",
+              "t": "One o'clock is fine. Has your permit been approved?",
+              "ko": "1시는 괜찮아요. 허가는 승인됐나요?"
+            },
+            {
+              "who": "나",
+              "t": "Yes, it was approved this morning. Could you be there when I shut off the power?",
+              "ko": "네, 오늘 아침 승인됐습니다. 전원을 차단할 때 그 자리에 계셔 주실 수 있을까요?"
+            },
+            {
+              "who": "리사",
+              "t": "No problem. See you at one.",
+              "ko": "그럼요. 1시에 봐요."
+            }
+          ]
+        },
+        {
+          "id": "en-bz-s-okif",
+          "type": "speak",
+          "text": "Would it be OK if I turned off the power at 1 p.m.?",
+          "ko": "오후 1시에 전원을 꺼도 괜찮을까요?"
+        }
+      ]
+    }
+  ]
+}

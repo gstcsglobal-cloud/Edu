@@ -58,9 +58,17 @@
     {
       "id": "zh-s5",
       "title": "업무 회화",
-      "goal": "회의·일정·전화·메시지",
+      "goal": "자기소개·일정·점검 보고·견적·안전·전화·사과 — 대만 고객사 업무 중국어",
       "track": "main",
-      "units": []
+      "units": [
+        "zh-biz-1",
+        "zh-biz-2",
+        "zh-biz-3",
+        "zh-biz-4",
+        "zh-biz-5",
+        "zh-biz-6",
+        "zh-biz-7"
+      ]
     },
     {
       "id": "zh-s6",

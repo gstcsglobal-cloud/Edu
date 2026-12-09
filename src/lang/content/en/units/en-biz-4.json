@@ -1,0 +1,408 @@
+{
+  "id": "en-biz-4",
+  "lang": "en",
+  "stage": "en-s5",
+  "title": "부품·납기·견적 문의",
+  "goal": "간접의문문으로 재고·납기를 정중히 묻고, 조건문으로 견적 조건을 협상한다",
+  "tags": [
+    "CEFR-B1"
+  ],
+  "lessons": [
+    {
+      "id": "en-biz-4-1",
+      "title": "재고·납기 — 간접의문문",
+      "items": [
+        {
+          "id": "en-bz-partno",
+          "type": "vocab",
+          "term": "part number",
+          "ko": "부품 번호"
+        },
+        {
+          "id": "en-bz-instock",
+          "type": "vocab",
+          "term": "in stock",
+          "ko": "재고가 있는",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-leadtime",
+          "type": "vocab",
+          "term": "lead time",
+          "ko": "납기(주문부터 도착까지 걸리는 시간)"
+        },
+        {
+          "id": "en-bz-eta",
+          "type": "vocab",
+          "term": "ETA",
+          "ko": "도착 예정 시각(estimated time of arrival)"
+        },
+        {
+          "id": "en-bz-backorder",
+          "type": "vocab",
+          "term": "on backorder",
+          "ko": "재고가 없어 주문 대기 중인"
+        },
+        {
+          "id": "en-bz-expedite",
+          "type": "vocab",
+          "term": "expedite",
+          "ko": "(배송·처리를) 앞당기다·서두르다"
+        },
+        {
+          "id": "en-bz-order",
+          "type": "vocab",
+          "term": "place an order",
+          "ko": "주문하다",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-tracking",
+          "type": "vocab",
+          "term": "tracking number",
+          "ko": "운송장 번호"
+        },
+        {
+          "id": "en-bz-g-indirect",
+          "type": "grammar",
+          "title": "간접의문문 — Could you tell me + 의문사 + 주어 + 동사",
+          "body": "질문을 **Could you tell me / Do you know** 뒤에 넣으면 정중해진다. 이때 **어순이 평서문**으로 돌아간다.\n\n- When **will the part** arrive? → Could you tell me when **the part will** arrive?\n- What **is the lead time**? → Do you know what **the lead time is**?\n\n예/아니오 질문은 **if / whether**: Is it in stock? → Do you know **if** it's in stock?",
+          "examples": [
+            {
+              "t": "Could you tell me when the part will arrive?",
+              "ko": "부품이 언제 도착하는지 알려 주실 수 있나요?"
+            },
+            {
+              "t": "Do you know if this part number is in stock?",
+              "ko": "이 부품 번호가 재고에 있는지 아세요?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "Could you tell me where is it? 는 왜 틀려요?",
+              "a": "간접의문문 안에서는 질문 어순(is it)을 쓰지 않는다. 바깥 문장(Could you tell me …?)이 이미 질문이기 때문이다. Could you tell me where **it is**? 가 맞다."
+            },
+            {
+              "q": "if 와 whether 는 어떻게 달라요?",
+              "a": "말로는 둘 다 같다. **whether** 가 조금 더 격식 있고, 뒤에 **or not** 을 붙이기 좋다: whether or not it's covered. 문서에는 whether, 대화에는 if 가 흔하다."
+            }
+          ],
+          "tags": [
+            "CEFR-B1"
+          ]
+        },
+        {
+          "id": "en-bz-f-willarrive",
+          "type": "fill",
+          "text": "Could you tell me when the part ___ arrive?",
+          "answer": "will",
+          "ko": "부품이 언제 도착하는지 알려 주실 수 있나요?",
+          "choices": [
+            "will",
+            "does",
+            "is"
+          ]
+        },
+        {
+          "id": "en-bz-f-if",
+          "type": "fill",
+          "text": "Do you know ___ it's in stock?",
+          "answer": "if",
+          "ko": "재고가 있는지 아세요?",
+          "choices": [
+            "if",
+            "what",
+            "who"
+          ]
+        },
+        {
+          "id": "en-bz-b-leadtime",
+          "type": "build",
+          "ko": "납기가 얼마나 되는지 알려 주시겠어요?",
+          "tiles": [
+            "Could you tell me",
+            "what",
+            "the lead time",
+            "is"
+          ],
+          "extra": [
+            "does"
+          ],
+          "sep": " ",
+          "answer": "Could you tell me what the lead time is"
+        },
+        {
+          "id": "en-bz-l-backorder",
+          "type": "listen",
+          "audio": "That part is on backorder. The ETA is about three weeks.",
+          "q": "들은 내용은?",
+          "choices": [
+            "재고가 없어 주문 대기 중이고 도착은 3주쯤 뒤",
+            "재고가 있어 3일 뒤 도착",
+            "부품 주문이 취소됐다"
+          ],
+          "answer": "재고가 없어 주문 대기 중이고 도착은 3주쯤 뒤"
+        },
+        {
+          "id": "en-bz-r-expedite",
+          "type": "read",
+          "prompt": "Is there any way to expedite the shipment?",
+          "q": "뜻은?",
+          "choices": [
+            "배송을 앞당길 방법이 있을까요?",
+            "배송을 취소할 수 있을까요?",
+            "배송비를 줄일 수 있을까요?"
+          ],
+          "answer": "배송을 앞당길 방법이 있을까요?"
+        },
+        {
+          "id": "en-bz-d-parts",
+          "type": "dialogue",
+          "title": "부품 문의 받기",
+          "scene": "리사가 교체용 밸브 재고를 묻는다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "리사",
+              "t": "We've used up our spare valves. Do you know if you have any in stock?",
+              "ko": "예비 밸브를 다 썼어요. 재고가 있는지 아세요?"
+            },
+            {
+              "who": "나",
+              "t": "Could you tell me the part number?",
+              "ko": "부품 번호를 알려 주시겠어요?"
+            },
+            {
+              "who": "리사",
+              "t": "It's on this label. How soon could we get one?",
+              "ko": "이 라벨에 있어요. 얼마나 빨리 받을 수 있어요?"
+            },
+            {
+              "who": "나",
+              "t": "I'll check with our head office. If it's in stock, the lead time is about one week.",
+              "ko": "본사에 확인해 보겠습니다. 재고가 있으면 납기는 일주일 정도입니다."
+            },
+            {
+              "who": "리사",
+              "t": "We need it before the end of the month. Is that possible?",
+              "ko": "월말 전에 꼭 필요해요. 가능할까요?"
+            },
+            {
+              "who": "나",
+              "t": "I'll find out today and let you know when it will arrive.",
+              "ko": "오늘 알아보고 언제 도착하는지 알려 드리겠습니다."
+            }
+          ]
+        },
+        {
+          "id": "en-bz-s-tell",
+          "type": "speak",
+          "text": "Could you tell me when the part will arrive?",
+          "ko": "부품이 언제 도착하는지 알려 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-biz-4-2",
+      "title": "견적 — 2형 조건문으로 부드럽게 협상하기",
+      "items": [
+        {
+          "id": "en-bz-quote",
+          "type": "vocab",
+          "term": "quote",
+          "ko": "견적(서)",
+          "note": "격식 있는 말은 quotation"
+        },
+        {
+          "id": "en-bz-unitprice",
+          "type": "vocab",
+          "term": "unit price",
+          "ko": "단가"
+        },
+        {
+          "id": "en-bz-quantity",
+          "type": "vocab",
+          "term": "quantity",
+          "ko": "수량"
+        },
+        {
+          "id": "en-bz-shipping",
+          "type": "vocab",
+          "term": "shipping cost",
+          "ko": "배송비"
+        },
+        {
+          "id": "en-bz-tax",
+          "type": "vocab",
+          "term": "including tax",
+          "ko": "세금 포함",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-discount",
+          "type": "vocab",
+          "term": "discount",
+          "ko": "할인"
+        },
+        {
+          "id": "en-bz-valid",
+          "type": "vocab",
+          "term": "valid for 30 days",
+          "ko": "30일간 유효한",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-budget",
+          "type": "vocab",
+          "term": "budget",
+          "ko": "예산"
+        },
+        {
+          "id": "en-bz-getback",
+          "type": "vocab",
+          "term": "I'll get back to you.",
+          "ko": "(알아보고) 다시 연락드리겠습니다.",
+          "phrase": true
+        },
+        {
+          "id": "en-bz-g-cond2",
+          "type": "grammar",
+          "title": "1형 vs 2형 조건문 — 현실 vs 가정",
+          "body": "- **1형**(실제 조건): **If** we **order** ten, **will** you include shipping? — 정말 열 개를 주문할 계획.\n- **2형**(가정): **If** we **ordered** twenty, **would** you offer a discount? — «만약 스무 개라면?» 하고 떠보는 말.\n\n2형은 **If + 과거형, would/could + 동사**. 과거 이야기가 아니라 «가정»이라 한 걸음 물러선 느낌이 나서 협상에 쓰기 좋다.\n\n- **If** it **were** in stock, we **could** ship it today. 재고가 있다면 오늘 보낼 수 있을 텐데요.",
+          "examples": [
+            {
+              "t": "If we ordered twenty units, would you offer a discount?",
+              "ko": "20개를 주문한다면 할인해 주실 수 있나요?"
+            },
+            {
+              "t": "If the part were in stock, we could ship it today.",
+              "ko": "부품이 재고에 있다면 오늘 보낼 수 있을 텐데요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "If I was 와 If I were 중 뭐가 맞아요?",
+              "a": "가정의 2형에서는 전통적으로 **were**(If it were, If I were). 말로는 was 도 흔히 들리지만, 업무 메일·시험에서는 **were** 가 안전하다."
+            },
+            {
+              "q": "왜 협상에 2형을 써요?",
+              "a": "«20개 사면 할인해 줘요?»(1형)는 약속처럼 들려 상대가 부담을 느낀다. 2형 «만약 20개라면 할인이 될까요?»는 **가능성만 떠보는** 말이라 서로 물러설 자리가 남는다."
+            }
+          ],
+          "tags": [
+            "CEFR-B1"
+          ]
+        },
+        {
+          "id": "en-bz-f-ordered",
+          "type": "fill",
+          "text": "If we ___ twenty units, would you give us a discount?",
+          "answer": "ordered",
+          "ko": "20개를 주문한다면 할인해 주실 수 있나요?",
+          "choices": [
+            "ordered",
+            "order",
+            "will order"
+          ]
+        },
+        {
+          "id": "en-bz-f-validfor",
+          "type": "fill",
+          "text": "The quote is valid ___ 30 days.",
+          "answer": "for",
+          "ko": "견적은 30일간 유효합니다.",
+          "choices": [
+            "for",
+            "in",
+            "by"
+          ]
+        },
+        {
+          "id": "en-bz-b-quote",
+          "type": "build",
+          "ko": "10개에 대한 견적을 보내 주실 수 있나요?",
+          "tiles": [
+            "Could you",
+            "send us",
+            "a quote",
+            "for ten units"
+          ],
+          "extra": [
+            "quotes"
+          ],
+          "sep": " ",
+          "answer": "Could you send us a quote for ten units"
+        },
+        {
+          "id": "en-bz-l-unitprice",
+          "type": "listen",
+          "audio": "The unit price is three thousand dollars, and shipping is extra.",
+          "q": "들은 내용은?",
+          "choices": [
+            "단가 3천 달러, 배송비 별도",
+            "단가 3천 달러, 배송비 포함",
+            "세 개에 천 달러"
+          ],
+          "answer": "단가 3천 달러, 배송비 별도"
+        },
+        {
+          "id": "en-bz-r-tax",
+          "type": "read",
+          "prompt": "This price does not include tax.",
+          "q": "뜻은?",
+          "choices": [
+            "이 가격은 세금 별도다",
+            "이 가격은 세금 포함이다",
+            "이 제품은 면세다"
+          ],
+          "answer": "이 가격은 세금 별도다"
+        },
+        {
+          "id": "en-bz-d-quote",
+          "type": "dialogue",
+          "title": "견적 요청 받기",
+          "scene": "구매 담당 데이비드가 교체 센서 견적을 요청한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "데이비드",
+              "t": "Could you send us a quote for the replacement sensors?",
+              "ko": "교체용 센서 견적을 보내 주실 수 있나요?"
+            },
+            {
+              "who": "나",
+              "t": "Sure. How many units do you need?",
+              "ko": "물론이죠. 몇 개 필요하세요?"
+            },
+            {
+              "who": "데이비드",
+              "t": "Five for now. If we ordered twenty, would you offer a discount?",
+              "ko": "우선 다섯 개요. 만약 20개를 주문하면 할인이 될까요?"
+            },
+            {
+              "who": "나",
+              "t": "That's possible, but I'll need to check with our sales team. I'll get back to you tomorrow.",
+              "ko": "가능할 수 있지만 영업팀에 확인해야 합니다. 내일 다시 연락드리겠습니다."
+            },
+            {
+              "who": "데이비드",
+              "t": "Does the price include shipping?",
+              "ko": "가격에 배송비가 포함되나요?"
+            },
+            {
+              "who": "나",
+              "t": "No, shipping is extra, and the quote will be valid for 30 days.",
+              "ko": "아니요, 배송비는 별도이고 견적은 30일간 유효합니다."
+            }
+          ]
+        },
+        {
+          "id": "en-bz-s-ordered",
+          "type": "speak",
+          "text": "If we ordered twenty units, would you offer a discount?",
+          "ko": "20개를 주문한다면 할인해 주실 수 있나요?"
+        }
+      ]
+    }
+  ]
+}

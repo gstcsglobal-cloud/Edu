@@ -26,3 +26,20 @@ describe('강재 기호', () => {
     expect(ict2('C10H22')).toBe(true);
   });
 });
+
+import { autoChem } from './Formula';
+import { renderToStaticMarkup } from 'react-dom/server';
+import { createElement, Fragment } from 'react';
+const html = (s: string) => renderToStaticMarkup(createElement(Fragment, null, ...autoChem(s)));
+describe('본문 괄호', () => {
+  it('«(SF11)» 의 닫는 괄호 때문에 강의 번호가 화학식이 되지 않는다', () => {
+    expect(html('자세히는 (SF11) 참고')).not.toContain('<sub>');
+    expect(html('(IN17)')).not.toContain('<sub>');
+  });
+  it('짝 맞는 괄호 화학식은 그대로 — Ca(OH)2', () => {
+    expect(html('소석회 Ca(OH)2 투입')).toContain('<sub>');
+  });
+  it('괄호 안 화학식 (CO2) 도 아래첨자', () => {
+    expect(html('이산화탄소(CO2)')).toContain('<sub>2</sub>');
+  });
+});
