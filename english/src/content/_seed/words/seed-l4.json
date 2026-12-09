@@ -1,0 +1,104 @@
+{
+ "pack": "seed-actions",
+ "title": "견본 — 동작",
+ "world": 4,
+ "level": 4,
+ "words": [
+  {
+   "id": "w-swim",
+   "en": "swim",
+   "ko": "수영하다",
+   "emoji": "🏊",
+   "pos": "v",
+   "level": 4,
+   "ex": {
+    "en": "I can swim.",
+    "ko": "나는 수영할 수 있어요."
+   },
+   "tags": [
+    "cefr:A1"
+   ]
+  },
+  {
+   "id": "w-run",
+   "en": "run",
+   "ko": "달리다",
+   "emoji": "🏃",
+   "pos": "v",
+   "level": 4,
+   "tags": [
+    "cefr:A1"
+   ]
+  },
+  {
+   "id": "w-sing",
+   "en": "sing",
+   "ko": "노래하다",
+   "emoji": "🎤",
+   "pos": "v",
+   "level": 4,
+   "tags": [
+    "cefr:A1"
+   ]
+  },
+  {
+   "id": "w-dance",
+   "en": "dance",
+   "ko": "춤추다",
+   "emoji": "💃",
+   "pos": "v",
+   "level": 4,
+   "tags": [
+    "cefr:A1"
+   ]
+  },
+  {
+   "id": "w-cook",
+   "en": "cook",
+   "ko": "요리하다",
+   "emoji": "🍳",
+   "pos": "v",
+   "level": 4,
+   "tags": [
+    "cefr:A1"
+   ]
+  },
+  {
+   "id": "w-draw",
+   "en": "draw",
+   "ko": "그리다",
+   "emoji": "🎨",
+   "pos": "v",
+   "level": 4,
+   "tags": [
+    "cefr:A1"
+   ]
+  },
+  {
+   "id": "w-tall",
+   "en": "tall",
+   "ko": "키가 큰",
+   "emoji": "🦒",
+   "pos": "adj",
+   "level": 4,
+   "tags": [
+    "cefr:A1"
+   ]
+  },
+  {
+   "id": "w-cold",
+   "en": "cold",
+   "ko": "추운",
+   "emoji": "🥶",
+   "pos": "adj",
+   "level": 4,
+   "ex": {
+    "en": "It is cold today.",
+    "ko": "오늘은 추워요."
+   },
+   "tags": [
+    "cefr:A1"
+   ]
+  }
+ ]
+}

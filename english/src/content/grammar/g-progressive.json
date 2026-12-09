@@ -1,0 +1,183 @@
+{
+ "id": "g-progressive",
+ "world": 6,
+ "level": 6,
+ "title": "지금 하고 있어 — 현재진행형",
+ "explainKo": [
+  "지금 이 순간 하고 있는 일은 am · is · are + 동사-ing 로 말해요.",
+  "-ing 붙이는 법: 대부분 그냥 + ing(read → reading), e 로 끝나면 e 를 빼고(make → making), 짧은 모음 + 자음 하나로 끝나면 자음을 한 번 더(run → running, swim → swimming).",
+  "아니라고 할 때는 be동사 뒤에 not, 물을 때는 be동사를 앞으로: Are you listening?"
+ ],
+ "examples": [
+  {
+   "en": "I'm reading a comic book.",
+   "ko": "나는 만화책을 읽고 있어."
+  },
+  {
+   "en": "Look! The dog is running.",
+   "ko": "봐! 개가 뛰고 있어."
+  },
+  {
+   "en": "We are making a cake.",
+   "ko": "우리는 케이크를 만들고 있어."
+  },
+  {
+   "en": "They're swimming in the pool.",
+   "ko": "그들은 수영장에서 수영하고 있어."
+  },
+  {
+   "en": "It's raining outside.",
+   "ko": "밖에 비가 오고 있어."
+  },
+  {
+   "en": "She isn't sleeping. She's reading.",
+   "ko": "그녀는 자고 있지 않아. 책을 읽고 있어."
+  },
+  {
+   "en": "Are you listening to music? — Yes, I am.",
+   "ko": "음악 듣고 있니? — 응."
+  },
+  {
+   "en": "What is Dad doing? — He's cooking dinner.",
+   "ko": "아빠는 뭐 하고 계셔? — 저녁을 요리하고 계셔."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I reading a book.",
+   "right": "I'm reading a book.",
+   "ko": "be동사(am)를 빼먹지 마세요."
+  },
+  {
+   "wrong": "He is swiming.",
+   "right": "He is swimming.",
+   "ko": "swim 은 m 을 한 번 더 써요."
+  },
+  {
+   "wrong": "She is makeing a card.",
+   "right": "She is making a card.",
+   "ko": "e 로 끝나면 e 를 빼고 -ing."
+  },
+  {
+   "wrong": "I am play now.",
+   "right": "I am playing now.",
+   "ko": "be동사 뒤에는 동사-ing."
+  }
+ ],
+ "check": [
+  {
+   "kind": "blank",
+   "en": "Mina is ___ a letter.",
+   "ko": "미나는 편지를 쓰고 있어.",
+   "options": [
+    "write",
+    "writing",
+    "writes",
+    "writeing"
+   ],
+   "answer": 1,
+   "why": "write 는 e 를 빼고 writing."
+  },
+  {
+   "kind": "blank",
+   "en": "The kids ___ playing outside.",
+   "ko": "아이들이 밖에서 놀고 있어.",
+   "options": [
+    "do",
+    "are",
+    "am",
+    "is"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "blank",
+   "en": "He is ___ in the lake.",
+   "ko": "그는 호수에서 수영하고 있어.",
+   "options": [
+    "swim",
+    "swims",
+    "swimming",
+    "swiming"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "blank",
+   "en": "Look! It's ___.",
+   "ko": "봐! 눈이 오고 있어.",
+   "options": [
+    "snowed",
+    "snows",
+    "snow",
+    "snowing"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "choice",
+   "q": "A: Are you watching TV?  B: ___",
+   "qKo": "«TV 보고 있니?»에 알맞은 대답은?",
+   "options": [
+    "No, I'm not. I'm doing my homework.",
+    "No, I am. I do my homework.",
+    "Yes, I watch.",
+    "No, I don't. I'm doing my homework."
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "choice",
+   "q": "Which sentence is correct?",
+   "qKo": "바른 문장은?",
+   "options": [
+    "She's dance on the stage.",
+    "She dancing on the stage.",
+    "She's danceing on the stage.",
+    "She's dancing on the stage."
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "order",
+   "ko": "너는 무엇을 하고 있니?",
+   "tokens": [
+    "What",
+    "doing?",
+    "are",
+    "you"
+   ],
+   "answer": "What are you doing?"
+  },
+  {
+   "kind": "order",
+   "ko": "우리 아빠는 세차를 하고 계셔.",
+   "tokens": [
+    "is",
+    "washing",
+    "car.",
+    "My",
+    "the",
+    "dad"
+   ],
+   "answer": "My dad is washing the car."
+  },
+  {
+   "kind": "listen",
+   "say": "They're sitting on the bench.",
+   "options": [
+    "They're sitting on the bench.",
+    "They're sleeping on the bench.",
+    "He's sitting on the bench.",
+    "They're sitting on the bed."
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "spell",
+   "say": "running",
+   "ko": "달리고 있는",
+   "answer": "running"
+  }
+ ]
+}

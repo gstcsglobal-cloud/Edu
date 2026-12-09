@@ -1,0 +1,265 @@
+{
+  "pack": "l2-feelings",
+  "title": "기분",
+  "world": 3,
+  "level": 2,
+  "words": [
+    {
+      "id": "w-happy",
+      "en": "happy",
+      "ko": "행복한, 기쁜",
+      "emoji": "😀",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "I am happy today.",
+        "ko": "나는 오늘 행복해요."
+      },
+      "tags": [
+        "theme:feeling",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-sad",
+      "en": "sad",
+      "ko": "슬픈",
+      "emoji": "😢",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "The boy is sad.",
+        "ko": "그 남자아이는 슬퍼요."
+      },
+      "tags": [
+        "theme:feeling",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-angry",
+      "en": "angry",
+      "ko": "화난",
+      "emoji": "😠",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "Please don't be angry.",
+        "ko": "화내지 마."
+      },
+      "tags": [
+        "theme:feeling",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-tired",
+      "en": "tired",
+      "ko": "피곤한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "I am tired after school.",
+        "ko": "나는 학교 끝나고 피곤해요."
+      },
+      "tags": [
+        "theme:feeling",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-hungry",
+      "en": "hungry",
+      "ko": "배고픈",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "I am hungry. Let's eat!",
+        "ko": "배고파요. 먹자!"
+      },
+      "tags": [
+        "theme:feeling",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-thirsty",
+      "en": "thirsty",
+      "ko": "목마른",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "I am thirsty. I want water.",
+        "ko": "목말라요. 물 마시고 싶어요."
+      },
+      "tags": [
+        "theme:feeling",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-sleepy",
+      "en": "sleepy",
+      "ko": "졸린",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "The baby is sleepy.",
+        "ko": "아기가 졸려요."
+      },
+      "tags": [
+        "theme:feeling",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-scared",
+      "en": "scared",
+      "ko": "무서워하는",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "Sora is scared of big dogs.",
+        "ko": "소라는 큰 개를 무서워해요."
+      },
+      "tags": [
+        "theme:feeling",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-excited",
+      "en": "excited",
+      "ko": "신난",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "We are excited about the trip.",
+        "ko": "우리는 여행 때문에 신이 나요."
+      },
+      "tags": [
+        "theme:feeling",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-bored",
+      "en": "bored",
+      "ko": "심심한, 지루한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "I am bored. Let's play.",
+        "ko": "심심해요. 놀자."
+      },
+      "tags": [
+        "theme:feeling",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-sick",
+      "en": "sick",
+      "ko": "아픈",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "Leo is sick in bed.",
+        "ko": "레오는 아파서 누워 있어요."
+      },
+      "tags": [
+        "theme:feeling",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-fine",
+      "en": "fine",
+      "ko": "괜찮은",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "I'm fine, thank you.",
+        "ko": "저는 괜찮아요, 고마워요."
+      },
+      "tags": [
+        "theme:feeling",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-good",
+      "en": "good",
+      "ko": "좋은",
+      "emoji": "👍",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "That is a good idea.",
+        "ko": "좋은 생각이야."
+      },
+      "tags": [
+        "sight",
+        "theme:feeling",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-great",
+      "en": "great",
+      "ko": "아주 좋은, 멋진",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "You did a great job!",
+        "ko": "정말 잘했어!"
+      },
+      "tags": [
+        "theme:feeling",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-surprised",
+      "en": "surprised",
+      "ko": "놀란",
+      "emoji": "😮",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "Mom is surprised.",
+        "ko": "엄마가 깜짝 놀라셨어요."
+      },
+      "tags": [
+        "theme:feeling",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-okay",
+      "en": "okay",
+      "ko": "괜찮은",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "Are you okay?",
+        "ko": "괜찮니?"
+      },
+      "tags": [
+        "theme:feeling",
+        "cefr:Pre-A1"
+      ]
+    }
+  ]
+}

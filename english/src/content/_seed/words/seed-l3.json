@@ -1,0 +1,256 @@
+{
+ "pack": "seed-basic",
+ "title": "견본 — 기초 단어",
+ "world": 3,
+ "level": 3,
+ "words": [
+  {
+   "id": "w-apple",
+   "en": "apple",
+   "ko": "사과",
+   "emoji": "🍎",
+   "pos": "n",
+   "level": 3,
+   "ex": {
+    "en": "I like apples.",
+    "ko": "나는 사과를 좋아해요."
+   },
+   "tags": [
+    "theme:food"
+   ]
+  },
+  {
+   "id": "w-banana",
+   "en": "banana",
+   "ko": "바나나",
+   "emoji": "🍌",
+   "pos": "n",
+   "level": 3,
+   "ex": {
+    "en": "The banana is yellow.",
+    "ko": "바나나는 노란색이에요."
+   },
+   "tags": [
+    "theme:food"
+   ]
+  },
+  {
+   "id": "w-milk",
+   "en": "milk",
+   "ko": "우유",
+   "emoji": "🥛",
+   "pos": "n",
+   "level": 3,
+   "tags": [
+    "theme:food"
+   ]
+  },
+  {
+   "id": "w-bread",
+   "en": "bread",
+   "ko": "빵",
+   "emoji": "🍞",
+   "pos": "n",
+   "level": 3,
+   "tags": [
+    "theme:food"
+   ]
+  },
+  {
+   "id": "w-lion",
+   "en": "lion",
+   "ko": "사자",
+   "emoji": "🦁",
+   "pos": "n",
+   "level": 3,
+   "ex": {
+    "en": "The lion is big.",
+    "ko": "사자는 커요."
+   },
+   "tags": [
+    "theme:animal"
+   ]
+  },
+  {
+   "id": "w-rabbit",
+   "en": "rabbit",
+   "ko": "토끼",
+   "emoji": "🐰",
+   "pos": "n",
+   "level": 3,
+   "tags": [
+    "theme:animal"
+   ]
+  },
+  {
+   "id": "w-bird",
+   "en": "bird",
+   "ko": "새",
+   "emoji": "🐦",
+   "pos": "n",
+   "level": 3,
+   "ex": {
+    "en": "A bird can fly.",
+    "ko": "새는 날 수 있어요."
+   },
+   "tags": [
+    "theme:animal"
+   ]
+  },
+  {
+   "id": "w-fish",
+   "en": "fish",
+   "ko": "물고기",
+   "emoji": "🐟",
+   "pos": "n",
+   "level": 3,
+   "tags": [
+    "theme:animal"
+   ]
+  },
+  {
+   "id": "w-red",
+   "en": "red",
+   "ko": "빨간색",
+   "emoji": "🟥",
+   "pos": "adj",
+   "level": 3,
+   "tags": [
+    "theme:color"
+   ]
+  },
+  {
+   "id": "w-blue",
+   "en": "blue",
+   "ko": "파란색",
+   "emoji": "🟦",
+   "pos": "adj",
+   "level": 3,
+   "tags": [
+    "theme:color"
+   ]
+  },
+  {
+   "id": "w-green",
+   "en": "green",
+   "ko": "초록색",
+   "emoji": "🟩",
+   "pos": "adj",
+   "level": 3,
+   "tags": [
+    "theme:color"
+   ]
+  },
+  {
+   "id": "w-yellow",
+   "en": "yellow",
+   "ko": "노란색",
+   "emoji": "🟨",
+   "pos": "adj",
+   "level": 3,
+   "tags": [
+    "theme:color"
+   ]
+  },
+  {
+   "id": "w-sun",
+   "en": "sun",
+   "ko": "해",
+   "emoji": "☀️",
+   "pos": "n",
+   "level": 3,
+   "ex": {
+    "en": "The sun is hot.",
+    "ko": "해는 뜨거워요."
+   },
+   "tags": [
+    "theme:weather"
+   ]
+  },
+  {
+   "id": "w-rain",
+   "en": "rain",
+   "ko": "비",
+   "emoji": "🌧️",
+   "pos": "n",
+   "level": 3,
+   "tags": [
+    "theme:weather"
+   ]
+  },
+  {
+   "id": "w-snow",
+   "en": "snow",
+   "ko": "눈",
+   "emoji": "❄️",
+   "pos": "n",
+   "level": 3,
+   "tags": [
+    "theme:weather"
+   ]
+  },
+  {
+   "id": "w-book",
+   "en": "book",
+   "ko": "책",
+   "emoji": "📖",
+   "pos": "n",
+   "level": 3,
+   "ex": {
+    "en": "I read a book.",
+    "ko": "나는 책을 읽어요."
+   },
+   "tags": [
+    "theme:school"
+   ]
+  },
+  {
+   "id": "w-pencil",
+   "en": "pencil",
+   "ko": "연필",
+   "emoji": "✏️",
+   "pos": "n",
+   "level": 3,
+   "tags": [
+    "theme:school"
+   ]
+  },
+  {
+   "id": "w-bus",
+   "en": "bus",
+   "ko": "버스",
+   "emoji": "🚌",
+   "pos": "n",
+   "level": 3,
+   "tags": [
+    "theme:school"
+   ]
+  },
+  {
+   "id": "w-happy",
+   "en": "happy",
+   "ko": "행복한",
+   "emoji": "😊",
+   "pos": "adj",
+   "level": 3,
+   "ex": {
+    "en": "I am happy.",
+    "ko": "나는 행복해요."
+   },
+   "tags": [
+    "theme:feeling"
+   ]
+  },
+  {
+   "id": "w-sad",
+   "en": "sad",
+   "ko": "슬픈",
+   "emoji": "😢",
+   "pos": "adj",
+   "level": 3,
+   "tags": [
+    "theme:feeling"
+   ]
+  }
+ ]
+}

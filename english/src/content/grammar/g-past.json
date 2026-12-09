@@ -1,0 +1,220 @@
+{
+ "id": "g-past",
+ "world": 6,
+ "level": 6,
+ "title": "지난 일 — 과거형(규칙 · 불규칙)",
+ "explainKo": [
+  "지나간 일은 과거형으로 말해요. 대부분 동사 끝에 -ed 를 붙여요: play → played, watch → watched.",
+  "e 로 끝나면 -d(like → liked), 자음 + y 는 -ied(study → studied), 짧은 모음 + 자음 하나는 자음을 한 번 더(stop → stopped).",
+  "모양이 확 바뀌는 불규칙 동사는 외워요: go → went, eat → ate, see → saw, have → had, make → made, come → came, is → was, are → were.",
+  "아니라고 하거나 물을 때는 did 를 쓰고 동사는 원래 모양: I didn't go. Did you see it?"
+ ],
+ "examples": [
+  {
+   "en": "I played soccer with Jun yesterday.",
+   "ko": "나는 어제 준이랑 축구를 했어."
+  },
+  {
+   "en": "We visited the science museum last week.",
+   "ko": "우리는 지난주에 과학관에 갔어."
+  },
+  {
+   "en": "She studied for the test.",
+   "ko": "그녀는 시험공부를 했어."
+  },
+  {
+   "en": "The bus stopped at the corner.",
+   "ko": "버스가 모퉁이에 멈췄어."
+  },
+  {
+   "en": "I went to bed early last night.",
+   "ko": "나는 어젯밤 일찍 잤어."
+  },
+  {
+   "en": "Sora ate two bowls of rice.",
+   "ko": "소라는 밥을 두 그릇 먹었어."
+  },
+  {
+   "en": "We saw a rainbow after the rain.",
+   "ko": "비가 그친 뒤에 무지개를 봤어."
+  },
+  {
+   "en": "It was sunny yesterday.",
+   "ko": "어제는 맑았어."
+  },
+  {
+   "en": "Did you have fun? — Yes, I did.",
+   "ko": "재미있었어? — 응, 재미있었어."
+  },
+  {
+   "en": "I didn't make my bed this morning.",
+   "ko": "나는 오늘 아침에 이부자리를 정리하지 않았어."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I goed to the park.",
+   "right": "I went to the park.",
+   "ko": "go 의 과거형은 went."
+  },
+  {
+   "wrong": "Did you saw the movie?",
+   "right": "Did you see the movie?",
+   "ko": "did 뒤에는 동사 원래 모양."
+  },
+  {
+   "wrong": "She didn't came.",
+   "right": "She didn't come.",
+   "ko": "didn't 뒤에도 동사 원래 모양."
+  },
+  {
+   "wrong": "I play soccer yesterday.",
+   "right": "I played soccer yesterday.",
+   "ko": "yesterday · last 가 있으면 과거형!"
+  }
+ ],
+ "check": [
+  {
+   "kind": "blank",
+   "en": "I ___ my grandma last Sunday.",
+   "ko": "나는 지난 일요일에 할머니 댁에 갔어.",
+   "options": [
+    "visited",
+    "visits",
+    "visit",
+    "visiting"
+   ],
+   "answer": 0,
+   "why": "last Sunday → 과거형."
+  },
+  {
+   "kind": "blank",
+   "en": "We ___ pizza for dinner yesterday.",
+   "ko": "우리는 어제 저녁으로 피자를 먹었어.",
+   "options": [
+    "eaten",
+    "eat",
+    "ate",
+    "eated"
+   ],
+   "answer": 2,
+   "why": "eat 의 과거형은 ate."
+  },
+  {
+   "kind": "blank",
+   "en": "Leo ___ his bag at school yesterday.",
+   "ko": "레오는 어제 학교에 가방을 두고 왔어.",
+   "options": [
+    "leaves",
+    "leave",
+    "left",
+    "leaved"
+   ],
+   "answer": 2,
+   "why": "leave 의 과거형은 left."
+  },
+  {
+   "kind": "blank",
+   "en": "Did you ___ the panda at the zoo?",
+   "ko": "동물원에서 판다 봤어?",
+   "options": [
+    "see",
+    "sees",
+    "seen",
+    "saw"
+   ],
+   "answer": 0,
+   "why": "Did 뒤에는 동사 원래 모양."
+  },
+  {
+   "kind": "choice",
+   "q": "What is the past form of 'study'?",
+   "qKo": "study 의 과거형은?",
+   "options": [
+    "studyed",
+    "studied",
+    "studdied",
+    "studies"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "choice",
+   "q": "What is the past form of 'stop'?",
+   "qKo": "stop 의 과거형은?",
+   "options": [
+    "stopt",
+    "stoped",
+    "stopping",
+    "stopped"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "choice",
+   "q": "Which sentence is correct?",
+   "qKo": "바른 문장은?",
+   "options": [
+    "We was very happy yesterday.",
+    "We were very happy yesterday.",
+    "We did very happy yesterday.",
+    "We are very happy yesterday."
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "choice",
+   "q": "A: Did she call you?  B: ___",
+   "qKo": "«그녀가 너한테 전화했어?»에 알맞은 대답은?",
+   "options": [
+    "No, she didn't.",
+    "No, she didn't called.",
+    "No, she wasn't.",
+    "No, she doesn't."
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "order",
+   "ko": "나는 어젯밤에 영화를 봤어.",
+   "tokens": [
+    "night.",
+    "last",
+    "I",
+    "a",
+    "watched",
+    "movie"
+   ],
+   "answer": "I watched a movie last night."
+  },
+  {
+   "kind": "order",
+   "ko": "너 숙제 했니?",
+   "tokens": [
+    "do",
+    "you",
+    "your",
+    "Did",
+    "homework?"
+   ],
+   "answer": "Did you do your homework?"
+  },
+  {
+   "kind": "listen",
+   "say": "I made a card for Mom.",
+   "options": [
+    "I make a card for Mom.",
+    "I made a card for Tom.",
+    "I made a card for Mom.",
+    "I made a cake for Mom."
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "spell",
+   "say": "went",
+   "ko": "갔다",
+   "answer": "went"
+  }
+ ]
+}

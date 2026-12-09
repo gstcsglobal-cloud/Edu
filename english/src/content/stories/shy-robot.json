@@ -1,0 +1,171 @@
+{
+  "id": "shy-robot",
+  "level": 3,
+  "world": 5,
+  "title": "Beep the Shy Robot",
+  "titleKo": "부끄럼쟁이 로봇 삐삐",
+  "emoji": "🤖",
+  "mode": "picture",
+  "pages": [
+    {
+      "en": "Beep is a little robot. Beep is new at school.",
+      "ko": "삐삐는 작은 로봇이에요. 삐삐는 학교에 새로 왔어요.",
+      "emoji": "🤖"
+    },
+    {
+      "en": "Beep is shy. Beep hides behind a tree.",
+      "ko": "삐삐는 부끄러움이 많아요. 삐삐는 나무 뒤에 숨어요.",
+      "emoji": "🌳"
+    },
+    {
+      "en": "Leo waves. \"Hi! Do you want to play?\" Beep says nothing.",
+      "ko": "레오가 손을 흔들어요. \"안녕! 같이 놀래?\" 삐삐는 아무 말도 안 해요.",
+      "emoji": "👋"
+    },
+    {
+      "en": "Mina smiles. \"Do you want to draw?\" Beep looks down.",
+      "ko": "미나가 웃어요. \"같이 그림 그릴래?\" 삐삐는 고개를 숙여요.",
+      "emoji": "🎨"
+    },
+    {
+      "en": "Then Leo kicks the ball. It goes up, up, up into the tree!",
+      "ko": "그때 레오가 공을 차요. 공이 높이, 높이, 높이 올라가 나무에 걸려요!",
+      "emoji": "⚽"
+    },
+    {
+      "en": "The kids jump, but they can't reach it. \"Oh no!\"",
+      "ko": "아이들이 폴짝 뛰어 보지만 닿지 않아요. \"이런!\"",
+      "emoji": "😟"
+    },
+    {
+      "en": "Beep is tall. Beep has long arms. Beep stretches up, up, up.",
+      "ko": "삐삐는 키가 커요. 삐삐는 팔이 길어요. 삐삐가 팔을 쭉, 쭉, 쭉 뻗어요.",
+      "emoji": "🤖"
+    },
+    {
+      "en": "Beep gets the ball! \"Thank you, Beep!\" say the kids.",
+      "ko": "삐삐가 공을 꺼냈어요! \"고마워, 삐삐!\" 아이들이 말해요.",
+      "emoji": "🎉"
+    },
+    {
+      "en": "Beep's lights blink happily. \"Beep, beep! Can I play, too?\"",
+      "ko": "삐삐의 불빛이 기쁘게 깜빡여요. \"삐삐! 나도 같이 놀아도 돼?\"",
+      "emoji": "💡"
+    },
+    {
+      "en": "\"Yes!\" say Leo and Mina. Now Beep has two new friends.",
+      "ko": "\"그럼!\" 레오와 미나가 말해요. 이제 삐삐에게 새 친구가 둘 생겼어요.",
+      "emoji": "👫",
+      "end": true
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "choice",
+      "q": "How does Beep feel at first?",
+      "qKo": "처음에 삐삐는 어떤 기분인가요?",
+      "options": [
+        "shy",
+        "angry",
+        "sleepy"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": "Where does the ball go?",
+      "qKo": "공은 어디로 가나요?",
+      "options": [
+        "into the river",
+        "into the tree",
+        "onto the roof"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "blank",
+      "en": "Beep has long ___.",
+      "ko": "삐삐는 팔이 길어요.",
+      "options": [
+        "arms",
+        "ears",
+        "hair"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "order",
+      "ko": "나도 같이 놀아도 돼?",
+      "tokens": [
+        "Can",
+        "I",
+        "play,",
+        "too?"
+      ],
+      "answer": "Can I play, too?"
+    },
+    {
+      "kind": "choice",
+      "q": "Why do the kids say \"Thank you\"?",
+      "qKo": "아이들은 왜 \"고마워\"라고 말하나요?",
+      "options": [
+        "Beep sings a song.",
+        "Beep gets the ball.",
+        "Beep draws a picture."
+      ],
+      "answer": 1
+    }
+  ],
+  "words": [
+    "robot",
+    "shy",
+    "hide",
+    "wave",
+    "tall",
+    "arm",
+    "reach",
+    "friend"
+  ],
+  "vocab": [
+    {
+      "en": "robot",
+      "ko": "로봇",
+      "emoji": "🤖"
+    },
+    {
+      "en": "shy",
+      "ko": "부끄러움이 많은",
+      "emoji": "😳"
+    },
+    {
+      "en": "hide",
+      "ko": "숨다",
+      "emoji": "🙈"
+    },
+    {
+      "en": "wave",
+      "ko": "손을 흔들다",
+      "emoji": "👋"
+    },
+    {
+      "en": "tall",
+      "ko": "키가 큰",
+      "emoji": "🦒"
+    },
+    {
+      "en": "arm",
+      "ko": "팔",
+      "emoji": "💪"
+    },
+    {
+      "en": "reach",
+      "ko": "(손이) 닿다",
+      "emoji": ""
+    },
+    {
+      "en": "friend",
+      "ko": "친구",
+      "emoji": "👫"
+    }
+  ]
+}

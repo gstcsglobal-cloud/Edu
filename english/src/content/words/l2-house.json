@@ -1,0 +1,335 @@
+{
+  "pack": "l2-house",
+  "title": "집",
+  "world": 3,
+  "level": 2,
+  "words": [
+    {
+      "id": "w-house",
+      "en": "house",
+      "ko": "집 (건물)",
+      "emoji": "🏠",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I live in a small house.",
+        "ko": "나는 작은 집에 살아요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-home",
+      "en": "home",
+      "ko": "집, 가정",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Let's go home.",
+        "ko": "집에 가자."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1",
+        "phonics:o-e-u-e"
+      ]
+    },
+    {
+      "id": "w-room",
+      "en": "room",
+      "ko": "방",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "This is my room.",
+        "ko": "여기는 내 방이에요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-bed",
+      "en": "bed",
+      "ko": "침대",
+      "emoji": "🛏️",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I go to bed at nine.",
+        "ko": "나는 9시에 자러 가요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1",
+        "phonics:short-e"
+      ]
+    },
+    {
+      "id": "w-door",
+      "en": "door",
+      "ko": "문",
+      "emoji": "🚪",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Close the door, please.",
+        "ko": "문을 닫아 주세요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-window",
+      "en": "window",
+      "ko": "창문",
+      "emoji": "🪟",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Open the window.",
+        "ko": "창문을 열어요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1",
+        "phonics:oa-ow"
+      ]
+    },
+    {
+      "id": "w-table",
+      "en": "table",
+      "ko": "식탁, 탁자",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The cups are on the table.",
+        "ko": "컵이 식탁 위에 있어요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-sofa",
+      "en": "sofa",
+      "ko": "소파",
+      "emoji": "🛋️",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Dad naps on the sofa.",
+        "ko": "아빠가 소파에서 낮잠을 주무세요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-lamp",
+      "en": "lamp",
+      "ko": "전등, 램프",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Turn on the lamp.",
+        "ko": "전등을 켜요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-kitchen",
+      "en": "kitchen",
+      "ko": "부엌",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Mom is in the kitchen.",
+        "ko": "엄마는 부엌에 계세요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-bathroom",
+      "en": "bathroom",
+      "ko": "화장실, 욕실",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Where is the bathroom?",
+        "ko": "화장실이 어디예요?"
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-bedroom",
+      "en": "bedroom",
+      "ko": "침실",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "My bedroom has a big window.",
+        "ko": "내 침실에는 큰 창문이 있어요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-tv",
+      "en": "TV",
+      "ko": "텔레비전",
+      "emoji": "📺",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "We watch TV after dinner.",
+        "ko": "우리는 저녁 먹고 텔레비전을 봐요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-phone",
+      "en": "phone",
+      "ko": "전화기",
+      "emoji": "📱",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Mom's phone is ringing.",
+        "ko": "엄마 전화기가 울려요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1",
+        "phonics:wh-ph"
+      ]
+    },
+    {
+      "id": "w-cup",
+      "en": "cup",
+      "ko": "컵",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Fill the cup with water.",
+        "ko": "컵에 물을 채워요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1",
+        "phonics:short-u"
+      ]
+    },
+    {
+      "id": "w-spoon",
+      "en": "spoon",
+      "ko": "숟가락",
+      "emoji": "🥄",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I eat soup with a spoon.",
+        "ko": "나는 숟가락으로 수프를 먹어요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-fork",
+      "en": "fork",
+      "ko": "포크",
+      "emoji": "🍴",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Use a fork for the cake.",
+        "ko": "케이크는 포크로 먹어요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1",
+        "phonics:or"
+      ]
+    },
+    {
+      "id": "w-key",
+      "en": "key",
+      "ko": "열쇠",
+      "emoji": "🔑",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I can't find my key.",
+        "ko": "열쇠를 못 찾겠어요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-box",
+      "en": "box",
+      "ko": "상자",
+      "emoji": "📦",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The toys are in the box.",
+        "ko": "장난감이 상자 안에 있어요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1",
+        "phonics:short-o"
+      ]
+    },
+    {
+      "id": "w-garden",
+      "en": "garden",
+      "ko": "정원",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "We grow tomatoes in the garden.",
+        "ko": "우리는 정원에서 토마토를 길러요."
+      },
+      "tags": [
+        "theme:house",
+        "cefr:Pre-A1"
+      ]
+    }
+  ]
+}

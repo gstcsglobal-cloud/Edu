@@ -1,0 +1,186 @@
+{
+ "id": "g-can",
+ "world": 6,
+ "level": 6,
+ "title": "할 수 있어 · 해도 돼 — can",
+ "explainKo": [
+  "can 은 «~할 수 있다»(능력)와 «~해도 된다»(허락)를 나타내요.",
+  "can 뒤에는 언제나 동사 원래 모양이 와요. 주어가 he, she 여도 can 의 모양은 바뀌지 않아요: She can swim.",
+  "못 하면 can't(= cannot), 물을 때는 Can 을 맨 앞으로: Can you ski?"
+ ],
+ "examples": [
+  {
+   "en": "I can ride a bike.",
+   "ko": "나는 자전거를 탈 수 있어."
+  },
+  {
+   "en": "My cat can jump high.",
+   "ko": "우리 고양이는 높이 뛸 수 있어."
+  },
+  {
+   "en": "Penguins can't fly.",
+   "ko": "펭귄은 날 수 없어."
+  },
+  {
+   "en": "She can speak English and Korean.",
+   "ko": "그녀는 영어와 한국어를 할 수 있어."
+  },
+  {
+   "en": "Can you play the guitar? — No, I can't.",
+   "ko": "기타 칠 수 있니? — 아니, 못 쳐."
+  },
+  {
+   "en": "Can I use your crayons? — Sure.",
+   "ko": "네 크레용 써도 돼? — 그럼."
+  },
+  {
+   "en": "You can sit here.",
+   "ko": "여기 앉아도 돼."
+  },
+  {
+   "en": "We can't play outside. It's raining.",
+   "ko": "우리는 밖에서 못 놀아. 비가 오거든."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "He cans swim.",
+   "right": "He can swim.",
+   "ko": "can 은 주어가 he 여도 cans 가 되지 않아요."
+  },
+  {
+   "wrong": "She can sings well.",
+   "right": "She can sing well.",
+   "ko": "can 뒤에는 동사 원래 모양."
+  },
+  {
+   "wrong": "I can to cook.",
+   "right": "I can cook.",
+   "ko": "can 뒤에 to 를 붙이지 않아요."
+  },
+  {
+   "wrong": "Do you can dance?",
+   "right": "Can you dance?",
+   "ko": "물을 때는 Can 을 앞으로 보내요."
+  }
+ ],
+ "check": [
+  {
+   "kind": "blank",
+   "en": "My grandpa can ___ the piano.",
+   "ko": "우리 할아버지는 피아노를 치실 수 있어.",
+   "options": [
+    "play",
+    "plays",
+    "playing",
+    "to play"
+   ],
+   "answer": 0,
+   "why": "can 뒤에는 동사 원래 모양."
+  },
+  {
+   "kind": "blank",
+   "en": "Fish ___ walk.",
+   "ko": "물고기는 걸을 수 없어.",
+   "options": [
+    "can",
+    "aren't",
+    "can't",
+    "don't can"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "choice",
+   "q": "Which sentence is correct?",
+   "qKo": "바른 문장은?",
+   "options": [
+    "She cans speak Chinese.",
+    "She can speak Chinese.",
+    "She can to speak Chinese.",
+    "She can speaks Chinese."
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "choice",
+   "q": "A: Can your brother swim?  B: ___",
+   "qKo": "«네 남동생은 수영할 수 있니?»에 알맞은 대답은?",
+   "options": [
+    "Yes, he does.",
+    "Yes, he can.",
+    "Yes, he is.",
+    "Yes, he cans."
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "choice",
+   "q": "'Can I go to the bathroom?' — What does 'can' mean here?",
+   "qKo": "이 문장에서 can 의 뜻은?",
+   "options": [
+    "~할 수 있다 (능력)",
+    "~해도 된다 (허락)",
+    "~해야 한다 (의무)",
+    "~할 것이다 (미래)"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "order",
+   "ko": "나는 높이 점프할 수 있어.",
+   "tokens": [
+    "can",
+    "high.",
+    "jump",
+    "I"
+   ],
+   "answer": "I can jump high."
+  },
+  {
+   "kind": "order",
+   "ko": "너 팬케이크 만들 수 있어?",
+   "tokens": [
+    "Can",
+    "make",
+    "pancakes?",
+    "you"
+   ],
+   "answer": "Can you make pancakes?"
+  },
+  {
+   "kind": "order",
+   "ko": "우리 형은 스키를 못 타.",
+   "tokens": [
+    "ski.",
+    "My",
+    "brother",
+    "can't"
+   ],
+   "answer": "My brother can't ski."
+  },
+  {
+   "kind": "listen",
+   "say": "I can't hear you.",
+   "options": [
+    "I can't hear you.",
+    "I can't see you.",
+    "I can hear you.",
+    "I can't help you."
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "blank",
+   "en": "___ I borrow your umbrella?",
+   "ko": "우산 좀 빌려도 될까?",
+   "options": [
+    "Am",
+    "Do",
+    "Is",
+    "Can"
+   ],
+   "answer": 3
+  }
+ ]
+}

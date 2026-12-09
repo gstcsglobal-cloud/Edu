@@ -1,0 +1,553 @@
+{
+  "pack": "l2-phonics-short",
+  "title": "파닉스 단어 — 단모음",
+  "world": 2,
+  "level": 2,
+  "words": [
+    {
+      "id": "w-bat",
+      "en": "bat",
+      "ko": "박쥐",
+      "emoji": "🦇",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The bat sleeps in the day.",
+        "ko": "박쥐는 낮에 자요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-a"
+      ]
+    },
+    {
+      "id": "w-fan",
+      "en": "fan",
+      "ko": "선풍기",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Turn on the fan. It is hot.",
+        "ko": "선풍기를 켜요. 더워요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-a"
+      ]
+    },
+    {
+      "id": "w-man",
+      "en": "man",
+      "ko": "남자, 아저씨",
+      "emoji": "👨",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The man has a dog.",
+        "ko": "그 아저씨는 개가 있어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-a"
+      ]
+    },
+    {
+      "id": "w-van",
+      "en": "van",
+      "ko": "승합차",
+      "emoji": "🚐",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "We go to the beach in a van.",
+        "ko": "우리는 승합차를 타고 해변에 가요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-a"
+      ]
+    },
+    {
+      "id": "w-jam",
+      "en": "jam",
+      "ko": "잼",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I like strawberry jam.",
+        "ko": "나는 딸기잼을 좋아해요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-a"
+      ]
+    },
+    {
+      "id": "w-pan",
+      "en": "pan",
+      "ko": "프라이팬",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Dad cooks eggs in a pan.",
+        "ko": "아빠가 프라이팬에 달걀을 요리해요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-a"
+      ]
+    },
+    {
+      "id": "w-net",
+      "en": "net",
+      "ko": "그물",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Jun has a bug net.",
+        "ko": "준은 곤충 채집망이 있어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-e"
+      ]
+    },
+    {
+      "id": "w-jet",
+      "en": "jet",
+      "ko": "제트기",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "A jet flies fast.",
+        "ko": "제트기는 빨리 날아요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-e"
+      ]
+    },
+    {
+      "id": "w-web",
+      "en": "web",
+      "ko": "거미줄",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "A spider makes a web.",
+        "ko": "거미가 거미줄을 만들어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-e"
+      ]
+    },
+    {
+      "id": "w-wet",
+      "en": "wet",
+      "ko": "젖은",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "My socks are wet.",
+        "ko": "내 양말이 젖었어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-e"
+      ]
+    },
+    {
+      "id": "w-pet",
+      "en": "pet",
+      "ko": "반려동물",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Do you have a pet?",
+        "ko": "너는 반려동물이 있니?"
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-e"
+      ]
+    },
+    {
+      "id": "w-wig",
+      "en": "wig",
+      "ko": "가발",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Dad wears a funny wig.",
+        "ko": "아빠가 웃긴 가발을 썼어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-i"
+      ]
+    },
+    {
+      "id": "w-lip",
+      "en": "lip",
+      "ko": "입술",
+      "emoji": "👄",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "My lips are dry.",
+        "ko": "입술이 말랐어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-i"
+      ]
+    },
+    {
+      "id": "w-zip",
+      "en": "zip",
+      "ko": "지퍼를 잠그다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Zip up your coat.",
+        "ko": "코트 지퍼를 올려요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-i"
+      ]
+    },
+    {
+      "id": "w-pin",
+      "en": "pin",
+      "ko": "핀",
+      "emoji": "📌",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Put the pin on the map.",
+        "ko": "지도에 핀을 꽂아요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-i"
+      ]
+    },
+    {
+      "id": "w-fin",
+      "en": "fin",
+      "ko": "지느러미",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "A fish has fins.",
+        "ko": "물고기는 지느러미가 있어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-i"
+      ]
+    },
+    {
+      "id": "w-mix",
+      "en": "mix",
+      "ko": "섞다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Mix the red and the blue.",
+        "ko": "빨간색과 파란색을 섞어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-i"
+      ]
+    },
+    {
+      "id": "w-log",
+      "en": "log",
+      "ko": "통나무",
+      "emoji": "🪵",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The frog sits on a log.",
+        "ko": "개구리가 통나무 위에 앉아 있어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-o"
+      ]
+    },
+    {
+      "id": "w-fog",
+      "en": "fog",
+      "ko": "안개",
+      "emoji": "🌫️",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I can't see in the fog.",
+        "ko": "안개 때문에 앞이 안 보여요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-o"
+      ]
+    },
+    {
+      "id": "w-pot",
+      "en": "pot",
+      "ko": "냄비",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The soup is in the pot.",
+        "ko": "수프가 냄비에 있어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-o"
+      ]
+    },
+    {
+      "id": "w-mop",
+      "en": "mop",
+      "ko": "대걸레",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Mom cleans the floor with a mop.",
+        "ko": "엄마가 대걸레로 바닥을 닦아요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-o"
+      ]
+    },
+    {
+      "id": "w-top",
+      "en": "top",
+      "ko": "꼭대기",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The cat is on top of the box.",
+        "ko": "고양이가 상자 위에 올라가 있어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-o"
+      ]
+    },
+    {
+      "id": "w-hop",
+      "en": "hop",
+      "ko": "깡충 뛰다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Rabbits hop.",
+        "ko": "토끼는 깡충깡충 뛰어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-o"
+      ]
+    },
+    {
+      "id": "w-bug",
+      "en": "bug",
+      "ko": "벌레",
+      "emoji": "🐛",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "A little bug is on the leaf.",
+        "ko": "작은 벌레가 나뭇잎 위에 있어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-u"
+      ]
+    },
+    {
+      "id": "w-rug",
+      "en": "rug",
+      "ko": "깔개",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The dog sleeps on the rug.",
+        "ko": "개가 깔개 위에서 자요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-u"
+      ]
+    },
+    {
+      "id": "w-mug",
+      "en": "mug",
+      "ko": "머그컵",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Dad drinks tea from a mug.",
+        "ko": "아빠는 머그컵으로 차를 마셔요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-u"
+      ]
+    },
+    {
+      "id": "w-hug",
+      "en": "hug",
+      "ko": "안다, 포옹하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "I hug my mom.",
+        "ko": "나는 엄마를 안아요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-u"
+      ]
+    },
+    {
+      "id": "w-bus",
+      "en": "bus",
+      "ko": "버스",
+      "emoji": "🚌",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I take the bus to school.",
+        "ko": "나는 버스를 타고 학교에 가요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-u"
+      ]
+    },
+    {
+      "id": "w-pup",
+      "en": "pup",
+      "ko": "강아지",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The pup is so cute.",
+        "ko": "강아지가 정말 귀여워요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-u"
+      ]
+    },
+    {
+      "id": "w-nut",
+      "en": "nut",
+      "ko": "견과, 땅콩",
+      "emoji": "🥜",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The squirrel eats a nut.",
+        "ko": "다람쥐가 견과를 먹어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-u"
+      ]
+    },
+    {
+      "id": "w-tub",
+      "en": "tub",
+      "ko": "욕조",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The duck toy is in the tub.",
+        "ko": "오리 장난감이 욕조 안에 있어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-u"
+      ]
+    },
+    {
+      "id": "w-cut",
+      "en": "cut",
+      "ko": "자르다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Cut the paper in half.",
+        "ko": "종이를 반으로 잘라요."
+      },
+      "tags": [
+        "sight",
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:short-u"
+      ]
+    }
+  ]
+}

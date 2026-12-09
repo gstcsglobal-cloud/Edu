@@ -1,0 +1,456 @@
+{
+  "pack": "l5-nature",
+  "title": "자연과 계절",
+  "world": 5,
+  "level": 5,
+  "words": [
+    {
+      "id": "w-season",
+      "en": "season",
+      "ko": "계절",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Which season do you like best?",
+        "ko": "너는 어느 계절이 제일 좋아?"
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-mountain",
+      "en": "mountain",
+      "ko": "산",
+      "emoji": "⛰️",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "We climbed the mountain with Dad.",
+        "ko": "우리는 아빠와 함께 산에 올랐다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-river",
+      "en": "river",
+      "ko": "강",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Ducks swim in the river.",
+        "ko": "오리들이 강에서 헤엄친다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-ocean",
+      "en": "ocean",
+      "ko": "대양, 바다",
+      "emoji": "🌊",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Whales live in the ocean.",
+        "ko": "고래는 바다에 산다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-island",
+      "en": "island",
+      "ko": "섬",
+      "emoji": "🏝️",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Jeju is a beautiful island.",
+        "ko": "제주는 아름다운 섬이다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-forest",
+      "en": "forest",
+      "ko": "숲",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Many animals live in the forest.",
+        "ko": "숲에는 많은 동물이 산다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-desert",
+      "en": "desert",
+      "ko": "사막",
+      "emoji": "🏜️",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "It rarely rains in the desert.",
+        "ko": "사막에는 비가 거의 오지 않는다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-valley",
+      "en": "valley",
+      "ko": "골짜기, 계곡",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "A small river runs through the valley.",
+        "ko": "작은 강이 골짜기 사이로 흐른다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-hill",
+      "en": "hill",
+      "ko": "언덕",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "We rolled down the grassy hill.",
+        "ko": "우리는 풀이 난 언덕을 굴러 내려왔다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-waterfall",
+      "en": "waterfall",
+      "ko": "폭포",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "The waterfall is loud and cool.",
+        "ko": "폭포는 소리가 크고 시원하다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-sunrise",
+      "en": "sunrise",
+      "ko": "일출, 해돋이",
+      "emoji": "🌅",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "We got up early to see the sunrise.",
+        "ko": "우리는 해돋이를 보려고 일찍 일어났다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-sunset",
+      "en": "sunset",
+      "ko": "일몰, 해넘이",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "The sky is orange at sunset.",
+        "ko": "해 질 녘에는 하늘이 주황색이다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-rock",
+      "en": "rock",
+      "ko": "바위, 돌",
+      "emoji": "🪨",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Leo sat on a big rock.",
+        "ko": "레오는 큰 바위 위에 앉았다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-sand",
+      "en": "sand",
+      "ko": "모래",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "The sand is warm under my feet.",
+        "ko": "발밑의 모래가 따뜻하다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-wave",
+      "en": "wave",
+      "ko": "파도; 손을 흔들다",
+      "emoji": "🌊",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "The waves are big today.",
+        "ko": "오늘은 파도가 크다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-earth",
+      "en": "earth",
+      "ko": "지구",
+      "emoji": "🌍",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "We must take care of the Earth.",
+        "ko": "우리는 지구를 아껴야 한다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-nature",
+      "en": "nature",
+      "ko": "자연",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "I like to walk in nature.",
+        "ko": "나는 자연 속을 걷는 것을 좋아한다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-thunder",
+      "en": "thunder",
+      "ko": "천둥",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "We heard thunder far away.",
+        "ko": "멀리서 천둥소리가 들렸다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-temperature",
+      "en": "temperature",
+      "ko": "온도, 기온",
+      "emoji": "🌡️",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "The temperature is 25 degrees today.",
+        "ko": "오늘 기온은 25도다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-plant",
+      "en": "plant",
+      "ko": "심다; 식물",
+      "emoji": "🌱",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Let's plant a tree in the yard.",
+        "ko": "마당에 나무를 심자."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-recycle",
+      "en": "recycle",
+      "ko": "재활용하다",
+      "emoji": "♻️",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "We recycle cans and bottles.",
+        "ko": "우리는 캔과 병을 재활용한다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-volcano",
+      "en": "volcano",
+      "ko": "화산",
+      "emoji": "🌋",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Hallasan is an old volcano.",
+        "ko": "한라산은 오래된 화산이다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-cave",
+      "en": "cave",
+      "ko": "동굴",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Bats sleep in the cave during the day.",
+        "ko": "박쥐는 낮에 동굴에서 잔다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-pond",
+      "en": "pond",
+      "ko": "연못",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Frogs live in the pond.",
+        "ko": "개구리들이 연못에 산다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-field",
+      "en": "field",
+      "ko": "들판; 분야",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Cows are eating grass in the field.",
+        "ko": "소들이 들판에서 풀을 뜯고 있다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-planet",
+      "en": "planet",
+      "ko": "행성",
+      "emoji": "🪐",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Mars is called the red planet.",
+        "ko": "화성은 붉은 행성이라고 불린다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-environment",
+      "en": "environment",
+      "ko": "환경",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Let's protect the environment.",
+        "ko": "환경을 보호하자."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-pollution",
+      "en": "pollution",
+      "ko": "오염",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Cars cause air pollution.",
+        "ko": "자동차는 대기 오염을 일으킨다."
+      },
+      "tags": [
+        "theme:nature",
+        "cefr:A1"
+      ]
+    }
+  ]
+}

@@ -20,9 +20,20 @@ jobs:
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            english/package-lock.json
       - run: npm ci
       - run: npx vitest run
       - run: npm run build
+      # 영어 모험(english/) — 따로 설치·검사·빌드하는 독립 앱. /Edu/english/ 에 얹는다. 검사가 붉으면 둘 다 배포하지 않는다.
+      - run: npm ci
+        working-directory: english
+      - run: npx vitest run
+        working-directory: english
+      - run: npm run build
+        working-directory: english
+      - run: cp -r english/dist dist/english
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

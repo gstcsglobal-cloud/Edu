@@ -1,0 +1,192 @@
+{
+  "id": "sharing-snacks",
+  "level": 4,
+  "world": 5,
+  "title": "Jun Shares His Cookies",
+  "titleKo": "쿠키를 나누는 준",
+  "emoji": "🍪",
+  "mode": "picture",
+  "pages": [
+    {
+      "en": "Jun has six cookies in his lunch box.",
+      "ko": "준의 도시락에는 쿠키가 여섯 개 있어요.",
+      "emoji": "🍪"
+    },
+    {
+      "en": "Sora says, \"Your cookies look yummy!\" Jun gives her one. Now he has five cookies.",
+      "ko": "소라가 말해요. \"쿠키 맛있겠다!\" 준이 하나를 줘요. 이제 쿠키가 다섯 개예요.",
+      "emoji": "😋"
+    },
+    {
+      "en": "Leo's tummy rumbles. Jun gives him one. Now he has four cookies.",
+      "ko": "레오의 배에서 꼬르륵 소리가 나요. 준이 하나를 줘요. 이제 쿠키가 네 개예요.",
+      "emoji": "🍪"
+    },
+    {
+      "en": "Mina drops her muffin. Oops! Jun gives her one. Now he has three cookies.",
+      "ko": "미나가 머핀을 떨어뜨려요. 앗! 준이 하나를 줘요. 이제 쿠키가 세 개예요.",
+      "emoji": "🧁"
+    },
+    {
+      "en": "Ben has no snack today. Jun gives him one. Now he has two cookies.",
+      "ko": "벤은 오늘 간식이 없어요. 준이 하나를 줘요. 이제 쿠키가 두 개예요.",
+      "emoji": "🍪"
+    },
+    {
+      "en": "Jun looks at his two cookies. \"Hmm. Not many left,\" he thinks.",
+      "ko": "준이 쿠키 두 개를 바라봐요. \"음. 별로 안 남았네.\" 준이 생각해요.",
+      "emoji": "🤔"
+    },
+    {
+      "en": "Then Sora opens her bag. \"Here, Jun! Have some of my grapes.\"",
+      "ko": "그때 소라가 가방을 열어요. \"자, 준! 내 포도 좀 먹어.\"",
+      "emoji": "🍇"
+    },
+    {
+      "en": "Leo shares his crackers. Mina shares her banana. Ben shares a funny joke!",
+      "ko": "레오는 크래커를 나눠 줘요. 미나는 바나나를 나눠 줘요. 벤은 재미있는 농담을 나눠 줘요!",
+      "emoji": "🍌"
+    },
+    {
+      "en": "Now there is a big snack party in front of Jun!",
+      "ko": "이제 준 앞에서 커다란 간식 파티가 열렸어요!",
+      "emoji": "🎉"
+    },
+    {
+      "en": "\"Sharing is more fun than eating alone,\" says Jun. Everyone laughs.",
+      "ko": "\"혼자 먹는 것보다 나눠 먹는 게 더 재미있어.\" 준이 말해요. 모두 웃어요.",
+      "emoji": "😄",
+      "end": true
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "choice",
+      "q": "How many cookies does Jun have at the start?",
+      "qKo": "처음에 준은 쿠키가 몇 개 있나요?",
+      "options": [
+        "four",
+        "six",
+        "ten"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": "How many cookies does Jun give away?",
+      "qKo": "준은 쿠키를 몇 개 나눠 주나요?",
+      "options": [
+        "two",
+        "four",
+        "six"
+      ],
+      "answer": 1,
+      "why": "6개에서 2개가 남았으니 4개를 나눠 줬어요."
+    },
+    {
+      "kind": "blank",
+      "en": "Mina ___ her muffin.",
+      "ko": "미나가 머핀을 떨어뜨려요.",
+      "options": [
+        "eats",
+        "drops",
+        "makes"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": "What does Sora share with Jun?",
+      "qKo": "소라는 준에게 무엇을 나눠 주나요?",
+      "options": [
+        "grapes",
+        "cheese",
+        "crackers"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": "What does Ben share?",
+      "qKo": "벤은 무엇을 나눠 주나요?",
+      "options": [
+        "a cookie",
+        "juice",
+        "a funny joke"
+      ],
+      "answer": 2
+    },
+    {
+      "kind": "order",
+      "ko": "혼자 먹는 것보다 나눠 먹는 게 더 재미있어.",
+      "tokens": [
+        "Sharing",
+        "is",
+        "more",
+        "fun",
+        "than",
+        "eating",
+        "alone."
+      ],
+      "answer": "Sharing is more fun than eating alone."
+    }
+  ],
+  "words": [
+    "cookie",
+    "share",
+    "six",
+    "snack",
+    "drop",
+    "grapes",
+    "banana",
+    "joke",
+    "alone"
+  ],
+  "vocab": [
+    {
+      "en": "cookie",
+      "ko": "쿠키",
+      "emoji": "🍪"
+    },
+    {
+      "en": "share",
+      "ko": "나누다",
+      "emoji": "🤝"
+    },
+    {
+      "en": "six",
+      "ko": "여섯",
+      "emoji": "6️⃣"
+    },
+    {
+      "en": "snack",
+      "ko": "간식",
+      "emoji": "🍿"
+    },
+    {
+      "en": "drop",
+      "ko": "떨어뜨리다",
+      "emoji": ""
+    },
+    {
+      "en": "grapes",
+      "ko": "포도",
+      "emoji": "🍇"
+    },
+    {
+      "en": "banana",
+      "ko": "바나나",
+      "emoji": "🍌"
+    },
+    {
+      "en": "joke",
+      "ko": "농담",
+      "emoji": "😂"
+    },
+    {
+      "en": "alone",
+      "ko": "혼자",
+      "emoji": ""
+    }
+  ]
+}

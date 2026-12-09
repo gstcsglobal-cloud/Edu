@@ -1,0 +1,219 @@
+{
+  "pack": "l3-places",
+  "title": "장소와 동네",
+  "world": 3,
+  "level": 3,
+  "words": [
+    {
+      "id": "w-park",
+      "en": "park",
+      "ko": "공원",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "We play in the park.",
+        "ko": "우리는 공원에서 놀아요."
+      },
+      "tags": [
+        "theme:place",
+        "cefr:A1",
+        "phonics:ar"
+      ]
+    },
+    {
+      "id": "w-zoo",
+      "en": "zoo",
+      "ko": "동물원",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "We see lions at the zoo.",
+        "ko": "우리는 동물원에서 사자를 봐요."
+      },
+      "tags": [
+        "theme:place",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-store",
+      "en": "store",
+      "ko": "가게, 상점",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "Let's buy milk at the store.",
+        "ko": "가게에서 우유를 사자."
+      },
+      "tags": [
+        "theme:place",
+        "cefr:A1",
+        "phonics:or"
+      ]
+    },
+    {
+      "id": "w-farm",
+      "en": "farm",
+      "ko": "농장",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "Cows live on the farm.",
+        "ko": "소들은 농장에 살아요."
+      },
+      "tags": [
+        "theme:place",
+        "cefr:A1",
+        "phonics:ar"
+      ]
+    },
+    {
+      "id": "w-library",
+      "en": "library",
+      "ko": "도서관",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "It is quiet in the library.",
+        "ko": "도서관은 조용해요."
+      },
+      "tags": [
+        "theme:place",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-hospital",
+      "en": "hospital",
+      "ko": "병원",
+      "emoji": "🏥",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "The doctor works at a hospital.",
+        "ko": "의사 선생님은 병원에서 일하세요."
+      },
+      "tags": [
+        "theme:place",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-beach",
+      "en": "beach",
+      "ko": "해변",
+      "emoji": "🏖️",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "We build a sand castle at the beach.",
+        "ko": "우리는 해변에서 모래성을 쌓아요."
+      },
+      "tags": [
+        "theme:place",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-restaurant",
+      "en": "restaurant",
+      "ko": "식당",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "We eat at a restaurant.",
+        "ko": "우리는 식당에서 밥을 먹어요."
+      },
+      "tags": [
+        "theme:place",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-playground",
+      "en": "playground",
+      "ko": "놀이터",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "The slide is in the playground.",
+        "ko": "미끄럼틀은 놀이터에 있어요."
+      },
+      "tags": [
+        "theme:place",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-museum",
+      "en": "museum",
+      "ko": "박물관",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "We see old things at the museum.",
+        "ko": "우리는 박물관에서 오래된 물건을 봐요."
+      },
+      "tags": [
+        "theme:place",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-city",
+      "en": "city",
+      "ko": "도시",
+      "emoji": "🏙️",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "Seoul is a big city.",
+        "ko": "서울은 큰 도시예요."
+      },
+      "tags": [
+        "theme:place",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-town",
+      "en": "town",
+      "ko": "마을",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "I live in a small town.",
+        "ko": "나는 작은 마을에 살아요."
+      },
+      "tags": [
+        "theme:place",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-doctor",
+      "en": "doctor",
+      "ko": "의사",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "The doctor is kind.",
+        "ko": "의사 선생님은 친절하세요."
+      },
+      "tags": [
+        "theme:place",
+        "cefr:A1"
+      ]
+    }
+  ]
+}

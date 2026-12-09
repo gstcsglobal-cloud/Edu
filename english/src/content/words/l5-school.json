@@ -1,0 +1,447 @@
+{
+  "pack": "l5-school",
+  "title": "과목과 학교생활",
+  "world": 5,
+  "level": 5,
+  "words": [
+    {
+      "id": "w-subject",
+      "en": "subject",
+      "ko": "과목",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "What's your favorite subject?",
+        "ko": "네가 제일 좋아하는 과목은 뭐야?"
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-science",
+      "en": "science",
+      "ko": "과학",
+      "emoji": "🔬",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "We did an experiment in science class.",
+        "ko": "우리는 과학 시간에 실험을 했다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1",
+        "subject"
+      ]
+    },
+    {
+      "id": "w-history",
+      "en": "history",
+      "ko": "역사",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Leo likes history and old stories.",
+        "ko": "레오는 역사와 옛날이야기를 좋아한다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1",
+        "subject"
+      ]
+    },
+    {
+      "id": "w-social-studies",
+      "en": "social studies",
+      "ko": "사회(과목)",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "We learn about maps in social studies.",
+        "ko": "우리는 사회 시간에 지도에 대해 배운다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1",
+        "subject"
+      ]
+    },
+    {
+      "id": "w-pe",
+      "en": "PE",
+      "ko": "체육",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "We play dodgeball in PE.",
+        "ko": "우리는 체육 시간에 피구를 한다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1",
+        "subject"
+      ]
+    },
+    {
+      "id": "w-korean",
+      "en": "Korean",
+      "ko": "국어; 한국어; 한국의",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "We read poems in Korean class.",
+        "ko": "우리는 국어 시간에 시를 읽는다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1",
+        "subject"
+      ]
+    },
+    {
+      "id": "w-coding",
+      "en": "coding",
+      "ko": "코딩",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "In coding class, I made a robot move.",
+        "ko": "코딩 시간에 나는 로봇을 움직이게 했다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1",
+        "subject"
+      ]
+    },
+    {
+      "id": "w-homework",
+      "en": "homework",
+      "ko": "숙제",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "I finished my homework before dinner.",
+        "ko": "나는 저녁 먹기 전에 숙제를 끝냈다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-test",
+      "en": "test",
+      "ko": "시험, 테스트",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "We have a spelling test tomorrow.",
+        "ko": "내일 받아쓰기 시험이 있다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-grade",
+      "en": "grade",
+      "ko": "학년; 성적",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Mina is in the sixth grade.",
+        "ko": "미나는 6학년이다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-lesson",
+      "en": "lesson",
+      "ko": "수업, 교훈",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Today's lesson is about plants.",
+        "ko": "오늘 수업은 식물에 관한 것이다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-project",
+      "en": "project",
+      "ko": "프로젝트, 과제",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Our group project is about the moon.",
+        "ko": "우리 모둠 과제는 달에 관한 것이다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-report",
+      "en": "report",
+      "ko": "보고서",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Yuna wrote a report about whales.",
+        "ko": "유나는 고래에 관한 보고서를 썼다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-club",
+      "en": "club",
+      "ko": "동아리, 클럽",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "I joined the science club.",
+        "ko": "나는 과학 동아리에 가입했다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-classmate",
+      "en": "classmate",
+      "ko": "반 친구",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "My classmates are kind.",
+        "ko": "우리 반 친구들은 친절하다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-principal",
+      "en": "principal",
+      "ko": "교장 선생님",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "The principal spoke at the assembly.",
+        "ko": "교장 선생님이 조회에서 말씀하셨다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-cafeteria",
+      "en": "cafeteria",
+      "ko": "급식실, 구내식당",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "We eat lunch in the cafeteria.",
+        "ko": "우리는 급식실에서 점심을 먹는다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-gym",
+      "en": "gym",
+      "ko": "체육관",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "It's raining, so PE is in the gym.",
+        "ko": "비가 와서 체육은 체육관에서 한다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-schedule",
+      "en": "schedule",
+      "ko": "일정, 시간표",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Check the schedule for next week.",
+        "ko": "다음 주 시간표를 확인해라."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-dictionary",
+      "en": "dictionary",
+      "ko": "사전",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Look up the word in the dictionary.",
+        "ko": "그 단어를 사전에서 찾아봐."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-textbook",
+      "en": "textbook",
+      "ko": "교과서",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Open your textbook to page 12.",
+        "ko": "교과서 12쪽을 펴세요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-question",
+      "en": "question",
+      "ko": "질문, 문제",
+      "emoji": "❓",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Can I ask a question?",
+        "ko": "질문해도 돼요?"
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-answer",
+      "en": "answer",
+      "ko": "대답; 답하다",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Write your answer on the board.",
+        "ko": "답을 칠판에 쓰세요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-study",
+      "en": "study",
+      "ko": "공부하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Theo studies English every day.",
+        "ko": "테오는 매일 영어를 공부한다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-learn",
+      "en": "learn",
+      "ko": "배우다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "We learn new words every week.",
+        "ko": "우리는 매주 새 단어를 배운다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-teach",
+      "en": "teach",
+      "ko": "가르치다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Mr. Park teaches us music.",
+        "ko": "박 선생님은 우리에게 음악을 가르치신다."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1",
+        "past:taught"
+      ]
+    },
+    {
+      "id": "w-explain",
+      "en": "explain",
+      "ko": "설명하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Can you explain this again?",
+        "ko": "이거 다시 설명해 줄 수 있어?"
+      },
+      "tags": [
+        "theme:school",
+        "cefr:A1"
+      ]
+    }
+  ]
+}

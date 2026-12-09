@@ -1,0 +1,247 @@
+{
+  "id": "underwater-kingdom",
+  "level": 5,
+  "world": 5,
+  "title": "The Pearl of Coral Kingdom",
+  "titleKo": "산호 왕국의 진주",
+  "emoji": "🐚",
+  "mode": "branch",
+  "pages": [
+    {
+      "en": "Mina is swimming near the beach when a small, shiny fish speaks to her. \"Please help! Our kingdom needs you.\"",
+      "ko": "미나가 바닷가 근처에서 헤엄치고 있는데, 작고 반짝이는 물고기가 말을 걸어요. \"제발 도와줘! 우리 왕국에 네가 필요해.\"",
+      "emoji": "🐠"
+    },
+    {
+      "en": "The fish gives Mina a magic bubble helmet. Now she can breathe under the sea! Together they swim down to Coral Kingdom.",
+      "ko": "물고기가 미나에게 마법 거품 헬멧을 줘요. 이제 바닷속에서도 숨을 쉴 수 있어요! 둘은 함께 산호 왕국으로 헤엄쳐 내려가요.",
+      "emoji": "🌊"
+    },
+    {
+      "en": "Queen Octavia, a kind octopus, explains. \"The Big Pearl gives our kingdom its light. But it rolled away, and now the sea is getting dark.\"",
+      "ko": "친절한 문어 옥타비아 여왕이 설명해요. \"큰 진주가 우리 왕국을 밝혀 준단다. 그런데 진주가 굴러가 버려서 바다가 점점 어두워지고 있어.\"",
+      "emoji": "🐙",
+      "choices": [
+        {
+          "en": "Search the little cave",
+          "ko": "작은 동굴을 찾아본다",
+          "goto": 3
+        },
+        {
+          "en": "Ask the sea turtles for help",
+          "ko": "바다거북들에게 도움을 청한다",
+          "goto": 9
+        }
+      ]
+    },
+    {
+      "en": "The cave is dim, but Mina's helmet glows softly. Tiny lantern fish swim around her like little stars.",
+      "ko": "동굴은 어둑하지만, 미나의 헬멧이 은은하게 빛나요. 작은 등불 물고기들이 꼬마 별처럼 미나 주위를 헤엄쳐요.",
+      "emoji": "✨"
+    },
+    {
+      "en": "At the back of the cave, a shy crab is holding the pearl. \"It was so pretty,\" says the crab. \"I just wanted to look at it.\"",
+      "ko": "동굴 안쪽에서 수줍은 게가 진주를 안고 있어요. \"너무 예뻐서.\" 게가 말해요. \"그냥 보고 싶었어.\"",
+      "emoji": "🦀",
+      "choices": [
+        {
+          "en": "Invite the crab to the palace",
+          "ko": "게를 궁전으로 초대한다",
+          "goto": 5
+        },
+        {
+          "en": "Give the crab a shiny gift",
+          "ko": "게에게 반짝이는 선물을 준다",
+          "goto": 7
+        }
+      ]
+    },
+    {
+      "en": "Mina smiles. \"If you live near the palace, you can see the pearl every day.\" The crab's eyes shine.",
+      "ko": "미나가 웃어요. \"궁전 가까이에 살면 진주를 날마다 볼 수 있어.\" 게의 눈이 반짝여요.",
+      "emoji": "🏰"
+    },
+    {
+      "en": "The crab carries the pearl to the palace himself. Queen Octavia gives him a special job: Pearl Guard. The kingdom shines again!",
+      "ko": "게가 직접 진주를 궁전까지 옮겨요. 옥타비아 여왕은 게에게 특별한 일을 맡겨요. 바로 진주 지킴이예요. 왕국이 다시 환하게 빛나요!",
+      "emoji": "💎",
+      "end": true
+    },
+    {
+      "en": "Mina gives the crab her shiny shell bracelet. The crab loves it and gives back the pearl.",
+      "ko": "미나가 게에게 반짝이는 조개 팔찌를 줘요. 게는 팔찌가 무척 마음에 들어서 진주를 돌려줘요.",
+      "emoji": "🐚"
+    },
+    {
+      "en": "When the pearl is back, the whole kingdom lights up in pink and blue. The crab waves his claw, wearing his new bracelet proudly.",
+      "ko": "진주가 돌아오자 왕국 전체가 분홍빛과 파란빛으로 환해져요. 게는 새 팔찌를 자랑스럽게 차고 집게발을 흔들어요.",
+      "emoji": "🌟",
+      "end": true
+    },
+    {
+      "en": "The old sea turtles have seen everything. \"The pearl rolled down the sea hill,\" says Grandpa Turtle. \"Hold on to my shell!\"",
+      "ko": "나이 많은 바다거북들은 모든 걸 봤어요. \"진주는 바다 언덕 아래로 굴러갔단다.\" 할아버지 거북이 말해요. \"내 등딱지를 꽉 잡으렴!\"",
+      "emoji": "🐢"
+    },
+    {
+      "en": "They glide down, down, down to a field of sea grass. There is the pearl, glowing between two rocks.",
+      "ko": "둘은 아래로, 아래로, 아래로 미끄러지듯 내려가 바다풀 밭에 닿아요. 바위 두 개 사이에서 진주가 빛나고 있어요.",
+      "emoji": "🌿"
+    },
+    {
+      "en": "But the pearl is stuck. Mina pulls and pulls, but it won't move.",
+      "ko": "그런데 진주가 꽉 끼어 있어요. 미나가 당기고 또 당겨도 꼼짝하지 않아요.",
+      "emoji": "😣",
+      "choices": [
+        {
+          "en": "Push together with the turtles",
+          "ko": "거북들과 함께 민다",
+          "goto": 12
+        },
+        {
+          "en": "Dig away the sand",
+          "ko": "모래를 파낸다",
+          "goto": 14
+        }
+      ]
+    },
+    {
+      "en": "Mina and the turtles push together. One, two, three! The pearl pops out.",
+      "ko": "미나와 거북들이 다 같이 밀어요. 하나, 둘, 셋! 진주가 쏙 빠져요.",
+      "emoji": "💪"
+    },
+    {
+      "en": "Back at the palace, everyone cheers. \"Together we are strong,\" says the queen. Mina swims home with a little shell as a thank-you gift.",
+      "ko": "궁전으로 돌아오자 모두 환호해요. \"함께하면 우리는 강하단다.\" 여왕이 말해요. 미나는 감사 선물로 작은 조개를 받아 집으로 헤엄쳐 가요.",
+      "emoji": "🎉",
+      "end": true
+    },
+    {
+      "en": "Mina digs the sand away with her hands. A family of little fish helps, too, flapping their fins.",
+      "ko": "미나가 손으로 모래를 파내요. 작은 물고기 가족도 지느러미를 파닥이며 함께 도와요.",
+      "emoji": "🐟"
+    },
+    {
+      "en": "The pearl rolls free! The fish carry it home in a happy parade. That night, the sea glows, and Mina watches it from the beach.",
+      "ko": "진주가 굴러 나왔어요! 물고기들이 신나는 행진을 하며 진주를 집으로 옮겨요. 그날 밤 바다가 환하게 빛나고, 미나는 바닷가에서 그 모습을 바라봐요.",
+      "emoji": "🌙",
+      "end": true
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "choice",
+      "q": "Who asks Mina for help first?",
+      "qKo": "맨 처음 미나에게 도움을 청한 것은 누구인가요?",
+      "options": [
+        "a small fish",
+        "a crab",
+        "a turtle"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": "What does the magic helmet help Mina do?",
+      "qKo": "마법 헬멧 덕분에 미나는 무엇을 할 수 있나요?",
+      "options": [
+        "fly in the sky",
+        "breathe under the sea",
+        "talk to birds"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": "Who is Queen Octavia?",
+      "qKo": "옥타비아 여왕은 누구인가요?",
+      "options": [
+        "a kind octopus",
+        "a big whale",
+        "a mermaid"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "blank",
+      "en": "The Big Pearl gives the kingdom its ___.",
+      "ko": "큰 진주가 왕국을 밝혀 줘요.",
+      "options": [
+        "light",
+        "food",
+        "water"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "order",
+      "ko": "바다가 점점 어두워지고 있어.",
+      "tokens": [
+        "The",
+        "sea",
+        "is",
+        "getting",
+        "dark."
+      ],
+      "answer": "The sea is getting dark."
+    }
+  ],
+  "words": [
+    "kingdom",
+    "pearl",
+    "queen",
+    "octopus",
+    "breathe",
+    "cave",
+    "crab",
+    "stuck",
+    "glow"
+  ],
+  "vocab": [
+    {
+      "en": "kingdom",
+      "ko": "왕국",
+      "emoji": "🏰"
+    },
+    {
+      "en": "pearl",
+      "ko": "진주",
+      "emoji": ""
+    },
+    {
+      "en": "queen",
+      "ko": "여왕",
+      "emoji": "👑"
+    },
+    {
+      "en": "octopus",
+      "ko": "문어",
+      "emoji": "🐙"
+    },
+    {
+      "en": "breathe",
+      "ko": "숨 쉬다",
+      "emoji": ""
+    },
+    {
+      "en": "cave",
+      "ko": "동굴",
+      "emoji": ""
+    },
+    {
+      "en": "crab",
+      "ko": "게",
+      "emoji": "🦀"
+    },
+    {
+      "en": "stuck",
+      "ko": "꽉 낀, 움직이지 않는",
+      "emoji": ""
+    },
+    {
+      "en": "glow",
+      "ko": "빛나다",
+      "emoji": "✨"
+    }
+  ]
+}

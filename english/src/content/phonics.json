@@ -1,0 +1,953 @@
+{
+  "units": [
+    {
+      "id": "ph-short-a",
+      "title": "짧은 a 소리",
+      "sound": "short a",
+      "graphemes": [
+        "a"
+      ],
+      "level": 2,
+      "words": [
+        "w-cat",
+        "w-hat",
+        "w-bat",
+        "w-map",
+        "w-cap",
+        "w-can",
+        "w-fan",
+        "w-man",
+        "w-van",
+        "w-bag",
+        "w-jam",
+        "w-pan"
+      ],
+      "minimalPairs": [
+        [
+          "w-pan",
+          "w-pen"
+        ],
+        [
+          "w-hat",
+          "w-hot"
+        ],
+        [
+          "w-cap",
+          "w-cup"
+        ]
+      ],
+      "tipKo": "입을 크게 벌리고 «애»처럼 짧게 소리 내요. cat 은 «캣».",
+      "sentences": [
+        {
+          "en": "The cat has a hat.",
+          "ko": "고양이가 모자를 가지고 있어요."
+        },
+        {
+          "en": "A man ran to the van.",
+          "ko": "한 아저씨가 승합차로 달려갔어요."
+        }
+      ]
+    },
+    {
+      "id": "ph-short-e",
+      "title": "짧은 e 소리",
+      "sound": "short e",
+      "graphemes": [
+        "e"
+      ],
+      "level": 2,
+      "words": [
+        "w-hen",
+        "w-pen",
+        "w-ten",
+        "w-bed",
+        "w-red",
+        "w-net",
+        "w-jet",
+        "w-leg",
+        "w-web",
+        "w-wet",
+        "w-egg",
+        "w-pet"
+      ],
+      "minimalPairs": [
+        [
+          "w-pen",
+          "w-pin"
+        ],
+        [
+          "w-net",
+          "w-nut"
+        ],
+        [
+          "w-pet",
+          "w-pot"
+        ]
+      ],
+      "tipKo": "입을 살짝 벌리고 «에»처럼 짧게 소리 내요. bed 는 «베드».",
+      "sentences": [
+        {
+          "en": "The hen is on the bed.",
+          "ko": "암탉이 침대 위에 있어요."
+        },
+        {
+          "en": "Ben has a pet and a net.",
+          "ko": "벤은 반려동물과 그물이 있어요."
+        }
+      ]
+    },
+    {
+      "id": "ph-short-i",
+      "title": "짧은 i 소리",
+      "sound": "short i",
+      "graphemes": [
+        "i"
+      ],
+      "level": 2,
+      "words": [
+        "w-pig",
+        "w-wig",
+        "w-big",
+        "w-six",
+        "w-sit",
+        "w-lip",
+        "w-zip",
+        "w-pin",
+        "w-fin",
+        "w-mix"
+      ],
+      "minimalPairs": [
+        [
+          "w-pin",
+          "w-pen"
+        ],
+        [
+          "w-big",
+          "w-bag"
+        ],
+        [
+          "w-fin",
+          "w-fan"
+        ]
+      ],
+      "tipKo": "입꼬리를 살짝 당기고 «이»를 아주 짧고 힘 빼서 소리 내요. pig 는 «피그».",
+      "sentences": [
+        {
+          "en": "The big pig has a wig.",
+          "ko": "큰 돼지가 가발을 썼어요."
+        },
+        {
+          "en": "Sit on the rug, Tim.",
+          "ko": "팀, 깔개 위에 앉아."
+        }
+      ]
+    },
+    {
+      "id": "ph-short-o",
+      "title": "짧은 o 소리",
+      "sound": "short o",
+      "graphemes": [
+        "o"
+      ],
+      "level": 2,
+      "words": [
+        "w-dog",
+        "w-log",
+        "w-fog",
+        "w-hot",
+        "w-pot",
+        "w-box",
+        "w-fox",
+        "w-mop",
+        "w-top",
+        "w-hop"
+      ],
+      "minimalPairs": [
+        [
+          "w-hot",
+          "w-hat"
+        ],
+        [
+          "w-log",
+          "w-leg"
+        ],
+        [
+          "w-mop",
+          "w-map"
+        ]
+      ],
+      "tipKo": "입을 크게 벌리고(입술은 동그랗게 오므리지 말고) «아»에 가깝게 짧게 소리 내요. hot 은 «핫».",
+      "sentences": [
+        {
+          "en": "The fox is on the log.",
+          "ko": "여우가 통나무 위에 있어요."
+        },
+        {
+          "en": "The pot is hot.",
+          "ko": "냄비가 뜨거워요."
+        }
+      ]
+    },
+    {
+      "id": "ph-short-u",
+      "title": "짧은 u 소리",
+      "sound": "short u",
+      "graphemes": [
+        "u"
+      ],
+      "level": 2,
+      "words": [
+        "w-bug",
+        "w-rug",
+        "w-mug",
+        "w-hug",
+        "w-sun",
+        "w-run",
+        "w-bus",
+        "w-cup",
+        "w-pup",
+        "w-nut",
+        "w-tub",
+        "w-cut"
+      ],
+      "minimalPairs": [
+        [
+          "w-cup",
+          "w-cap"
+        ],
+        [
+          "w-nut",
+          "w-net"
+        ],
+        [
+          "w-bug",
+          "w-bag"
+        ]
+      ],
+      "tipKo": "입에 힘을 빼고 «어»처럼 짧게 소리 내요. sun 은 «썬».",
+      "sentences": [
+        {
+          "en": "The bug is on the rug.",
+          "ko": "벌레가 깔개 위에 있어요."
+        },
+        {
+          "en": "The pup can run in the sun.",
+          "ko": "강아지가 햇볕 아래에서 달릴 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": "ph-sh",
+      "title": "sh 소리",
+      "sound": "sh",
+      "graphemes": [
+        "sh"
+      ],
+      "level": 2,
+      "words": [
+        "w-ship",
+        "w-shop",
+        "w-shell",
+        "w-fish",
+        "w-dish",
+        "w-wish",
+        "w-brush",
+        "w-shut"
+      ],
+      "minimalPairs": [
+        [
+          "w-ship",
+          "w-chip"
+        ],
+        [
+          "w-shop",
+          "w-chop"
+        ]
+      ],
+      "tipKo": "입술을 앞으로 내밀고 «쉬—» 하고 바람을 내요. 조용히 하라고 할 때 소리예요.",
+      "sentences": [
+        {
+          "en": "The fish is in the dish.",
+          "ko": "물고기가 접시에 있어요."
+        },
+        {
+          "en": "I wish I had a ship.",
+          "ko": "나에게 배가 있으면 좋겠어요."
+        }
+      ]
+    },
+    {
+      "id": "ph-ch",
+      "title": "ch 소리",
+      "sound": "ch",
+      "graphemes": [
+        "ch"
+      ],
+      "level": 2,
+      "words": [
+        "w-chin",
+        "w-chip",
+        "w-chick",
+        "w-chop",
+        "w-lunch",
+        "w-bench",
+        "w-much",
+        "w-rich",
+        "w-cheese"
+      ],
+      "minimalPairs": [
+        [
+          "w-chin",
+          "w-thin"
+        ],
+        [
+          "w-chip",
+          "w-ship"
+        ],
+        [
+          "w-chop",
+          "w-shop"
+        ]
+      ],
+      "tipKo": "«치»처럼 짧게 터뜨려요. 기차 소리 «츄츄(choo choo)»를 떠올려요.",
+      "sentences": [
+        {
+          "en": "The chick has a chip.",
+          "ko": "병아리가 감자칩을 가지고 있어요."
+        },
+        {
+          "en": "We eat lunch on the bench.",
+          "ko": "우리는 벤치에서 점심을 먹어요."
+        }
+      ]
+    },
+    {
+      "id": "ph-th",
+      "title": "th 소리",
+      "sound": "th",
+      "graphemes": [
+        "th"
+      ],
+      "level": 2,
+      "words": [
+        "w-thin",
+        "w-thick",
+        "w-bath",
+        "w-math",
+        "w-path",
+        "w-moth",
+        "w-with",
+        "w-this",
+        "w-that",
+        "w-then"
+      ],
+      "minimalPairs": [
+        [
+          "w-thin",
+          "w-fin"
+        ],
+        [
+          "w-bath",
+          "w-bat"
+        ],
+        [
+          "w-then",
+          "w-when"
+        ]
+      ],
+      "tipKo": "혀끝을 윗니와 아랫니 사이에 살짝 물고 바람을 내요. thin 은 바람만(θ), this 는 목이 울려요(ð).",
+      "sentences": [
+        {
+          "en": "This bath is hot.",
+          "ko": "이 목욕물은 뜨거워요."
+        },
+        {
+          "en": "The moth is on the path.",
+          "ko": "나방이 오솔길 위에 있어요."
+        }
+      ]
+    },
+    {
+      "id": "ph-wh-ph",
+      "title": "wh · ph 소리",
+      "sound": "wh /w/ · ph /f/",
+      "graphemes": [
+        "wh",
+        "ph"
+      ],
+      "level": 2,
+      "words": [
+        "w-when",
+        "w-which",
+        "w-whisk",
+        "w-wheel",
+        "w-whale",
+        "w-white",
+        "w-phone",
+        "w-photo",
+        "w-dolphin",
+        "w-elephant"
+      ],
+      "minimalPairs": [
+        [
+          "w-when",
+          "w-then"
+        ]
+      ],
+      "tipKo": "wh 는 «우»처럼(w 소리), ph 는 f 와 같은 소리예요 — 윗니로 아랫입술을 살짝 물어요.",
+      "sentences": [
+        {
+          "en": "When can we see the whale?",
+          "ko": "언제 고래를 볼 수 있어요?"
+        },
+        {
+          "en": "Dad has a photo of a dolphin.",
+          "ko": "아빠는 돌고래 사진을 가지고 있어요."
+        }
+      ]
+    },
+    {
+      "id": "ph-l-blends",
+      "title": "l 블렌드 (bl cl fl gl pl sl)",
+      "sound": "l-blends",
+      "graphemes": [
+        "bl",
+        "cl",
+        "fl",
+        "gl",
+        "pl",
+        "sl"
+      ],
+      "level": 2,
+      "words": [
+        "w-black",
+        "w-clap",
+        "w-clock",
+        "w-flag",
+        "w-flip",
+        "w-glad",
+        "w-plum",
+        "w-plug",
+        "w-sled",
+        "w-slip"
+      ],
+      "minimalPairs": [
+        [
+          "w-clap",
+          "w-cap"
+        ],
+        [
+          "w-slip",
+          "w-lip"
+        ]
+      ],
+      "tipKo": "두 자음을 따로 말하지 말고 미끄러지듯 붙여요. «크-랩»이 아니라 «클랩».",
+      "sentences": [
+        {
+          "en": "Clap and flip!",
+          "ko": "박수 치고 뒤집어!"
+        },
+        {
+          "en": "The sled has a black flag.",
+          "ko": "썰매에 검은 깃발이 있어요."
+        }
+      ]
+    },
+    {
+      "id": "ph-r-blends",
+      "title": "r 블렌드 (br cr dr fr gr tr)",
+      "sound": "r-blends",
+      "graphemes": [
+        "br",
+        "cr",
+        "dr",
+        "fr",
+        "gr",
+        "tr"
+      ],
+      "level": 2,
+      "words": [
+        "w-brick",
+        "w-crab",
+        "w-crib",
+        "w-drum",
+        "w-dress",
+        "w-frog",
+        "w-grass",
+        "w-grin",
+        "w-trip",
+        "w-truck"
+      ],
+      "minimalPairs": [
+        [
+          "w-frog",
+          "w-fog"
+        ],
+        [
+          "w-crib",
+          "w-crab"
+        ]
+      ],
+      "tipKo": "앞 자음 바로 뒤에 혀를 말아 r 을 붙여요. frog 는 «f+r+og».",
+      "sentences": [
+        {
+          "en": "The crab is on the grass.",
+          "ko": "게가 잔디 위에 있어요."
+        },
+        {
+          "en": "A frog sat in the truck.",
+          "ko": "개구리가 트럭 안에 앉아 있었어요."
+        }
+      ]
+    },
+    {
+      "id": "ph-s-blends",
+      "title": "s 블렌드 (sk sm sn sp st sw)",
+      "sound": "s-blends",
+      "graphemes": [
+        "sk",
+        "sm",
+        "sn",
+        "sp",
+        "st",
+        "sw",
+        "-st",
+        "-mp"
+      ],
+      "level": 2,
+      "words": [
+        "w-stop",
+        "w-step",
+        "w-spin",
+        "w-spot",
+        "w-swim",
+        "w-snack",
+        "w-skip",
+        "w-smell",
+        "w-stamp",
+        "w-nest"
+      ],
+      "minimalPairs": [
+        [
+          "w-spot",
+          "w-pot"
+        ],
+        [
+          "w-stop",
+          "w-top"
+        ],
+        [
+          "w-spin",
+          "w-pin"
+        ]
+      ],
+      "tipKo": "«스»를 길게 끌지 말고 다음 소리에 바로 붙여요. stop 은 «스탑»에 가깝게 한 덩어리로.",
+      "sentences": [
+        {
+          "en": "Stop and spin!",
+          "ko": "멈췄다가 빙글 돌아!"
+        },
+        {
+          "en": "Smell the snack.",
+          "ko": "간식 냄새를 맡아 봐."
+        }
+      ]
+    },
+    {
+      "id": "ph-a-e",
+      "title": "매직 e: a_e",
+      "sound": "long a",
+      "graphemes": [
+        "a_e"
+      ],
+      "level": 2,
+      "words": [
+        "w-cake",
+        "w-lake",
+        "w-gate",
+        "w-game",
+        "w-name",
+        "w-plane",
+        "w-snake",
+        "w-grape",
+        "w-skate",
+        "w-tape",
+        "w-cape"
+      ],
+      "minimalPairs": [
+        [
+          "w-cap",
+          "w-cape"
+        ],
+        [
+          "w-snack",
+          "w-snake"
+        ]
+      ],
+      "tipKo": "끝의 e 는 소리가 없지만 앞의 a 를 이름 소리 «에이»로 바꿔요. cap → cape.",
+      "sentences": [
+        {
+          "en": "The snake is by the lake.",
+          "ko": "뱀이 호수 옆에 있어요."
+        },
+        {
+          "en": "Kate made a cake.",
+          "ko": "케이트가 케이크를 만들었어요."
+        }
+      ]
+    },
+    {
+      "id": "ph-i-e",
+      "title": "매직 e: i_e",
+      "sound": "long i",
+      "graphemes": [
+        "i_e"
+      ],
+      "level": 2,
+      "words": [
+        "w-bike",
+        "w-kite",
+        "w-five",
+        "w-nine",
+        "w-ride",
+        "w-smile",
+        "w-slide",
+        "w-time",
+        "w-line",
+        "w-pine"
+      ],
+      "minimalPairs": [
+        [
+          "w-pin",
+          "w-pine"
+        ],
+        [
+          "w-fin",
+          "w-fine"
+        ]
+      ],
+      "tipKo": "끝의 e 가 앞의 i 를 «아이»로 바꿔요. pin → pine.",
+      "sentences": [
+        {
+          "en": "I ride my bike.",
+          "ko": "나는 자전거를 타요."
+        },
+        {
+          "en": "Mike has nine kites.",
+          "ko": "마이크는 연이 아홉 개 있어요."
+        }
+      ]
+    },
+    {
+      "id": "ph-o-e-u-e",
+      "title": "매직 e: o_e · u_e",
+      "sound": "long o · long u",
+      "graphemes": [
+        "o_e",
+        "u_e"
+      ],
+      "level": 2,
+      "words": [
+        "w-nose",
+        "w-home",
+        "w-bone",
+        "w-rose",
+        "w-rope",
+        "w-stone",
+        "w-note",
+        "w-cube",
+        "w-tube",
+        "w-flute",
+        "w-cute"
+      ],
+      "minimalPairs": [
+        [
+          "w-not",
+          "w-note"
+        ],
+        [
+          "w-tub",
+          "w-tube"
+        ]
+      ],
+      "tipKo": "끝의 e 가 o 를 «오우», u 를 «유» 또는 «우»로 바꿔요(cube·cute 는 «유», tube·flute 는 «우»). not → note, tub → tube.",
+      "sentences": [
+        {
+          "en": "The dog has a bone.",
+          "ko": "개가 뼈다귀를 가지고 있어요."
+        },
+        {
+          "en": "A rose is on the stone.",
+          "ko": "돌 위에 장미 한 송이가 있어요."
+        }
+      ]
+    },
+    {
+      "id": "ph-ai-ay",
+      "title": "모음 팀: ai · ay",
+      "sound": "long a",
+      "graphemes": [
+        "ai",
+        "ay"
+      ],
+      "level": 2,
+      "words": [
+        "w-rain",
+        "w-train",
+        "w-snail",
+        "w-mail",
+        "w-tail",
+        "w-paint",
+        "w-play",
+        "w-day",
+        "w-gray",
+        "w-tray",
+        "w-say"
+      ],
+      "minimalPairs": [
+        [
+          "w-ran",
+          "w-rain"
+        ]
+      ],
+      "tipKo": "ai 와 ay 는 둘 다 «에이» 소리예요. 낱말 가운데는 ai, 끝에는 ay 가 와요.",
+      "sentences": [
+        {
+          "en": "The snail is in the rain.",
+          "ko": "달팽이가 빗속에 있어요."
+        },
+        {
+          "en": "Can we play all day?",
+          "ko": "우리 하루 종일 놀아도 돼요?"
+        }
+      ]
+    },
+    {
+      "id": "ph-ee-ea",
+      "title": "모음 팀: ee · ea",
+      "sound": "long e",
+      "graphemes": [
+        "ee",
+        "ea"
+      ],
+      "level": 2,
+      "words": [
+        "w-tree",
+        "w-bee",
+        "w-sheep",
+        "w-feet",
+        "w-green",
+        "w-three",
+        "w-sea",
+        "w-leaf",
+        "w-peach",
+        "w-eat",
+        "w-read",
+        "w-tea"
+      ],
+      "minimalPairs": [
+        [
+          "w-ship",
+          "w-sheep"
+        ]
+      ],
+      "tipKo": "ee 와 ea 는 «이—» 하고 길게 소리 내요. ship(짧게) ↔ sheep(길게).",
+      "sentences": [
+        {
+          "en": "Three sheep sit by the tree.",
+          "ko": "양 세 마리가 나무 옆에 앉아 있어요."
+        },
+        {
+          "en": "I eat a peach by the sea.",
+          "ko": "나는 바닷가에서 복숭아를 먹어요."
+        }
+      ]
+    },
+    {
+      "id": "ph-oa-ow",
+      "title": "모음 팀: oa · ow",
+      "sound": "long o",
+      "graphemes": [
+        "oa",
+        "ow"
+      ],
+      "level": 2,
+      "words": [
+        "w-boat",
+        "w-goat",
+        "w-coat",
+        "w-road",
+        "w-soap",
+        "w-toast",
+        "w-snow",
+        "w-slow",
+        "w-grow",
+        "w-window",
+        "w-yellow"
+      ],
+      "minimalPairs": [
+        [
+          "w-got",
+          "w-goat"
+        ]
+      ],
+      "tipKo": "oa 와 ow 는 «오우» 소리예요. (ow 는 cow 처럼 «아우»로 날 때도 있어요.)",
+      "sentences": [
+        {
+          "en": "The goat is in the boat.",
+          "ko": "염소가 보트 안에 있어요."
+        },
+        {
+          "en": "Go slow on the road.",
+          "ko": "길에서는 천천히 가요."
+        }
+      ]
+    },
+    {
+      "id": "ph-ar",
+      "title": "r 모음: ar",
+      "sound": "r-controlled ar",
+      "graphemes": [
+        "ar"
+      ],
+      "level": 2,
+      "words": [
+        "w-car",
+        "w-star",
+        "w-jar",
+        "w-farm",
+        "w-arm",
+        "w-park",
+        "w-shark",
+        "w-card",
+        "w-dark"
+      ],
+      "minimalPairs": [
+        [
+          "w-am",
+          "w-arm"
+        ]
+      ],
+      "tipKo": "ar 은 «아r» 소리예요. 입을 크게 벌리고 끝에서 혀를 살짝 말아요.",
+      "sentences": [
+        {
+          "en": "A star is in the jar.",
+          "ko": "별이 유리병 안에 있어요."
+        },
+        {
+          "en": "Park the car by the farm.",
+          "ko": "농장 옆에 차를 세워요."
+        }
+      ]
+    },
+    {
+      "id": "ph-or",
+      "title": "r 모음: or",
+      "sound": "r-controlled or",
+      "graphemes": [
+        "or"
+      ],
+      "level": 2,
+      "words": [
+        "w-corn",
+        "w-fork",
+        "w-horse",
+        "w-horn",
+        "w-storm",
+        "w-short",
+        "w-sport",
+        "w-for",
+        "w-morning",
+        "w-store"
+      ],
+      "minimalPairs": [],
+      "tipKo": "or 은 «오r» 소리예요. 입을 동그랗게 하고 끝에서 혀를 살짝 말아요.",
+      "sentences": [
+        {
+          "en": "The horse eats corn.",
+          "ko": "말이 옥수수를 먹어요."
+        },
+        {
+          "en": "I play a sport in the morning.",
+          "ko": "나는 아침에 운동을 해요."
+        }
+      ]
+    },
+    {
+      "id": "ph-er-ir-ur",
+      "title": "r 모음: er · ir · ur",
+      "sound": "r-controlled er",
+      "graphemes": [
+        "er",
+        "ir",
+        "ur"
+      ],
+      "level": 2,
+      "words": [
+        "w-her",
+        "w-girl",
+        "w-bird",
+        "w-first",
+        "w-shirt",
+        "w-skirt",
+        "w-nurse",
+        "w-turtle",
+        "w-purple",
+        "w-teacher"
+      ],
+      "minimalPairs": [],
+      "tipKo": "er, ir, ur 은 모두 같은 «어r» 소리예요. 혀를 말고 입은 작게.",
+      "sentences": [
+        {
+          "en": "The girl has a purple shirt.",
+          "ko": "그 여자아이는 보라색 셔츠가 있어요."
+        },
+        {
+          "en": "The nurse sees a turtle.",
+          "ko": "간호사가 거북을 봐요."
+        }
+      ]
+    },
+    {
+      "id": "ph-ng-nk",
+      "title": "끝소리: -ng · -nk",
+      "sound": "ng · nk",
+      "graphemes": [
+        "ng",
+        "nk"
+      ],
+      "level": 2,
+      "words": [
+        "w-ring",
+        "w-king",
+        "w-sing",
+        "w-wing",
+        "w-swing",
+        "w-song",
+        "w-long",
+        "w-pink",
+        "w-sink",
+        "w-drink",
+        "w-think",
+        "w-thank"
+      ],
+      "minimalPairs": [
+        [
+          "w-sing",
+          "w-sink"
+        ]
+      ],
+      "tipKo": "ng 는 «응» 하고 코로 울리고, nk 는 «응크»처럼 끝에 k 를 붙여요. sing ↔ sink.",
+      "sentences": [
+        {
+          "en": "The king can sing a long song.",
+          "ko": "왕은 긴 노래를 부를 수 있어요."
+        },
+        {
+          "en": "I think the ring is pink.",
+          "ko": "그 반지는 분홍색인 것 같아요."
+        }
+      ]
+    }
+  ]
+}

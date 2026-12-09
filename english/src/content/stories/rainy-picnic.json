@@ -1,0 +1,178 @@
+{
+  "id": "rainy-picnic",
+  "level": 2,
+  "world": 5,
+  "title": "A Rainy Picnic",
+  "titleKo": "비 오는 날의 소풍",
+  "emoji": "☔",
+  "mode": "picture",
+  "pages": [
+    {
+      "en": "Sora and Dad pack a picnic basket.",
+      "ko": "소라와 아빠가 소풍 바구니를 싸요.",
+      "emoji": "🧺"
+    },
+    {
+      "en": "They pack sandwiches, apples, and juice.",
+      "ko": "샌드위치, 사과, 주스를 챙겨요.",
+      "emoji": "🥪"
+    },
+    {
+      "en": "But look outside. Drip, drip, drip. It is raining!",
+      "ko": "그런데 밖을 보세요. 똑, 똑, 똑. 비가 와요!",
+      "emoji": "🌧️"
+    },
+    {
+      "en": "\"Oh no,\" says Sora. \"No picnic today.\"",
+      "ko": "\"이런.\" 소라가 말해요. \"오늘은 소풍 못 가겠다.\"",
+      "emoji": "😢"
+    },
+    {
+      "en": "Dad has an idea. \"Let's have a picnic inside!\"",
+      "ko": "아빠에게 좋은 생각이 났어요. \"집 안에서 소풍하자!\"",
+      "emoji": "💡"
+    },
+    {
+      "en": "They put a blanket on the living room floor.",
+      "ko": "거실 바닥에 담요를 깔아요.",
+      "emoji": "🏠"
+    },
+    {
+      "en": "Sora draws a big sun on paper. Now the room is sunny!",
+      "ko": "소라가 종이에 커다란 해를 그려요. 이제 방이 화창해요!",
+      "emoji": "☀️"
+    },
+    {
+      "en": "They eat sandwiches. They drink juice. They sing songs.",
+      "ko": "샌드위치를 먹어요. 주스를 마셔요. 노래를 불러요.",
+      "emoji": "🎶"
+    },
+    {
+      "en": "Outside, the rain stops. A rainbow says hello!",
+      "ko": "밖에는 비가 그쳐요. 무지개가 인사해요!",
+      "emoji": "🌈"
+    },
+    {
+      "en": "\"This is the best picnic ever!\" says Sora.",
+      "ko": "\"이건 최고의 소풍이야!\" 소라가 말해요.",
+      "emoji": "😄",
+      "end": true
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "choice",
+      "q": "Why can't they go outside?",
+      "qKo": "왜 밖에 나갈 수 없나요?",
+      "options": [
+        "It is raining.",
+        "It is dark.",
+        "Dad is sick."
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": "Where do they have the picnic?",
+      "qKo": "어디에서 소풍을 하나요?",
+      "options": [
+        "at the park",
+        "inside the house",
+        "at school"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "blank",
+      "en": "Sora draws a big ___ on paper.",
+      "ko": "소라가 종이에 커다란 해를 그려요.",
+      "options": [
+        "sun",
+        "moon",
+        "tree"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "order",
+      "ko": "집 안에서 소풍하자!",
+      "tokens": [
+        "Let's",
+        "have",
+        "a",
+        "picnic",
+        "inside!"
+      ],
+      "answer": "Let's have a picnic inside!"
+    },
+    {
+      "kind": "choice",
+      "q": "What do they see at the end?",
+      "qKo": "마지막에 무엇이 보이나요?",
+      "options": [
+        "snow",
+        "a rainbow",
+        "a cat"
+      ],
+      "answer": 1
+    }
+  ],
+  "words": [
+    "picnic",
+    "basket",
+    "sandwich",
+    "juice",
+    "rain",
+    "idea",
+    "inside",
+    "blanket",
+    "rainbow"
+  ],
+  "vocab": [
+    {
+      "en": "picnic",
+      "ko": "소풍",
+      "emoji": "🧺"
+    },
+    {
+      "en": "basket",
+      "ko": "바구니",
+      "emoji": "🧺"
+    },
+    {
+      "en": "sandwich",
+      "ko": "샌드위치",
+      "emoji": "🥪"
+    },
+    {
+      "en": "juice",
+      "ko": "주스",
+      "emoji": "🧃"
+    },
+    {
+      "en": "rain",
+      "ko": "비",
+      "emoji": "🌧️"
+    },
+    {
+      "en": "idea",
+      "ko": "생각, 아이디어",
+      "emoji": "💡"
+    },
+    {
+      "en": "inside",
+      "ko": "안에서",
+      "emoji": "🏠"
+    },
+    {
+      "en": "blanket",
+      "ko": "담요",
+      "emoji": ""
+    },
+    {
+      "en": "rainbow",
+      "ko": "무지개",
+      "emoji": "🌈"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+ "id": "g-imperative",
+ "world": 6,
+ "level": 6,
+ "title": "~해 · ~하지 마 · ~하자 — 명령문과 Let's",
+ "explainKo": [
+  "동사 원래 모양으로 문장을 시작하면 «~해», «~하세요»라는 지시나 부탁이 돼요: Open the window.",
+  "하지 말라고 할 때는 Don't + 동사: Don't run in the hall. please 를 앞이나 뒤에 붙이면 공손해져요.",
+  "함께하자고 할 때는 Let's + 동사: Let's go! 하지 말자는 Let's not ~: Let's not be late."
+ ],
+ "examples": [
+  {
+   "en": "Wash your hands before lunch.",
+   "ko": "점심 먹기 전에 손을 씻어."
+  },
+  {
+   "en": "Please be quiet in the library.",
+   "ko": "도서관에서는 조용히 해 주세요."
+  },
+  {
+   "en": "Don't touch the paint. It's wet.",
+   "ko": "페인트 만지지 마. 아직 안 말랐어."
+  },
+  {
+   "en": "Turn off the lights, please.",
+   "ko": "불 좀 꺼 줘."
+  },
+  {
+   "en": "Be careful! The stairs are slippery.",
+   "ko": "조심해! 계단이 미끄러워."
+  },
+  {
+   "en": "Let's play hide-and-seek.",
+   "ko": "숨바꼭질하자."
+  },
+  {
+   "en": "Let's not be late.",
+   "ko": "늦지 말자."
+  },
+  {
+   "en": "Let's sing together! — Okay!",
+   "ko": "같이 노래하자! — 좋아!"
+  },
+  {
+   "en": "Don't forget your umbrella.",
+   "ko": "우산 잊지 마."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "Not run!",
+   "right": "Don't run!",
+   "ko": "하지 말라고 할 때는 Don't + 동사."
+  },
+  {
+   "wrong": "Be not noisy.",
+   "right": "Don't be noisy.",
+   "ko": "be 앞에도 Don't."
+  },
+  {
+   "wrong": "Let's goes to the park.",
+   "right": "Let's go to the park.",
+   "ko": "Let's 뒤에는 동사 원래 모양."
+  },
+  {
+   "wrong": "Let's don't fight.",
+   "right": "Let's not fight.",
+   "ko": "«~하지 말자»는 Let's not."
+  }
+ ],
+ "check": [
+  {
+   "kind": "blank",
+   "en": "___ run in the hallway.",
+   "ko": "복도에서 뛰지 마.",
+   "options": [
+    "Don't",
+    "No",
+    "Doesn't",
+    "Not"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "blank",
+   "en": "Let's ___ a snowman!",
+   "ko": "눈사람 만들자!",
+   "options": [
+    "build",
+    "builds",
+    "building",
+    "to build"
+   ],
+   "answer": 0,
+   "why": "Let's 뒤에는 동사 원래 모양."
+  },
+  {
+   "kind": "blank",
+   "en": "___ quiet, please.",
+   "ko": "조용히 해 주세요.",
+   "options": [
+    "Are",
+    "Be",
+    "Do",
+    "Is"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "blank",
+   "en": "Let's ___ play outside. It's too hot.",
+   "ko": "밖에서 놀지 말자. 너무 더워.",
+   "options": [
+    "aren't",
+    "not",
+    "don't",
+    "no"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "choice",
+   "q": "Your little brother is near a hot pot. What do you say?",
+   "qKo": "어린 동생이 뜨거운 냄비 옆에 있어요. 뭐라고 말할까요?",
+   "options": [
+    "Don't touch it! It's hot.",
+    "You touch it.",
+    "Touch it, please.",
+    "Let's touch it!"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "choice",
+   "q": "Which sentence is correct?",
+   "qKo": "바른 문장은?",
+   "options": [
+    "Don't be late for school.",
+    "Be not late for school.",
+    "Don't late for school.",
+    "Not be late for school."
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "choice",
+   "q": "Your friend says, 'Let's go to the library.' You agree. What do you say?",
+   "qKo": "친구의 제안에 찬성해요. 뭐라고 말할까요?",
+   "options": [
+    "Sounds good!",
+    "No, let's not.",
+    "Don't go!",
+    "I'm sorry."
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "order",
+   "ko": "자기 전에 이를 닦아라.",
+   "tokens": [
+    "your",
+    "bed.",
+    "teeth",
+    "before",
+    "Brush"
+   ],
+   "answer": "Brush your teeth before bed."
+  },
+  {
+   "kind": "order",
+   "ko": "우리 같이 숙제하자.",
+   "tokens": [
+    "homework",
+    "do",
+    "together.",
+    "Let's",
+    "our"
+   ],
+   "answer": "Let's do our homework together."
+  },
+  {
+   "kind": "order",
+   "ko": "창문 좀 열어 주세요.",
+   "tokens": [
+    "open",
+    "window.",
+    "the",
+    "Please"
+   ],
+   "answer": "Please open the window."
+  },
+  {
+   "kind": "listen",
+   "say": "Close your eyes.",
+   "options": [
+    "Close the door.",
+    "Open your eyes.",
+    "Close your eyes.",
+    "Close your book."
+   ],
+   "answer": 2
+  }
+ ]
+}

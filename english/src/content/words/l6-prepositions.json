@@ -1,0 +1,314 @@
+{
+  "pack": "l6-prepositions",
+  "title": "장소·시간 전치사",
+  "world": 6,
+  "level": 6,
+  "words": [
+    {
+      "id": "w-in-front-of",
+      "en": "in front of",
+      "ko": "~ 앞에",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "The bus stop is in front of the bank.",
+        "ko": "버스 정류장은 은행 앞에 있다."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "place"
+      ]
+    },
+    {
+      "id": "w-behind",
+      "en": "behind",
+      "ko": "~ 뒤에",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "The cat is hiding behind the sofa.",
+        "ko": "고양이가 소파 뒤에 숨어 있다."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "place"
+      ]
+    },
+    {
+      "id": "w-next-to",
+      "en": "next to",
+      "ko": "~ 옆에",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "Sit next to me.",
+        "ko": "내 옆에 앉아."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "place"
+      ]
+    },
+    {
+      "id": "w-between",
+      "en": "between",
+      "ko": "~ 사이에",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "The bakery is between the bank and the bookstore.",
+        "ko": "빵집은 은행과 서점 사이에 있다."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "place"
+      ]
+    },
+    {
+      "id": "w-across-from",
+      "en": "across from",
+      "ko": "~ 건너편에",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "The park is across from the school.",
+        "ko": "공원은 학교 건너편에 있다."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "place"
+      ]
+    },
+    {
+      "id": "w-near",
+      "en": "near",
+      "ko": "~ 가까이에",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "Is there a library near here?",
+        "ko": "이 근처에 도서관이 있나요?"
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "place"
+      ]
+    },
+    {
+      "id": "w-beside",
+      "en": "beside",
+      "ko": "~ 곁에",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "A small dog sat beside the door.",
+        "ko": "작은 개가 문 곁에 앉아 있었다."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "place"
+      ]
+    },
+    {
+      "id": "w-above",
+      "en": "above",
+      "ko": "~ 위에(떨어져서)",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "A lamp hangs above the table.",
+        "ko": "탁자 위에 전등이 매달려 있다."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "place"
+      ]
+    },
+    {
+      "id": "w-below",
+      "en": "below",
+      "ko": "~ 아래에",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "Write your name below the line.",
+        "ko": "줄 아래에 이름을 써라."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "place"
+      ]
+    },
+    {
+      "id": "w-around",
+      "en": "around",
+      "ko": "~ 주위에, 둘레에",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "We sat around the campfire.",
+        "ko": "우리는 모닥불 둘레에 앉았다."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "place"
+      ]
+    },
+    {
+      "id": "w-along",
+      "en": "along",
+      "ko": "~을 따라",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "We walked along the river.",
+        "ko": "우리는 강을 따라 걸었다."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "place"
+      ]
+    },
+    {
+      "id": "w-through",
+      "en": "through",
+      "ko": "~을 지나서, 통과하여",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "The train went through a long tunnel.",
+        "ko": "기차가 긴 터널을 지나갔다."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "place"
+      ]
+    },
+    {
+      "id": "w-out-of",
+      "en": "out of",
+      "ko": "~ 밖으로",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "A rabbit came out of the hat.",
+        "ko": "모자에서 토끼가 나왔다."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "place"
+      ]
+    },
+    {
+      "id": "w-across",
+      "en": "across",
+      "ko": "~을 가로질러",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "We swam across the pool.",
+        "ko": "우리는 수영장을 가로질러 헤엄쳤다."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "place"
+      ]
+    },
+    {
+      "id": "w-before",
+      "en": "before",
+      "ko": "~ 전에",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "Wash your hands before lunch.",
+        "ko": "점심 먹기 전에 손을 씻어라."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "time"
+      ]
+    },
+    {
+      "id": "w-during",
+      "en": "during",
+      "ko": "~ 동안(에)",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "Don't talk during the movie.",
+        "ko": "영화 보는 동안 떠들지 마."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "time"
+      ]
+    },
+    {
+      "id": "w-until",
+      "en": "until",
+      "ko": "~까지",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "The store is open until nine.",
+        "ko": "그 가게는 9시까지 문을 연다."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "time"
+      ]
+    },
+    {
+      "id": "w-since",
+      "en": "since",
+      "ko": "~ 이후로",
+      "emoji": "",
+      "pos": "prep",
+      "level": 6,
+      "ex": {
+        "en": "I have lived here since 2020.",
+        "ko": "나는 2020년부터 지금까지 여기에 살고 있다."
+      },
+      "tags": [
+        "theme:prepositions",
+        "cefr:A2",
+        "time"
+      ]
+    }
+  ]
+}

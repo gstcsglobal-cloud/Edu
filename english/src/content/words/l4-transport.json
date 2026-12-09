@@ -1,0 +1,360 @@
+{
+  "pack": "l4-transport",
+  "title": "탈것과 교통",
+  "world": 4,
+  "level": 4,
+  "words": [
+    {
+      "id": "w-taxi",
+      "en": "taxi",
+      "ko": "택시",
+      "emoji": "🚕",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "We took a taxi to the hotel.",
+        "ko": "우리는 호텔까지 택시를 탔다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-subway",
+      "en": "subway",
+      "ko": "지하철",
+      "emoji": "🚇",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The subway is fast and cheap.",
+        "ko": "지하철은 빠르고 싸다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-bicycle",
+      "en": "bicycle",
+      "ko": "자전거",
+      "emoji": "🚲",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Yuna rides her bicycle to the park.",
+        "ko": "유나는 자전거를 타고 공원에 간다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-airplane",
+      "en": "airplane",
+      "ko": "비행기",
+      "emoji": "✈️",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The airplane is flying above the clouds.",
+        "ko": "비행기가 구름 위를 날고 있다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-helicopter",
+      "en": "helicopter",
+      "ko": "헬리콥터",
+      "emoji": "🚁",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "A helicopter landed on the roof.",
+        "ko": "헬리콥터가 지붕 위에 내려앉았다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-motorcycle",
+      "en": "motorcycle",
+      "ko": "오토바이",
+      "emoji": "🏍️",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "My uncle rides a red motorcycle.",
+        "ko": "우리 삼촌은 빨간 오토바이를 타신다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-scooter",
+      "en": "scooter",
+      "ko": "킥보드, 스쿠터",
+      "emoji": "🛴",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Max rides his scooter after school.",
+        "ko": "맥스는 방과 후에 킥보드를 탄다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-rocket",
+      "en": "rocket",
+      "ko": "로켓",
+      "emoji": "🚀",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The rocket flew up into space.",
+        "ko": "로켓이 우주로 날아올랐다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-ambulance",
+      "en": "ambulance",
+      "ko": "구급차",
+      "emoji": "🚑",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Cars move over for the ambulance.",
+        "ko": "차들이 구급차에게 길을 비켜 준다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-fire-truck",
+      "en": "fire truck",
+      "ko": "소방차",
+      "emoji": "🚒",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The fire truck has a long ladder.",
+        "ko": "소방차에는 긴 사다리가 있다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-police-car",
+      "en": "police car",
+      "ko": "경찰차",
+      "emoji": "🚓",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "A police car stopped at the corner.",
+        "ko": "경찰차 한 대가 모퉁이에 멈췄다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-tractor",
+      "en": "tractor",
+      "ko": "트랙터",
+      "emoji": "🚜",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The farmer drives a tractor.",
+        "ko": "농부는 트랙터를 운전한다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-ticket",
+      "en": "ticket",
+      "ko": "표, 승차권",
+      "emoji": "🎫",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "I have two tickets for the train.",
+        "ko": "나는 기차표가 두 장 있다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-seat",
+      "en": "seat",
+      "ko": "좌석, 자리",
+      "emoji": "💺",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Is this seat taken?",
+        "ko": "이 자리 주인 있나요?"
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-passenger",
+      "en": "passenger",
+      "ko": "승객",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The bus has many passengers.",
+        "ko": "버스에 승객이 많다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-driver",
+      "en": "driver",
+      "ko": "운전사, 운전자",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The driver said, \"Good morning!\"",
+        "ko": "운전기사님이 \"좋은 아침!\"이라고 말씀하셨다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-drive",
+      "en": "drive",
+      "ko": "운전하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 4,
+      "ex": {
+        "en": "My dad drives us to school.",
+        "ko": "아빠가 우리를 학교까지 차로 데려다주신다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-get-on",
+      "en": "get on",
+      "ko": "(탈것에) 타다",
+      "emoji": "",
+      "pos": "phr",
+      "level": 4,
+      "ex": {
+        "en": "Let's get on the bus here.",
+        "ko": "여기서 버스에 타자."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-get-off",
+      "en": "get off",
+      "ko": "(탈것에서) 내리다",
+      "emoji": "",
+      "pos": "phr",
+      "level": 4,
+      "ex": {
+        "en": "We get off at the next stop.",
+        "ko": "우리는 다음 정류장에서 내린다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-on-foot",
+      "en": "on foot",
+      "ko": "걸어서",
+      "emoji": "",
+      "pos": "phr",
+      "level": 4,
+      "ex": {
+        "en": "Hana goes to school on foot.",
+        "ko": "하나는 걸어서 학교에 간다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-by-bus",
+      "en": "by bus",
+      "ko": "버스로",
+      "emoji": "",
+      "pos": "phr",
+      "level": 4,
+      "ex": {
+        "en": "It takes ten minutes by bus.",
+        "ko": "버스로 10분 걸린다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-traffic",
+      "en": "traffic",
+      "ko": "교통(량)",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "There is a lot of traffic in the morning.",
+        "ko": "아침에는 차가 많이 막힌다."
+      },
+      "tags": [
+        "theme:transport",
+        "cefr:A1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "fire-dragon",
+  "level": 4,
+  "world": 5,
+  "title": "Ember and the Festival",
+  "titleKo": "불이 무서운 용 엠버",
+  "emoji": "🐉",
+  "mode": "branch",
+  "pages": [
+    {
+      "en": "Ember is a young dragon. All the other dragons can breathe fire, but Ember is afraid of fire. It is too hot and too bright!",
+      "ko": "엠버는 어린 용이에요. 다른 용들은 모두 불을 뿜을 수 있지만, 엠버는 불이 무서워요. 너무 뜨겁고 너무 눈부시거든요!",
+      "emoji": "🐉"
+    },
+    {
+      "en": "One day, Ember meets a girl named Sora in a meadow. \"Why do you look so sad?\" she asks.",
+      "ko": "어느 날, 엠버는 풀밭에서 소라라는 여자아이를 만나요. \"왜 그렇게 슬퍼 보여?\" 소라가 물어요.",
+      "emoji": "👧"
+    },
+    {
+      "en": "\"Tomorrow is the Dragon Festival,\" says Ember. \"Every dragon shows a special talent. But I can't make fire.\"",
+      "ko": "\"내일은 용 축제야.\" 엠버가 말해요. \"용들은 모두 특별한 재주를 보여 줘. 그런데 나는 불을 못 뿜어.\"",
+      "emoji": "🎪",
+      "choices": [
+        {
+          "en": "Practice a little fire with Sora",
+          "ko": "소라와 함께 작은 불을 연습한다",
+          "goto": 3
+        },
+        {
+          "en": "Find a different talent",
+          "ko": "다른 재주를 찾는다",
+          "goto": 9
+        }
+      ]
+    },
+    {
+      "en": "Sora helps Ember take a slow, deep breath. \"Start small,\" she says. Ember blows gently, and a tiny, warm spark comes out.",
+      "ko": "소라가 엠버가 천천히 깊게 숨을 쉬도록 도와줘요. \"작게 시작해 봐.\" 엠버가 살살 불자, 작고 따뜻한 불꽃이 하나 나와요.",
+      "emoji": "✨"
+    },
+    {
+      "en": "It is just a little flame, like a candle. \"It's not scary,\" says Ember. \"It's cozy!\" How should he use it?",
+      "ko": "촛불만 한 작은 불꽃이에요. \"하나도 안 무서워.\" 엠버가 말해요. \"포근해!\" 이 불꽃을 어디에 쓸까요?",
+      "emoji": "🕯️",
+      "choices": [
+        {
+          "en": "Light paper lanterns",
+          "ko": "종이 등불을 밝힌다",
+          "goto": 5
+        },
+        {
+          "en": "Toast marshmallows",
+          "ko": "마시멜로를 굽는다",
+          "goto": 7
+        }
+      ]
+    },
+    {
+      "en": "At the festival, the night is dark. Ember gently lights one hundred paper lanterns, one by one.",
+      "ko": "축제 날 밤은 깜깜해요. 엠버가 종이 등불 백 개를 하나씩 살며시 밝혀요.",
+      "emoji": "🏮"
+    },
+    {
+      "en": "The sky fills with soft, golden light. Everyone cheers. \"Small and gentle can be beautiful,\" says Grandma Dragon.",
+      "ko": "하늘이 은은한 금빛으로 가득 차요. 모두 환호해요. \"작고 부드러운 것도 아름다울 수 있단다.\" 할머니 용이 말해요.",
+      "emoji": "🌟",
+      "end": true
+    },
+    {
+      "en": "At the festival, Ember toasts marshmallows for all the dragons and children.",
+      "ko": "축제에서 엠버는 용들과 아이들 모두에게 마시멜로를 구워 줘요.",
+      "emoji": "🍡"
+    },
+    {
+      "en": "They are perfectly golden! Ember wins the prize for \"Best Snack Maker.\" He is proud of his tiny flame.",
+      "ko": "마시멜로가 딱 알맞게 노릇노릇해요! 엠버는 \"최고의 간식 요리사\" 상을 받아요. 엠버는 자기의 작은 불꽃이 자랑스러워요.",
+      "emoji": "🏆",
+      "end": true
+    },
+    {
+      "en": "\"Everyone is good at something,\" says Sora. \"What do you love to do?\" Ember thinks. \"I love to blow bubbles in the lake. And I love to sing!\"",
+      "ko": "\"누구나 잘하는 게 있어.\" 소라가 말해요. \"너는 뭘 하는 게 좋아?\" 엠버가 생각해요. \"호수에서 거품 부는 게 좋아. 그리고 노래하는 것도 좋아!\"",
+      "emoji": "🤔",
+      "choices": [
+        {
+          "en": "Show the bubbles",
+          "ko": "거품을 보여 준다",
+          "goto": 10
+        },
+        {
+          "en": "Sing a song",
+          "ko": "노래를 부른다",
+          "goto": 12
+        }
+      ]
+    },
+    {
+      "en": "Ember blows into the lake. Huge, shiny bubbles float up into the air and shine like rainbows.",
+      "ko": "엠버가 호수에 숨을 불어 넣어요. 커다랗고 반짝이는 거품이 하늘로 둥실둥실 떠올라 무지개처럼 빛나요.",
+      "emoji": "🌈"
+    },
+    {
+      "en": "At the festival, the children chase the bubbles and laugh. \"That is the best talent of all!\" they shout.",
+      "ko": "축제에서 아이들이 거품을 쫓아다니며 웃어요. \"저게 제일 멋진 재주야!\" 아이들이 외쳐요.",
+      "emoji": "😄",
+      "end": true
+    },
+    {
+      "en": "Sora and Ember write a song together. Ember's voice is deep and soft, like a warm wind.",
+      "ko": "소라와 엠버가 함께 노래를 만들어요. 엠버의 목소리는 따뜻한 바람처럼 낮고 부드러워요.",
+      "emoji": "🎵"
+    },
+    {
+      "en": "At the festival, Ember sings the song. Even the oldest dragons close their eyes and smile. Ember doesn't need fire to shine.",
+      "ko": "축제에서 엠버가 그 노래를 불러요. 가장 나이 많은 용들도 눈을 감고 미소 지어요. 엠버는 불이 없어도 빛날 수 있어요.",
+      "emoji": "🎤",
+      "end": true
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "choice",
+      "q": "Why is Ember sad?",
+      "qKo": "엠버는 왜 슬픈가요?",
+      "options": [
+        "He can't make fire.",
+        "He can't fly.",
+        "He has no friends."
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": "Who does Ember meet in the meadow?",
+      "qKo": "엠버는 풀밭에서 누구를 만나나요?",
+      "options": [
+        "Grandma Dragon",
+        "a girl named Sora",
+        "a big bird"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "blank",
+      "en": "Ember is ___ of fire.",
+      "ko": "엠버는 불을 무서워해요.",
+      "options": [
+        "afraid",
+        "proud",
+        "tired"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": "What happens at the Dragon Festival?",
+      "qKo": "용 축제에서는 무엇을 하나요?",
+      "options": [
+        "Dragons sleep all day.",
+        "Every dragon shows a special talent.",
+        "Dragons eat cake."
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "order",
+      "ko": "누구나 잘하는 게 있어.",
+      "tokens": [
+        "Everyone",
+        "is",
+        "good",
+        "at",
+        "something."
+      ],
+      "answer": "Everyone is good at something."
+    }
+  ],
+  "words": [
+    "dragon",
+    "fire",
+    "afraid",
+    "festival",
+    "talent",
+    "flame",
+    "lantern",
+    "bubble",
+    "proud"
+  ],
+  "vocab": [
+    {
+      "en": "dragon",
+      "ko": "용",
+      "emoji": "🐉"
+    },
+    {
+      "en": "fire",
+      "ko": "불",
+      "emoji": "🔥"
+    },
+    {
+      "en": "afraid",
+      "ko": "무서워하는",
+      "emoji": "😨"
+    },
+    {
+      "en": "festival",
+      "ko": "축제",
+      "emoji": "🎪"
+    },
+    {
+      "en": "talent",
+      "ko": "재주, 재능",
+      "emoji": "⭐"
+    },
+    {
+      "en": "flame",
+      "ko": "불꽃",
+      "emoji": "🕯️"
+    },
+    {
+      "en": "lantern",
+      "ko": "등불",
+      "emoji": "🏮"
+    },
+    {
+      "en": "bubble",
+      "ko": "거품, 비눗방울",
+      "emoji": ""
+    },
+    {
+      "en": "proud",
+      "ko": "자랑스러운",
+      "emoji": "😊"
+    }
+  ]
+}

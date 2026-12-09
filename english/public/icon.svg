@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#8ecae6"/>
+  <circle cx="256" cy="300" r="150" fill="#ffb703"/>
+  <path d="M106 330 Q256 230 406 330 L406 420 Q256 470 106 420 Z" fill="#43aa8b"/>
+  <circle cx="390" cy="120" r="48" fill="#fff3b0"/>
+  <text x="256" y="300" text-anchor="middle" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-weight="900" font-size="190" fill="#ffffff" stroke="#fb8500" stroke-width="10">E</text>
+</svg>

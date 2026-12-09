@@ -1,0 +1,200 @@
+{
+ "id": "g-present",
+ "world": 6,
+ "level": 6,
+ "title": "늘 하는 일 — 일반동사 현재형과 -s",
+ "explainKo": [
+  "평소에 늘 하는 일이나 사실은 현재형으로 말해요: I play soccer every day.",
+  "주어가 he, she, it 이거나 한 사람·한 개(my mom, Leo)면 동사에 -s 를 붙여요: She plays. ch·sh·s·x·o 로 끝나면 -es(watches, goes), 자음 + y 는 -ies(study → studies), have 는 has.",
+  "아니라고 하거나 물을 때는 do / does 를 써요. does 를 쓰면 동사는 원래 모양으로: She doesn't like milk. Does he swim?"
+ ],
+ "examples": [
+  {
+   "en": "I get up at seven every day.",
+   "ko": "나는 매일 7시에 일어나."
+  },
+  {
+   "en": "My brother plays the drums.",
+   "ko": "우리 형은 드럼을 쳐."
+  },
+  {
+   "en": "Sora watches TV after dinner.",
+   "ko": "소라는 저녁 먹고 TV를 봐."
+  },
+  {
+   "en": "This bus goes to the zoo.",
+   "ko": "이 버스는 동물원에 가."
+  },
+  {
+   "en": "Mina studies English on Saturdays.",
+   "ko": "미나는 토요일마다 영어를 공부해."
+  },
+  {
+   "en": "My dad has a blue car.",
+   "ko": "우리 아빠는 파란 차가 있어."
+  },
+  {
+   "en": "Leo doesn't like tomatoes.",
+   "ko": "레오는 토마토를 좋아하지 않아."
+  },
+  {
+   "en": "Does your cat sleep a lot? — Yes, it does.",
+   "ko": "너희 고양이는 잠을 많이 자? — 응, 많이 자."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "She play the piano.",
+   "right": "She plays the piano.",
+   "ko": "she 가 주어면 동사에 -s."
+  },
+  {
+   "wrong": "He doesn't likes milk.",
+   "right": "He doesn't like milk.",
+   "ko": "does·doesn't 뒤에는 동사 원래 모양."
+  },
+  {
+   "wrong": "Do she swim?",
+   "right": "Does she swim?",
+   "ko": "he·she·it 은 Does 로 물어요."
+  },
+  {
+   "wrong": "My mom haves a cat.",
+   "right": "My mom has a cat.",
+   "ko": "have 는 has 로 바뀌어요."
+  }
+ ],
+ "check": [
+  {
+   "kind": "blank",
+   "en": "My mom ___ coffee every morning.",
+   "ko": "엄마는 매일 아침 커피를 마셔.",
+   "options": [
+    "drink",
+    "is drink",
+    "drinks",
+    "drinking"
+   ],
+   "answer": 2,
+   "why": "my mom(한 사람)이 주어라서 -s."
+  },
+  {
+   "kind": "blank",
+   "en": "Jun ___ his homework after school.",
+   "ko": "준은 방과 후에 숙제를 해.",
+   "options": [
+    "doing",
+    "does",
+    "do",
+    "dos"
+   ],
+   "answer": 1,
+   "why": "do 는 does 로 바뀌어요."
+  },
+  {
+   "kind": "blank",
+   "en": "She doesn't ___ fish.",
+   "ko": "그녀는 생선을 먹지 않아.",
+   "options": [
+    "ate",
+    "eating",
+    "eats",
+    "eat"
+   ],
+   "answer": 3,
+   "why": "doesn't 뒤에는 동사 원래 모양."
+  },
+  {
+   "kind": "blank",
+   "en": "___ your brother play baseball?",
+   "ko": "네 형은 야구를 하니?",
+   "options": [
+    "Are",
+    "Do",
+    "Does",
+    "Is"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "choice",
+   "q": "Which sentence is correct?",
+   "qKo": "바른 문장은?",
+   "options": [
+    "The baby cry at night.",
+    "The baby crys at night.",
+    "The baby cries at night.",
+    "The baby cryes at night."
+   ],
+   "answer": 2,
+   "why": "cry 는 자음 + y 라서 cries."
+  },
+  {
+   "kind": "choice",
+   "q": "A: Does Mina like cats?  B: ___",
+   "qKo": "«미나는 고양이를 좋아하니?»에 알맞은 대답은?",
+   "options": [
+    "Yes, she does.",
+    "Yes, she do.",
+    "Yes, she is.",
+    "Yes, she likes."
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "choice",
+   "q": "Choose the WRONG sentence.",
+   "qKo": "틀린 문장을 고르세요.",
+   "options": [
+    "He have a red bike.",
+    "I have a red bike.",
+    "He has a red bike.",
+    "They have a red bike."
+   ],
+   "answer": 0,
+   "why": "he 가 주어면 have 가 아니라 has."
+  },
+  {
+   "kind": "order",
+   "ko": "그녀는 저녁 식사 후에 설거지를 해.",
+   "tokens": [
+    "the",
+    "washes",
+    "dinner.",
+    "dishes",
+    "after",
+    "She"
+   ],
+   "answer": "She washes the dishes after dinner."
+  },
+  {
+   "kind": "order",
+   "ko": "우리 고양이는 우유를 마시지 않아.",
+   "tokens": [
+    "cat",
+    "My",
+    "doesn't",
+    "milk.",
+    "drink"
+   ],
+   "answer": "My cat doesn't drink milk."
+  },
+  {
+   "kind": "listen",
+   "say": "She teaches math.",
+   "options": [
+    "He teaches math.",
+    "She teaches math.",
+    "She learns math.",
+    "She teaches art."
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "spell",
+   "say": "studies",
+   "ko": "공부한다(그·그녀가)",
+   "answer": "studies"
+  }
+ ]
+}

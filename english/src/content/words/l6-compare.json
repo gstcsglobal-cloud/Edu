@@ -1,0 +1,648 @@
+{
+  "pack": "l6-compare",
+  "title": "비교하는 말(형용사)",
+  "world": 6,
+  "level": 6,
+  "words": [
+    {
+      "id": "w-heavy",
+      "en": "heavy",
+      "ko": "무거운",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "This box is heavier than that one.",
+        "ko": "이 상자는 저것보다 더 무겁다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:heavier",
+        "sup:heaviest"
+      ]
+    },
+    {
+      "id": "w-strong",
+      "en": "strong",
+      "ko": "강한, 튼튼한",
+      "emoji": "💪",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "An elephant is stronger than a horse.",
+        "ko": "코끼리는 말보다 힘이 세다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:stronger",
+        "sup:strongest"
+      ]
+    },
+    {
+      "id": "w-weak",
+      "en": "weak",
+      "ko": "약한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "The signal is weak here.",
+        "ko": "여기는 신호가 약하다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:weaker",
+        "sup:weakest"
+      ]
+    },
+    {
+      "id": "w-high",
+      "en": "high",
+      "ko": "높은",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "This is the highest mountain in Korea.",
+        "ko": "이것이 한국에서 가장 높은 산이다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:higher",
+        "sup:highest"
+      ]
+    },
+    {
+      "id": "w-low",
+      "en": "low",
+      "ko": "낮은",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "The table is too low for me.",
+        "ko": "탁자가 나한테 너무 낮다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:lower",
+        "sup:lowest"
+      ]
+    },
+    {
+      "id": "w-young",
+      "en": "young",
+      "ko": "어린, 젊은",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "My brother is two years younger than me.",
+        "ko": "내 남동생은 나보다 두 살 어리다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:younger",
+        "sup:youngest"
+      ]
+    },
+    {
+      "id": "w-easy",
+      "en": "easy",
+      "ko": "쉬운",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "The second question was easier.",
+        "ko": "두 번째 문제가 더 쉬웠다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:easier",
+        "sup:easiest"
+      ]
+    },
+    {
+      "id": "w-difficult",
+      "en": "difficult",
+      "ko": "어려운",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "This puzzle is more difficult than the last one.",
+        "ko": "이 퍼즐은 지난번 것보다 더 어렵다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:more difficult",
+        "sup:most difficult"
+      ]
+    },
+    {
+      "id": "w-important",
+      "en": "important",
+      "ko": "중요한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Safety is the most important thing.",
+        "ko": "안전이 가장 중요하다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:more important",
+        "sup:most important"
+      ]
+    },
+    {
+      "id": "w-famous",
+      "en": "famous",
+      "ko": "유명한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "This bakery is famous for its bread.",
+        "ko": "이 빵집은 빵으로 유명하다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:more famous",
+        "sup:most famous"
+      ]
+    },
+    {
+      "id": "w-popular",
+      "en": "popular",
+      "ko": "인기 있는",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Soccer is the most popular sport in our class.",
+        "ko": "축구는 우리 반에서 가장 인기 있는 운동이다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:more popular",
+        "sup:most popular"
+      ]
+    },
+    {
+      "id": "w-beautiful",
+      "en": "beautiful",
+      "ko": "아름다운",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "The garden is more beautiful in spring.",
+        "ko": "정원은 봄에 더 아름답다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:more beautiful",
+        "sup:most beautiful"
+      ]
+    },
+    {
+      "id": "w-interesting",
+      "en": "interesting",
+      "ko": "흥미로운, 재미있는",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "This book is more interesting than the movie.",
+        "ko": "이 책이 영화보다 더 재미있다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:more interesting",
+        "sup:most interesting"
+      ]
+    },
+    {
+      "id": "w-dangerous",
+      "en": "dangerous",
+      "ko": "위험한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "It's dangerous to play near the road.",
+        "ko": "길 근처에서 노는 것은 위험하다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:more dangerous",
+        "sup:most dangerous"
+      ]
+    },
+    {
+      "id": "w-safe",
+      "en": "safe",
+      "ko": "안전한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "The park is a safe place to play.",
+        "ko": "공원은 놀기에 안전한 곳이다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:safer",
+        "sup:safest"
+      ]
+    },
+    {
+      "id": "w-busy",
+      "en": "busy",
+      "ko": "바쁜",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Mom is busier on Mondays.",
+        "ko": "엄마는 월요일에 더 바쁘시다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:busier",
+        "sup:busiest"
+      ]
+    },
+    {
+      "id": "w-dirty",
+      "en": "dirty",
+      "ko": "더러운",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "My shoes are dirtier than yours.",
+        "ko": "내 신발이 네 것보다 더 더럽다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:dirtier",
+        "sup:dirtiest"
+      ]
+    },
+    {
+      "id": "w-deep",
+      "en": "deep",
+      "ko": "깊은",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "The lake is deeper than the pool.",
+        "ko": "호수는 수영장보다 더 깊다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:deeper",
+        "sup:deepest"
+      ]
+    },
+    {
+      "id": "w-wide",
+      "en": "wide",
+      "ko": "넓은",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "This road is wider than our street.",
+        "ko": "이 도로는 우리 동네 길보다 넓다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:wider",
+        "sup:widest"
+      ]
+    },
+    {
+      "id": "w-narrow",
+      "en": "narrow",
+      "ko": "좁은",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "The path is too narrow for a car.",
+        "ko": "그 길은 차가 다니기에 너무 좁다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:narrower",
+        "sup:narrowest"
+      ]
+    },
+    {
+      "id": "w-bright",
+      "en": "bright",
+      "ko": "밝은",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "The moon is bright tonight.",
+        "ko": "오늘 밤 달이 밝다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:brighter",
+        "sup:brightest"
+      ]
+    },
+    {
+      "id": "w-loud",
+      "en": "loud",
+      "ko": "시끄러운, (소리가) 큰",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "The drum is louder than the flute.",
+        "ko": "북이 플루트보다 소리가 더 크다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:louder",
+        "sup:loudest"
+      ]
+    },
+    {
+      "id": "w-huge",
+      "en": "huge",
+      "ko": "거대한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "A blue whale is huge.",
+        "ko": "흰긴수염고래는 거대하다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-tiny",
+      "en": "tiny",
+      "ko": "아주 작은",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "An ant is tiny.",
+        "ko": "개미는 아주 작다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:tinier",
+        "sup:tiniest"
+      ]
+    },
+    {
+      "id": "w-large",
+      "en": "large",
+      "ko": "큰",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Can I have a large popcorn?",
+        "ko": "큰 사이즈 팝콘 주세요."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:larger",
+        "sup:largest"
+      ]
+    },
+    {
+      "id": "w-better",
+      "en": "better",
+      "ko": "더 좋은, 더 잘",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Your drawing is better than mine.",
+        "ko": "네 그림이 내 것보다 더 좋다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "base:good",
+        "comparative"
+      ]
+    },
+    {
+      "id": "w-best",
+      "en": "best",
+      "ko": "가장 좋은, 최고의",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "You are my best friend.",
+        "ko": "너는 나의 가장 친한 친구야."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "base:good",
+        "superlative"
+      ]
+    },
+    {
+      "id": "w-worse",
+      "en": "worse",
+      "ko": "더 나쁜",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "The rain got worse at night.",
+        "ko": "밤이 되자 비가 더 심해졌다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "base:bad",
+        "comparative"
+      ]
+    },
+    {
+      "id": "w-worst",
+      "en": "worst",
+      "ko": "가장 나쁜, 최악의",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "That was the worst day of my vacation.",
+        "ko": "그날이 내 방학 중 최악의 날이었다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "base:bad",
+        "superlative"
+      ]
+    },
+    {
+      "id": "w-than",
+      "en": "than",
+      "ko": "~보다",
+      "emoji": "",
+      "pos": "conj",
+      "level": 6,
+      "ex": {
+        "en": "Jun is taller than Leo.",
+        "ko": "준은 레오보다 키가 크다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-same",
+      "en": "same",
+      "ko": "같은",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "We have the same shoes!",
+        "ko": "우리 신발이 똑같아!"
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-different",
+      "en": "different",
+      "ko": "다른",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Cats and dogs are different.",
+        "ko": "고양이와 개는 다르다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:more different",
+        "sup:most different"
+      ]
+    },
+    {
+      "id": "w-similar",
+      "en": "similar",
+      "ko": "비슷한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "My bag is similar to yours.",
+        "ko": "내 가방은 네 것과 비슷하다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-wonderful",
+      "en": "wonderful",
+      "ko": "멋진, 훌륭한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "We had a wonderful time at the beach.",
+        "ko": "우리는 바닷가에서 멋진 시간을 보냈다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:more wonderful",
+        "sup:most wonderful"
+      ]
+    },
+    {
+      "id": "w-terrible",
+      "en": "terrible",
+      "ko": "끔찍한, 아주 나쁜",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "The traffic was terrible this morning.",
+        "ko": "오늘 아침 교통이 엉망이었다."
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:more terrible",
+        "sup:most terrible"
+      ]
+    },
+    {
+      "id": "w-amazing",
+      "en": "amazing",
+      "ko": "놀라운, 굉장한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "The magic show was amazing!",
+        "ko": "마술 쇼는 정말 굉장했어!"
+      },
+      "tags": [
+        "theme:compare",
+        "cefr:A2",
+        "comp:more amazing",
+        "sup:most amazing"
+      ]
+    }
+  ]
+}

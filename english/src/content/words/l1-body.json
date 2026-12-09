@@ -1,0 +1,283 @@
+{
+  "pack": "l1-body",
+  "title": "몸",
+  "world": 3,
+  "level": 1,
+  "words": [
+    {
+      "id": "w-body",
+      "en": "body",
+      "ko": "몸",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Move your body!",
+        "ko": "몸을 움직여요!"
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-head",
+      "en": "head",
+      "ko": "머리",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "I wear a hat on my head.",
+        "ko": "나는 머리에 모자를 써요."
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-face",
+      "en": "face",
+      "ko": "얼굴",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Wash your face.",
+        "ko": "얼굴을 씻어요."
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-eye",
+      "en": "eye",
+      "ko": "눈 (보는 눈)",
+      "emoji": "👁️",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Close one eye.",
+        "ko": "한쪽 눈을 감아요."
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-ear",
+      "en": "ear",
+      "ko": "귀",
+      "emoji": "👂",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "A rabbit has long ears.",
+        "ko": "토끼는 귀가 길어요."
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-nose",
+      "en": "nose",
+      "ko": "코",
+      "emoji": "👃",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "My nose is cold.",
+        "ko": "내 코가 차가워요."
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1",
+        "phonics:o-e-u-e"
+      ]
+    },
+    {
+      "id": "w-mouth",
+      "en": "mouth",
+      "ko": "입",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Open your mouth.",
+        "ko": "입을 벌려요."
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-hand",
+      "en": "hand",
+      "ko": "손",
+      "emoji": "✋",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Raise your hand.",
+        "ko": "손을 들어요."
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-arm",
+      "en": "arm",
+      "ko": "팔",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Jun lifts his arm.",
+        "ko": "준이 팔을 들어요."
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1",
+        "phonics:ar"
+      ]
+    },
+    {
+      "id": "w-leg",
+      "en": "leg",
+      "ko": "다리",
+      "emoji": "🦵",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The bird stands on one leg.",
+        "ko": "새가 한 다리로 서 있어요."
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1",
+        "phonics:short-e"
+      ]
+    },
+    {
+      "id": "w-foot",
+      "en": "foot",
+      "ko": "발",
+      "emoji": "🦶",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "My foot is in the sock.",
+        "ko": "내 발이 양말 안에 있어요."
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-hair",
+      "en": "hair",
+      "ko": "머리카락",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Sora has long hair.",
+        "ko": "소라는 머리카락이 길어요."
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-tooth",
+      "en": "tooth",
+      "ko": "이, 이빨",
+      "emoji": "🦷",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "My baby tooth is loose.",
+        "ko": "내 젖니가 흔들려요."
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-finger",
+      "en": "finger",
+      "ko": "손가락",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "I have ten fingers.",
+        "ko": "나는 손가락이 열 개 있어요."
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-knee",
+      "en": "knee",
+      "ko": "무릎",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Bend your knees.",
+        "ko": "무릎을 굽혀요."
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-shoulder",
+      "en": "shoulder",
+      "ko": "어깨",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Touch your shoulders.",
+        "ko": "어깨를 만져요."
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-neck",
+      "en": "neck",
+      "ko": "목",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "A giraffe has a long neck.",
+        "ko": "기린은 목이 길어요."
+      },
+      "tags": [
+        "theme:body",
+        "cefr:Pre-A1"
+      ]
+    }
+  ]
+}

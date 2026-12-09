@@ -1,0 +1,254 @@
+{
+  "id": "time-library",
+  "level": 6,
+  "world": 5,
+  "title": "The Library Clock",
+  "titleKo": "도서관의 시간 여행 시계",
+  "emoji": "🕰️",
+  "mode": "branch",
+  "pages": [
+    {
+      "en": "Leo loves the old town library. One rainy afternoon, he finds a dusty book with a golden clock on its cover.",
+      "ko": "레오는 마을의 오래된 도서관을 좋아해요. 비 오는 어느 오후, 레오는 표지에 금색 시계가 그려진 먼지 쌓인 책을 발견해요.",
+      "emoji": "📚"
+    },
+    {
+      "en": "When he opens it, the hands of the clock begin to spin. Words on the page glow: \"Where would you like to go?\"",
+      "ko": "책을 펼치자 시계 바늘이 빙글빙글 돌기 시작해요. 책장 위 글자가 빛나요. \"어디로 가고 싶니?\"",
+      "emoji": "✨",
+      "choices": [
+        {
+          "en": "To the time of the dinosaurs",
+          "ko": "공룡 시대로",
+          "goto": 2
+        },
+        {
+          "en": "To the far future",
+          "ko": "먼 미래로",
+          "goto": 9
+        },
+        {
+          "en": "Close the book for now",
+          "ko": "일단 책을 덮는다",
+          "goto": 15
+        }
+      ]
+    },
+    {
+      "en": "Whoosh! Leo is standing in a warm, green forest. A long-necked dinosaur is eating leaves from a tall tree.",
+      "ko": "휘익! 레오는 따뜻하고 푸른 숲에 서 있어요. 목이 긴 공룡이 키 큰 나무의 잎을 먹고 있어요.",
+      "emoji": "🦕"
+    },
+    {
+      "en": "The dinosaur is gentle. It lowers its head, and Leo pats its nose. It feels rough, like a rock.",
+      "ko": "공룡은 순해요. 고개를 숙이자 레오가 코를 쓰다듬어요. 바위처럼 거칠거칠해요.",
+      "emoji": "🤚"
+    },
+    {
+      "en": "Nearby, a baby dinosaur stretches its neck, but it can't reach the leaves.",
+      "ko": "근처에서 아기 공룡이 목을 쭉 뻗지만, 잎에 닿지 않아요.",
+      "emoji": "🌳",
+      "choices": [
+        {
+          "en": "Help the baby get some leaves",
+          "ko": "아기 공룡이 잎을 먹도록 돕는다",
+          "goto": 5
+        },
+        {
+          "en": "Draw the dinosaurs in his notebook",
+          "ko": "공책에 공룡들을 그린다",
+          "goto": 7
+        }
+      ]
+    },
+    {
+      "en": "Leo pulls down a low branch. The baby dinosaur munches happily and makes a funny, happy sound.",
+      "ko": "레오가 낮은 나뭇가지를 끌어 내려요. 아기 공룡이 기분 좋게 우적우적 먹으며 재미있는 소리를 내요.",
+      "emoji": "🌿"
+    },
+    {
+      "en": "The clock chimes, and Leo is back in the library. There is a small green leaf in his pocket. He smiles. \"It was real!\"",
+      "ko": "시계가 땡 울리고, 레오는 도서관으로 돌아와 있어요. 주머니에 작은 초록 잎이 들어 있어요. 레오가 웃어요. \"진짜였어!\"",
+      "emoji": "🍃",
+      "end": true
+    },
+    {
+      "en": "Leo draws the dinosaurs carefully: their long necks, their small heads, and their big, round feet.",
+      "ko": "레오는 공룡들을 꼼꼼하게 그려요. 긴 목, 작은 머리, 그리고 크고 둥근 발까지요.",
+      "emoji": "✏️"
+    },
+    {
+      "en": "Back in the library, Leo shows his drawing to the librarian, Ms. Lee. \"Wonderful!\" she says, and she hangs it on the wall for everyone to see.",
+      "ko": "도서관으로 돌아온 레오는 사서인 이 선생님께 그림을 보여 드려요. \"훌륭하구나!\" 선생님은 모두가 볼 수 있게 그림을 벽에 걸어 주세요.",
+      "emoji": "🖼️",
+      "end": true
+    },
+    {
+      "en": "Whoosh! Leo is in a city of glass towers. Cars fly quietly through the sky, and trees grow on every roof.",
+      "ko": "휘익! 레오는 유리 빌딩이 가득한 도시에 와 있어요. 자동차가 하늘을 조용히 날아다니고, 지붕마다 나무가 자라요.",
+      "emoji": "🏙️"
+    },
+    {
+      "en": "A friendly robot librarian rolls up. \"Welcome! Here, every book can talk. What would you like to learn about?\"",
+      "ko": "친절한 로봇 사서가 굴러와요. \"어서 와요! 여기서는 모든 책이 말을 해요. 무엇에 대해 알고 싶나요?\"",
+      "emoji": "🤖",
+      "choices": [
+        {
+          "en": "Your library long ago",
+          "ko": "아주 옛날의 이 도서관",
+          "goto": 11
+        },
+        {
+          "en": "My town in the future",
+          "ko": "미래의 우리 마을",
+          "goto": 13
+        }
+      ]
+    },
+    {
+      "en": "The robot finds a talking book about Leo's own library. \"One hundred years ago,\" it says, \"children saved their coins to build this library.\"",
+      "ko": "로봇이 레오네 도서관에 대한 말하는 책을 찾아 줘요. \"백 년 전에,\" 책이 말해요. \"아이들이 동전을 모아 이 도서관을 지었단다.\"",
+      "emoji": "💰"
+    },
+    {
+      "en": "The clock chimes, and Leo is home again. The next day, he starts a \"Little Library\" box on his street. Soon his neighbors fill it with books.",
+      "ko": "시계가 땡 울리고, 레오는 다시 돌아와요. 다음 날, 레오는 자기 동네 길가에 \"작은 도서관\" 상자를 만들어요. 곧 이웃들이 책으로 상자를 가득 채워요.",
+      "emoji": "📦",
+      "end": true
+    },
+    {
+      "en": "\"In the future, your town has a giant park and clean rivers,\" says the robot. \"People like you helped plant the trees.\"",
+      "ko": "\"미래에 너희 마을에는 커다란 공원과 깨끗한 강이 있어요.\" 로봇이 말해요. \"너 같은 사람들이 나무 심는 걸 도왔거든요.\"",
+      "emoji": "🌳"
+    },
+    {
+      "en": "The clock chimes, and Leo is back. That weekend, he plants a little tree with his dad. \"This one is for the future,\" he says.",
+      "ko": "시계가 땡 울리고, 레오는 돌아와요. 그 주말, 레오는 아빠와 작은 나무를 심어요. \"이 나무는 미래를 위한 거예요.\" 레오가 말해요.",
+      "emoji": "🌱",
+      "end": true
+    },
+    {
+      "en": "Leo closes the book slowly. \"Adventures are better with a friend,\" he thinks. The next day, he comes back with his sister, Mina, and they open the book together. But that is another story!",
+      "ko": "레오는 책을 천천히 덮어요. \"모험은 친구랑 같이하면 더 좋지.\" 레오가 생각해요. 다음 날, 레오는 누나 미나와 함께 와서 책을 같이 펼쳐요. 하지만 그건 또 다른 이야기예요!",
+      "emoji": "📖",
+      "end": true
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "choice",
+      "q": "Where does Leo find the book?",
+      "qKo": "레오는 책을 어디에서 찾나요?",
+      "options": [
+        "at school",
+        "in the town library",
+        "in his bedroom"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": "What is on the cover of the book?",
+      "qKo": "책 표지에는 무엇이 그려져 있나요?",
+      "options": [
+        "a golden clock",
+        "a big dragon",
+        "a red star"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "blank",
+      "en": "The hands of the clock begin to ___.",
+      "ko": "시계 바늘이 빙글빙글 돌기 시작해요.",
+      "options": [
+        "spin",
+        "sing",
+        "sleep"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": "What is the weather like that afternoon?",
+      "qKo": "그날 오후 날씨는 어떤가요?",
+      "options": [
+        "sunny",
+        "snowy",
+        "rainy"
+      ],
+      "answer": 2
+    },
+    {
+      "kind": "order",
+      "ko": "어디로 가고 싶니?",
+      "tokens": [
+        "Where",
+        "would",
+        "you",
+        "like",
+        "to",
+        "go?"
+      ],
+      "answer": "Where would you like to go?"
+    }
+  ],
+  "words": [
+    "library",
+    "clock",
+    "dinosaur",
+    "future",
+    "gentle",
+    "librarian",
+    "neighbor",
+    "plant",
+    "chime"
+  ],
+  "vocab": [
+    {
+      "en": "library",
+      "ko": "도서관",
+      "emoji": "📚"
+    },
+    {
+      "en": "clock",
+      "ko": "시계",
+      "emoji": "🕰️"
+    },
+    {
+      "en": "dinosaur",
+      "ko": "공룡",
+      "emoji": "🦕"
+    },
+    {
+      "en": "future",
+      "ko": "미래",
+      "emoji": ""
+    },
+    {
+      "en": "gentle",
+      "ko": "순한, 다정한",
+      "emoji": ""
+    },
+    {
+      "en": "librarian",
+      "ko": "사서",
+      "emoji": ""
+    },
+    {
+      "en": "neighbor",
+      "ko": "이웃",
+      "emoji": "🏘️"
+    },
+    {
+      "en": "plant",
+      "ko": "(나무를) 심다",
+      "emoji": "🌱"
+    },
+    {
+      "en": "chime",
+      "ko": "(시계가) 울리다",
+      "emoji": "🔔"
+    }
+  ]
+}

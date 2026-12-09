@@ -1,0 +1,228 @@
+{
+  "id": "zoo-mystery",
+  "level": 5,
+  "world": 5,
+  "title": "The Missing Bananas",
+  "titleKo": "사라진 바나나",
+  "emoji": "🐒",
+  "mode": "branch",
+  "pages": [
+    {
+      "en": "Sora is visiting Sunny Zoo with her uncle, a zookeeper. But there is a problem. \"The monkeys' bananas are missing!\" says Uncle Max.",
+      "ko": "소라는 사육사인 삼촌과 함께 써니 동물원에 놀러 왔어요. 그런데 문제가 생겼어요. \"원숭이들 바나나가 없어졌어!\" 맥스 삼촌이 말해요.",
+      "emoji": "🍌"
+    },
+    {
+      "en": "Sora takes out her notebook and a pencil. \"I'll find them!\" Where should she look first?",
+      "ko": "소라가 수첩과 연필을 꺼내요. \"제가 찾아낼게요!\" 어디부터 찾아볼까요?",
+      "emoji": "📒",
+      "choices": [
+        {
+          "en": "The monkey house",
+          "ko": "원숭이 우리",
+          "goto": 2
+        },
+        {
+          "en": "The giraffe tower",
+          "ko": "기린 전망대",
+          "goto": 5
+        },
+        {
+          "en": "The zoo café",
+          "ko": "동물원 카페",
+          "goto": 11
+        }
+      ]
+    },
+    {
+      "en": "In the monkey house, the monkeys look hungry. Sora sees yellow banana peels on the ground.",
+      "ko": "원숭이 우리에서 원숭이들이 배고파 보여요. 소라가 바닥에 떨어진 노란 바나나 껍질을 발견해요.",
+      "emoji": "🐒"
+    },
+    {
+      "en": "The peels make a trail. Sora follows it outside, past the pond, all the way to the elephant yard.",
+      "ko": "껍질이 길처럼 이어져 있어요. 소라는 그 길을 따라 밖으로 나가서 연못을 지나 코끼리 마당까지 가요.",
+      "emoji": "👣"
+    },
+    {
+      "en": "There is Ellie, the baby elephant, with a pile of bananas! She took them with her long trunk. Uncle Max laughs and gives the monkeys new bananas. Ellie gets her own fruit snack, too.",
+      "ko": "아기 코끼리 엘리가 바나나 더미를 쌓아 두고 있어요! 긴 코로 가져간 거예요. 맥스 삼촌은 웃으며 원숭이들에게 새 바나나를 줘요. 엘리도 자기 과일 간식을 받아요.",
+      "emoji": "🐘",
+      "end": true
+    },
+    {
+      "en": "Sora climbs the giraffe tower. A giraffe gently sniffs her hair. From up here, she can see the whole zoo.",
+      "ko": "소라가 기린 전망대에 올라가요. 기린이 소라의 머리카락에 살며시 코를 대요. 여기서는 동물원 전체가 보여요.",
+      "emoji": "🦒"
+    },
+    {
+      "en": "Far away, near the pond, she sees something yellow.",
+      "ko": "저 멀리 연못 근처에 노란 무언가가 보여요.",
+      "emoji": "👀",
+      "choices": [
+        {
+          "en": "Look through the binoculars",
+          "ko": "쌍안경으로 본다",
+          "goto": 7
+        },
+        {
+          "en": "Ask the giraffe keeper",
+          "ko": "기린 사육사에게 물어본다",
+          "goto": 9
+        }
+      ]
+    },
+    {
+      "en": "Through the binoculars, Sora sees a raccoon. It is washing a banana in the pond!",
+      "ko": "쌍안경으로 보니 너구리 한 마리가 보여요. 연못에서 바나나를 씻고 있어요!",
+      "emoji": "🔭"
+    },
+    {
+      "en": "The raccoon came from the forest next to the zoo. Uncle Max puts a new lock on the food box. Sora names the raccoon \"Splash,\" and he visits the pond every day.",
+      "ko": "너구리는 동물원 옆 숲에서 왔어요. 맥스 삼촌은 먹이 상자에 새 자물쇠를 달아요. 소라는 너구리에게 \"첨벙이\"라는 이름을 지어 주고, 첨벙이는 날마다 연못에 놀러 와요.",
+      "emoji": "🦝",
+      "end": true
+    },
+    {
+      "en": "The giraffe keeper thinks. \"The food truck came late today. Maybe the bananas are still on the truck!\"",
+      "ko": "기린 사육사가 생각해요. \"오늘 먹이 트럭이 늦게 왔어. 바나나가 아직 트럭에 있을지도 몰라!\"",
+      "emoji": "🚚"
+    },
+    {
+      "en": "They check the truck. There are the bananas, in a box under the carrots! The monkeys cheer. Mystery solved!",
+      "ko": "트럭을 살펴보니 당근 밑 상자 안에 바나나가 있어요! 원숭이들이 환호해요. 수수께끼가 풀렸어요!",
+      "emoji": "🎉",
+      "end": true
+    },
+    {
+      "en": "At the café, the cook is making banana bread. \"Hmm,\" thinks Sora. \"Very interesting.\"",
+      "ko": "카페에서는 요리사가 바나나 빵을 만들고 있어요. \"흠.\" 소라가 생각해요. \"아주 수상한데.\"",
+      "emoji": "🍞"
+    },
+    {
+      "en": "\"Excuse me. Are those the monkeys' bananas?\" Sora asks politely. The cook looks at the box. The label says \"MONKEYS.\"",
+      "ko": "\"실례합니다. 그거 원숭이들 바나나인가요?\" 소라가 공손하게 물어요. 요리사가 상자를 봐요. 상자에는 \"원숭이용\"이라고 쓰여 있어요.",
+      "emoji": "🏷️"
+    },
+    {
+      "en": "\"Oops! The two boxes look the same. I took the wrong one!\" The cook gives the monkeys fresh bananas, and everyone gets a slice of warm banana bread.",
+      "ko": "\"앗! 상자 두 개가 똑같이 생겨서 잘못 가져왔네!\" 요리사는 원숭이들에게 싱싱한 바나나를 주고, 모두에게 따끈한 바나나 빵을 한 조각씩 나눠 줘요.",
+      "emoji": "🥳",
+      "end": true
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "choice",
+      "q": "What is missing?",
+      "qKo": "무엇이 없어졌나요?",
+      "options": [
+        "the monkeys' bananas",
+        "the giraffe's hat",
+        "Uncle Max's keys"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": "Who is Uncle Max?",
+      "qKo": "맥스 삼촌은 누구인가요?",
+      "options": [
+        "a cook",
+        "a zookeeper",
+        "a doctor"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "blank",
+      "en": "Sora takes out her ___ and a pencil.",
+      "ko": "소라가 수첩과 연필을 꺼내요.",
+      "options": [
+        "notebook",
+        "phone",
+        "lunch"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": "What is the name of the zoo?",
+      "qKo": "동물원 이름은 무엇인가요?",
+      "options": [
+        "Happy Zoo",
+        "Sunny Zoo",
+        "Big Zoo"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "order",
+      "ko": "제가 찾아낼게요!",
+      "tokens": [
+        "I'll",
+        "find",
+        "them!"
+      ],
+      "answer": "I'll find them!"
+    }
+  ],
+  "words": [
+    "zoo",
+    "zookeeper",
+    "missing",
+    "monkey",
+    "giraffe",
+    "trail",
+    "clue",
+    "mystery",
+    "politely"
+  ],
+  "vocab": [
+    {
+      "en": "zoo",
+      "ko": "동물원",
+      "emoji": "🦁"
+    },
+    {
+      "en": "zookeeper",
+      "ko": "사육사",
+      "emoji": ""
+    },
+    {
+      "en": "missing",
+      "ko": "없어진",
+      "emoji": ""
+    },
+    {
+      "en": "monkey",
+      "ko": "원숭이",
+      "emoji": "🐒"
+    },
+    {
+      "en": "giraffe",
+      "ko": "기린",
+      "emoji": "🦒"
+    },
+    {
+      "en": "trail",
+      "ko": "자국, 길",
+      "emoji": "👣"
+    },
+    {
+      "en": "clue",
+      "ko": "단서",
+      "emoji": "🔍"
+    },
+    {
+      "en": "mystery",
+      "ko": "수수께끼, 미스터리",
+      "emoji": "❓"
+    },
+    {
+      "en": "politely",
+      "ko": "공손하게",
+      "emoji": ""
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "g-past",
+ "world": 6,
+ "level": 6,
+ "title": "과거형 -ed",
+ "explainKo": [
+  "지난 일은 동사 끝에 -ed 를 붙여요.",
+  "play → played, cook → cooked"
+ ],
+ "examples": [
+  {
+   "en": "I played soccer yesterday.",
+   "ko": "나는 어제 축구를 했어요."
+  }
+ ],
+ "check": [
+  {
+   "kind": "choice",
+   "q": "Yesterday I ___ dinner.",
+   "qKo": "어제 나는 저녁을 요리했어요.",
+   "options": [
+    "cook",
+    "cooked",
+    "cooking"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "spell",
+   "say": "jumped",
+   "ko": "뛰었다",
+   "answer": "jumped"
+  }
+ ]
+}

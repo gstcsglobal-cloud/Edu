@@ -1,0 +1,237 @@
+{
+  "id": "space-station",
+  "level": 5,
+  "world": 5,
+  "title": "A Chilly Day on Star Station",
+  "titleKo": "별 정거장의 추운 하루",
+  "emoji": "🚀",
+  "mode": "branch",
+  "pages": [
+    {
+      "en": "Mina lives on Star Station, a space station high above Earth. Today she is helping Captain Ray.",
+      "ko": "미나는 지구 저 높이 떠 있는 우주 정거장, 별 정거장에 살아요. 오늘은 레이 선장님을 돕는 날이에요.",
+      "emoji": "🛰️"
+    },
+    {
+      "en": "Suddenly, a yellow light blinks. Beep, beep! \"The garden room is getting too cold,\" says Captain Ray. \"Can you find out why?\"",
+      "ko": "갑자기 노란 불빛이 깜빡여요. 삐, 삐! \"정원실이 너무 추워지고 있구나.\" 레이 선장님이 말해요. \"왜 그런지 알아봐 줄래?\"",
+      "emoji": "💡",
+      "choices": [
+        {
+          "en": "Float to the garden room",
+          "ko": "정원실로 둥둥 떠서 간다",
+          "goto": 2
+        },
+        {
+          "en": "Check the computer first",
+          "ko": "먼저 컴퓨터를 확인한다",
+          "goto": 8
+        }
+      ]
+    },
+    {
+      "en": "Mina floats down the long hall to the garden room. Frost covers the lettuce leaves. Brrr!",
+      "ko": "미나는 긴 복도를 따라 정원실로 둥둥 떠가요. 상추 잎에 서리가 하얗게 앉아 있어요. 으, 추워!",
+      "emoji": "🥬"
+    },
+    {
+      "en": "The heater is off. A little robot named Bolt is fast asleep on the heater switch!",
+      "ko": "난로가 꺼져 있어요. 볼트라는 작은 로봇이 난로 스위치 위에서 쿨쿨 자고 있어요!",
+      "emoji": "🤖",
+      "choices": [
+        {
+          "en": "Wake Bolt up gently",
+          "ko": "볼트를 살살 깨운다",
+          "goto": 4
+        },
+        {
+          "en": "Let Bolt sleep and find another heater",
+          "ko": "볼트를 재우고 다른 난로를 찾는다",
+          "goto": 6
+        }
+      ]
+    },
+    {
+      "en": "\"Bolt, wake up!\" Bolt opens his eyes. \"Oops! Sorry! The switch was warm and cozy.\" He rolls off the switch.",
+      "ko": "\"볼트, 일어나!\" 볼트가 눈을 떠요. \"앗! 미안해! 스위치가 따뜻하고 포근해서.\" 볼트가 스위치에서 굴러 내려와요.",
+      "emoji": "😳"
+    },
+    {
+      "en": "The heater hums, and the garden warms up. That night, Mina, Bolt, and the captain eat a fresh salad. Bolt gets a cozy blanket of his own.",
+      "ko": "난로가 웅웅 돌아가고 정원이 따뜻해져요. 그날 밤, 미나와 볼트와 선장님은 싱싱한 샐러드를 먹어요. 볼트는 자기만의 포근한 담요를 선물 받아요.",
+      "emoji": "🥗",
+      "end": true
+    },
+    {
+      "en": "Mina finds the spare heater in a closet and plugs it in. Bolt keeps snoring softly.",
+      "ko": "미나가 벽장에서 예비 난로를 찾아 전원을 꽂아요. 볼트는 계속 쌕쌕 코를 골아요.",
+      "emoji": "🔌"
+    },
+    {
+      "en": "Soon the room is warm. When Bolt wakes up, he is surprised. \"You let me sleep? Thank you!\" He promises to nap in his charging bed from now on.",
+      "ko": "곧 방이 따뜻해져요. 깨어난 볼트가 깜짝 놀라요. \"나를 재워 줬어? 고마워!\" 볼트는 이제부터 충전 침대에서만 낮잠을 자겠다고 약속해요.",
+      "emoji": "🛏️",
+      "end": true
+    },
+    {
+      "en": "Mina looks at the computer screen. A map of the station shows the heater pipes. \"The pipes are fine,\" she says. \"Someone turned the heater off in the garden room.\"",
+      "ko": "미나가 컴퓨터 화면을 봐요. 정거장 지도에 난로 관이 보여요. \"관은 멀쩡해요.\" 미나가 말해요. \"누군가 정원실에서 난로를 껐어요.\"",
+      "emoji": "💻",
+      "choices": [
+        {
+          "en": "Call the garden room on the radio",
+          "ko": "무전기로 정원실을 부른다",
+          "goto": 9
+        },
+        {
+          "en": "Send a little camera drone",
+          "ko": "작은 카메라 드론을 보낸다",
+          "goto": 11
+        }
+      ]
+    },
+    {
+      "en": "\"Hello, garden room?\" says Mina. A sleepy voice answers. \"Beep... hello? This is Bolt.\"",
+      "ko": "\"여보세요, 정원실?\" 미나가 말해요. 졸린 목소리가 대답해요. \"삐… 여보세요? 나 볼트야.\"",
+      "emoji": "📻"
+    },
+    {
+      "en": "Bolt was napping on the switch! He moves, and the heater turns on. \"Great job, Mina,\" says the captain. \"You solved it without leaving your seat!\"",
+      "ko": "볼트가 스위치 위에서 낮잠을 자고 있었던 거예요! 볼트가 비키자 난로가 켜져요. \"잘했다, 미나.\" 선장님이 말해요. \"자리에서 일어나지도 않고 해결했구나!\"",
+      "emoji": "👍",
+      "end": true
+    },
+    {
+      "en": "A tiny drone zooms into the garden room. On the screen, Mina sees Bolt the robot, fast asleep on the heater switch.",
+      "ko": "작은 드론이 정원실로 쌩 날아가요. 화면에 난로 스위치 위에서 쿨쿨 자는 로봇 볼트가 보여요.",
+      "emoji": "🚁"
+    },
+    {
+      "en": "Mina has an idea. The drone plays a happy song. Bolt wakes up and dances right off the switch!",
+      "ko": "미나에게 좋은 생각이 났어요. 드론이 신나는 노래를 틀어요. 볼트가 깨어나 춤을 추며 스위치에서 내려와요!",
+      "emoji": "🎶"
+    },
+    {
+      "en": "The garden gets warm again. The captain laughs. \"Best fix ever!\" Now Bolt has a new hobby: dancing.",
+      "ko": "정원이 다시 따뜻해져요. 선장님이 웃어요. \"최고의 해결이야!\" 이제 볼트에게 새 취미가 생겼어요. 바로 춤추기예요.",
+      "emoji": "💃",
+      "end": true
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "choice",
+      "q": "Where does Mina live?",
+      "qKo": "미나는 어디에 사나요?",
+      "options": [
+        "on a ship",
+        "on a space station",
+        "on the moon"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": "What is the problem?",
+      "qKo": "무엇이 문제인가요?",
+      "options": [
+        "The garden room is too cold.",
+        "The lights are off.",
+        "The robot is lost."
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "blank",
+      "en": "The garden room is getting too ___.",
+      "ko": "정원실이 너무 추워지고 있어요.",
+      "options": [
+        "hot",
+        "cold",
+        "big"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": "Who is Mina helping today?",
+      "qKo": "미나는 오늘 누구를 돕나요?",
+      "options": [
+        "Captain Ray",
+        "Bolt",
+        "her mom"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "order",
+      "ko": "누군가 난로를 껐어요.",
+      "tokens": [
+        "Someone",
+        "turned",
+        "the",
+        "heater",
+        "off."
+      ],
+      "answer": "Someone turned the heater off."
+    }
+  ],
+  "words": [
+    "space",
+    "station",
+    "captain",
+    "float",
+    "heater",
+    "switch",
+    "asleep",
+    "radio",
+    "warm"
+  ],
+  "vocab": [
+    {
+      "en": "space",
+      "ko": "우주",
+      "emoji": "🌌"
+    },
+    {
+      "en": "station",
+      "ko": "정거장",
+      "emoji": "🛰️"
+    },
+    {
+      "en": "captain",
+      "ko": "선장",
+      "emoji": "🧑‍✈️"
+    },
+    {
+      "en": "float",
+      "ko": "(둥둥) 떠다니다",
+      "emoji": ""
+    },
+    {
+      "en": "heater",
+      "ko": "난로, 히터",
+      "emoji": ""
+    },
+    {
+      "en": "switch",
+      "ko": "스위치",
+      "emoji": ""
+    },
+    {
+      "en": "asleep",
+      "ko": "잠든",
+      "emoji": "😴"
+    },
+    {
+      "en": "radio",
+      "ko": "무전기, 라디오",
+      "emoji": "📻"
+    },
+    {
+      "en": "warm",
+      "ko": "따뜻한",
+      "emoji": "☀️"
+    }
+  ]
+}

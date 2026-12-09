@@ -1,0 +1,586 @@
+{
+  "pack": "l2-actions",
+  "title": "움직임과 행동",
+  "world": 3,
+  "level": 2,
+  "words": [
+    {
+      "id": "w-run",
+      "en": "run",
+      "ko": "달리다",
+      "emoji": "🏃",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "I run fast.",
+        "ko": "나는 빨리 달려요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1",
+        "phonics:short-u"
+      ]
+    },
+    {
+      "id": "w-walk",
+      "en": "walk",
+      "ko": "걷다",
+      "emoji": "🚶",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "We walk to the park.",
+        "ko": "우리는 공원까지 걸어가요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-jump",
+      "en": "jump",
+      "ko": "뛰다, 점프하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "The kids jump rope.",
+        "ko": "아이들이 줄넘기를 해요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-swim",
+      "en": "swim",
+      "ko": "수영하다",
+      "emoji": "🏊",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "I can swim.",
+        "ko": "나는 수영할 수 있어요."
+      },
+      "tags": [
+        "theme:action",
+        "cefr:Pre-A1",
+        "phonics:s-blends"
+      ]
+    },
+    {
+      "id": "w-sing",
+      "en": "sing",
+      "ko": "노래하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Let's sing a song.",
+        "ko": "노래를 부르자."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1",
+        "phonics:ng-nk"
+      ]
+    },
+    {
+      "id": "w-dance",
+      "en": "dance",
+      "ko": "춤추다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Mina loves to dance.",
+        "ko": "미나는 춤추는 것을 아주 좋아해요."
+      },
+      "tags": [
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-eat",
+      "en": "eat",
+      "ko": "먹다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "We eat lunch at noon.",
+        "ko": "우리는 정오에 점심을 먹어요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1",
+        "phonics:ee-ea"
+      ]
+    },
+    {
+      "id": "w-drink",
+      "en": "drink",
+      "ko": "마시다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Drink your milk.",
+        "ko": "우유를 마셔요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1",
+        "phonics:ng-nk"
+      ]
+    },
+    {
+      "id": "w-sleep",
+      "en": "sleep",
+      "ko": "자다",
+      "emoji": "😴",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Babies sleep a lot.",
+        "ko": "아기들은 많이 자요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-read",
+      "en": "read",
+      "ko": "읽다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Dad reads me a story.",
+        "ko": "아빠가 나에게 이야기를 읽어 주세요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1",
+        "phonics:ee-ea"
+      ]
+    },
+    {
+      "id": "w-write",
+      "en": "write",
+      "ko": "쓰다 (글씨)",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Write your name here.",
+        "ko": "여기에 이름을 써요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-draw",
+      "en": "draw",
+      "ko": "그리다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Leo can draw a cat.",
+        "ko": "레오는 고양이를 그릴 수 있어요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-play",
+      "en": "play",
+      "ko": "놀다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Let's play outside.",
+        "ko": "밖에서 놀자."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1",
+        "phonics:ai-ay"
+      ]
+    },
+    {
+      "id": "w-sit",
+      "en": "sit",
+      "ko": "앉다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Please sit down.",
+        "ko": "앉으세요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1",
+        "phonics:short-i"
+      ]
+    },
+    {
+      "id": "w-stand",
+      "en": "stand",
+      "ko": "서다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Stand up, please.",
+        "ko": "일어서세요."
+      },
+      "tags": [
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-open",
+      "en": "open",
+      "ko": "열다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Open your book.",
+        "ko": "책을 펴요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-close",
+      "en": "close",
+      "ko": "닫다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Close your eyes.",
+        "ko": "눈을 감아요."
+      },
+      "tags": [
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-cook",
+      "en": "cook",
+      "ko": "요리하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Grandpa cooks soup.",
+        "ko": "할아버지가 수프를 요리하세요."
+      },
+      "tags": [
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-wash",
+      "en": "wash",
+      "ko": "씻다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Wash your hands.",
+        "ko": "손을 씻어요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-help",
+      "en": "help",
+      "ko": "돕다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Can you help me?",
+        "ko": "나 좀 도와줄래?"
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-like",
+      "en": "like",
+      "ko": "좋아하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "I like dogs.",
+        "ko": "나는 개를 좋아해요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-want",
+      "en": "want",
+      "ko": "원하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "I want some water.",
+        "ko": "나는 물을 좀 마시고 싶어요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-see",
+      "en": "see",
+      "ko": "보다 (보이다)",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "I can see a bird.",
+        "ko": "새가 보여요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-look",
+      "en": "look",
+      "ko": "보다 (쳐다보다)",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Look at the sky!",
+        "ko": "하늘을 봐!"
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-listen",
+      "en": "listen",
+      "ko": "듣다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Listen to the teacher.",
+        "ko": "선생님 말씀을 들어요."
+      },
+      "tags": [
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-fly",
+      "en": "fly",
+      "ko": "날다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Birds fly in the sky.",
+        "ko": "새가 하늘을 날아요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-climb",
+      "en": "climb",
+      "ko": "오르다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Monkeys climb trees.",
+        "ko": "원숭이는 나무에 올라요."
+      },
+      "tags": [
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-clap",
+      "en": "clap",
+      "ko": "박수 치다",
+      "emoji": "👏",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Clap your hands!",
+        "ko": "손뼉을 쳐요!"
+      },
+      "tags": [
+        "theme:action",
+        "cefr:Pre-A1",
+        "phonics:l-blends"
+      ]
+    },
+    {
+      "id": "w-ride",
+      "en": "ride",
+      "ko": "타다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "I ride my bike.",
+        "ko": "나는 자전거를 타요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1",
+        "phonics:i-e"
+      ]
+    },
+    {
+      "id": "w-throw",
+      "en": "throw",
+      "ko": "던지다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Throw the ball to me.",
+        "ko": "나에게 공을 던져."
+      },
+      "tags": [
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-catch",
+      "en": "catch",
+      "ko": "잡다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Can you catch the ball?",
+        "ko": "공을 잡을 수 있니?"
+      },
+      "tags": [
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-go",
+      "en": "go",
+      "ko": "가다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Let's go!",
+        "ko": "가자!"
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-come",
+      "en": "come",
+      "ko": "오다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Come here, please.",
+        "ko": "이리 와 주세요."
+      },
+      "tags": [
+        "sight",
+        "theme:action",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-smile",
+      "en": "smile",
+      "ko": "미소 짓다, 웃다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Smile for the camera!",
+        "ko": "카메라 보고 웃어요!"
+      },
+      "tags": [
+        "theme:action",
+        "cefr:Pre-A1",
+        "phonics:i-e"
+      ]
+    }
+  ]
+}

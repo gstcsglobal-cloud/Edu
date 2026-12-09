@@ -1,0 +1,242 @@
+{
+  "id": "treasure-island",
+  "level": 4,
+  "world": 5,
+  "title": "The Secret of Parrot Island",
+  "titleKo": "앵무새 섬의 비밀",
+  "emoji": "🏝️",
+  "mode": "branch",
+  "pages": [
+    {
+      "en": "Jun and Sora are playing at the beach. Sora finds an old bottle in the sand. There is a map inside!",
+      "ko": "준과 소라가 바닷가에서 놀고 있어요. 소라가 모래 속에서 오래된 병을 찾아요. 병 안에 지도가 들어 있어요!",
+      "emoji": "🗺️"
+    },
+    {
+      "en": "The map shows Parrot Island, a small island near the beach. There is a big X on it. \"A treasure!\" says Jun.",
+      "ko": "지도에는 바닷가 가까이에 있는 작은 앵무새 섬이 그려져 있어요. 커다란 X 표시도 있어요. \"보물이다!\" 준이 말해요.",
+      "emoji": "❌",
+      "choices": [
+        {
+          "en": "Row a boat to the island",
+          "ko": "보트를 저어 섬으로 간다",
+          "goto": 2
+        },
+        {
+          "en": "Show the map to Grandpa first",
+          "ko": "먼저 할아버지께 지도를 보여 드린다",
+          "goto": 9
+        }
+      ]
+    },
+    {
+      "en": "They put on life jackets and row a little boat to the island. A green parrot lands on Jun's head. \"Hello! Hello!\" it says.",
+      "ko": "둘은 구명조끼를 입고 작은 보트를 저어 섬으로 가요. 초록 앵무새가 준의 머리 위에 내려앉아요. \"안녕! 안녕!\" 앵무새가 말해요.",
+      "emoji": "🦜"
+    },
+    {
+      "en": "The map shows two paths to the X. One goes through the jungle. One goes along the beach.",
+      "ko": "지도에는 X 까지 가는 길이 두 개 있어요. 하나는 정글을 지나고, 하나는 바닷가를 따라가요.",
+      "emoji": "🧭",
+      "choices": [
+        {
+          "en": "Take the jungle path",
+          "ko": "정글 길로 간다",
+          "goto": 4
+        },
+        {
+          "en": "Walk along the beach",
+          "ko": "바닷가를 따라 걷는다",
+          "goto": 6
+        }
+      ]
+    },
+    {
+      "en": "The jungle is full of tall trees and singing birds. The parrot flies ahead to show the way.",
+      "ko": "정글에는 키 큰 나무와 노래하는 새들이 가득해요. 앵무새가 앞장서서 길을 알려 줘요.",
+      "emoji": "🌴"
+    },
+    {
+      "en": "Under a palm tree, they dig and find a wooden box. Inside are seashells, a compass, and a note: \"The best treasure is an adventure with a friend.\" Sora smiles. \"That's true!\"",
+      "ko": "야자나무 아래를 파 보니 나무 상자가 나와요. 안에는 조개껍데기, 나침반, 그리고 쪽지가 있어요. \"가장 좋은 보물은 친구와 함께하는 모험이란다.\" 소라가 웃어요. \"정말 그래!\"",
+      "emoji": "🎁",
+      "end": true
+    },
+    {
+      "en": "On the beach, they see a sea turtle caught in an old fishing net. Jun and Sora carefully free it.",
+      "ko": "바닷가에서 낡은 그물에 걸린 바다거북을 발견해요. 준과 소라가 조심조심 거북을 풀어 줘요.",
+      "emoji": "🐢"
+    },
+    {
+      "en": "The turtle swims away happily. Where the turtle was, they see a big X painted on a flat rock.",
+      "ko": "거북은 기뻐하며 헤엄쳐 가요. 거북이 있던 자리에 납작한 바위가 있는데, 커다란 X 가 그려져 있어요.",
+      "emoji": "❌"
+    },
+    {
+      "en": "Under the rock is a box of shiny shells and a medal that says \"Island Helper.\" \"We really earned it!\" says Jun.",
+      "ko": "바위 아래에는 반짝이는 조개가 든 상자와 \"섬 도우미\"라고 적힌 메달이 있어요. \"우리가 진짜로 받을 만하지!\" 준이 말해요.",
+      "emoji": "🏅",
+      "end": true
+    },
+    {
+      "en": "Grandpa looks at the map and laughs. \"I made this map when I was a boy!\"",
+      "ko": "할아버지가 지도를 보고 껄껄 웃으세요. \"이건 내가 어렸을 때 만든 지도란다!\"",
+      "emoji": "👴"
+    },
+    {
+      "en": "\"My old treasure is still on that island. Do you want to find it?\"",
+      "ko": "\"내 옛날 보물이 아직 그 섬에 있단다. 찾아보고 싶니?\"",
+      "emoji": "😊",
+      "choices": [
+        {
+          "en": "Go to the island with Grandpa",
+          "ko": "할아버지와 함께 섬에 간다",
+          "goto": 11
+        },
+        {
+          "en": "Ask Grandpa to tell the story",
+          "ko": "할아버지께 이야기를 들려 달라고 한다",
+          "goto": 13
+        }
+      ]
+    },
+    {
+      "en": "Grandpa rows the boat and shows them his old fishing spot. At the X, they all dig together.",
+      "ko": "할아버지가 노를 저으며 옛날 낚시하던 곳을 보여 주세요. X 표시에 도착해 다 같이 땅을 파요.",
+      "emoji": "🚣"
+    },
+    {
+      "en": "They find Grandpa's old tin box: marbles, a toy boat, and a photo of young Grandpa. \"Now it is your treasure,\" he says.",
+      "ko": "할아버지의 오래된 양철 상자가 나와요. 구슬, 장난감 배, 그리고 어린 할아버지의 사진이 들어 있어요. \"이제 너희 보물이란다.\" 할아버지가 말해요.",
+      "emoji": "📦",
+      "end": true
+    },
+    {
+      "en": "Grandpa tells them about a parrot that could say one hundred words. Jun and Sora laugh and laugh.",
+      "ko": "할아버지가 백 마디 말을 할 줄 알던 앵무새 이야기를 들려주세요. 준과 소라는 웃고 또 웃어요.",
+      "emoji": "🦜"
+    },
+    {
+      "en": "That night, Jun and Sora draw their own treasure map. \"Next summer, we will all go together,\" Grandpa promises.",
+      "ko": "그날 밤, 준과 소라는 자기들만의 보물 지도를 그려요. \"내년 여름에 다 같이 가자.\" 할아버지가 약속하세요.",
+      "emoji": "✏️",
+      "end": true
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "choice",
+      "q": "Where does Sora find the map?",
+      "qKo": "소라는 지도를 어디에서 찾나요?",
+      "options": [
+        "in a bottle",
+        "in a tree",
+        "in a book"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": "What is on the map?",
+      "qKo": "지도에는 무엇이 있나요?",
+      "options": [
+        "a big X",
+        "a big star",
+        "a big fish"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "blank",
+      "en": "There is a big X on the ___.",
+      "ko": "지도에 커다란 X 가 있어요.",
+      "options": [
+        "map",
+        "boat",
+        "box"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": "What is the name of the island?",
+      "qKo": "섬의 이름은 무엇인가요?",
+      "options": [
+        "Turtle Island",
+        "Parrot Island",
+        "Shell Island"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "order",
+      "ko": "안에 지도가 들어 있어요!",
+      "tokens": [
+        "There",
+        "is",
+        "a",
+        "map",
+        "inside!"
+      ],
+      "answer": "There is a map inside!"
+    }
+  ],
+  "words": [
+    "map",
+    "island",
+    "treasure",
+    "parrot",
+    "path",
+    "jungle",
+    "turtle",
+    "dig",
+    "shell"
+  ],
+  "vocab": [
+    {
+      "en": "map",
+      "ko": "지도",
+      "emoji": "🗺️"
+    },
+    {
+      "en": "island",
+      "ko": "섬",
+      "emoji": "🏝️"
+    },
+    {
+      "en": "treasure",
+      "ko": "보물",
+      "emoji": "💎"
+    },
+    {
+      "en": "parrot",
+      "ko": "앵무새",
+      "emoji": "🦜"
+    },
+    {
+      "en": "path",
+      "ko": "길",
+      "emoji": ""
+    },
+    {
+      "en": "jungle",
+      "ko": "정글",
+      "emoji": "🌴"
+    },
+    {
+      "en": "turtle",
+      "ko": "거북",
+      "emoji": "🐢"
+    },
+    {
+      "en": "dig",
+      "ko": "(땅을) 파다",
+      "emoji": ""
+    },
+    {
+      "en": "shell",
+      "ko": "조개껍데기",
+      "emoji": "🐚"
+    }
+  ]
+}

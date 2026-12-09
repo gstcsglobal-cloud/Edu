@@ -1,0 +1,85 @@
+{
+ "id": "s-seed-park",
+ "level": 5,
+ "title": "Jun at the Park",
+ "titleKo": "공원에 간 준",
+ "emoji": "🏞️",
+ "pages": [
+  {
+   "en": "Jun goes to the park with his dog.",
+   "ko": "준은 개와 함께 공원에 가요.",
+   "emoji": "🐶"
+  },
+  {
+   "en": "He sees a big tree and a small pond.",
+   "ko": "큰 나무와 작은 연못이 보여요.",
+   "emoji": "🌳",
+   "choices": [
+    {
+     "en": "Climb the tree.",
+     "ko": "나무에 오른다.",
+     "goto": 2
+    },
+    {
+     "en": "Look at the pond.",
+     "ko": "연못을 본다.",
+     "goto": 4
+    }
+   ]
+  },
+  {
+   "en": "Jun climbs the tree. He can see the whole park!",
+   "ko": "준은 나무에 올라요. 공원 전체가 보여요!",
+   "emoji": "🌳"
+  },
+  {
+   "en": "His dog barks. \"Come down, Jun!\" Jun laughs.",
+   "ko": "개가 짖어요. «내려와, 준!» 준이 웃어요.",
+   "emoji": "😄",
+   "end": true
+  },
+  {
+   "en": "Jun looks at the pond. A little fish jumps!",
+   "ko": "준이 연못을 봐요. 작은 물고기가 뛰어올라요!",
+   "emoji": "🐟"
+  },
+  {
+   "en": "\"Hello, fish!\" says Jun. What a fun day!",
+   "ko": "«안녕, 물고기야!» 준이 말해요. 정말 즐거운 날!",
+   "emoji": "😊",
+   "end": true
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "choice",
+   "q": "Who goes to the park with Jun?",
+   "qKo": "누가 준과 함께 공원에 가나요?",
+   "options": [
+    "his cat",
+    "his dog",
+    "his sister"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "order",
+   "ko": "준은 공원에 가요.",
+   "tokens": [
+    "Jun",
+    "goes",
+    "to",
+    "the",
+    "park",
+    "."
+   ],
+   "answer": "Jun goes to the park."
+  }
+ ],
+ "words": [
+  "park",
+  "tree",
+  "w-fish",
+  "w-dog"
+ ]
+}

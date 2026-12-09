@@ -1,0 +1,49 @@
+{
+ "id": "s-seed-sun",
+ "level": 3,
+ "title": "Sun and Rain",
+ "titleKo": "해와 비",
+ "emoji": "🌦️",
+ "pages": [
+  {
+   "en": "Mina sees the sun.",
+   "ko": "미나가 해를 봐요.",
+   "emoji": "☀️"
+  },
+  {
+   "en": "Oh no! Rain!",
+   "ko": "앗! 비가 와요!",
+   "emoji": "🌧️"
+  },
+  {
+   "en": "Mina has a red umbrella.",
+   "ko": "미나는 빨간 우산이 있어요.",
+   "emoji": "☂️"
+  },
+  {
+   "en": "Mina is happy.",
+   "ko": "미나는 행복해요.",
+   "emoji": "😊",
+   "end": true
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "choice",
+   "q": "What color is the umbrella?",
+   "qKo": "우산은 무슨 색?",
+   "options": [
+    "red",
+    "blue",
+    "green"
+   ],
+   "answer": 0
+  }
+ ],
+ "words": [
+  "w-sun",
+  "w-rain",
+  "w-red",
+  "w-happy"
+ ]
+}

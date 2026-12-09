@@ -1,0 +1,237 @@
+{
+  "pack": "l1-toys",
+  "title": "장난감",
+  "world": 3,
+  "level": 1,
+  "words": [
+    {
+      "id": "w-toy",
+      "en": "toy",
+      "ko": "장난감",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "This is my favorite toy.",
+        "ko": "이것은 내가 제일 좋아하는 장난감이에요."
+      },
+      "tags": [
+        "theme:toy",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-ball",
+      "en": "ball",
+      "ko": "공",
+      "emoji": "⚽",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Kick the ball!",
+        "ko": "공을 차!"
+      },
+      "tags": [
+        "theme:toy",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-doll",
+      "en": "doll",
+      "ko": "인형",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Sora has a pretty doll.",
+        "ko": "소라는 예쁜 인형이 있어요."
+      },
+      "tags": [
+        "theme:toy",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-kite",
+      "en": "kite",
+      "ko": "연 (날리는 연)",
+      "emoji": "🪁",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "We fly a kite in the park.",
+        "ko": "우리는 공원에서 연을 날려요."
+      },
+      "tags": [
+        "theme:toy",
+        "cefr:Pre-A1",
+        "phonics:i-e"
+      ]
+    },
+    {
+      "id": "w-robot",
+      "en": "robot",
+      "ko": "로봇",
+      "emoji": "🤖",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "My robot can dance.",
+        "ko": "내 로봇은 춤출 수 있어요."
+      },
+      "tags": [
+        "theme:toy",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-teddy-bear",
+      "en": "teddy bear",
+      "ko": "곰 인형",
+      "emoji": "🧸",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "I sleep with my teddy bear.",
+        "ko": "나는 곰 인형을 안고 자요."
+      },
+      "tags": [
+        "theme:toy",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-block",
+      "en": "block",
+      "ko": "블록",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Leo builds a tower with blocks.",
+        "ko": "레오는 블록으로 탑을 쌓아요."
+      },
+      "tags": [
+        "theme:toy",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-puzzle",
+      "en": "puzzle",
+      "ko": "퍼즐",
+      "emoji": "🧩",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "This puzzle is hard.",
+        "ko": "이 퍼즐은 어려워요."
+      },
+      "tags": [
+        "theme:toy",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-yo-yo",
+      "en": "yo-yo",
+      "ko": "요요",
+      "emoji": "🪀",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Can you play with a yo-yo?",
+        "ko": "요요 할 줄 아니?"
+      },
+      "tags": [
+        "theme:toy",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-car",
+      "en": "car",
+      "ko": "자동차",
+      "emoji": "🚗",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The red car is fast.",
+        "ko": "빨간 자동차는 빨라요."
+      },
+      "tags": [
+        "theme:toy",
+        "cefr:Pre-A1",
+        "phonics:ar"
+      ]
+    },
+    {
+      "id": "w-train",
+      "en": "train",
+      "ko": "기차",
+      "emoji": "🚂",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The toy train goes around and around.",
+        "ko": "장난감 기차가 빙글빙글 돌아요."
+      },
+      "tags": [
+        "theme:toy",
+        "cefr:Pre-A1",
+        "phonics:ai-ay"
+      ]
+    },
+    {
+      "id": "w-balloon",
+      "en": "balloon",
+      "ko": "풍선",
+      "emoji": "🎈",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Mina has a blue balloon.",
+        "ko": "미나는 파란 풍선이 있어요."
+      },
+      "tags": [
+        "theme:toy",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-drum",
+      "en": "drum",
+      "ko": "북",
+      "emoji": "🥁",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Jun plays the drum.",
+        "ko": "준은 북을 쳐요."
+      },
+      "tags": [
+        "theme:toy",
+        "cefr:Pre-A1",
+        "phonics:r-blends"
+      ]
+    },
+    {
+      "id": "w-game",
+      "en": "game",
+      "ko": "게임, 놀이",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Let's play a game.",
+        "ko": "게임하자."
+      },
+      "tags": [
+        "theme:toy",
+        "cefr:Pre-A1",
+        "phonics:a-e"
+      ]
+    }
+  ]
+}

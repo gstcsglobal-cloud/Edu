@@ -1,0 +1,191 @@
+{
+  "id": "school-trip",
+  "level": 4,
+  "world": 5,
+  "title": "Our Class Trip to the Farm",
+  "titleKo": "우리 반 농장 견학",
+  "emoji": "🚌",
+  "mode": "picture",
+  "pages": [
+    {
+      "en": "Today is a special day. Ms. Kim's class is going on a trip to a farm!",
+      "ko": "오늘은 특별한 날이에요. 김 선생님 반이 농장으로 견학을 가요!",
+      "emoji": "🚌"
+    },
+    {
+      "en": "Everyone gets on the yellow bus. Jun sits next to Sora.",
+      "ko": "모두 노란 버스에 타요. 준은 소라 옆에 앉아요.",
+      "emoji": "🚌"
+    },
+    {
+      "en": "At the farm, Farmer Park says, \"Welcome! Let's meet the animals.\"",
+      "ko": "농장에서 박 농부 아저씨가 말해요. \"어서 와요! 동물들을 만나러 가요.\"",
+      "emoji": "🧑‍🌾"
+    },
+    {
+      "en": "First, they visit the cows. A cow says, \"Moo!\" Sora laughs.",
+      "ko": "먼저 소를 보러 가요. 소가 \"음매!\" 하고 울어요. 소라가 웃어요.",
+      "emoji": "🐄"
+    },
+    {
+      "en": "Next, they see the chickens. Jun finds three brown eggs.",
+      "ko": "다음에는 닭을 봐요. 준이 갈색 달걀 세 개를 찾아요.",
+      "emoji": "🥚"
+    },
+    {
+      "en": "Then they feed the goats. A goat tries to eat Jun's hat!",
+      "ko": "그다음 염소에게 먹이를 줘요. 염소 한 마리가 준의 모자를 먹으려고 해요!",
+      "emoji": "🐐"
+    },
+    {
+      "en": "After lunch, everyone picks strawberries. Some go in the basket, and some go in their mouths!",
+      "ko": "점심을 먹고 나서 모두 딸기를 따요. 몇 개는 바구니에, 몇 개는 입속에 쏙!",
+      "emoji": "🍓"
+    },
+    {
+      "en": "Before they leave, Farmer Park gives each child a small sunflower.",
+      "ko": "떠나기 전에 박 농부 아저씨가 아이들에게 작은 해바라기를 하나씩 줘요.",
+      "emoji": "🌻"
+    },
+    {
+      "en": "On the bus home, Sora yawns. \"I want to come back next year.\"",
+      "ko": "집에 가는 버스에서 소라가 하품을 해요. \"내년에 또 오고 싶어.\"",
+      "emoji": "🥱"
+    },
+    {
+      "en": "Jun nods sleepily. \"Me too. But next time, I'll hold on to my hat!\"",
+      "ko": "준이 졸린 얼굴로 고개를 끄덕여요. \"나도. 그런데 다음엔 모자를 꽉 잡고 있을 거야!\"",
+      "emoji": "🧢",
+      "end": true
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "choice",
+      "q": "Where does the class go?",
+      "qKo": "반 친구들은 어디로 가나요?",
+      "options": [
+        "to a zoo",
+        "to a beach",
+        "to a farm"
+      ],
+      "answer": 2
+    },
+    {
+      "kind": "choice",
+      "q": "How many eggs does Jun find?",
+      "qKo": "준은 달걀을 몇 개 찾나요?",
+      "options": [
+        "two",
+        "three",
+        "five"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": "What does the goat try to eat?",
+      "qKo": "염소는 무엇을 먹으려고 하나요?",
+      "options": [
+        "Jun's hat",
+        "Sora's lunch",
+        "a strawberry"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "blank",
+      "en": "After lunch, everyone picks ___.",
+      "ko": "점심을 먹고 나서 모두 딸기를 따요.",
+      "options": [
+        "apples",
+        "strawberries",
+        "flowers"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "order",
+      "ko": "내년에 또 오고 싶어.",
+      "tokens": [
+        "I",
+        "want",
+        "to",
+        "come",
+        "back",
+        "next",
+        "year."
+      ],
+      "answer": "I want to come back next year."
+    },
+    {
+      "kind": "choice",
+      "q": "What does Farmer Park give each child?",
+      "qKo": "박 농부 아저씨는 아이들에게 무엇을 주나요?",
+      "options": [
+        "an egg",
+        "a toy cow",
+        "a sunflower"
+      ],
+      "answer": 2
+    }
+  ],
+  "words": [
+    "trip",
+    "farm",
+    "farmer",
+    "cow",
+    "egg",
+    "goat",
+    "feed",
+    "strawberry",
+    "sunflower"
+  ],
+  "vocab": [
+    {
+      "en": "trip",
+      "ko": "여행, 견학",
+      "emoji": "🚌"
+    },
+    {
+      "en": "farm",
+      "ko": "농장",
+      "emoji": "🚜"
+    },
+    {
+      "en": "farmer",
+      "ko": "농부",
+      "emoji": "🧑‍🌾"
+    },
+    {
+      "en": "cow",
+      "ko": "소",
+      "emoji": "🐄"
+    },
+    {
+      "en": "egg",
+      "ko": "달걀",
+      "emoji": "🥚"
+    },
+    {
+      "en": "goat",
+      "ko": "염소",
+      "emoji": "🐐"
+    },
+    {
+      "en": "feed",
+      "ko": "먹이를 주다",
+      "emoji": ""
+    },
+    {
+      "en": "strawberry",
+      "ko": "딸기",
+      "emoji": "🍓"
+    },
+    {
+      "en": "sunflower",
+      "ko": "해바라기",
+      "emoji": "🌻"
+    }
+  ]
+}

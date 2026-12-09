@@ -1,0 +1,193 @@
+{
+ "id": "g-future",
+ "world": 6,
+ "level": 6,
+ "title": "앞으로 할 일 — will · be going to",
+ "explainKo": [
+  "앞으로 할 일은 will 이나 be going to 로 말해요. 둘 다 뒤에는 동사 원래 모양!",
+  "will 은 지금 막 정한 일·약속·예상에 잘 써요: I'll help you!(내가 도와줄게!)",
+  "be going to 는 미리 계획해 둔 일에 잘 써요: I'm going to visit Jeju next month.",
+  "아니라고 할 때는 won't(= will not) / I'm not going to. 물을 때는 Will you ~? / Are you going to ~?"
+ ],
+ "examples": [
+  {
+   "en": "I'll call you tonight.",
+   "ko": "오늘 밤에 전화할게."
+  },
+  {
+   "en": "It will be cold tomorrow.",
+   "ko": "내일은 추울 거야."
+  },
+  {
+   "en": "We're going to have a picnic on Saturday.",
+   "ko": "우리는 토요일에 소풍을 갈 거야."
+  },
+  {
+   "en": "She's going to learn the guitar.",
+   "ko": "그녀는 기타를 배울 거야."
+  },
+  {
+   "en": "I won't be late again.",
+   "ko": "다시는 늦지 않을게."
+  },
+  {
+   "en": "Will you help me with this box? — Sure, I will.",
+   "ko": "이 상자 좀 도와줄래? — 그럼, 도와줄게."
+  },
+  {
+   "en": "What are you going to do after school?",
+   "ko": "방과 후에 뭐 할 거야?"
+  },
+  {
+   "en": "Leo isn't going to play games today.",
+   "ko": "레오는 오늘 게임을 하지 않을 거야."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I will going to school.",
+   "right": "I will go to school.",
+   "ko": "will 뒤에는 동사 원래 모양."
+  },
+  {
+   "wrong": "She will helps you.",
+   "right": "She will help you.",
+   "ko": "will 뒤에는 -s 를 붙이지 않아요."
+  },
+  {
+   "wrong": "I going to swim.",
+   "right": "I'm going to swim.",
+   "ko": "going to 앞에 be동사(am)가 꼭 있어야 해요."
+  },
+  {
+   "wrong": "Will you to come?",
+   "right": "Will you come?",
+   "ko": "will 뒤에 to 를 붙이지 않아요."
+  }
+ ],
+ "check": [
+  {
+   "kind": "blank",
+   "en": "I ___ help you with your homework.",
+   "ko": "내가 숙제 도와줄게.",
+   "options": [
+    "going",
+    "am",
+    "will",
+    "do"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "blank",
+   "en": "She will ___ a new bike.",
+   "ko": "그녀는 새 자전거를 살 거야.",
+   "options": [
+    "buys",
+    "bought",
+    "buy",
+    "buying"
+   ],
+   "answer": 2,
+   "why": "will 뒤에는 동사 원래 모양."
+  },
+  {
+   "kind": "blank",
+   "en": "We're going ___ visit the zoo.",
+   "ko": "우리는 동물원에 갈 거야.",
+   "options": [
+    "for",
+    "will",
+    "at",
+    "to"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "blank",
+   "en": "It ___ rain tomorrow. Don't worry.",
+   "ko": "내일은 비가 안 올 거야. 걱정 마.",
+   "options": [
+    "doesn't",
+    "isn't",
+    "will",
+    "won't"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "choice",
+   "q": "Which sentence talks about the future?",
+   "qKo": "앞으로 할 일을 말하는 문장은?",
+   "options": [
+    "I clean my room every day.",
+    "I'm going to clean my room tonight.",
+    "I'm cleaning my room now.",
+    "I cleaned my room last night."
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "choice",
+   "q": "A: Will you come to the game?  B: ___",
+   "qKo": "«경기 보러 올 거야?»에 알맞은 대답은?",
+   "options": [
+    "Yes, I will.",
+    "Yes, I do.",
+    "Yes, I'm will.",
+    "Yes, I come."
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "choice",
+   "q": "Which sentence is correct?",
+   "qKo": "바른 문장은?",
+   "options": [
+    "He going to play basketball.",
+    "He is going to plays basketball.",
+    "He is go to play basketball.",
+    "He is going to play basketball."
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "order",
+   "ko": "나는 내일 일찍 일어날 거야.",
+   "tokens": [
+    "I",
+    "early",
+    "tomorrow.",
+    "up",
+    "get",
+    "will"
+   ],
+   "answer": "I will get up early tomorrow."
+  },
+  {
+   "kind": "order",
+   "ko": "너 그 경기 볼 거야?",
+   "tokens": [
+    "game?",
+    "going",
+    "you",
+    "to",
+    "the",
+    "watch",
+    "Are"
+   ],
+   "answer": "Are you going to watch the game?"
+  },
+  {
+   "kind": "listen",
+   "say": "I'll be there soon.",
+   "options": [
+    "I'll be there soon.",
+    "I was there soon.",
+    "I'll be here soon.",
+    "I'll see you soon."
+   ],
+   "answer": 0
+  }
+ ]
+}

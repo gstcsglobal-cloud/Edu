@@ -1,0 +1,217 @@
+{
+ "id": "g-wh",
+ "world": 6,
+ "level": 6,
+ "title": "누구·무엇·언제·어디·왜·어떻게 — 의문사 질문",
+ "explainKo": [
+  "모르는 것을 물을 때는 의문사로 질문을 시작해요: who(누구), what(무엇), when(언제), where(어디), why(왜), how(어떻게).",
+  "be동사 문장은 «의문사 + be동사 + 주어»(Where is my bag?), 일반동사 문장은 «의문사 + do/does/did + 주어 + 동사»(What do you want?) 순서예요.",
+  "자주 쓰는 짝: what time(몇 시), how old(몇 살), how many(몇 개), how much(얼마), whose(누구의)."
+ ],
+ "examples": [
+  {
+   "en": "Who is your best friend? — It's Mina.",
+   "ko": "너의 가장 친한 친구는 누구야? — 미나야."
+  },
+  {
+   "en": "What do you have in your bag?",
+   "ko": "가방에 뭐가 들어 있어?"
+  },
+  {
+   "en": "When is the school festival? — It's next Friday.",
+   "ko": "학교 축제는 언제야? — 다음 주 금요일이야."
+  },
+  {
+   "en": "Where does your aunt live? — She lives in Daegu.",
+   "ko": "이모는 어디 사셔? — 대구에 사셔."
+  },
+  {
+   "en": "Why are you smiling? — Because I got a letter.",
+   "ko": "왜 웃고 있어? — 편지를 받았거든."
+  },
+  {
+   "en": "How do you make a paper boat?",
+   "ko": "종이배는 어떻게 만들어?"
+  },
+  {
+   "en": "What time does the movie start?",
+   "ko": "영화는 몇 시에 시작해?"
+  },
+  {
+   "en": "How many pets do you have?",
+   "ko": "반려동물을 몇 마리 키워?"
+  },
+  {
+   "en": "Whose shoes are these?",
+   "ko": "이건 누구 신발이야?"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "Where you live?",
+   "right": "Where do you live?",
+   "ko": "일반동사(live) 질문에는 do 가 필요해요."
+  },
+  {
+   "wrong": "What she likes?",
+   "right": "What does she like?",
+   "ko": "she 는 does, 그리고 동사는 원래 모양."
+  },
+  {
+   "wrong": "Why you are sad?",
+   "right": "Why are you sad?",
+   "ko": "be동사를 주어 앞으로."
+  },
+  {
+   "wrong": "Who's pen is this?",
+   "right": "Whose pen is this?",
+   "ko": "«누구의»는 whose. who's 는 who is."
+  }
+ ],
+ "check": [
+  {
+   "kind": "blank",
+   "en": "___ is your birthday? — It's on October 9th.",
+   "ko": "네 생일은 언제야? — 10월 9일이야.",
+   "options": [
+    "When",
+    "Where",
+    "Who",
+    "How"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "blank",
+   "en": "___ is the bathroom? — It's on the second floor.",
+   "ko": "화장실은 어디에 있어요? — 2층에 있어요.",
+   "options": [
+    "Where",
+    "Why",
+    "Who",
+    "When"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "blank",
+   "en": "___ is that man? — He's my uncle.",
+   "ko": "저 남자분은 누구야? — 우리 삼촌이야.",
+   "options": [
+    "Who",
+    "Where",
+    "What",
+    "Whose"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "blank",
+   "en": "___ are you laughing? — Because the movie is funny.",
+   "ko": "왜 웃고 있어? — 영화가 웃기거든.",
+   "options": [
+    "Where",
+    "How",
+    "What",
+    "Why"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "blank",
+   "en": "___ do you go to school? — By bike.",
+   "ko": "학교에 어떻게 가? — 자전거로.",
+   "options": [
+    "How",
+    "When",
+    "Where",
+    "What"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "blank",
+   "en": "Where ___ your grandparents live?",
+   "ko": "너희 할아버지 할머니는 어디 사셔?",
+   "options": [
+    "is",
+    "does",
+    "do",
+    "are"
+   ],
+   "answer": 2,
+   "why": "grandparents(여럿) + 일반동사 → do."
+  },
+  {
+   "kind": "choice",
+   "q": "Which question is correct?",
+   "qKo": "바른 질문은?",
+   "options": [
+    "What does your sister want?",
+    "What your sister wants?",
+    "What does your sister wants?",
+    "What do your sister want?"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "choice",
+   "q": "A: What time is it?  B: ___",
+   "qKo": "«몇 시야?»에 알맞은 대답은?",
+   "options": [
+    "It's my watch.",
+    "It's four fifteen.",
+    "It's Monday.",
+    "It's in the kitchen."
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "choice",
+   "q": "A: How many brothers do you have?  B: ___",
+   "qKo": "«남자 형제가 몇 명 있어?»에 알맞은 대답은?",
+   "options": [
+    "He's tall.",
+    "I have one brother.",
+    "I'm twelve.",
+    "By bus."
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "order",
+   "ko": "너는 어디에 사니?",
+   "tokens": [
+    "live?",
+    "you",
+    "Where",
+    "do"
+   ],
+   "answer": "Where do you live?"
+  },
+  {
+   "kind": "order",
+   "ko": "그녀는 아침으로 무엇을 먹니?",
+   "tokens": [
+    "What",
+    "breakfast?",
+    "eat",
+    "does",
+    "for",
+    "she"
+   ],
+   "answer": "What does she eat for breakfast?"
+  },
+  {
+   "kind": "listen",
+   "say": "Why is he late?",
+   "options": [
+    "Why is he late?",
+    "Why is she late?",
+    "Why are you late?",
+    "Where is he now?"
+   ],
+   "answer": 0
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "world": 4,
+ "patterns": [
+  {
+   "id": "p-name",
+   "level": 4,
+   "title": "이름 묻고 답하기",
+   "model": [
+    {
+     "en": "What's your name?",
+     "ko": "이름이 뭐예요?"
+    },
+    {
+     "en": "My name is Mina.",
+     "ko": "내 이름은 미나예요."
+    }
+   ],
+   "slots": [
+    {
+     "name": "name",
+     "options": [
+      "Mina",
+      "Jun",
+      "Leo",
+      "Sora"
+     ]
+    }
+   ],
+   "noteKo": "What's 는 What is 를 줄인 말이에요.",
+   "check": [
+    {
+     "kind": "order",
+     "ko": "내 이름은 준이에요.",
+     "tokens": [
+      "My",
+      "name",
+      "is",
+      "Jun",
+      "."
+     ],
+     "answer": "My name is Jun."
+    },
+    {
+     "kind": "choice",
+     "q": "What's your name?",
+     "qKo": "이름을 물어볼 때 대답은?",
+     "options": [
+      "My name is Sora.",
+      "I am ten.",
+      "I like milk."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p-can",
+   "level": 4,
+   "title": "할 수 있는 것 말하기",
+   "model": [
+    {
+     "en": "Can you swim?",
+     "ko": "수영할 수 있니?"
+    },
+    {
+     "en": "Yes, I can.",
+     "ko": "응, 할 수 있어."
+    }
+   ],
+   "noteKo": "can 뒤에는 동사 원래 모양이 와요.",
+   "check": [
+    {
+     "kind": "order",
+     "ko": "나는 노래할 수 있어요.",
+     "tokens": [
+      "I",
+      "can",
+      "sing",
+      "."
+     ],
+     "answer": "I can sing."
+    },
+    {
+     "kind": "blank",
+     "en": "I ___ dance.",
+     "ko": "나는 춤출 수 있어요.",
+     "options": [
+      "can",
+      "is",
+      "am"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p-like",
+   "level": 4,
+   "title": "좋아하는 것 말하기",
+   "model": [
+    {
+     "en": "I like bananas.",
+     "ko": "나는 바나나를 좋아해요."
+    },
+    {
+     "en": "Do you like milk?",
+     "ko": "우유 좋아하니?"
+    }
+   ],
+   "noteKo": "좋아하는 것이 여러 개면 끝에 s 를 붙여요.",
+   "check": [
+    {
+     "kind": "order",
+     "ko": "너는 사과를 좋아하니?",
+     "tokens": [
+      "Do",
+      "you",
+      "like",
+      "apples",
+      "?"
+     ],
+     "answer": "Do you like apples?"
+    },
+    {
+     "kind": "listen",
+     "say": "I like bread.",
+     "options": [
+      "I like bread.",
+      "I like milk.",
+      "I like fish."
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

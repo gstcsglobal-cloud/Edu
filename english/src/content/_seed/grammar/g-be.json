@@ -1,0 +1,55 @@
+{
+ "id": "g-be",
+ "world": 6,
+ "level": 6,
+ "title": "be동사 am · is · are",
+ "explainKo": [
+  "I 에는 am, you·we·they 에는 are, he·she·it 에는 is 를 써요."
+ ],
+ "examples": [
+  {
+   "en": "I am a student.",
+   "ko": "나는 학생이에요."
+  },
+  {
+   "en": "She is tall.",
+   "ko": "그녀는 키가 커요."
+  }
+ ],
+ "check": [
+  {
+   "kind": "blank",
+   "en": "He ___ happy.",
+   "ko": "그는 행복해요.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "why": "he 에는 is"
+  },
+  {
+   "kind": "blank",
+   "en": "They ___ my friends.",
+   "ko": "그들은 내 친구예요.",
+   "options": [
+    "is",
+    "am",
+    "are"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "order",
+   "ko": "우리는 배고파요.",
+   "tokens": [
+    "We",
+    "are",
+    "hungry",
+    "."
+   ],
+   "answer": "We are hungry."
+  }
+ ]
+}

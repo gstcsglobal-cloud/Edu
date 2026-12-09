@@ -1,0 +1,426 @@
+{
+  "pack": "l6-personality",
+  "title": "성격과 태도",
+  "world": 6,
+  "level": 6,
+  "words": [
+    {
+      "id": "w-personality",
+      "en": "personality",
+      "ko": "성격",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "Mina has a cheerful personality.",
+        "ko": "미나는 성격이 쾌활하다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-kind",
+      "en": "kind",
+      "ko": "친절한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Be kind to new students.",
+        "ko": "새로 온 친구들에게 친절하게 대해."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2",
+        "comp:kinder",
+        "sup:kindest"
+      ]
+    },
+    {
+      "id": "w-friendly",
+      "en": "friendly",
+      "ko": "다정한, 친근한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Our neighbor's dog is very friendly.",
+        "ko": "이웃집 개는 아주 순하고 다정하다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2",
+        "comp:friendlier",
+        "sup:friendliest"
+      ]
+    },
+    {
+      "id": "w-honest",
+      "en": "honest",
+      "ko": "정직한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Ben is honest. He always tells the truth.",
+        "ko": "벤은 정직하다. 그는 늘 진실을 말한다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-brave",
+      "en": "brave",
+      "ko": "용감한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Sora was brave and sang on stage.",
+        "ko": "소라는 용기를 내서 무대에서 노래했다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2",
+        "comp:braver",
+        "sup:bravest"
+      ]
+    },
+    {
+      "id": "w-shy",
+      "en": "shy",
+      "ko": "수줍은",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Leo was shy on the first day.",
+        "ko": "레오는 첫날에 수줍어했다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2",
+        "comp:shyer",
+        "sup:shyest"
+      ]
+    },
+    {
+      "id": "w-smart",
+      "en": "smart",
+      "ko": "똑똑한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Our dog is smart. It can open the door.",
+        "ko": "우리 개는 똑똑하다. 문을 열 줄 안다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2",
+        "comp:smarter",
+        "sup:smartest"
+      ]
+    },
+    {
+      "id": "w-clever",
+      "en": "clever",
+      "ko": "영리한, 재치 있는",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "That's a clever idea!",
+        "ko": "그거 기발한 생각이다!"
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2",
+        "comp:cleverer",
+        "sup:cleverest"
+      ]
+    },
+    {
+      "id": "w-polite",
+      "en": "polite",
+      "ko": "예의 바른",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "It's polite to say \"please.\"",
+        "ko": "\"please\"라고 말하는 것은 예의 바른 일이다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-rude",
+      "en": "rude",
+      "ko": "무례한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Don't be rude to your friends.",
+        "ko": "친구들에게 무례하게 굴지 마."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-lazy",
+      "en": "lazy",
+      "ko": "게으른",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "I feel lazy on rainy days.",
+        "ko": "비 오는 날에는 게을러진다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2",
+        "comp:lazier",
+        "sup:laziest"
+      ]
+    },
+    {
+      "id": "w-hardworking",
+      "en": "hardworking",
+      "ko": "부지런한, 열심히 하는",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Our team captain is very hardworking.",
+        "ko": "우리 팀 주장은 아주 열심히 한다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-careful",
+      "en": "careful",
+      "ko": "조심스러운, 신중한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Be careful with the scissors.",
+        "ko": "가위 조심해."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-careless",
+      "en": "careless",
+      "ko": "부주의한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "I made a careless mistake on the test.",
+        "ko": "나는 시험에서 부주의한 실수를 했다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-generous",
+      "en": "generous",
+      "ko": "너그러운, 후한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Grandpa is generous with his time.",
+        "ko": "할아버지는 시간을 아낌없이 내주신다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-patient",
+      "en": "patient",
+      "ko": "참을성 있는",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Be patient. The cookies are almost ready.",
+        "ko": "조금만 참아. 쿠키가 거의 다 됐어."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-active",
+      "en": "active",
+      "ko": "활동적인",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Kai is active and loves sports.",
+        "ko": "카이는 활동적이고 운동을 좋아한다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-creative",
+      "en": "creative",
+      "ko": "창의적인",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Hana is creative. She makes her own games.",
+        "ko": "하나는 창의적이다. 자기만의 게임을 만든다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-cheerful",
+      "en": "cheerful",
+      "ko": "쾌활한, 명랑한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Her cheerful voice makes us happy.",
+        "ko": "그녀의 명랑한 목소리가 우리를 기분 좋게 한다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-wise",
+      "en": "wise",
+      "ko": "지혜로운",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "The wise owl gave good advice.",
+        "ko": "지혜로운 부엉이가 좋은 조언을 해 주었다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2",
+        "comp:wiser",
+        "sup:wisest"
+      ]
+    },
+    {
+      "id": "w-gentle",
+      "en": "gentle",
+      "ko": "온화한, 부드러운",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Be gentle with the kitten.",
+        "ko": "아기 고양이를 살살 다뤄."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2",
+        "comp:gentler",
+        "sup:gentlest"
+      ]
+    },
+    {
+      "id": "w-outgoing",
+      "en": "outgoing",
+      "ko": "외향적인, 사교적인",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Yuna is outgoing and talks to everyone.",
+        "ko": "유나는 사교적이라 누구에게나 말을 건다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-selfish",
+      "en": "selfish",
+      "ko": "이기적인",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "It's selfish to eat all the snacks.",
+        "ko": "간식을 혼자 다 먹는 건 이기적이다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-responsible",
+      "en": "responsible",
+      "ko": "책임감 있는",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Theo is responsible. He always feeds the fish on time.",
+        "ko": "테오는 책임감이 있다. 늘 제때 물고기 밥을 준다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-curious",
+      "en": "curious",
+      "ko": "호기심 많은",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Curious kids ask a lot of questions.",
+        "ko": "호기심 많은 아이들은 질문을 많이 한다."
+      },
+      "tags": [
+        "theme:personality",
+        "cefr:A2"
+      ]
+    }
+  ]
+}

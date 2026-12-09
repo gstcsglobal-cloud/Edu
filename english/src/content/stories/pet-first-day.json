@@ -1,0 +1,167 @@
+{
+  "id": "pet-first-day",
+  "level": 1,
+  "world": 5,
+  "title": "Pip's First Day",
+  "titleKo": "핍의 첫날",
+  "emoji": "🐱",
+  "mode": "picture",
+  "pages": [
+    {
+      "en": "This is Pip. Pip is a little kitten.",
+      "ko": "이 아이는 핍이에요. 핍은 작은 아기 고양이예요.",
+      "emoji": "🐱"
+    },
+    {
+      "en": "Today is Pip's first day at home.",
+      "ko": "오늘은 핍이 집에 온 첫날이에요.",
+      "emoji": "🏠"
+    },
+    {
+      "en": "Pip sees a big sofa. \"Hello, sofa!\"",
+      "ko": "핍이 커다란 소파를 봐요. \"안녕, 소파야!\"",
+      "emoji": "🛋️"
+    },
+    {
+      "en": "Pip sees a fish. \"Hello, fish!\"",
+      "ko": "핍이 물고기를 봐요. \"안녕, 물고기야!\"",
+      "emoji": "🐠"
+    },
+    {
+      "en": "Pip sees a ball. \"Hello, ball!\"",
+      "ko": "핍이 공을 봐요. \"안녕, 공아!\"",
+      "emoji": "🎾"
+    },
+    {
+      "en": "Pip sees Jun. Jun says, \"Hello, Pip!\"",
+      "ko": "핍이 준을 봐요. 준이 말해요. \"안녕, 핍!\"",
+      "emoji": "👦"
+    },
+    {
+      "en": "Jun gives Pip some food. Yum, yum!",
+      "ko": "준이 핍에게 밥을 줘요. 냠냠!",
+      "emoji": "🍽️"
+    },
+    {
+      "en": "Pip is tired. Pip sleeps on Jun's lap.",
+      "ko": "핍은 피곤해요. 핍은 준의 무릎 위에서 잠들어요.",
+      "emoji": "😴"
+    },
+    {
+      "en": "\"Good night, Pip. Welcome home!\"",
+      "ko": "\"잘 자, 핍. 우리 집에 온 걸 환영해!\"",
+      "emoji": "🌙",
+      "end": true
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "choice",
+      "q": "What is Pip?",
+      "qKo": "핍은 무엇인가요?",
+      "options": [
+        "a puppy",
+        "a kitten",
+        "a fish"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": "What does Pip see first?",
+      "qKo": "핍이 맨 처음 보는 것은 무엇인가요?",
+      "options": [
+        "a sofa",
+        "a ball",
+        "Jun"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "blank",
+      "en": "Pip ___ on Jun's lap.",
+      "ko": "핍은 준의 무릎 위에서 잠들어요.",
+      "options": [
+        "sleeps",
+        "eats",
+        "runs"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "order",
+      "ko": "핍은 작은 아기 고양이예요.",
+      "tokens": [
+        "Pip",
+        "is",
+        "a",
+        "little",
+        "kitten."
+      ],
+      "answer": "Pip is a little kitten."
+    },
+    {
+      "kind": "choice",
+      "q": "How does Pip feel at the end?",
+      "qKo": "이야기 끝에서 핍은 어떤 기분인가요?",
+      "options": [
+        "tired",
+        "angry",
+        "scared"
+      ],
+      "answer": 0
+    }
+  ],
+  "words": [
+    "kitten",
+    "home",
+    "sofa",
+    "fish",
+    "ball",
+    "food",
+    "tired",
+    "sleep"
+  ],
+  "vocab": [
+    {
+      "en": "kitten",
+      "ko": "아기 고양이",
+      "emoji": "🐱"
+    },
+    {
+      "en": "home",
+      "ko": "집",
+      "emoji": "🏠"
+    },
+    {
+      "en": "sofa",
+      "ko": "소파",
+      "emoji": "🛋️"
+    },
+    {
+      "en": "fish",
+      "ko": "물고기",
+      "emoji": "🐠"
+    },
+    {
+      "en": "ball",
+      "ko": "공",
+      "emoji": "🎾"
+    },
+    {
+      "en": "food",
+      "ko": "음식, 밥",
+      "emoji": "🍽️"
+    },
+    {
+      "en": "tired",
+      "ko": "피곤한",
+      "emoji": "😴"
+    },
+    {
+      "en": "sleep",
+      "ko": "자다",
+      "emoji": "💤"
+    }
+  ]
+}

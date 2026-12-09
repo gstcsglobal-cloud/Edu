@@ -1,0 +1,392 @@
+{
+  "pack": "l6-travel",
+  "title": "여행",
+  "world": 6,
+  "level": 6,
+  "words": [
+    {
+      "id": "w-travel",
+      "en": "travel",
+      "ko": "여행하다; 여행",
+      "emoji": "",
+      "pos": "v",
+      "level": 6,
+      "ex": {
+        "en": "I want to travel around the world.",
+        "ko": "나는 세계 여행을 하고 싶다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-passport",
+      "en": "passport",
+      "ko": "여권",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "Don't forget your passport.",
+        "ko": "여권 잊지 마."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-suitcase",
+      "en": "suitcase",
+      "ko": "여행 가방",
+      "emoji": "🧳",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "My suitcase is too heavy.",
+        "ko": "내 여행 가방이 너무 무겁다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-tour",
+      "en": "tour",
+      "ko": "관광, 견학",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "We joined a bus tour of the city.",
+        "ko": "우리는 시내 버스 관광에 참여했다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-guide",
+      "en": "guide",
+      "ko": "안내원, 가이드",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "Our guide told us about the old palace.",
+        "ko": "가이드가 옛 궁궐에 대해 이야기해 주었다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-tourist",
+      "en": "tourist",
+      "ko": "관광객",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "Many tourists visit Jeju every year.",
+        "ko": "해마다 많은 관광객이 제주를 찾는다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-hotel",
+      "en": "hotel",
+      "ko": "호텔",
+      "emoji": "🏨",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "Our hotel is near the beach.",
+        "ko": "우리 호텔은 바닷가 근처에 있다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-flight",
+      "en": "flight",
+      "ko": "비행, 항공편",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "Our flight leaves at nine.",
+        "ko": "우리 항공편은 9시에 출발한다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-pack",
+      "en": "pack",
+      "ko": "(짐을) 싸다",
+      "emoji": "",
+      "pos": "v",
+      "level": 6,
+      "ex": {
+        "en": "Pack your bag tonight.",
+        "ko": "오늘 밤에 가방을 싸라."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-souvenir",
+      "en": "souvenir",
+      "ko": "기념품",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "I bought a key chain as a souvenir.",
+        "ko": "나는 기념품으로 열쇠고리를 샀다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-view",
+      "en": "view",
+      "ko": "경치, 전망",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "The view from the top is amazing.",
+        "ko": "꼭대기에서 보는 경치가 정말 멋지다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-abroad",
+      "en": "abroad",
+      "ko": "해외로, 해외에서",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "Sora's family went abroad last summer.",
+        "ko": "소라네 가족은 지난여름에 해외에 갔다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-country",
+      "en": "country",
+      "ko": "나라",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "How many countries have you visited?",
+        "ko": "너는 몇 나라에 가 봤어?"
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-culture",
+      "en": "culture",
+      "ko": "문화",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "It's fun to learn about other cultures.",
+        "ko": "다른 문화에 대해 배우는 건 재미있다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-foreign",
+      "en": "foreign",
+      "ko": "외국의",
+      "emoji": "",
+      "pos": "adj",
+      "level": 6,
+      "ex": {
+        "en": "Can you speak a foreign language?",
+        "ko": "외국어를 할 줄 아니?"
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-language",
+      "en": "language",
+      "ko": "언어",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "English is a world language.",
+        "ko": "영어는 세계 공용어다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-festival",
+      "en": "festival",
+      "ko": "축제",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "There's a lantern festival this weekend.",
+        "ko": "이번 주말에 등불 축제가 있다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-camera",
+      "en": "camera",
+      "ko": "카메라",
+      "emoji": "📷",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "Dad took photos with his camera.",
+        "ko": "아빠는 카메라로 사진을 찍으셨다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-address",
+      "en": "address",
+      "ko": "주소",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "Write your address on the card.",
+        "ko": "카드에 네 주소를 써."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-direction",
+      "en": "direction",
+      "ko": "방향",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "Which direction is the station?",
+        "ko": "역은 어느 방향이에요?"
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-luggage",
+      "en": "luggage",
+      "ko": "짐, 수하물",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "Put your luggage on the cart.",
+        "ko": "짐을 카트에 실어라."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-sightseeing",
+      "en": "sightseeing",
+      "ko": "관광, 구경",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "We went sightseeing in Paris.",
+        "ko": "우리는 파리에서 관광을 했다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-tent",
+      "en": "tent",
+      "ko": "텐트",
+      "emoji": "⛺",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "We slept in a tent by the lake.",
+        "ko": "우리는 호숫가 텐트에서 잤다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-adventure",
+      "en": "adventure",
+      "ko": "모험",
+      "emoji": "",
+      "pos": "n",
+      "level": 6,
+      "ex": {
+        "en": "Every trip is a new adventure.",
+        "ko": "모든 여행은 새로운 모험이다."
+      },
+      "tags": [
+        "theme:travel",
+        "cefr:A2"
+      ]
+    }
+  ]
+}

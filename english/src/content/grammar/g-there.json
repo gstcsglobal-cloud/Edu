@@ -1,0 +1,208 @@
+{
+ "id": "g-there",
+ "world": 6,
+ "level": 6,
+ "title": "~이 있어 — There is · There are",
+ "explainKo": [
+  "«(어디에) ~이 있다»는 There is / There are 로 말해요.",
+  "뒤에 오는 것이 하나면 There is(There's), 둘 이상이면 There are.",
+  "없다고 할 때는 There isn't / There aren't, 물을 때는 Is there ~? / Are there ~?"
+ ],
+ "examples": [
+  {
+   "en": "There is a cat on the roof.",
+   "ko": "지붕 위에 고양이가 한 마리 있어."
+  },
+  {
+   "en": "There are five apples in the basket.",
+   "ko": "바구니에 사과가 다섯 개 있어."
+  },
+  {
+   "en": "There's a park near my house.",
+   "ko": "우리 집 근처에 공원이 있어."
+  },
+  {
+   "en": "There aren't any clouds in the sky.",
+   "ko": "하늘에 구름이 하나도 없어."
+  },
+  {
+   "en": "Is there a bathroom here? — Yes, there is.",
+   "ko": "여기 화장실 있어요? — 네, 있어요."
+  },
+  {
+   "en": "Are there any cookies? — No, there aren't.",
+   "ko": "쿠키 있어? — 아니, 없어."
+  },
+  {
+   "en": "There are twenty-four students in my class.",
+   "ko": "우리 반에는 학생이 스물네 명 있어."
+  },
+  {
+   "en": "There isn't a pool at our school.",
+   "ko": "우리 학교에는 수영장이 없어."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "There is three dogs.",
+   "right": "There are three dogs.",
+   "ko": "둘 이상이면 There are."
+  },
+  {
+   "wrong": "There are a book on the desk.",
+   "right": "There is a book on the desk.",
+   "ko": "하나면 There is."
+  },
+  {
+   "wrong": "In my room has a bed.",
+   "right": "There is a bed in my room.",
+   "ko": "«~에 ~이 있다»를 In ~ has 로 쓰지 않아요. There is 로 말해요."
+  },
+  {
+   "wrong": "Is there pencils?",
+   "right": "Are there pencils?",
+   "ko": "여럿을 물을 때는 Are there."
+  }
+ ],
+ "check": [
+  {
+   "kind": "blank",
+   "en": "There ___ two birds in the tree.",
+   "ko": "나무에 새가 두 마리 있어.",
+   "options": [
+    "am",
+    "are",
+    "is",
+    "be"
+   ],
+   "answer": 1,
+   "why": "두 마리 → are."
+  },
+  {
+   "kind": "blank",
+   "en": "There ___ a library in our town.",
+   "ko": "우리 동네에 도서관이 있어.",
+   "options": [
+    "has",
+    "am",
+    "are",
+    "is"
+   ],
+   "answer": 3,
+   "why": "하나 → is."
+  },
+  {
+   "kind": "blank",
+   "en": "___ there a store near here?",
+   "ko": "이 근처에 가게가 있나요?",
+   "options": [
+    "Do",
+    "Are",
+    "Has",
+    "Is"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "choice",
+   "q": "A: Are there any eggs?  B: ___",
+   "qKo": "«달걀 있어?»에 알맞은 대답은?",
+   "options": [
+    "Yes, there is.",
+    "Yes, they are.",
+    "Yes, there are.",
+    "Yes, it is."
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "choice",
+   "q": "Which sentence is correct?",
+   "qKo": "바른 문장은?",
+   "options": [
+    "There is many stars in the sky.",
+    "There are many star in the sky.",
+    "There are many stars in the sky.",
+    "There have many stars in the sky."
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "choice",
+   "q": "Choose the WRONG sentence.",
+   "qKo": "틀린 문장을 고르세요.",
+   "options": [
+    "There are two chairs.",
+    "There are four chairs.",
+    "There is a chair.",
+    "There is four chairs."
+   ],
+   "answer": 3,
+   "why": "의자가 네 개면 There are."
+  },
+  {
+   "kind": "order",
+   "ko": "책상 위에 연필이 한 자루 있어.",
+   "tokens": [
+    "is",
+    "There",
+    "pencil",
+    "the",
+    "desk.",
+    "a",
+    "on"
+   ],
+   "answer": "There is a pencil on the desk."
+  },
+  {
+   "kind": "order",
+   "ko": "이 근처에 은행이 있나요?",
+   "tokens": [
+    "a",
+    "bank",
+    "here?",
+    "Is",
+    "near",
+    "there"
+   ],
+   "answer": "Is there a bank near here?"
+  },
+  {
+   "kind": "order",
+   "ko": "상자 안에 장난감이 하나도 없어.",
+   "tokens": [
+    "box.",
+    "any",
+    "aren't",
+    "There",
+    "in",
+    "the",
+    "toys"
+   ],
+   "answer": "There aren't any toys in the box."
+  },
+  {
+   "kind": "listen",
+   "say": "There are six eggs.",
+   "options": [
+    "There are seven eggs.",
+    "There are sixteen eggs.",
+    "There are sixty eggs.",
+    "There are six eggs."
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "blank",
+   "en": "There ___ any students in the classroom now.",
+   "ko": "지금 교실에 학생이 한 명도 없어.",
+   "options": [
+    "not",
+    "don't",
+    "aren't",
+    "isn't"
+   ],
+   "answer": 2
+  }
+ ]
+}

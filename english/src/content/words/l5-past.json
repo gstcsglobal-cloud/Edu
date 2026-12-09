@@ -1,0 +1,863 @@
+{
+  "pack": "l5-past",
+  "title": "불규칙 과거형",
+  "world": 5,
+  "level": 5,
+  "words": [
+    {
+      "id": "w-drank",
+      "en": "drank",
+      "ko": "마셨다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Leo drank a glass of water.",
+        "ko": "레오는 물을 한 잔 마셨다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:drink"
+      ]
+    },
+    {
+      "id": "w-made",
+      "en": "made",
+      "ko": "만들었다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Mina made a card for her mom.",
+        "ko": "미나는 엄마에게 드릴 카드를 만들었다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:make"
+      ]
+    },
+    {
+      "id": "w-took",
+      "en": "took",
+      "ko": "가져갔다; (탈것을) 탔다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "We took the subway to the museum.",
+        "ko": "우리는 지하철을 타고 박물관에 갔다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:take"
+      ]
+    },
+    {
+      "id": "w-gave",
+      "en": "gave",
+      "ko": "주었다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Grandma gave me a book.",
+        "ko": "할머니가 나에게 책을 주셨다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:give"
+      ]
+    },
+    {
+      "id": "w-told",
+      "en": "told",
+      "ko": "말해 주었다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Dad told us a funny story.",
+        "ko": "아빠가 우리에게 웃긴 이야기를 해 주셨다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:tell"
+      ]
+    },
+    {
+      "id": "w-swam",
+      "en": "swam",
+      "ko": "수영했다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "We swam in the lake.",
+        "ko": "우리는 호수에서 수영했다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:swim"
+      ]
+    },
+    {
+      "id": "w-sang",
+      "en": "sang",
+      "ko": "노래했다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "The class sang a song together.",
+        "ko": "반 전체가 함께 노래를 불렀다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:sing"
+      ]
+    },
+    {
+      "id": "w-wrote",
+      "en": "wrote",
+      "ko": "썼다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Hana wrote a poem about the sea.",
+        "ko": "하나는 바다에 관한 시를 썼다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:write"
+      ]
+    },
+    {
+      "id": "w-bought",
+      "en": "bought",
+      "ko": "샀다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Mom bought me new shoes.",
+        "ko": "엄마가 나에게 새 신발을 사 주셨다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:buy"
+      ]
+    },
+    {
+      "id": "w-brought",
+      "en": "brought",
+      "ko": "가져왔다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Ben brought his dog to the park.",
+        "ko": "벤은 개를 공원에 데려왔다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:bring"
+      ]
+    },
+    {
+      "id": "w-thought",
+      "en": "thought",
+      "ko": "생각했다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "I thought the test was easy.",
+        "ko": "나는 시험이 쉽다고 생각했다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:think"
+      ]
+    },
+    {
+      "id": "w-taught",
+      "en": "taught",
+      "ko": "가르쳤다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "My sister taught me how to swim.",
+        "ko": "언니가 나에게 수영하는 법을 가르쳐 주었다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:teach"
+      ]
+    },
+    {
+      "id": "w-caught",
+      "en": "caught",
+      "ko": "잡았다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Theo caught the ball.",
+        "ko": "테오가 공을 잡았다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:catch"
+      ]
+    },
+    {
+      "id": "w-found",
+      "en": "found",
+      "ko": "찾았다, 발견했다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "I found my lost key.",
+        "ko": "나는 잃어버린 열쇠를 찾았다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:find"
+      ]
+    },
+    {
+      "id": "w-lost",
+      "en": "lost",
+      "ko": "잃어버렸다; 졌다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Yuna lost her hat at the park.",
+        "ko": "유나는 공원에서 모자를 잃어버렸다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:lose"
+      ]
+    },
+    {
+      "id": "w-won",
+      "en": "won",
+      "ko": "이겼다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Our team won the game!",
+        "ko": "우리 팀이 경기에서 이겼다!"
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:win"
+      ]
+    },
+    {
+      "id": "w-sat",
+      "en": "sat",
+      "ko": "앉았다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Sora sat next to me.",
+        "ko": "소라는 내 옆에 앉았다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:sit"
+      ]
+    },
+    {
+      "id": "w-stood",
+      "en": "stood",
+      "ko": "섰다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "We stood in line for the bus.",
+        "ko": "우리는 버스를 타려고 줄을 섰다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:stand"
+      ]
+    },
+    {
+      "id": "w-slept",
+      "en": "slept",
+      "ko": "잤다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "I slept for nine hours.",
+        "ko": "나는 아홉 시간 동안 잤다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:sleep"
+      ]
+    },
+    {
+      "id": "w-woke",
+      "en": "woke",
+      "ko": "깼다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "The baby woke up at six.",
+        "ko": "아기는 6시에 깼다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:wake"
+      ]
+    },
+    {
+      "id": "w-met",
+      "en": "met",
+      "ko": "만났다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "I met a new friend at camp.",
+        "ko": "나는 캠프에서 새 친구를 만났다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:meet"
+      ]
+    },
+    {
+      "id": "w-felt",
+      "en": "felt",
+      "ko": "느꼈다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "I felt happy after the game.",
+        "ko": "경기가 끝나고 나는 행복했다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:feel"
+      ]
+    },
+    {
+      "id": "w-knew",
+      "en": "knew",
+      "ko": "알았다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "I knew the answer!",
+        "ko": "나는 답을 알았어!"
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:know"
+      ]
+    },
+    {
+      "id": "w-began",
+      "en": "began",
+      "ko": "시작했다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "The show began at seven.",
+        "ko": "공연은 7시에 시작했다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:begin"
+      ]
+    },
+    {
+      "id": "w-flew",
+      "en": "flew",
+      "ko": "날았다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "A bird flew over the house.",
+        "ko": "새 한 마리가 집 위로 날아갔다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:fly"
+      ]
+    },
+    {
+      "id": "w-drew",
+      "en": "drew",
+      "ko": "그렸다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Kai drew a big dragon.",
+        "ko": "카이는 커다란 용을 그렸다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:draw"
+      ]
+    },
+    {
+      "id": "w-rode",
+      "en": "rode",
+      "ko": "탔다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "We rode our bikes by the river.",
+        "ko": "우리는 강가에서 자전거를 탔다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:ride"
+      ]
+    },
+    {
+      "id": "w-fell",
+      "en": "fell",
+      "ko": "넘어졌다; 떨어졌다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Leaves fell on the road.",
+        "ko": "나뭇잎들이 길 위에 떨어졌다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:fall"
+      ]
+    },
+    {
+      "id": "w-broke",
+      "en": "broke",
+      "ko": "깨뜨렸다, 부러뜨렸다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Oops! I broke a cup.",
+        "ko": "이런! 내가 컵을 깨뜨렸어."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:break"
+      ]
+    },
+    {
+      "id": "w-heard",
+      "en": "heard",
+      "ko": "들었다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "I heard a strange sound.",
+        "ko": "나는 이상한 소리를 들었다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:hear"
+      ]
+    },
+    {
+      "id": "w-sent",
+      "en": "sent",
+      "ko": "보냈다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Nora sent me a message.",
+        "ko": "노라가 나에게 메시지를 보냈다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:send"
+      ]
+    },
+    {
+      "id": "w-spent",
+      "en": "spent",
+      "ko": "썼다(돈·시간)",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "We spent the day at the beach.",
+        "ko": "우리는 바닷가에서 하루를 보냈다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:spend"
+      ]
+    },
+    {
+      "id": "w-kept",
+      "en": "kept",
+      "ko": "간직했다, 계속했다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Dan kept the shell in a box.",
+        "ko": "댄은 그 조개껍데기를 상자에 간직했다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:keep"
+      ]
+    },
+    {
+      "id": "w-threw",
+      "en": "threw",
+      "ko": "던졌다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Ami threw the ball to her dog.",
+        "ko": "아미는 개에게 공을 던졌다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:throw"
+      ]
+    },
+    {
+      "id": "w-became",
+      "en": "became",
+      "ko": "~이 되었다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "The caterpillar became a butterfly.",
+        "ko": "애벌레가 나비가 되었다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:become"
+      ]
+    },
+    {
+      "id": "w-wore",
+      "en": "wore",
+      "ko": "입었다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Leo wore a blue jacket.",
+        "ko": "레오는 파란 재킷을 입었다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:wear"
+      ]
+    },
+    {
+      "id": "w-sold",
+      "en": "sold",
+      "ko": "팔았다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Hana sold lemonade at the fair.",
+        "ko": "하나는 장터에서 레모네이드를 팔았다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:sell"
+      ]
+    },
+    {
+      "id": "w-paid",
+      "en": "paid",
+      "ko": "(돈을) 냈다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Dad paid for our tickets.",
+        "ko": "아빠가 우리 표값을 내셨다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:pay"
+      ]
+    },
+    {
+      "id": "w-chose",
+      "en": "chose",
+      "ko": "골랐다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "I chose the blue one.",
+        "ko": "나는 파란 것을 골랐다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:choose"
+      ]
+    },
+    {
+      "id": "w-forgot",
+      "en": "forgot",
+      "ko": "잊었다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Oh no, I forgot my homework!",
+        "ko": "이런, 숙제를 깜빡했어!"
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:forget"
+      ]
+    },
+    {
+      "id": "w-grew",
+      "en": "grew",
+      "ko": "자랐다; 길렀다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Our sunflowers grew very tall.",
+        "ko": "우리 해바라기가 아주 크게 자랐다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:grow"
+      ]
+    },
+    {
+      "id": "w-understood",
+      "en": "understood",
+      "ko": "이해했다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "I finally understood the math problem.",
+        "ko": "나는 마침내 그 수학 문제를 이해했다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:understand"
+      ]
+    },
+    {
+      "id": "w-hid",
+      "en": "hid",
+      "ko": "숨었다; 숨겼다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "The cat hid under the bed.",
+        "ko": "고양이가 침대 밑에 숨었다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:hide"
+      ]
+    },
+    {
+      "id": "w-drove",
+      "en": "drove",
+      "ko": "운전했다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Mom drove us to the airport.",
+        "ko": "엄마가 우리를 공항까지 차로 데려다주셨다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:drive"
+      ]
+    },
+    {
+      "id": "w-fed",
+      "en": "fed",
+      "ko": "먹이를 주었다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Jun fed the fish this morning.",
+        "ko": "준은 오늘 아침에 물고기에게 먹이를 주었다."
+      },
+      "tags": [
+        "theme:past",
+        "cefr:A1",
+        "past",
+        "irregular",
+        "base:feed"
+      ]
+    }
+  ]
+}

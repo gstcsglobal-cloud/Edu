@@ -1,0 +1,199 @@
+{
+ "id": "g-be",
+ "world": 6,
+ "level": 6,
+ "title": "be동사 am · is · are — «~이다, ~에 있다»",
+ "explainKo": [
+  "be동사는 «~이다», «~에 있다»라는 뜻이에요.",
+  "누가 주인공(주어)인지에 따라 모양이 바뀌어요: I → am, he·she·it·한 사람·한 개 → is, you·we·they·여럿 → are.",
+  "아니라고 할 때는 뒤에 not 을 붙여요: I'm not, He isn't, They aren't. 물어볼 때는 be동사를 맨 앞으로: Are you ready?"
+ ],
+ "examples": [
+  {
+   "en": "I am a student.",
+   "ko": "나는 학생이야."
+  },
+  {
+   "en": "She is my cousin.",
+   "ko": "그녀는 내 사촌이야."
+  },
+  {
+   "en": "The cats are on the sofa.",
+   "ko": "고양이들이 소파 위에 있어."
+  },
+  {
+   "en": "We are in the same class.",
+   "ko": "우리는 같은 반이야."
+  },
+  {
+   "en": "It isn't cold today.",
+   "ko": "오늘은 춥지 않아."
+  },
+  {
+   "en": "I'm not hungry.",
+   "ko": "나는 배고프지 않아."
+  },
+  {
+   "en": "Are you ready? — Yes, I am.",
+   "ko": "준비됐니? — 응, 됐어."
+  },
+  {
+   "en": "Is Leo at home? — No, he isn't.",
+   "ko": "레오 집에 있니? — 아니, 없어."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I is happy.",
+   "right": "I am happy.",
+   "ko": "I 뒤에는 언제나 am."
+  },
+  {
+   "wrong": "He very tall.",
+   "right": "He is very tall.",
+   "ko": "«키가 크다»처럼 상태를 말할 때도 be동사가 꼭 있어야 해요."
+  },
+  {
+   "wrong": "My friends is nice.",
+   "right": "My friends are nice.",
+   "ko": "여럿(friends)이면 are."
+  },
+  {
+   "wrong": "I am go to school.",
+   "right": "I go to school.",
+   "ko": "go 같은 일반동사가 있으면 be동사를 같이 쓰지 않아요."
+  }
+ ],
+ "check": [
+  {
+   "kind": "blank",
+   "en": "My sister ___ eleven years old.",
+   "ko": "내 언니는 열한 살이야.",
+   "options": [
+    "is",
+    "are",
+    "am",
+    "be"
+   ],
+   "answer": 0,
+   "why": "한 사람(my sister)은 is."
+  },
+  {
+   "kind": "blank",
+   "en": "Jun and Leo ___ good friends.",
+   "ko": "준과 레오는 좋은 친구야.",
+   "options": [
+    "are",
+    "is",
+    "am",
+    "be"
+   ],
+   "answer": 0,
+   "why": "두 사람이면 are."
+  },
+  {
+   "kind": "blank",
+   "en": "I ___ not sleepy.",
+   "ko": "나는 졸리지 않아.",
+   "options": [
+    "do",
+    "is",
+    "am",
+    "are"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "choice",
+   "q": "Which sentence is correct?",
+   "qKo": "바른 문장은?",
+   "options": [
+    "They are at the park.",
+    "They at the park.",
+    "They is at the park.",
+    "They am at the park."
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "choice",
+   "q": "A: Is your mom a teacher?  B: ___",
+   "qKo": "«엄마가 선생님이시니?»에 알맞은 대답은?",
+   "options": [
+    "Yes, she does.",
+    "Yes, she is.",
+    "Yes, she are.",
+    "Yes, he is."
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "order",
+   "ko": "우리는 오늘 바빠.",
+   "tokens": [
+    "busy",
+    "are",
+    "today.",
+    "We"
+   ],
+   "answer": "We are busy today."
+  },
+  {
+   "kind": "order",
+   "ko": "그 개는 크지 않아.",
+   "tokens": [
+    "big.",
+    "dog",
+    "isn't",
+    "The"
+   ],
+   "answer": "The dog isn't big."
+  },
+  {
+   "kind": "order",
+   "ko": "너 피곤하니?",
+   "tokens": [
+    "you",
+    "Are",
+    "tired?"
+   ],
+   "answer": "Are you tired?"
+  },
+  {
+   "kind": "choice",
+   "q": "Choose the WRONG sentence.",
+   "qKo": "틀린 문장을 고르세요.",
+   "options": [
+    "You are very kind.",
+    "I am very kind.",
+    "He is very kind.",
+    "He very kind."
+   ],
+   "answer": 3,
+   "why": "He very kind 에는 be동사(is)가 빠졌어요."
+  },
+  {
+   "kind": "listen",
+   "say": "They aren't at school.",
+   "options": [
+    "We aren't at school.",
+    "They aren't at school.",
+    "They aren't at home.",
+    "They are at school."
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "blank",
+   "en": "___ it your birthday today?",
+   "ko": "오늘 네 생일이야?",
+   "options": [
+    "Are",
+    "Am",
+    "Is",
+    "Does"
+   ],
+   "answer": 2
+  }
+ ]
+}

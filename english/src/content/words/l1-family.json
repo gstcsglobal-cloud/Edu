@@ -1,0 +1,216 @@
+{
+  "pack": "l1-family",
+  "title": "가족",
+  "world": 3,
+  "level": 1,
+  "words": [
+    {
+      "id": "w-family",
+      "en": "family",
+      "ko": "가족",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "I love my family.",
+        "ko": "나는 우리 가족을 사랑해요."
+      },
+      "tags": [
+        "theme:family",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-mom",
+      "en": "mom",
+      "ko": "엄마",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "My mom is kind.",
+        "ko": "우리 엄마는 친절해요."
+      },
+      "tags": [
+        "theme:family",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-dad",
+      "en": "dad",
+      "ko": "아빠",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "My dad cooks dinner.",
+        "ko": "우리 아빠는 저녁을 요리해요."
+      },
+      "tags": [
+        "theme:family",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-mother",
+      "en": "mother",
+      "ko": "어머니",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Her mother is a doctor.",
+        "ko": "그 아이의 어머니는 의사예요."
+      },
+      "tags": [
+        "theme:family",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-father",
+      "en": "father",
+      "ko": "아버지",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "His father reads a lot of books.",
+        "ko": "그 아이의 아버지는 책을 많이 읽어요."
+      },
+      "tags": [
+        "theme:family",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-brother",
+      "en": "brother",
+      "ko": "남자 형제 (형·오빠·남동생)",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "My brother plays soccer.",
+        "ko": "우리 형은 축구를 해요."
+      },
+      "tags": [
+        "theme:family",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-sister",
+      "en": "sister",
+      "ko": "여자 형제 (언니·누나·여동생)",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "My sister likes music.",
+        "ko": "우리 언니는 음악을 좋아해요."
+      },
+      "tags": [
+        "theme:family",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-baby",
+      "en": "baby",
+      "ko": "아기",
+      "emoji": "👶",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The baby is sleeping.",
+        "ko": "아기가 자고 있어요."
+      },
+      "tags": [
+        "theme:family",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-grandma",
+      "en": "grandma",
+      "ko": "할머니",
+      "emoji": "👵",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Grandma makes cookies for us.",
+        "ko": "할머니가 우리에게 쿠키를 만들어 주세요."
+      },
+      "tags": [
+        "theme:family",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-grandpa",
+      "en": "grandpa",
+      "ko": "할아버지",
+      "emoji": "👴",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Grandpa has a big garden.",
+        "ko": "할아버지는 큰 정원이 있으세요."
+      },
+      "tags": [
+        "theme:family",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-aunt",
+      "en": "aunt",
+      "ko": "이모, 고모",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "My aunt lives in Busan.",
+        "ko": "우리 이모는 부산에 살아요."
+      },
+      "tags": [
+        "theme:family",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-uncle",
+      "en": "uncle",
+      "ko": "삼촌",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "My uncle can swim fast.",
+        "ko": "우리 삼촌은 수영을 빨리 할 수 있어요."
+      },
+      "tags": [
+        "theme:family",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-cousin",
+      "en": "cousin",
+      "ko": "사촌",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "My cousin is my best friend.",
+        "ko": "내 사촌은 나의 가장 친한 친구예요."
+      },
+      "tags": [
+        "theme:family",
+        "cefr:Pre-A1"
+      ]
+    }
+  ]
+}

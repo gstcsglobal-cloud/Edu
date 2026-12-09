@@ -1,0 +1,428 @@
+{
+  "pack": "l5-verbs",
+  "title": "자주 쓰는 동사",
+  "world": 5,
+  "level": 5,
+  "words": [
+    {
+      "id": "w-arrive",
+      "en": "arrive",
+      "ko": "도착하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "The train arrives at noon.",
+        "ko": "기차는 정오에 도착한다."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-visit",
+      "en": "visit",
+      "ko": "방문하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "We visited our cousins in Busan.",
+        "ko": "우리는 부산에 있는 사촌들을 방문했다."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-invite",
+      "en": "invite",
+      "ko": "초대하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Mina invited me to her party.",
+        "ko": "미나가 나를 자기 파티에 초대했다."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-enjoy",
+      "en": "enjoy",
+      "ko": "즐기다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Did you enjoy the movie?",
+        "ko": "영화 재미있었어?"
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-finish",
+      "en": "finish",
+      "ko": "끝내다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Finish your milk, please.",
+        "ko": "우유 다 마셔라."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-wait",
+      "en": "wait",
+      "ko": "기다리다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Please wait here for a moment.",
+        "ko": "여기서 잠깐 기다려 주세요."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-hope",
+      "en": "hope",
+      "ko": "바라다, 희망하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "I hope it's sunny tomorrow.",
+        "ko": "내일 날씨가 맑으면 좋겠다."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-plan",
+      "en": "plan",
+      "ko": "계획하다; 계획",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "We planned a picnic for Sunday.",
+        "ko": "우리는 일요일에 소풍을 계획했다."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-decide",
+      "en": "decide",
+      "ko": "결정하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "I can't decide what to eat.",
+        "ko": "뭘 먹을지 못 정하겠어."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-try",
+      "en": "try",
+      "ko": "해 보다, 노력하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Try this soup. It's good!",
+        "ko": "이 수프 먹어 봐. 맛있어!"
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-carry",
+      "en": "carry",
+      "ko": "나르다, 들고 가다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Can you carry this box?",
+        "ko": "이 상자 들어 줄 수 있어?"
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-choose",
+      "en": "choose",
+      "ko": "고르다, 선택하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Choose one card.",
+        "ko": "카드 한 장을 골라."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1",
+        "past:chose"
+      ]
+    },
+    {
+      "id": "w-borrow",
+      "en": "borrow",
+      "ko": "빌리다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Can I borrow your ruler?",
+        "ko": "네 자 좀 빌려도 돼?"
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-return",
+      "en": "return",
+      "ko": "돌려주다, 돌아오다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Please return the book by Friday.",
+        "ko": "금요일까지 책을 반납해 주세요."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-share",
+      "en": "share",
+      "ko": "나누다, 함께 쓰다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Let's share the cookies.",
+        "ko": "쿠키를 나눠 먹자."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-follow",
+      "en": "follow",
+      "ko": "따라가다, 따르다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Follow me to the gym.",
+        "ko": "체육관까지 나를 따라와."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-move",
+      "en": "move",
+      "ko": "움직이다; 이사하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Our family moved to a new town.",
+        "ko": "우리 가족은 새 동네로 이사했다."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-collect",
+      "en": "collect",
+      "ko": "모으다, 수집하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Kai collects stickers.",
+        "ko": "카이는 스티커를 모은다."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-join",
+      "en": "join",
+      "ko": "가입하다, 함께하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Can I join your game?",
+        "ko": "나도 너희 게임에 껴도 돼?"
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-remember",
+      "en": "remember",
+      "ko": "기억하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "I remember your name.",
+        "ko": "나는 네 이름을 기억해."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-forget",
+      "en": "forget",
+      "ko": "잊다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Don't forget your umbrella.",
+        "ko": "우산 잊지 마."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1",
+        "past:forgot"
+      ]
+    },
+    {
+      "id": "w-believe",
+      "en": "believe",
+      "ko": "믿다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "I believe you can do it.",
+        "ko": "나는 네가 할 수 있다고 믿어."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-worry",
+      "en": "worry",
+      "ko": "걱정하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Don't worry. It's okay.",
+        "ko": "걱정 마. 괜찮아."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-understand",
+      "en": "understand",
+      "ko": "이해하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "I understand the question now.",
+        "ko": "이제 그 질문을 이해해."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1",
+        "past:understood"
+      ]
+    },
+    {
+      "id": "w-check",
+      "en": "check",
+      "ko": "확인하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Check your answers again.",
+        "ko": "답을 다시 확인해라."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-build",
+      "en": "build",
+      "ko": "짓다, 만들다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "The birds build a nest in spring.",
+        "ko": "새들은 봄에 둥지를 짓는다."
+      },
+      "tags": [
+        "theme:verbs",
+        "cefr:A1",
+        "past:built"
+      ]
+    }
+  ]
+}

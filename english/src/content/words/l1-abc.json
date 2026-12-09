@@ -1,0 +1,120 @@
+{
+  "pack": "l1-abc",
+  "title": "알파벳 그림 단어",
+  "world": 1,
+  "level": 1,
+  "words": [
+    {
+      "id": "w-igloo",
+      "en": "igloo",
+      "ko": "이글루",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "An igloo is made of snow.",
+        "ko": "이글루는 눈으로 만들어요."
+      },
+      "tags": [
+        "theme:abc",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-insect",
+      "en": "insect",
+      "ko": "곤충",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "An ant is an insect.",
+        "ko": "개미는 곤충이에요."
+      },
+      "tags": [
+        "theme:abc",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-ox",
+      "en": "ox",
+      "ko": "황소",
+      "emoji": "🐂",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The ox is strong.",
+        "ko": "황소는 힘이 세요."
+      },
+      "tags": [
+        "theme:abc",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-queen",
+      "en": "queen",
+      "ko": "여왕",
+      "emoji": "👸",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The queen has a crown.",
+        "ko": "여왕은 왕관이 있어요."
+      },
+      "tags": [
+        "theme:abc",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-quilt",
+      "en": "quilt",
+      "ko": "누비이불",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Grandma made a warm quilt.",
+        "ko": "할머니가 따뜻한 누비이불을 만드셨어요."
+      },
+      "tags": [
+        "theme:abc",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-violin",
+      "en": "violin",
+      "ko": "바이올린",
+      "emoji": "🎻",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Yuna plays the violin.",
+        "ko": "유나는 바이올린을 켜요."
+      },
+      "tags": [
+        "theme:abc",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-vest",
+      "en": "vest",
+      "ko": "조끼",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Leo wears a green vest.",
+        "ko": "레오는 초록색 조끼를 입어요."
+      },
+      "tags": [
+        "theme:abc",
+        "cefr:Pre-A1"
+      ]
+    }
+  ]
+}

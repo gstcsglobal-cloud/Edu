@@ -1,0 +1,226 @@
+{
+ "id": "g-compare",
+ "world": 6,
+ "level": 6,
+ "title": "더 ~한 · 가장 ~한 — 비교급과 최상급",
+ "explainKo": [
+  "두 개를 비교할 때는 형용사 + -er + than: Jun is taller than Leo.",
+  "셋 이상 가운데 «가장 ~한»은 the + 형용사 + -est: Leo is the tallest in our class.",
+  "big → bigger → biggest(자음 한 번 더), easy → easier → easiest(y → i). 긴 말은 more / the most: more beautiful, the most beautiful.",
+  "모양이 바뀌는 말도 있어요: good → better → best, bad → worse → worst."
+ ],
+ "examples": [
+  {
+   "en": "A rabbit is faster than a turtle.",
+   "ko": "토끼는 거북이보다 빨라."
+  },
+  {
+   "en": "My bag is heavier than yours.",
+   "ko": "내 가방이 네 것보다 무거워."
+  },
+  {
+   "en": "Summer is hotter than spring.",
+   "ko": "여름은 봄보다 더워."
+  },
+  {
+   "en": "This puzzle is easier than that one.",
+   "ko": "이 퍼즐이 저것보다 쉬워."
+  },
+  {
+   "en": "This book is more interesting than the movie.",
+   "ko": "이 책이 영화보다 더 재미있어."
+  },
+  {
+   "en": "The blue whale is the biggest animal in the world.",
+   "ko": "대왕고래는 세상에서 가장 큰 동물이야."
+  },
+  {
+   "en": "Sora is the youngest in her family.",
+   "ko": "소라는 가족 중에서 막내야."
+  },
+  {
+   "en": "This is the most beautiful beach.",
+   "ko": "여기가 가장 아름다운 바닷가야."
+  },
+  {
+   "en": "Your idea is better than mine.",
+   "ko": "네 생각이 내 생각보다 나아."
+  },
+  {
+   "en": "Today is the best day ever!",
+   "ko": "오늘은 최고의 날이야!"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "He is more tall than me.",
+   "right": "He is taller than me.",
+   "ko": "짧은 말은 more 대신 -er."
+  },
+  {
+   "wrong": "My dog is bigger then your dog.",
+   "right": "My dog is bigger than your dog.",
+   "ko": "«~보다»는 then 이 아니라 than."
+  },
+  {
+   "wrong": "She is the most fast runner.",
+   "right": "She is the fastest runner.",
+   "ko": "짧은 말은 the most 대신 -est."
+  },
+  {
+   "wrong": "This is gooder.",
+   "right": "This is better.",
+   "ko": "good → better → best."
+  }
+ ],
+ "check": [
+  {
+   "kind": "blank",
+   "en": "An elephant is ___ than a horse.",
+   "ko": "코끼리는 말보다 무거워.",
+   "options": [
+    "heavy",
+    "more heavy",
+    "heavier",
+    "heavyer"
+   ],
+   "answer": 2,
+   "why": "heavy 는 y 를 i 로 바꾸고 -er."
+  },
+  {
+   "kind": "blank",
+   "en": "July is ___ than April.",
+   "ko": "7월은 4월보다 더워.",
+   "options": [
+    "more hot",
+    "hoter",
+    "hotter",
+    "hot"
+   ],
+   "answer": 2,
+   "why": "hot 은 t 를 한 번 더 써서 hotter."
+  },
+  {
+   "kind": "blank",
+   "en": "Today is the ___ day of the year.",
+   "ko": "오늘은 1년 중 낮이 가장 짧은 날이야.",
+   "options": [
+    "shorter",
+    "most short",
+    "short",
+    "shortest"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "blank",
+   "en": "This movie is ___ than the book.",
+   "ko": "이 영화가 책보다 더 신나.",
+   "options": [
+    "excitinger",
+    "most exciting",
+    "more exciting",
+    "exciting"
+   ],
+   "answer": 2,
+   "why": "긴 말은 more + 형용사."
+  },
+  {
+   "kind": "choice",
+   "q": "good — better — ___",
+   "qKo": "good 의 최상급은?",
+   "options": [
+    "most good",
+    "best",
+    "goodest",
+    "bestest"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "choice",
+   "q": "Which sentence is correct?",
+   "qKo": "바른 문장은?",
+   "options": [
+    "My room is bigger than my sister's room.",
+    "My room is biger than my sister's room.",
+    "My room is more big than my sister's room.",
+    "My room is bigger then my sister's room."
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "choice",
+   "q": "Pencil A: 10 cm, Pencil B: 15 cm, Pencil C: 12 cm. Which pencil is the longest?",
+   "qKo": "가장 긴 연필은?",
+   "options": [
+    "Pencil B",
+    "Pencil C",
+    "Pencil A"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "order",
+   "ko": "거북이는 토끼보다 느려.",
+   "tokens": [
+    "than",
+    "A",
+    "rabbit.",
+    "a",
+    "turtle",
+    "slower",
+    "is"
+   ],
+   "answer": "A turtle is slower than a rabbit."
+  },
+  {
+   "kind": "order",
+   "ko": "이건 가장 쉬운 문제야.",
+   "tokens": [
+    "is",
+    "question.",
+    "the",
+    "This",
+    "easiest"
+   ],
+   "answer": "This is the easiest question."
+  },
+  {
+   "kind": "listen",
+   "say": "Your bag is smaller than mine.",
+   "options": [
+    "My bag is smaller than yours.",
+    "Your bag is bigger than mine.",
+    "Your bag is the smallest.",
+    "Your bag is smaller than mine."
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "blank",
+   "en": "Leo runs very fast. He is the ___ runner on the team.",
+   "ko": "레오는 아주 빨리 달려. 그는 팀에서 최고의 달리기 선수야.",
+   "options": [
+    "most good",
+    "better",
+    "best",
+    "good"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "choice",
+   "q": "Choose the WRONG sentence.",
+   "qKo": "틀린 문장을 고르세요.",
+   "options": [
+    "This is the easiest test.",
+    "That test is harder than this one.",
+    "This is the most easiest test.",
+    "This test is easier than that one."
+   ],
+   "answer": 2,
+   "why": "easiest 앞에 most 를 또 붙이면 안 돼요."
+  }
+ ]
+}

@@ -1,0 +1,313 @@
+{
+  "pack": "l4-feelings",
+  "title": "기분과 감정",
+  "world": 4,
+  "level": 4,
+  "words": [
+    {
+      "id": "w-proud",
+      "en": "proud",
+      "ko": "자랑스러운",
+      "emoji": "",
+      "pos": "adj",
+      "level": 4,
+      "ex": {
+        "en": "Mom was proud of me.",
+        "ko": "엄마는 내가 자랑스러우셨다."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-upset",
+      "en": "upset",
+      "ko": "속상한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 4,
+      "ex": {
+        "en": "Sora was upset because she lost her pen.",
+        "ko": "소라는 펜을 잃어버려서 속상했다."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-lonely",
+      "en": "lonely",
+      "ko": "외로운",
+      "emoji": "",
+      "pos": "adj",
+      "level": 4,
+      "ex": {
+        "en": "The new student felt lonely at first.",
+        "ko": "새로 온 학생은 처음에 외로웠다."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-calm",
+      "en": "calm",
+      "ko": "침착한, 차분한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 4,
+      "ex": {
+        "en": "Take a deep breath and stay calm.",
+        "ko": "숨을 깊이 쉬고 침착해."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-worried",
+      "en": "worried",
+      "ko": "걱정하는",
+      "emoji": "",
+      "pos": "adj",
+      "level": 4,
+      "ex": {
+        "en": "Dad was worried because it was late.",
+        "ko": "늦어서 아빠는 걱정하셨다."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-nervous",
+      "en": "nervous",
+      "ko": "긴장한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 4,
+      "ex": {
+        "en": "I'm nervous before a test.",
+        "ko": "나는 시험 전에 긴장한다."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-relaxed",
+      "en": "relaxed",
+      "ko": "느긋한, 편안한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 4,
+      "ex": {
+        "en": "We felt relaxed at the beach.",
+        "ko": "우리는 바닷가에서 편안했다."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-confused",
+      "en": "confused",
+      "ko": "헷갈리는, 혼란스러운",
+      "emoji": "😕",
+      "pos": "adj",
+      "level": 4,
+      "ex": {
+        "en": "The map made me confused.",
+        "ko": "지도 때문에 헷갈렸다."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-embarrassed",
+      "en": "embarrassed",
+      "ko": "창피한, 당황한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 4,
+      "ex": {
+        "en": "Ben was embarrassed when he fell on stage.",
+        "ko": "벤은 무대에서 넘어져서 창피했다."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-thankful",
+      "en": "thankful",
+      "ko": "고마워하는",
+      "emoji": "",
+      "pos": "adj",
+      "level": 4,
+      "ex": {
+        "en": "I'm thankful for my friends.",
+        "ko": "나는 친구들에게 고맙다."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-sorry",
+      "en": "sorry",
+      "ko": "미안한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 4,
+      "ex": {
+        "en": "I'm sorry I broke your pencil.",
+        "ko": "네 연필을 부러뜨려서 미안해."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-feel",
+      "en": "feel",
+      "ko": "느끼다",
+      "emoji": "",
+      "pos": "v",
+      "level": 4,
+      "ex": {
+        "en": "How do you feel today?",
+        "ko": "오늘 기분이 어때?"
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1",
+        "past:felt"
+      ]
+    },
+    {
+      "id": "w-feeling",
+      "en": "feeling",
+      "ko": "감정, 느낌",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "It's okay to talk about your feelings.",
+        "ko": "네 감정을 말해도 괜찮아."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-laugh",
+      "en": "laugh",
+      "ko": "웃다",
+      "emoji": "😂",
+      "pos": "v",
+      "level": 4,
+      "ex": {
+        "en": "The funny story made us laugh.",
+        "ko": "웃긴 이야기에 우리는 웃었다."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-cry",
+      "en": "cry",
+      "ko": "울다",
+      "emoji": "😢",
+      "pos": "v",
+      "level": 4,
+      "ex": {
+        "en": "The baby started to cry.",
+        "ko": "아기가 울기 시작했다."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-mood",
+      "en": "mood",
+      "ko": "기분",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Music puts me in a good mood.",
+        "ko": "음악을 들으면 기분이 좋아진다."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-disappointed",
+      "en": "disappointed",
+      "ko": "실망한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 4,
+      "ex": {
+        "en": "Ben was disappointed when the trip was canceled.",
+        "ko": "벤은 여행이 취소되어 실망했다."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-pleased",
+      "en": "pleased",
+      "ko": "기쁜, 만족한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 4,
+      "ex": {
+        "en": "The teacher was pleased with our work.",
+        "ko": "선생님은 우리 작품에 만족하셨다."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-amazed",
+      "en": "amazed",
+      "ko": "깜짝 놀란, 감탄한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 4,
+      "ex": {
+        "en": "We were amazed by the fireworks.",
+        "ko": "우리는 불꽃놀이에 감탄했다."
+      },
+      "tags": [
+        "theme:feelings",
+        "cefr:A1"
+      ]
+    }
+  ]
+}

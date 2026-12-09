@@ -1,0 +1,401 @@
+{
+  "pack": "l2-weather",
+  "title": "날씨와 계절",
+  "world": 3,
+  "level": 2,
+  "words": [
+    {
+      "id": "w-weather",
+      "en": "weather",
+      "ko": "날씨",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "How is the weather today?",
+        "ko": "오늘 날씨 어때요?"
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-sun",
+      "en": "sun",
+      "ko": "해, 태양",
+      "emoji": "☀️",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The sun is hot.",
+        "ko": "해가 뜨거워요."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1",
+        "phonics:short-u"
+      ]
+    },
+    {
+      "id": "w-moon",
+      "en": "moon",
+      "ko": "달 (하늘의 달)",
+      "emoji": "🌙",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The moon is bright tonight.",
+        "ko": "오늘 밤 달이 밝아요."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-star",
+      "en": "star",
+      "ko": "별",
+      "emoji": "⭐",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I see a star in the sky.",
+        "ko": "하늘에 별 하나가 보여요."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1",
+        "phonics:ar"
+      ]
+    },
+    {
+      "id": "w-sky",
+      "en": "sky",
+      "ko": "하늘",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The sky is clear.",
+        "ko": "하늘이 맑아요."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-rain",
+      "en": "rain",
+      "ko": "비",
+      "emoji": "🌧️",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I like the sound of rain.",
+        "ko": "나는 빗소리가 좋아요."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1",
+        "phonics:ai-ay"
+      ]
+    },
+    {
+      "id": "w-snow",
+      "en": "snow",
+      "ko": "눈 (내리는 눈)",
+      "emoji": "❄️",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Let's play in the snow.",
+        "ko": "눈 속에서 놀자."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1",
+        "phonics:oa-ow"
+      ]
+    },
+    {
+      "id": "w-cloud",
+      "en": "cloud",
+      "ko": "구름",
+      "emoji": "☁️",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The cloud looks like a rabbit.",
+        "ko": "구름이 토끼처럼 생겼어요."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-wind",
+      "en": "wind",
+      "ko": "바람",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The wind is strong.",
+        "ko": "바람이 세요."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-rainbow",
+      "en": "rainbow",
+      "ko": "무지개",
+      "emoji": "🌈",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Look! A rainbow!",
+        "ko": "봐! 무지개야!"
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-sunny",
+      "en": "sunny",
+      "ko": "맑은, 화창한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "It is sunny today.",
+        "ko": "오늘은 맑아요."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-rainy",
+      "en": "rainy",
+      "ko": "비가 오는",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "It is rainy, so take an umbrella.",
+        "ko": "비가 오니까 우산을 챙겨요."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-snowy",
+      "en": "snowy",
+      "ko": "눈이 오는",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "It is snowy outside.",
+        "ko": "밖에 눈이 와요."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-cloudy",
+      "en": "cloudy",
+      "ko": "흐린",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "It is cloudy and gray.",
+        "ko": "흐리고 하늘이 잿빛이에요."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-windy",
+      "en": "windy",
+      "ko": "바람이 부는",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "It is windy. Hold your hat!",
+        "ko": "바람이 불어요. 모자를 잡아요!"
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-hot",
+      "en": "hot",
+      "ko": "더운, 뜨거운",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "It is hot in summer.",
+        "ko": "여름에는 더워요."
+      },
+      "tags": [
+        "sight",
+        "theme:weather",
+        "cefr:Pre-A1",
+        "phonics:short-o"
+      ]
+    },
+    {
+      "id": "w-cold",
+      "en": "cold",
+      "ko": "추운, 차가운",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "It is cold in winter.",
+        "ko": "겨울에는 추워요."
+      },
+      "tags": [
+        "sight",
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-warm",
+      "en": "warm",
+      "ko": "따뜻한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "The spring air is warm.",
+        "ko": "봄 공기는 따뜻해요."
+      },
+      "tags": [
+        "sight",
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-cool",
+      "en": "cool",
+      "ko": "시원한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "It is cool in the fall.",
+        "ko": "가을에는 시원해요."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-umbrella",
+      "en": "umbrella",
+      "ko": "우산",
+      "emoji": "☂️",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Open your umbrella.",
+        "ko": "우산을 펴요."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-spring",
+      "en": "spring",
+      "ko": "봄",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Flowers grow in spring.",
+        "ko": "봄에는 꽃이 자라요."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-summer",
+      "en": "summer",
+      "ko": "여름",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "We swim in summer.",
+        "ko": "우리는 여름에 수영해요."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-fall",
+      "en": "fall",
+      "ko": "가을",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Leaves turn red in the fall.",
+        "ko": "가을에는 나뭇잎이 빨갛게 물들어요."
+      },
+      "tags": [
+        "sight",
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-winter",
+      "en": "winter",
+      "ko": "겨울",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "We make a snowman in winter.",
+        "ko": "우리는 겨울에 눈사람을 만들어요."
+      },
+      "tags": [
+        "theme:weather",
+        "cefr:Pre-A1"
+      ]
+    }
+  ]
+}

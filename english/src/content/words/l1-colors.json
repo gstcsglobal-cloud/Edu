@@ -1,0 +1,215 @@
+{
+  "pack": "l1-colors",
+  "title": "색깔",
+  "world": 3,
+  "level": 1,
+  "words": [
+    {
+      "id": "w-red",
+      "en": "red",
+      "ko": "빨간색",
+      "emoji": "🔴",
+      "pos": "adj",
+      "level": 1,
+      "ex": {
+        "en": "Mina has a red ball.",
+        "ko": "미나는 빨간 공이 있어요."
+      },
+      "tags": [
+        "sight",
+        "theme:color",
+        "cefr:Pre-A1",
+        "phonics:short-e"
+      ]
+    },
+    {
+      "id": "w-blue",
+      "en": "blue",
+      "ko": "파란색",
+      "emoji": "🔵",
+      "pos": "adj",
+      "level": 1,
+      "ex": {
+        "en": "The sky is blue today.",
+        "ko": "오늘 하늘이 파래요."
+      },
+      "tags": [
+        "sight",
+        "theme:color",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-yellow",
+      "en": "yellow",
+      "ko": "노란색",
+      "emoji": "🟡",
+      "pos": "adj",
+      "level": 1,
+      "ex": {
+        "en": "I like yellow bananas.",
+        "ko": "나는 노란 바나나가 좋아요."
+      },
+      "tags": [
+        "sight",
+        "theme:color",
+        "cefr:Pre-A1",
+        "phonics:oa-ow"
+      ]
+    },
+    {
+      "id": "w-green",
+      "en": "green",
+      "ko": "초록색",
+      "emoji": "🟢",
+      "pos": "adj",
+      "level": 1,
+      "ex": {
+        "en": "The frog is green.",
+        "ko": "개구리는 초록색이에요."
+      },
+      "tags": [
+        "sight",
+        "theme:color",
+        "cefr:Pre-A1",
+        "phonics:ee-ea"
+      ]
+    },
+    {
+      "id": "w-orange",
+      "en": "orange",
+      "ko": "주황색",
+      "emoji": "🟠",
+      "pos": "adj",
+      "level": 1,
+      "ex": {
+        "en": "Jun has an orange cap.",
+        "ko": "준은 주황색 야구 모자가 있어요."
+      },
+      "tags": [
+        "theme:color",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-purple",
+      "en": "purple",
+      "ko": "보라색",
+      "emoji": "🟣",
+      "pos": "adj",
+      "level": 1,
+      "ex": {
+        "en": "Sora likes purple flowers.",
+        "ko": "소라는 보라색 꽃을 좋아해요."
+      },
+      "tags": [
+        "theme:color",
+        "cefr:Pre-A1",
+        "phonics:er-ir-ur"
+      ]
+    },
+    {
+      "id": "w-pink",
+      "en": "pink",
+      "ko": "분홍색",
+      "emoji": "",
+      "pos": "adj",
+      "level": 1,
+      "ex": {
+        "en": "The pig is pink.",
+        "ko": "돼지는 분홍색이에요."
+      },
+      "tags": [
+        "theme:color",
+        "cefr:Pre-A1",
+        "phonics:ng-nk"
+      ]
+    },
+    {
+      "id": "w-brown",
+      "en": "brown",
+      "ko": "갈색",
+      "emoji": "🟤",
+      "pos": "adj",
+      "level": 1,
+      "ex": {
+        "en": "The bear is brown.",
+        "ko": "곰은 갈색이에요."
+      },
+      "tags": [
+        "sight",
+        "theme:color",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-black",
+      "en": "black",
+      "ko": "검은색",
+      "emoji": "⚫",
+      "pos": "adj",
+      "level": 1,
+      "ex": {
+        "en": "My cat is black.",
+        "ko": "우리 고양이는 검은색이에요."
+      },
+      "tags": [
+        "sight",
+        "theme:color",
+        "cefr:Pre-A1",
+        "phonics:l-blends"
+      ]
+    },
+    {
+      "id": "w-white",
+      "en": "white",
+      "ko": "흰색",
+      "emoji": "⚪",
+      "pos": "adj",
+      "level": 1,
+      "ex": {
+        "en": "Snow is white.",
+        "ko": "눈은 하얀색이에요."
+      },
+      "tags": [
+        "sight",
+        "theme:color",
+        "cefr:Pre-A1",
+        "phonics:wh-ph"
+      ]
+    },
+    {
+      "id": "w-gray",
+      "en": "gray",
+      "ko": "회색",
+      "emoji": "",
+      "pos": "adj",
+      "level": 1,
+      "ex": {
+        "en": "The mouse is gray.",
+        "ko": "생쥐는 회색이에요."
+      },
+      "tags": [
+        "theme:color",
+        "cefr:Pre-A1",
+        "phonics:ai-ay"
+      ]
+    },
+    {
+      "id": "w-color",
+      "en": "color",
+      "ko": "색깔",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "What color is it?",
+        "ko": "그것은 무슨 색이에요?"
+      },
+      "tags": [
+        "theme:color",
+        "cefr:Pre-A1"
+      ]
+    }
+  ]
+}

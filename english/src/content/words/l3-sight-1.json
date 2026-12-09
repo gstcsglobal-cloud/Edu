@@ -1,0 +1,453 @@
+{
+  "pack": "l3-sight-1",
+  "title": "사이트 워드 1",
+  "world": 3,
+  "level": 3,
+  "words": [
+    {
+      "id": "w-a",
+      "en": "a",
+      "ko": "하나의 (관사)",
+      "emoji": "",
+      "pos": "det",
+      "level": 3,
+      "ex": {
+        "en": "I have a cat.",
+        "ko": "나는 고양이 한 마리가 있어요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-and",
+      "en": "and",
+      "ko": "그리고, ~와",
+      "emoji": "",
+      "pos": "conj",
+      "level": 3,
+      "ex": {
+        "en": "Mina and Jun are friends.",
+        "ko": "미나와 준은 친구예요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-away",
+      "en": "away",
+      "ko": "멀리, 떨어져",
+      "emoji": "",
+      "pos": "adv",
+      "level": 3,
+      "ex": {
+        "en": "The bird flies away.",
+        "ko": "새가 멀리 날아가요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-big",
+      "en": "big",
+      "ko": "큰",
+      "emoji": "",
+      "pos": "adj",
+      "level": 3,
+      "ex": {
+        "en": "An elephant is big.",
+        "ko": "코끼리는 커요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1",
+        "phonics:short-i"
+      ]
+    },
+    {
+      "id": "w-can",
+      "en": "can",
+      "ko": "~할 수 있다",
+      "emoji": "",
+      "pos": "v",
+      "level": 3,
+      "ex": {
+        "en": "I can swim.",
+        "ko": "나는 수영할 수 있어요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1",
+        "phonics:short-a"
+      ]
+    },
+    {
+      "id": "w-down",
+      "en": "down",
+      "ko": "아래로",
+      "emoji": "",
+      "pos": "adv",
+      "level": 3,
+      "ex": {
+        "en": "Sit down, please.",
+        "ko": "앉으세요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-find",
+      "en": "find",
+      "ko": "찾다",
+      "emoji": "",
+      "pos": "v",
+      "level": 3,
+      "ex": {
+        "en": "I can't find my pencil.",
+        "ko": "연필을 못 찾겠어요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-for",
+      "en": "for",
+      "ko": "~을 위해",
+      "emoji": "",
+      "pos": "prep",
+      "level": 3,
+      "ex": {
+        "en": "This gift is for you.",
+        "ko": "이 선물은 너를 위한 거야."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1",
+        "phonics:or"
+      ]
+    },
+    {
+      "id": "w-funny",
+      "en": "funny",
+      "ko": "웃긴, 재미있는",
+      "emoji": "",
+      "pos": "adj",
+      "level": 3,
+      "ex": {
+        "en": "This story is funny.",
+        "ko": "이 이야기는 웃겨요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-here",
+      "en": "here",
+      "ko": "여기",
+      "emoji": "",
+      "pos": "adv",
+      "level": 3,
+      "ex": {
+        "en": "Come here!",
+        "ko": "여기로 와!"
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-i",
+      "en": "I",
+      "ko": "나는",
+      "emoji": "",
+      "pos": "pron",
+      "level": 3,
+      "ex": {
+        "en": "I am Leo.",
+        "ko": "나는 레오예요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-in",
+      "en": "in",
+      "ko": "~ 안에",
+      "emoji": "",
+      "pos": "prep",
+      "level": 3,
+      "ex": {
+        "en": "The cat is in the box.",
+        "ko": "고양이가 상자 안에 있어요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-is",
+      "en": "is",
+      "ko": "~이다, 있다",
+      "emoji": "",
+      "pos": "v",
+      "level": 3,
+      "ex": {
+        "en": "This is my bag.",
+        "ko": "이것은 내 가방이에요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-it",
+      "en": "it",
+      "ko": "그것",
+      "emoji": "",
+      "pos": "pron",
+      "level": 3,
+      "ex": {
+        "en": "It is a dog.",
+        "ko": "그것은 개예요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-little",
+      "en": "little",
+      "ko": "작은",
+      "emoji": "",
+      "pos": "adj",
+      "level": 3,
+      "ex": {
+        "en": "I have a little sister.",
+        "ko": "나는 여동생이 있어요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-make",
+      "en": "make",
+      "ko": "만들다",
+      "emoji": "",
+      "pos": "v",
+      "level": 3,
+      "ex": {
+        "en": "Let's make a snowman.",
+        "ko": "눈사람을 만들자."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-me",
+      "en": "me",
+      "ko": "나를, 나에게",
+      "emoji": "",
+      "pos": "pron",
+      "level": 3,
+      "ex": {
+        "en": "Look at me!",
+        "ko": "나를 봐!"
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-my",
+      "en": "my",
+      "ko": "나의",
+      "emoji": "",
+      "pos": "det",
+      "level": 3,
+      "ex": {
+        "en": "This is my book.",
+        "ko": "이것은 내 책이에요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-not",
+      "en": "not",
+      "ko": "~ 아니다",
+      "emoji": "",
+      "pos": "adv",
+      "level": 3,
+      "ex": {
+        "en": "I am not tired.",
+        "ko": "나는 피곤하지 않아요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-said",
+      "en": "said",
+      "ko": "말했다 (say의 과거)",
+      "emoji": "",
+      "pos": "v",
+      "level": 3,
+      "ex": {
+        "en": "Mom said, \"Good job!\"",
+        "ko": "엄마가 \"잘했어!\"라고 말씀하셨어요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-the",
+      "en": "the",
+      "ko": "그 (관사)",
+      "emoji": "",
+      "pos": "det",
+      "level": 3,
+      "ex": {
+        "en": "The sun is hot.",
+        "ko": "해가 뜨거워요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-to",
+      "en": "to",
+      "ko": "~에, ~로",
+      "emoji": "",
+      "pos": "prep",
+      "level": 3,
+      "ex": {
+        "en": "We go to school.",
+        "ko": "우리는 학교에 가요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-up",
+      "en": "up",
+      "ko": "위로",
+      "emoji": "",
+      "pos": "adv",
+      "level": 3,
+      "ex": {
+        "en": "Stand up!",
+        "ko": "일어서!"
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-we",
+      "en": "we",
+      "ko": "우리는",
+      "emoji": "",
+      "pos": "pron",
+      "level": 3,
+      "ex": {
+        "en": "We are friends.",
+        "ko": "우리는 친구예요."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-where",
+      "en": "where",
+      "ko": "어디에",
+      "emoji": "",
+      "pos": "adv",
+      "level": 3,
+      "ex": {
+        "en": "Where is my cap?",
+        "ko": "내 모자 어디 있어?"
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-you",
+      "en": "you",
+      "ko": "너는, 너를",
+      "emoji": "",
+      "pos": "pron",
+      "level": 3,
+      "ex": {
+        "en": "I like you.",
+        "ko": "나는 네가 좋아."
+      },
+      "tags": [
+        "sight",
+        "theme:sight",
+        "cefr:A1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+ "pack": "seed-cvc",
+ "title": "견본 — 짧은 모음",
+ "world": 2,
+ "level": 2,
+ "words": [
+  {
+   "id": "w-cat",
+   "en": "cat",
+   "ko": "고양이",
+   "emoji": "🐱",
+   "pos": "n",
+   "level": 2,
+   "ex": {
+    "en": "The cat is on the mat.",
+    "ko": "고양이가 매트 위에 있어요."
+   },
+   "tags": [
+    "phonics:short-a"
+   ]
+  },
+  {
+   "id": "w-hat",
+   "en": "hat",
+   "ko": "모자",
+   "emoji": "🎩",
+   "pos": "n",
+   "level": 2,
+   "ex": {
+    "en": "I have a red hat.",
+    "ko": "나는 빨간 모자가 있어요."
+   },
+   "tags": [
+    "phonics:short-a"
+   ]
+  },
+  {
+   "id": "w-bag",
+   "en": "bag",
+   "ko": "가방",
+   "emoji": "🎒",
+   "pos": "n",
+   "level": 2,
+   "ex": {
+    "en": "My bag is big.",
+    "ko": "내 가방은 커요."
+   },
+   "tags": [
+    "phonics:short-a"
+   ]
+  },
+  {
+   "id": "w-map",
+   "en": "map",
+   "ko": "지도",
+   "emoji": "🗺️",
+   "pos": "n",
+   "level": 2,
+   "tags": [
+    "phonics:short-a"
+   ]
+  },
+  {
+   "id": "w-pig",
+   "en": "pig",
+   "ko": "돼지",
+   "emoji": "🐷",
+   "pos": "n",
+   "level": 2,
+   "ex": {
+    "en": "The pig is pink.",
+    "ko": "돼지는 분홍색이에요."
+   },
+   "tags": [
+    "phonics:short-i"
+   ]
+  },
+  {
+   "id": "w-pin",
+   "en": "pin",
+   "ko": "핀",
+   "emoji": "📌",
+   "pos": "n",
+   "level": 2,
+   "tags": [
+    "phonics:short-i"
+   ]
+  },
+  {
+   "id": "w-six",
+   "en": "six",
+   "ko": "여섯",
+   "emoji": "6️⃣",
+   "pos": "n",
+   "level": 2,
+   "tags": [
+    "phonics:short-i"
+   ]
+  },
+  {
+   "id": "w-lip",
+   "en": "lip",
+   "ko": "입술",
+   "emoji": "👄",
+   "pos": "n",
+   "level": 2,
+   "tags": [
+    "phonics:short-i"
+   ]
+  },
+  {
+   "id": "w-dog",
+   "en": "dog",
+   "ko": "개",
+   "emoji": "🐶",
+   "pos": "n",
+   "level": 2,
+   "ex": {
+    "en": "The dog can run.",
+    "ko": "개는 달릴 수 있어요."
+   },
+   "tags": [
+    "phonics:short-o"
+   ]
+  },
+  {
+   "id": "w-box",
+   "en": "box",
+   "ko": "상자",
+   "emoji": "📦",
+   "pos": "n",
+   "level": 2,
+   "tags": [
+    "phonics:short-o"
+   ]
+  },
+  {
+   "id": "w-fox",
+   "en": "fox",
+   "ko": "여우",
+   "emoji": "🦊",
+   "pos": "n",
+   "level": 2,
+   "tags": [
+    "phonics:short-o"
+   ]
+  },
+  {
+   "id": "w-pot",
+   "en": "pot",
+   "ko": "냄비",
+   "emoji": "",
+   "pos": "n",
+   "level": 2,
+   "tags": [
+    "phonics:short-o"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "id": "g-prep",
+ "world": 6,
+ "level": 6,
+ "title": "어디에? 언제? — 전치사",
+ "explainKo": [
+  "전치사는 명사 앞에 붙어서 «어디에», «언제»를 알려 줘요.",
+  "위치: in(~ 안에), on(~ 위에·붙어서), under(~ 아래에), next to(~ 옆에), behind(~ 뒤에), in front of(~ 앞에), between A and B(A와 B 사이에).",
+  "시간: at + 시각(at 3:00), on + 요일·날짜(on Monday, on May 5th), in + 달·계절·연도(in July, in winter, in 2025)."
+ ],
+ "examples": [
+  {
+   "en": "The keys are in my bag.",
+   "ko": "열쇠는 내 가방 안에 있어."
+  },
+  {
+   "en": "There's a picture on the wall.",
+   "ko": "벽에 그림이 걸려 있어."
+  },
+  {
+   "en": "The ball is under the table.",
+   "ko": "공은 탁자 밑에 있어."
+  },
+  {
+   "en": "I sit next to Hana.",
+   "ko": "나는 하나 옆에 앉아."
+  },
+  {
+   "en": "The cat is hiding behind the curtain.",
+   "ko": "고양이가 커튼 뒤에 숨어 있어."
+  },
+  {
+   "en": "Let's meet in front of the library.",
+   "ko": "도서관 앞에서 만나자."
+  },
+  {
+   "en": "The bakery is between the bank and the bookstore.",
+   "ko": "빵집은 은행과 서점 사이에 있어."
+  },
+  {
+   "en": "School starts at nine.",
+   "ko": "학교는 9시에 시작해."
+  },
+  {
+   "en": "We have art class on Wednesday.",
+   "ko": "우리는 수요일에 미술 수업이 있어."
+  },
+  {
+   "en": "It snows a lot in winter.",
+   "ko": "겨울에는 눈이 많이 와."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I get up on 7:00.",
+   "right": "I get up at 7:00.",
+   "ko": "시각 앞에는 at."
+  },
+  {
+   "wrong": "My birthday is in May 3rd.",
+   "right": "My birthday is on May 3rd.",
+   "ko": "날짜 앞에는 on, 달만 말할 때는 in."
+  },
+  {
+   "wrong": "The picture is in the wall.",
+   "right": "The picture is on the wall.",
+   "ko": "벽·천장에 붙어 있으면 on."
+  },
+  {
+   "wrong": "I sit next the window.",
+   "right": "I sit next to the window.",
+   "ko": "next 뒤에는 to 를 꼭 붙여요."
+  }
+ ],
+ "check": [
+  {
+   "kind": "blank",
+   "en": "The milk is ___ the fridge.",
+   "ko": "우유는 냉장고 안에 있어.",
+   "options": [
+    "in",
+    "on",
+    "under",
+    "at"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "blank",
+   "en": "The clock is ___ the wall.",
+   "ko": "시계가 벽에 걸려 있어.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "between"
+   ],
+   "answer": 0,
+   "why": "벽에 붙어 있으면 on."
+  },
+  {
+   "kind": "blank",
+   "en": "I have a piano lesson ___ Friday.",
+   "ko": "나는 금요일에 피아노 레슨이 있어.",
+   "options": [
+    "at",
+    "in",
+    "on",
+    "to"
+   ],
+   "answer": 2,
+   "why": "요일 앞에는 on."
+  },
+  {
+   "kind": "blank",
+   "en": "We go skiing ___ January.",
+   "ko": "우리는 1월에 스키를 타러 가.",
+   "options": [
+    "by",
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": 1,
+   "why": "달 앞에는 in."
+  },
+  {
+   "kind": "blank",
+   "en": "The movie starts ___ 4:30.",
+   "ko": "영화는 4시 30분에 시작해.",
+   "options": [
+    "for",
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": 1,
+   "why": "시각 앞에는 at."
+  },
+  {
+   "kind": "choice",
+   "q": "Which means '은행 앞에서'?",
+   "qKo": "'은행 앞에서'에 알맞은 영어는?",
+   "options": [
+    "behind the bank",
+    "in the bank",
+    "in front of the bank",
+    "next to the bank"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "blank",
+   "en": "The cat is ___ the box and the chair.",
+   "ko": "고양이는 상자와 의자 사이에 있어.",
+   "options": [
+    "under",
+    "behind",
+    "between",
+    "next to"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "choice",
+   "q": "Choose the WRONG sentence.",
+   "qKo": "틀린 문장을 고르세요.",
+   "options": [
+    "I was born in June.",
+    "I was born in 2015.",
+    "I was born on 2015.",
+    "I was born on June 5th."
+   ],
+   "answer": 2,
+   "why": "연도 앞에는 in."
+  },
+  {
+   "kind": "order",
+   "ko": "내 강아지는 침대 밑에서 자.",
+   "tokens": [
+    "bed.",
+    "under",
+    "puppy",
+    "the",
+    "My",
+    "sleeps"
+   ],
+   "answer": "My puppy sleeps under the bed."
+  },
+  {
+   "kind": "order",
+   "ko": "공원 옆에 서점이 있어.",
+   "tokens": [
+    "a",
+    "There",
+    "the",
+    "bookstore",
+    "next",
+    "park.",
+    "to",
+    "is"
+   ],
+   "answer": "There is a bookstore next to the park."
+  },
+  {
+   "kind": "listen",
+   "say": "It's behind the door.",
+   "options": [
+    "It's behind the door.",
+    "It's behind the drawer.",
+    "It's in front of the door.",
+    "It's on the door."
+   ],
+   "answer": 0
+  }
+ ]
+}

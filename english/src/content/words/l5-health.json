@@ -1,0 +1,411 @@
+{
+  "pack": "l5-health",
+  "title": "몸과 건강",
+  "world": 5,
+  "level": 5,
+  "words": [
+    {
+      "id": "w-health",
+      "en": "health",
+      "ko": "건강",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Sleep is important for your health.",
+        "ko": "잠은 건강에 중요하다."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-healthy",
+      "en": "healthy",
+      "ko": "건강한, 건강에 좋은",
+      "emoji": "",
+      "pos": "adj",
+      "level": 5,
+      "ex": {
+        "en": "Fruit is a healthy snack.",
+        "ko": "과일은 건강에 좋은 간식이다."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1",
+        "comp:healthier",
+        "sup:healthiest"
+      ]
+    },
+    {
+      "id": "w-fever",
+      "en": "fever",
+      "ko": "열",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "I have a fever and feel hot.",
+        "ko": "열이 나서 몸이 뜨겁다."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-headache",
+      "en": "headache",
+      "ko": "두통",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Too much screen time gives me a headache.",
+        "ko": "화면을 너무 오래 보면 머리가 아프다."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-stomachache",
+      "en": "stomachache",
+      "ko": "배앓이, 복통",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "I ate too fast and got a stomachache.",
+        "ko": "너무 빨리 먹어서 배가 아팠다."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-toothache",
+      "en": "toothache",
+      "ko": "치통",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Eat less candy, or you'll get a toothache.",
+        "ko": "사탕을 덜 먹지 않으면 이가 아플 거야."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-cough",
+      "en": "cough",
+      "ko": "기침; 기침하다",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Cover your mouth when you cough.",
+        "ko": "기침할 때는 입을 가려라."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-sore-throat",
+      "en": "sore throat",
+      "ko": "목이 아픔, 인후통",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "I have a sore throat today.",
+        "ko": "오늘 목이 아프다."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-runny-nose",
+      "en": "runny nose",
+      "ko": "콧물",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Sora has a runny nose.",
+        "ko": "소라는 콧물이 난다."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-flu",
+      "en": "flu",
+      "ko": "독감",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Many students had the flu last winter.",
+        "ko": "지난겨울에 많은 학생이 독감에 걸렸다."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-medicine",
+      "en": "medicine",
+      "ko": "약",
+      "emoji": "💊",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Take this medicine after meals.",
+        "ko": "이 약은 식사 후에 드세요."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-hurt",
+      "en": "hurt",
+      "ko": "아프다; 다치게 하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "My leg hurts.",
+        "ko": "다리가 아프다."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1",
+        "past:hurt"
+      ]
+    },
+    {
+      "id": "w-pain",
+      "en": "pain",
+      "ko": "통증, 아픔",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "The pain went away after a nap.",
+        "ko": "낮잠을 자고 나니 통증이 사라졌다."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-rest",
+      "en": "rest",
+      "ko": "쉬다; 휴식",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "You should rest at home today.",
+        "ko": "오늘은 집에서 쉬어야 해."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-exercise",
+      "en": "exercise",
+      "ko": "운동; 운동하다",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Exercise makes your body strong.",
+        "ko": "운동은 몸을 튼튼하게 한다."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-sneeze",
+      "en": "sneeze",
+      "ko": "재채기하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Dust makes me sneeze.",
+        "ko": "먼지 때문에 재채기가 난다."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-bandage",
+      "en": "bandage",
+      "ko": "붕대, 반창고",
+      "emoji": "🩹",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "The nurse put a bandage on my knee.",
+        "ko": "간호사 선생님이 내 무릎에 반창고를 붙여 주셨다."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-pharmacy",
+      "en": "pharmacy",
+      "ko": "약국",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Mom picked up medicine at the pharmacy.",
+        "ko": "엄마가 약국에서 약을 받아 오셨다."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-clinic",
+      "en": "clinic",
+      "ko": "(작은) 병원, 의원",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "The clinic is open until six.",
+        "ko": "그 의원은 6시까지 문을 연다."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-stretch",
+      "en": "stretch",
+      "ko": "스트레칭하다, 늘이다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Stretch before you run.",
+        "ko": "달리기 전에 스트레칭을 해라."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-get-well",
+      "en": "get well",
+      "ko": "(병이) 낫다",
+      "emoji": "",
+      "pos": "phr",
+      "level": 5,
+      "ex": {
+        "en": "Get well soon!",
+        "ko": "빨리 나아!"
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-see-a-doctor",
+      "en": "see a doctor",
+      "ko": "진찰을 받다",
+      "emoji": "",
+      "pos": "phr",
+      "level": 5,
+      "ex": {
+        "en": "You should see a doctor.",
+        "ko": "진찰을 받아 보는 게 좋겠어."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-take-medicine",
+      "en": "take medicine",
+      "ko": "약을 먹다",
+      "emoji": "",
+      "pos": "phr",
+      "level": 5,
+      "ex": {
+        "en": "Don't forget to take your medicine.",
+        "ko": "약 먹는 거 잊지 마."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-germ",
+      "en": "germ",
+      "ko": "세균",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Wash your hands to stop germs.",
+        "ko": "세균을 막으려면 손을 씻어라."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-sleep-well",
+      "en": "sleep well",
+      "ko": "잘 자다, 푹 자다",
+      "emoji": "",
+      "pos": "phr",
+      "level": 5,
+      "ex": {
+        "en": "I slept well last night.",
+        "ko": "어젯밤에 푹 잤다."
+      },
+      "tags": [
+        "theme:health",
+        "cefr:A1"
+      ]
+    }
+  ]
+}

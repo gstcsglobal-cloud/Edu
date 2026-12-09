@@ -1,0 +1,414 @@
+{
+  "pack": "l2-school",
+  "title": "학교",
+  "world": 3,
+  "level": 2,
+  "words": [
+    {
+      "id": "w-school",
+      "en": "school",
+      "ko": "학교",
+      "emoji": "🏫",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I walk to school.",
+        "ko": "나는 걸어서 학교에 가요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-teacher",
+      "en": "teacher",
+      "ko": "선생님",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "My teacher is nice.",
+        "ko": "우리 선생님은 친절하세요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1",
+        "phonics:er-ir-ur"
+      ]
+    },
+    {
+      "id": "w-student",
+      "en": "student",
+      "ko": "학생",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Jun is a good student.",
+        "ko": "준은 성실한 학생이에요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-friend",
+      "en": "friend",
+      "ko": "친구",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Mina is my best friend.",
+        "ko": "미나는 나의 가장 친한 친구예요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-class",
+      "en": "class",
+      "ko": "수업, 반",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "We have English class today.",
+        "ko": "오늘 영어 수업이 있어요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-book",
+      "en": "book",
+      "ko": "책",
+      "emoji": "📖",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I read a book.",
+        "ko": "나는 책을 읽어요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-pen",
+      "en": "pen",
+      "ko": "펜",
+      "emoji": "🖊️",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Can I use your pen?",
+        "ko": "네 펜 좀 써도 돼?"
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1",
+        "phonics:short-e"
+      ]
+    },
+    {
+      "id": "w-pencil",
+      "en": "pencil",
+      "ko": "연필",
+      "emoji": "✏️",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I write with a pencil.",
+        "ko": "나는 연필로 써요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-eraser",
+      "en": "eraser",
+      "ko": "지우개",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I need an eraser.",
+        "ko": "나는 지우개가 필요해요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-ruler",
+      "en": "ruler",
+      "ko": "자 (길이 재는 자)",
+      "emoji": "📏",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The ruler is long.",
+        "ko": "자가 길어요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-bag",
+      "en": "bag",
+      "ko": "가방",
+      "emoji": "🎒",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "My bag is heavy.",
+        "ko": "내 가방은 무거워요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1",
+        "phonics:short-a"
+      ]
+    },
+    {
+      "id": "w-desk",
+      "en": "desk",
+      "ko": "책상",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The book is on the desk.",
+        "ko": "책이 책상 위에 있어요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-chair",
+      "en": "chair",
+      "ko": "의자",
+      "emoji": "🪑",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Sit on the chair.",
+        "ko": "의자에 앉아요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-crayon",
+      "en": "crayon",
+      "ko": "크레용",
+      "emoji": "🖍️",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Leo draws with crayons.",
+        "ko": "레오는 크레용으로 그림을 그려요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-paper",
+      "en": "paper",
+      "ko": "종이",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I need some paper.",
+        "ko": "나는 종이가 좀 필요해요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-scissors",
+      "en": "scissors",
+      "ko": "가위",
+      "emoji": "✂️",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Be careful with scissors.",
+        "ko": "가위는 조심해서 써요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-glue",
+      "en": "glue",
+      "ko": "풀 (붙이는 풀)",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Put glue on the paper.",
+        "ko": "종이에 풀을 발라요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-map",
+      "en": "map",
+      "ko": "지도",
+      "emoji": "🗺️",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Look at the map.",
+        "ko": "지도를 봐요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1",
+        "phonics:short-a"
+      ]
+    },
+    {
+      "id": "w-clock",
+      "en": "clock",
+      "ko": "시계 (벽시계)",
+      "emoji": "⏰",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The clock is on the wall.",
+        "ko": "시계가 벽에 걸려 있어요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1",
+        "phonics:l-blends"
+      ]
+    },
+    {
+      "id": "w-notebook",
+      "en": "notebook",
+      "ko": "공책",
+      "emoji": "📓",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Write your name on the notebook.",
+        "ko": "공책에 이름을 써요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-computer",
+      "en": "computer",
+      "ko": "컴퓨터",
+      "emoji": "💻",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "We use a computer in class.",
+        "ko": "우리는 수업 시간에 컴퓨터를 써요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-math",
+      "en": "math",
+      "ko": "수학",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I like math.",
+        "ko": "나는 수학을 좋아해요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1",
+        "phonics:th"
+      ]
+    },
+    {
+      "id": "w-english",
+      "en": "English",
+      "ko": "영어",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "We learn English at school.",
+        "ko": "우리는 학교에서 영어를 배워요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-music",
+      "en": "music",
+      "ko": "음악",
+      "emoji": "🎵",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Music class is fun.",
+        "ko": "음악 수업은 재미있어요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-art",
+      "en": "art",
+      "ko": "미술",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "We paint in art class.",
+        "ko": "우리는 미술 시간에 그림을 그려요."
+      },
+      "tags": [
+        "theme:school",
+        "cefr:Pre-A1"
+      ]
+    }
+  ]
+}

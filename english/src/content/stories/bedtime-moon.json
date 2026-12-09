@@ -1,0 +1,165 @@
+{
+  "id": "bedtime-moon",
+  "level": 2,
+  "world": 5,
+  "title": "Good Night, Moon Friend",
+  "titleKo": "잘 자, 달님 친구",
+  "emoji": "🌙",
+  "mode": "picture",
+  "pages": [
+    {
+      "en": "It is night. Leo is in bed.",
+      "ko": "밤이에요. 레오는 침대에 누워 있어요.",
+      "emoji": "🛏️"
+    },
+    {
+      "en": "Leo looks out the window. He sees the moon.",
+      "ko": "레오가 창밖을 봐요. 달이 보여요.",
+      "emoji": "🌕"
+    },
+    {
+      "en": "\"Good night, moon,\" says Leo. The moon shines.",
+      "ko": "\"잘 자, 달님.\" 레오가 말해요. 달이 환하게 빛나요.",
+      "emoji": "🌙"
+    },
+    {
+      "en": "\"Good night, stars.\" The stars twinkle.",
+      "ko": "\"잘 자, 별님들.\" 별들이 반짝반짝해요.",
+      "emoji": "⭐"
+    },
+    {
+      "en": "\"Good night, owl.\" The owl says, \"Hoo, hoo.\"",
+      "ko": "\"잘 자, 부엉이야.\" 부엉이가 말해요. \"부엉, 부엉.\"",
+      "emoji": "🦉"
+    },
+    {
+      "en": "\"Good night, cat.\" The cat curls up.",
+      "ko": "\"잘 자, 고양이야.\" 고양이가 몸을 동그랗게 말아요.",
+      "emoji": "🐈"
+    },
+    {
+      "en": "\"Good night, Mom. Good night, Dad.\" Hugs and kisses!",
+      "ko": "\"안녕히 주무세요, 엄마. 안녕히 주무세요, 아빠.\" 꼭 안아 주고 뽀뽀해요!",
+      "emoji": "🤗"
+    },
+    {
+      "en": "Leo closes his eyes. The moon watches over the town.",
+      "ko": "레오가 눈을 감아요. 달님이 마을을 지켜 줘요.",
+      "emoji": "🏘️"
+    },
+    {
+      "en": "Sweet dreams, Leo.",
+      "ko": "좋은 꿈 꿔, 레오.",
+      "emoji": "💤",
+      "end": true
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "choice",
+      "q": "Where is Leo?",
+      "qKo": "레오는 어디에 있나요?",
+      "options": [
+        "in bed",
+        "at school",
+        "in the park"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": "What does the owl say?",
+      "qKo": "부엉이는 뭐라고 말하나요?",
+      "options": [
+        "Meow, meow.",
+        "Hoo, hoo.",
+        "Woof, woof."
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "blank",
+      "en": "Leo looks out the ___.",
+      "ko": "레오가 창밖을 봐요.",
+      "options": [
+        "window",
+        "door",
+        "box"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "order",
+      "ko": "잘 자, 달님.",
+      "tokens": [
+        "Good",
+        "night,",
+        "moon."
+      ],
+      "answer": "Good night, moon."
+    },
+    {
+      "kind": "choice",
+      "q": "What does the cat do?",
+      "qKo": "고양이는 무엇을 하나요?",
+      "options": [
+        "It curls up.",
+        "It sings.",
+        "It runs away."
+      ],
+      "answer": 0
+    }
+  ],
+  "words": [
+    "night",
+    "moon",
+    "star",
+    "owl",
+    "window",
+    "bed",
+    "hug",
+    "dream"
+  ],
+  "vocab": [
+    {
+      "en": "night",
+      "ko": "밤",
+      "emoji": "🌃"
+    },
+    {
+      "en": "moon",
+      "ko": "달",
+      "emoji": "🌕"
+    },
+    {
+      "en": "star",
+      "ko": "별",
+      "emoji": "⭐"
+    },
+    {
+      "en": "owl",
+      "ko": "부엉이",
+      "emoji": "🦉"
+    },
+    {
+      "en": "window",
+      "ko": "창문",
+      "emoji": ""
+    },
+    {
+      "en": "bed",
+      "ko": "침대",
+      "emoji": "🛏️"
+    },
+    {
+      "en": "hug",
+      "ko": "포옹, 안아 주기",
+      "emoji": "🤗"
+    },
+    {
+      "en": "dream",
+      "ko": "꿈",
+      "emoji": "💭"
+    }
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "pack": "l1-animals",
+  "title": "동물",
+  "world": 3,
+  "level": 1,
+  "words": [
+    {
+      "id": "w-animal",
+      "en": "animal",
+      "ko": "동물",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "What is your favorite animal?",
+        "ko": "네가 제일 좋아하는 동물은 뭐야?"
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-cat",
+      "en": "cat",
+      "ko": "고양이",
+      "emoji": "🐱",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The cat sleeps on the bed.",
+        "ko": "고양이가 침대 위에서 자요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:short-a"
+      ]
+    },
+    {
+      "id": "w-dog",
+      "en": "dog",
+      "ko": "개",
+      "emoji": "🐶",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The dog runs to me.",
+        "ko": "개가 나에게 달려와요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:short-o"
+      ]
+    },
+    {
+      "id": "w-pig",
+      "en": "pig",
+      "ko": "돼지",
+      "emoji": "🐷",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The pig rolls in the mud.",
+        "ko": "돼지가 진흙에서 뒹굴어요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:short-i"
+      ]
+    },
+    {
+      "id": "w-cow",
+      "en": "cow",
+      "ko": "소",
+      "emoji": "🐮",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The cow says moo.",
+        "ko": "소가 음매 하고 울어요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-hen",
+      "en": "hen",
+      "ko": "암탉",
+      "emoji": "🐔",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The hen sits on her eggs.",
+        "ko": "암탉이 알을 품고 앉아 있어요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:short-e"
+      ]
+    },
+    {
+      "id": "w-chick",
+      "en": "chick",
+      "ko": "병아리",
+      "emoji": "🐥",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The chick is small and yellow.",
+        "ko": "병아리는 작고 노래요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:ch"
+      ]
+    },
+    {
+      "id": "w-duck",
+      "en": "duck",
+      "ko": "오리",
+      "emoji": "🦆",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The duck swims in the pond.",
+        "ko": "오리가 연못에서 헤엄쳐요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-fish",
+      "en": "fish",
+      "ko": "물고기",
+      "emoji": "🐟",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Fish live in water.",
+        "ko": "물고기는 물속에 살아요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:sh"
+      ]
+    },
+    {
+      "id": "w-bird",
+      "en": "bird",
+      "ko": "새",
+      "emoji": "🐦",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "A bird sings in the tree.",
+        "ko": "새가 나무에서 노래해요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:er-ir-ur"
+      ]
+    },
+    {
+      "id": "w-frog",
+      "en": "frog",
+      "ko": "개구리",
+      "emoji": "🐸",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The frog can jump high.",
+        "ko": "개구리는 높이 뛸 수 있어요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:r-blends"
+      ]
+    },
+    {
+      "id": "w-bear",
+      "en": "bear",
+      "ko": "곰",
+      "emoji": "🐻",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The bear likes honey.",
+        "ko": "곰은 꿀을 좋아해요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-lion",
+      "en": "lion",
+      "ko": "사자",
+      "emoji": "🦁",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The lion sleeps in the sun.",
+        "ko": "사자가 햇볕 아래에서 자요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-tiger",
+      "en": "tiger",
+      "ko": "호랑이",
+      "emoji": "🐯",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "A tiger has stripes.",
+        "ko": "호랑이는 줄무늬가 있어요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-rabbit",
+      "en": "rabbit",
+      "ko": "토끼",
+      "emoji": "🐰",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The rabbit eats a carrot.",
+        "ko": "토끼가 당근을 먹어요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-monkey",
+      "en": "monkey",
+      "ko": "원숭이",
+      "emoji": "🐵",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The monkey climbs the tree.",
+        "ko": "원숭이가 나무에 올라가요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-horse",
+      "en": "horse",
+      "ko": "말 (동물)",
+      "emoji": "🐴",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Leo rides a horse.",
+        "ko": "레오는 말을 타요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:or"
+      ]
+    },
+    {
+      "id": "w-sheep",
+      "en": "sheep",
+      "ko": "양",
+      "emoji": "🐑",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The sheep is soft and white.",
+        "ko": "양은 부드럽고 하얘요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:ee-ea"
+      ]
+    },
+    {
+      "id": "w-goat",
+      "en": "goat",
+      "ko": "염소",
+      "emoji": "🐐",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The goat eats grass.",
+        "ko": "염소가 풀을 먹어요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:oa-ow"
+      ]
+    },
+    {
+      "id": "w-mouse",
+      "en": "mouse",
+      "ko": "생쥐",
+      "emoji": "🐭",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The mouse is very small.",
+        "ko": "생쥐는 아주 작아요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-elephant",
+      "en": "elephant",
+      "ko": "코끼리",
+      "emoji": "🐘",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "An elephant has a long nose.",
+        "ko": "코끼리는 코가 길어요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:wh-ph"
+      ]
+    },
+    {
+      "id": "w-giraffe",
+      "en": "giraffe",
+      "ko": "기린",
+      "emoji": "🦒",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The giraffe eats leaves.",
+        "ko": "기린이 나뭇잎을 먹어요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-zebra",
+      "en": "zebra",
+      "ko": "얼룩말",
+      "emoji": "🦓",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "A zebra is black and white.",
+        "ko": "얼룩말은 검은색과 흰색이에요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-turtle",
+      "en": "turtle",
+      "ko": "거북",
+      "emoji": "🐢",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The turtle walks slowly.",
+        "ko": "거북이 천천히 걸어요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:er-ir-ur"
+      ]
+    },
+    {
+      "id": "w-owl",
+      "en": "owl",
+      "ko": "부엉이",
+      "emoji": "🦉",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The owl is awake at night.",
+        "ko": "부엉이는 밤에 깨어 있어요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-ant",
+      "en": "ant",
+      "ko": "개미",
+      "emoji": "🐜",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "An ant is tiny.",
+        "ko": "개미는 아주 작아요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-bee",
+      "en": "bee",
+      "ko": "벌",
+      "emoji": "🐝",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The bee likes flowers.",
+        "ko": "벌은 꽃을 좋아해요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:ee-ea"
+      ]
+    },
+    {
+      "id": "w-fox",
+      "en": "fox",
+      "ko": "여우",
+      "emoji": "🦊",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The fox has a long tail.",
+        "ko": "여우는 꼬리가 길어요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:short-o"
+      ]
+    },
+    {
+      "id": "w-penguin",
+      "en": "penguin",
+      "ko": "펭귄",
+      "emoji": "🐧",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "A penguin can swim, but it cannot fly.",
+        "ko": "펭귄은 헤엄칠 수 있지만 날 수는 없어요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-whale",
+      "en": "whale",
+      "ko": "고래",
+      "emoji": "🐳",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The whale is very big.",
+        "ko": "고래는 아주 커요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:wh-ph"
+      ]
+    },
+    {
+      "id": "w-dolphin",
+      "en": "dolphin",
+      "ko": "돌고래",
+      "emoji": "🐬",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The dolphin jumps out of the water.",
+        "ko": "돌고래가 물 밖으로 뛰어올라요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1",
+        "phonics:wh-ph"
+      ]
+    },
+    {
+      "id": "w-kangaroo",
+      "en": "kangaroo",
+      "ko": "캥거루",
+      "emoji": "🦘",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "A kangaroo can hop far.",
+        "ko": "캥거루는 멀리 깡충 뛸 수 있어요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-octopus",
+      "en": "octopus",
+      "ko": "문어",
+      "emoji": "🐙",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "An octopus lives in the sea.",
+        "ko": "문어는 바다에 살아요."
+      },
+      "tags": [
+        "theme:animal",
+        "cefr:Pre-A1"
+      ]
+    }
+  ]
+}

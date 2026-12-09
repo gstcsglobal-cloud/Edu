@@ -1,0 +1,421 @@
+{
+  "pack": "l6-adverbs",
+  "title": "얼마나 자주·어떻게(부사)",
+  "world": 6,
+  "level": 6,
+  "words": [
+    {
+      "id": "w-always",
+      "en": "always",
+      "ko": "항상, 언제나",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "I always brush my teeth before bed.",
+        "ko": "나는 자기 전에 항상 이를 닦는다."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2",
+        "frequency"
+      ]
+    },
+    {
+      "id": "w-usually",
+      "en": "usually",
+      "ko": "보통, 대개",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "We usually eat breakfast at seven.",
+        "ko": "우리는 보통 7시에 아침을 먹는다."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2",
+        "frequency"
+      ]
+    },
+    {
+      "id": "w-often",
+      "en": "often",
+      "ko": "자주",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "Leo often plays soccer after school.",
+        "ko": "레오는 방과 후에 자주 축구를 한다."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2",
+        "frequency"
+      ]
+    },
+    {
+      "id": "w-sometimes",
+      "en": "sometimes",
+      "ko": "가끔, 때때로",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "Sometimes I help Dad cook.",
+        "ko": "가끔 나는 아빠가 요리하시는 걸 돕는다."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2",
+        "frequency"
+      ]
+    },
+    {
+      "id": "w-rarely",
+      "en": "rarely",
+      "ko": "좀처럼 ~하지 않는",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "It rarely snows here.",
+        "ko": "이곳은 눈이 거의 오지 않는다."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2",
+        "frequency"
+      ]
+    },
+    {
+      "id": "w-never",
+      "en": "never",
+      "ko": "절대 ~않다, 한 번도 ~않다",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "I never eat breakfast in bed.",
+        "ko": "나는 침대에서 아침을 절대 먹지 않는다."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2",
+        "frequency"
+      ]
+    },
+    {
+      "id": "w-twice",
+      "en": "twice",
+      "ko": "두 번",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "I've been to Jeju twice.",
+        "ko": "나는 제주에 두 번 가 봤다."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2",
+        "frequency"
+      ]
+    },
+    {
+      "id": "w-every-day",
+      "en": "every day",
+      "ko": "매일",
+      "emoji": "",
+      "pos": "phr",
+      "level": 6,
+      "ex": {
+        "en": "Mina reads every day.",
+        "ko": "미나는 매일 책을 읽는다."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2",
+        "frequency"
+      ]
+    },
+    {
+      "id": "w-already",
+      "en": "already",
+      "ko": "이미, 벌써",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "I already finished my homework.",
+        "ko": "나는 벌써 숙제를 끝냈다."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-still",
+      "en": "still",
+      "ko": "아직도, 여전히",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "Are you still hungry?",
+        "ko": "너 아직도 배고파?"
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-yet",
+      "en": "yet",
+      "ko": "아직(부정문·의문문)",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "The bus isn't here yet.",
+        "ko": "버스가 아직 안 왔다."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-together",
+      "en": "together",
+      "ko": "함께",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "Let's sing together.",
+        "ko": "함께 노래하자."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-quickly",
+      "en": "quickly",
+      "ko": "빨리, 재빨리",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "Sam quickly ran to the door.",
+        "ko": "샘은 재빨리 문으로 달려갔다."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2",
+        "manner"
+      ]
+    },
+    {
+      "id": "w-slowly",
+      "en": "slowly",
+      "ko": "천천히",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "Please speak slowly.",
+        "ko": "천천히 말해 주세요."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2",
+        "manner"
+      ]
+    },
+    {
+      "id": "w-carefully",
+      "en": "carefully",
+      "ko": "조심스럽게, 주의 깊게",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "Read the question carefully.",
+        "ko": "문제를 주의 깊게 읽어라."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2",
+        "manner"
+      ]
+    },
+    {
+      "id": "w-quietly",
+      "en": "quietly",
+      "ko": "조용히",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "We walked quietly in the library.",
+        "ko": "우리는 도서관에서 조용히 걸었다."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2",
+        "manner"
+      ]
+    },
+    {
+      "id": "w-loudly",
+      "en": "loudly",
+      "ko": "큰 소리로",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "The crowd cheered loudly.",
+        "ko": "관중이 큰 소리로 응원했다."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2",
+        "manner"
+      ]
+    },
+    {
+      "id": "w-finally",
+      "en": "finally",
+      "ko": "마침내, 드디어",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "We finally reached the top!",
+        "ko": "우리는 마침내 꼭대기에 도착했다!"
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-later",
+      "en": "later",
+      "ko": "나중에",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "I'll call you later.",
+        "ko": "나중에 전화할게."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-almost",
+      "en": "almost",
+      "ko": "거의",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "I'm almost done.",
+        "ko": "거의 다 했어."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-really",
+      "en": "really",
+      "ko": "정말, 진짜로",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "This cake is really good.",
+        "ko": "이 케이크 정말 맛있다."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-maybe",
+      "en": "maybe",
+      "ko": "아마, 어쩌면",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "Maybe it will rain tomorrow.",
+        "ko": "어쩌면 내일 비가 올지도 몰라."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-probably",
+      "en": "probably",
+      "ko": "아마(도)",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "He is probably at home.",
+        "ko": "그는 아마 집에 있을 거야."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-also",
+      "en": "also",
+      "ko": "또한, ~도",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "I like cats. I also like dogs.",
+        "ko": "나는 고양이를 좋아한다. 개도 좋아한다."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2"
+      ]
+    },
+    {
+      "id": "w-ago",
+      "en": "ago",
+      "ko": "~ 전에",
+      "emoji": "",
+      "pos": "adv",
+      "level": 6,
+      "ex": {
+        "en": "We moved here two years ago.",
+        "ko": "우리는 2년 전에 이곳으로 이사 왔다."
+      },
+      "tags": [
+        "theme:adverbs",
+        "cefr:A2"
+      ]
+    }
+  ]
+}

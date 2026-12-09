@@ -1,0 +1,416 @@
+{
+  "pack": "l5-shopping",
+  "title": "쇼핑과 돈",
+  "world": 5,
+  "level": 5,
+  "words": [
+    {
+      "id": "w-money",
+      "en": "money",
+      "ko": "돈",
+      "emoji": "💰",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "I save money in my piggy bank.",
+        "ko": "나는 돼지 저금통에 돈을 모은다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-price",
+      "en": "price",
+      "ko": "가격",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "What's the price of this cap?",
+        "ko": "이 모자 가격이 얼마예요?"
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-dollar",
+      "en": "dollar",
+      "ko": "달러",
+      "emoji": "💵",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "This notebook is two dollars.",
+        "ko": "이 공책은 2달러다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-coin",
+      "en": "coin",
+      "ko": "동전",
+      "emoji": "🪙",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Sam found a coin under the sofa.",
+        "ko": "샘은 소파 밑에서 동전을 찾았다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-cash",
+      "en": "cash",
+      "ko": "현금",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Can I pay in cash?",
+        "ko": "현금으로 내도 되나요?"
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-credit-card",
+      "en": "credit card",
+      "ko": "신용 카드",
+      "emoji": "💳",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Mom paid with a credit card.",
+        "ko": "엄마는 신용 카드로 계산하셨다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-wallet",
+      "en": "wallet",
+      "ko": "지갑",
+      "emoji": "👛",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Dan put the money in his wallet.",
+        "ko": "댄은 돈을 지갑에 넣었다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-buy",
+      "en": "buy",
+      "ko": "사다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "I want to buy a new eraser.",
+        "ko": "나는 새 지우개를 사고 싶다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1",
+        "past:bought"
+      ]
+    },
+    {
+      "id": "w-sell",
+      "en": "sell",
+      "ko": "팔다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "The shop sells fresh fruit.",
+        "ko": "그 가게는 신선한 과일을 판다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1",
+        "past:sold"
+      ]
+    },
+    {
+      "id": "w-pay",
+      "en": "pay",
+      "ko": "(돈을) 내다, 지불하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "You can pay at the counter.",
+        "ko": "계산대에서 돈을 내시면 됩니다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1",
+        "past:paid"
+      ]
+    },
+    {
+      "id": "w-spend",
+      "en": "spend",
+      "ko": "(돈·시간을) 쓰다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Don't spend all your money on snacks.",
+        "ko": "간식에 돈을 다 쓰지 마."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1",
+        "past:spent"
+      ]
+    },
+    {
+      "id": "w-save",
+      "en": "save",
+      "ko": "모으다, 아끼다; 구하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "Nora saves her coins for a gift.",
+        "ko": "노라는 선물을 사려고 동전을 모은다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-cost",
+      "en": "cost",
+      "ko": "(값이) ~이다, 들다",
+      "emoji": "",
+      "pos": "v",
+      "level": 5,
+      "ex": {
+        "en": "How much does this ball cost?",
+        "ko": "이 공은 얼마예요?"
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-cheap",
+      "en": "cheap",
+      "ko": "(값이) 싼",
+      "emoji": "",
+      "pos": "adj",
+      "level": 5,
+      "ex": {
+        "en": "These socks are cheap.",
+        "ko": "이 양말은 싸다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1",
+        "comp:cheaper",
+        "sup:cheapest"
+      ]
+    },
+    {
+      "id": "w-expensive",
+      "en": "expensive",
+      "ko": "비싼",
+      "emoji": "",
+      "pos": "adj",
+      "level": 5,
+      "ex": {
+        "en": "That bike is too expensive.",
+        "ko": "저 자전거는 너무 비싸다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1",
+        "comp:more expensive",
+        "sup:most expensive"
+      ]
+    },
+    {
+      "id": "w-sale",
+      "en": "sale",
+      "ko": "할인 판매, 세일",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "The shoes are on sale today.",
+        "ko": "그 신발은 오늘 세일 중이다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-customer",
+      "en": "customer",
+      "ko": "손님, 고객",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "The store is full of customers.",
+        "ko": "가게가 손님으로 가득하다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-clerk",
+      "en": "clerk",
+      "ko": "점원",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "The clerk helped me find a size.",
+        "ko": "점원이 내 치수 찾는 것을 도와주었다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-receipt",
+      "en": "receipt",
+      "ko": "영수증",
+      "emoji": "🧾",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Here is your receipt.",
+        "ko": "여기 영수증 있습니다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-change",
+      "en": "change",
+      "ko": "거스름돈; 바꾸다",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Don't forget your change.",
+        "ko": "거스름돈 잊지 마세요."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-size",
+      "en": "size",
+      "ko": "치수, 크기",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Do you have this in a smaller size?",
+        "ko": "이거 더 작은 치수 있나요?"
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-try-on",
+      "en": "try on",
+      "ko": "입어 보다, 신어 보다",
+      "emoji": "",
+      "pos": "phr",
+      "level": 5,
+      "ex": {
+        "en": "Can I try on this jacket?",
+        "ko": "이 재킷 입어 봐도 돼요?"
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-how-much",
+      "en": "how much",
+      "ko": "얼마",
+      "emoji": "",
+      "pos": "phr",
+      "level": 5,
+      "ex": {
+        "en": "How much are these apples?",
+        "ko": "이 사과들은 얼마예요?"
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-discount",
+      "en": "discount",
+      "ko": "할인",
+      "emoji": "",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "Students get a ten percent discount.",
+        "ko": "학생은 10퍼센트 할인을 받는다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-shopping",
+      "en": "shopping",
+      "ko": "쇼핑, 장보기",
+      "emoji": "🛍️",
+      "pos": "n",
+      "level": 5,
+      "ex": {
+        "en": "We go shopping on Saturdays.",
+        "ko": "우리는 토요일마다 장을 보러 간다."
+      },
+      "tags": [
+        "theme:shopping",
+        "cefr:A1"
+      ]
+    }
+  ]
+}

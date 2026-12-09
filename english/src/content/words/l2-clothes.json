@@ -1,0 +1,302 @@
+{
+  "pack": "l2-clothes",
+  "title": "옷",
+  "world": 3,
+  "level": 2,
+  "words": [
+    {
+      "id": "w-clothes",
+      "en": "clothes",
+      "ko": "옷",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Put on your clothes.",
+        "ko": "옷을 입어요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-shirt",
+      "en": "shirt",
+      "ko": "셔츠",
+      "emoji": "👕",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Jun wears a blue shirt.",
+        "ko": "준은 파란 셔츠를 입어요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1",
+        "phonics:er-ir-ur"
+      ]
+    },
+    {
+      "id": "w-pants",
+      "en": "pants",
+      "ko": "바지",
+      "emoji": "👖",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "These pants are too long.",
+        "ko": "이 바지는 너무 길어요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-skirt",
+      "en": "skirt",
+      "ko": "치마",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Sora wears a long skirt.",
+        "ko": "소라는 긴 치마를 입어요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1",
+        "phonics:er-ir-ur"
+      ]
+    },
+    {
+      "id": "w-dress",
+      "en": "dress",
+      "ko": "원피스, 드레스",
+      "emoji": "👗",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The dress is pretty.",
+        "ko": "원피스가 예뻐요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1",
+        "phonics:r-blends"
+      ]
+    },
+    {
+      "id": "w-hat",
+      "en": "hat",
+      "ko": "모자",
+      "emoji": "🎩",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Put on your hat.",
+        "ko": "모자를 써요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1",
+        "phonics:short-a"
+      ]
+    },
+    {
+      "id": "w-cap",
+      "en": "cap",
+      "ko": "야구 모자",
+      "emoji": "🧢",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Leo has a cap.",
+        "ko": "레오는 야구 모자가 있어요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1",
+        "phonics:short-a"
+      ]
+    },
+    {
+      "id": "w-coat",
+      "en": "coat",
+      "ko": "외투, 코트",
+      "emoji": "🧥",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Wear a coat. It is cold.",
+        "ko": "코트를 입어요. 추워요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1",
+        "phonics:oa-ow"
+      ]
+    },
+    {
+      "id": "w-jacket",
+      "en": "jacket",
+      "ko": "재킷",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "My jacket is green.",
+        "ko": "내 재킷은 초록색이에요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-socks",
+      "en": "socks",
+      "ko": "양말",
+      "emoji": "🧦",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "My socks are warm.",
+        "ko": "내 양말은 따뜻해요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-shoes",
+      "en": "shoes",
+      "ko": "신발",
+      "emoji": "👟",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Take off your shoes.",
+        "ko": "신발을 벗어요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-boots",
+      "en": "boots",
+      "ko": "장화, 부츠",
+      "emoji": "👢",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I wear boots in the rain.",
+        "ko": "나는 비 올 때 장화를 신어요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-gloves",
+      "en": "gloves",
+      "ko": "장갑",
+      "emoji": "🧤",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Gloves keep my hands warm.",
+        "ko": "장갑은 내 손을 따뜻하게 해 줘요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-scarf",
+      "en": "scarf",
+      "ko": "목도리",
+      "emoji": "🧣",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Grandma made this scarf.",
+        "ko": "할머니가 이 목도리를 만드셨어요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-glasses",
+      "en": "glasses",
+      "ko": "안경",
+      "emoji": "👓",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Dad wears glasses.",
+        "ko": "아빠는 안경을 써요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-pajamas",
+      "en": "pajamas",
+      "ko": "잠옷",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I put on my pajamas at night.",
+        "ko": "나는 밤에 잠옷을 입어요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-sweater",
+      "en": "sweater",
+      "ko": "스웨터",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "This sweater is soft.",
+        "ko": "이 스웨터는 부드러워요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-shorts",
+      "en": "shorts",
+      "ko": "반바지",
+      "emoji": "🩳",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I wear shorts in summer.",
+        "ko": "나는 여름에 반바지를 입어요."
+      },
+      "tags": [
+        "theme:clothes",
+        "cefr:Pre-A1"
+      ]
+    }
+  ]
+}

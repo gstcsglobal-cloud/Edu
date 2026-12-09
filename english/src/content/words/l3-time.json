@@ -1,0 +1,315 @@
+{
+  "pack": "l3-time",
+  "title": "시간과 요일",
+  "world": 3,
+  "level": 3,
+  "words": [
+    {
+      "id": "w-day",
+      "en": "day",
+      "ko": "날, 하루",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "Have a nice day!",
+        "ko": "좋은 하루 보내!"
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1",
+        "phonics:ai-ay"
+      ]
+    },
+    {
+      "id": "w-week",
+      "en": "week",
+      "ko": "주, 일주일",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "A week has seven days.",
+        "ko": "일주일은 7일이에요."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-month",
+      "en": "month",
+      "ko": "달, 월",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "This month is May.",
+        "ko": "이번 달은 5월이에요."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-year",
+      "en": "year",
+      "ko": "해, 년",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "A year has four seasons.",
+        "ko": "1년에는 사계절이 있어요."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-today",
+      "en": "today",
+      "ko": "오늘",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "Today is a sunny day.",
+        "ko": "오늘은 맑은 날이에요."
+      },
+      "tags": [
+        "sight",
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-tomorrow",
+      "en": "tomorrow",
+      "ko": "내일",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "See you tomorrow!",
+        "ko": "내일 봐!"
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-yesterday",
+      "en": "yesterday",
+      "ko": "어제",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "I was busy yesterday.",
+        "ko": "나는 어제 바빴어요."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-morning",
+      "en": "morning",
+      "ko": "아침",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "Good morning!",
+        "ko": "좋은 아침!"
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1",
+        "phonics:or"
+      ]
+    },
+    {
+      "id": "w-afternoon",
+      "en": "afternoon",
+      "ko": "오후",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "We play soccer in the afternoon.",
+        "ko": "우리는 오후에 축구를 해요."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-evening",
+      "en": "evening",
+      "ko": "저녁",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "Good evening, Grandma.",
+        "ko": "할머니, 안녕하세요. (저녁 인사)"
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-night",
+      "en": "night",
+      "ko": "밤",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "Good night!",
+        "ko": "잘 자!"
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-monday",
+      "en": "Monday",
+      "ko": "월요일",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "We have music on Monday.",
+        "ko": "우리는 월요일에 음악 수업이 있어요."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-tuesday",
+      "en": "Tuesday",
+      "ko": "화요일",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "I go to the library on Tuesday.",
+        "ko": "나는 화요일에 도서관에 가요."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-wednesday",
+      "en": "Wednesday",
+      "ko": "수요일",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "Wednesday is in the middle of the week.",
+        "ko": "수요일은 한 주의 가운데에 있어요."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-thursday",
+      "en": "Thursday",
+      "ko": "목요일",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "Jun has art class on Thursday.",
+        "ko": "준은 목요일에 미술 수업이 있어요."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-friday",
+      "en": "Friday",
+      "ko": "금요일",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "Friday is my favorite day.",
+        "ko": "금요일은 내가 제일 좋아하는 요일이에요."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-saturday",
+      "en": "Saturday",
+      "ko": "토요일",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "I play with my cousin on Saturday.",
+        "ko": "나는 토요일에 사촌이랑 놀아요."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-sunday",
+      "en": "Sunday",
+      "ko": "일요일",
+      "emoji": "",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "We visit Grandma on Sunday.",
+        "ko": "우리는 일요일에 할머니 댁에 가요."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-birthday",
+      "en": "birthday",
+      "ko": "생일",
+      "emoji": "🎂",
+      "pos": "n",
+      "level": 3,
+      "ex": {
+        "en": "When is your birthday?",
+        "ko": "네 생일은 언제야?"
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    }
+  ]
+}

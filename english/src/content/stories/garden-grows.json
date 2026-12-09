@@ -1,0 +1,188 @@
+{
+  "id": "garden-grows",
+  "level": 3,
+  "world": 5,
+  "title": "Our Garden Grows",
+  "titleKo": "우리 텃밭이 자라요",
+  "emoji": "🌱",
+  "mode": "picture",
+  "pages": [
+    {
+      "en": "On Monday, Mina and Grandma plant tiny seeds.",
+      "ko": "월요일에 미나와 할머니가 작은 씨앗을 심어요.",
+      "emoji": "🌱"
+    },
+    {
+      "en": "On Tuesday, Mina gives the seeds water.",
+      "ko": "화요일에 미나가 씨앗에 물을 줘요.",
+      "emoji": "💧"
+    },
+    {
+      "en": "On Wednesday, the sun shines on the garden.",
+      "ko": "수요일에는 해님이 텃밭을 비춰요.",
+      "emoji": "☀️"
+    },
+    {
+      "en": "On Thursday, Mina looks and looks. She sees only brown dirt.",
+      "ko": "목요일에 미나는 보고 또 봐요. 갈색 흙만 보여요.",
+      "emoji": "🤔"
+    },
+    {
+      "en": "\"Be patient,\" says Grandma. \"Good things take time.\"",
+      "ko": "\"조금만 기다려 보렴.\" 할머니가 말해요. \"좋은 일에는 시간이 걸린단다.\"",
+      "emoji": "👵"
+    },
+    {
+      "en": "Two weeks later, small green leaves pop up!",
+      "ko": "두 주가 지나자, 작은 초록 잎이 쏙 올라와요!",
+      "emoji": "🌿"
+    },
+    {
+      "en": "The plants grow tall. Little yellow flowers open.",
+      "ko": "식물이 키가 쑥쑥 자라요. 작은 노란 꽃이 피어요.",
+      "emoji": "🌼"
+    },
+    {
+      "en": "Then little green balls appear. They get bigger and bigger.",
+      "ko": "그다음 작은 초록 구슬 같은 게 생겨요. 점점 더 커져요.",
+      "emoji": "🟢"
+    },
+    {
+      "en": "One day, the green balls turn red. They are tomatoes!",
+      "ko": "어느 날, 초록 구슬이 빨갛게 변해요. 토마토예요!",
+      "emoji": "🍅"
+    },
+    {
+      "en": "Mina and Grandma make a salad. \"We grew this!\" says Mina.",
+      "ko": "미나와 할머니가 샐러드를 만들어요. \"우리가 키운 거예요!\" 미나가 말해요.",
+      "emoji": "🥗",
+      "end": true
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "choice",
+      "q": "What do Mina and Grandma plant?",
+      "qKo": "미나와 할머니는 무엇을 심나요?",
+      "options": [
+        "trees",
+        "seeds",
+        "rocks"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "blank",
+      "en": "On Tuesday, Mina gives the seeds ___.",
+      "ko": "화요일에 미나가 씨앗에 물을 줘요.",
+      "options": [
+        "milk",
+        "juice",
+        "water"
+      ],
+      "answer": 2
+    },
+    {
+      "kind": "choice",
+      "q": "What does Mina see on Thursday?",
+      "qKo": "목요일에 미나는 무엇을 보나요?",
+      "options": [
+        "only brown dirt",
+        "red tomatoes",
+        "yellow flowers"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "order",
+      "ko": "좋은 일에는 시간이 걸려요.",
+      "tokens": [
+        "Good",
+        "things",
+        "take",
+        "time."
+      ],
+      "answer": "Good things take time."
+    },
+    {
+      "kind": "choice",
+      "q": "What grows in the garden?",
+      "qKo": "텃밭에서 무엇이 자라나요?",
+      "options": [
+        "apples",
+        "carrots",
+        "tomatoes"
+      ],
+      "answer": 2
+    },
+    {
+      "kind": "choice",
+      "q": "What do they make at the end?",
+      "qKo": "마지막에 무엇을 만드나요?",
+      "options": [
+        "a salad",
+        "a cake",
+        "soup"
+      ],
+      "answer": 0
+    }
+  ],
+  "words": [
+    "seed",
+    "plant",
+    "water",
+    "sun",
+    "leaf",
+    "flower",
+    "grow",
+    "tomato",
+    "patient"
+  ],
+  "vocab": [
+    {
+      "en": "seed",
+      "ko": "씨앗",
+      "emoji": "🌱"
+    },
+    {
+      "en": "plant",
+      "ko": "심다",
+      "emoji": "🌱"
+    },
+    {
+      "en": "water",
+      "ko": "물",
+      "emoji": "💧"
+    },
+    {
+      "en": "sun",
+      "ko": "해",
+      "emoji": "☀️"
+    },
+    {
+      "en": "leaf",
+      "ko": "잎",
+      "emoji": "🍃"
+    },
+    {
+      "en": "flower",
+      "ko": "꽃",
+      "emoji": "🌼"
+    },
+    {
+      "en": "grow",
+      "ko": "자라다, 기르다",
+      "emoji": ""
+    },
+    {
+      "en": "tomato",
+      "ko": "토마토",
+      "emoji": "🍅"
+    },
+    {
+      "en": "patient",
+      "ko": "참을성 있는",
+      "emoji": ""
+    }
+  ]
+}

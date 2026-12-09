@@ -1,0 +1,740 @@
+{
+  "pack": "l2-phonics-mix",
+  "title": "파닉스 단어 — 이중자음·블렌드",
+  "world": 2,
+  "level": 2,
+  "words": [
+    {
+      "id": "w-ship",
+      "en": "ship",
+      "ko": "배 (큰 배)",
+      "emoji": "🚢",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The ship is on the sea.",
+        "ko": "배가 바다 위에 있어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:sh"
+      ]
+    },
+    {
+      "id": "w-shop",
+      "en": "shop",
+      "ko": "가게",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Let's go to the toy shop.",
+        "ko": "장난감 가게에 가자."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:sh"
+      ]
+    },
+    {
+      "id": "w-shell",
+      "en": "shell",
+      "ko": "조개껍데기",
+      "emoji": "🐚",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I found a shell on the beach.",
+        "ko": "나는 해변에서 조개껍데기를 찾았어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:sh"
+      ]
+    },
+    {
+      "id": "w-dish",
+      "en": "dish",
+      "ko": "접시",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Put the cake on the dish.",
+        "ko": "케이크를 접시에 놓아요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:sh"
+      ]
+    },
+    {
+      "id": "w-wish",
+      "en": "wish",
+      "ko": "소원; 바라다",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Make a wish!",
+        "ko": "소원을 빌어!"
+      },
+      "tags": [
+        "sight",
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:sh"
+      ]
+    },
+    {
+      "id": "w-brush",
+      "en": "brush",
+      "ko": "솔, 붓",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I paint with a brush.",
+        "ko": "나는 붓으로 칠해요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:sh"
+      ]
+    },
+    {
+      "id": "w-shut",
+      "en": "shut",
+      "ko": "닫다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Shut the door, please.",
+        "ko": "문 좀 닫아 줘."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:sh"
+      ]
+    },
+    {
+      "id": "w-chin",
+      "en": "chin",
+      "ko": "턱",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Put your hand under your chin.",
+        "ko": "턱 밑에 손을 대요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:ch"
+      ]
+    },
+    {
+      "id": "w-chip",
+      "en": "chip",
+      "ko": "감자칩",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Can I have a chip?",
+        "ko": "감자칩 하나 먹어도 돼?"
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:ch"
+      ]
+    },
+    {
+      "id": "w-chop",
+      "en": "chop",
+      "ko": "썰다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Chop the carrots.",
+        "ko": "당근을 썰어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:ch"
+      ]
+    },
+    {
+      "id": "w-lunch",
+      "en": "lunch",
+      "ko": "점심",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "What is for lunch?",
+        "ko": "점심 메뉴는 뭐예요?"
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:ch"
+      ]
+    },
+    {
+      "id": "w-bench",
+      "en": "bench",
+      "ko": "긴 의자, 벤치",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "We sit on the bench.",
+        "ko": "우리는 벤치에 앉아요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:ch"
+      ]
+    },
+    {
+      "id": "w-rich",
+      "en": "rich",
+      "ko": "부유한",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "The king is rich.",
+        "ko": "왕은 부자예요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:ch"
+      ]
+    },
+    {
+      "id": "w-thin",
+      "en": "thin",
+      "ko": "얇은, 마른",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "This book is thin.",
+        "ko": "이 책은 얇아요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:th"
+      ]
+    },
+    {
+      "id": "w-thick",
+      "en": "thick",
+      "ko": "두꺼운",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "That book is thick.",
+        "ko": "저 책은 두꺼워요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:th"
+      ]
+    },
+    {
+      "id": "w-bath",
+      "en": "bath",
+      "ko": "목욕",
+      "emoji": "🛁",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I take a bath at night.",
+        "ko": "나는 밤에 목욕을 해요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:th"
+      ]
+    },
+    {
+      "id": "w-path",
+      "en": "path",
+      "ko": "오솔길",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Walk on the path.",
+        "ko": "오솔길로 걸어가요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:th"
+      ]
+    },
+    {
+      "id": "w-moth",
+      "en": "moth",
+      "ko": "나방",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "A moth flies to the light.",
+        "ko": "나방이 불빛으로 날아가요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:th"
+      ]
+    },
+    {
+      "id": "w-whisk",
+      "en": "whisk",
+      "ko": "거품기",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Mix the eggs with a whisk.",
+        "ko": "거품기로 달걀을 섞어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:wh-ph"
+      ]
+    },
+    {
+      "id": "w-wheel",
+      "en": "wheel",
+      "ko": "바퀴",
+      "emoji": "🛞",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "A bike has two wheels.",
+        "ko": "자전거는 바퀴가 두 개예요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:wh-ph"
+      ]
+    },
+    {
+      "id": "w-photo",
+      "en": "photo",
+      "ko": "사진",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Look at this photo.",
+        "ko": "이 사진 좀 봐."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:wh-ph"
+      ]
+    },
+    {
+      "id": "w-flag",
+      "en": "flag",
+      "ko": "깃발",
+      "emoji": "🚩",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The flag is red.",
+        "ko": "깃발이 빨간색이에요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:l-blends"
+      ]
+    },
+    {
+      "id": "w-plum",
+      "en": "plum",
+      "ko": "자두",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "This plum is sweet.",
+        "ko": "이 자두는 달아요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:l-blends"
+      ]
+    },
+    {
+      "id": "w-sled",
+      "en": "sled",
+      "ko": "썰매",
+      "emoji": "🛷",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "We ride a sled in the snow.",
+        "ko": "우리는 눈 위에서 썰매를 타요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:l-blends"
+      ]
+    },
+    {
+      "id": "w-flip",
+      "en": "flip",
+      "ko": "뒤집다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Flip the pancake.",
+        "ko": "팬케이크를 뒤집어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:l-blends"
+      ]
+    },
+    {
+      "id": "w-glad",
+      "en": "glad",
+      "ko": "기쁜",
+      "emoji": "",
+      "pos": "adj",
+      "level": 2,
+      "ex": {
+        "en": "I am glad to see you.",
+        "ko": "너를 만나서 기뻐."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:l-blends"
+      ]
+    },
+    {
+      "id": "w-slip",
+      "en": "slip",
+      "ko": "미끄러지다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Don't slip on the ice.",
+        "ko": "얼음 위에서 미끄러지지 마."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:l-blends"
+      ]
+    },
+    {
+      "id": "w-plug",
+      "en": "plug",
+      "ko": "플러그",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Put the plug in.",
+        "ko": "플러그를 꽂아요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:l-blends"
+      ]
+    },
+    {
+      "id": "w-crab",
+      "en": "crab",
+      "ko": "게",
+      "emoji": "🦀",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "A crab walks sideways.",
+        "ko": "게는 옆으로 걸어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:r-blends"
+      ]
+    },
+    {
+      "id": "w-grass",
+      "en": "grass",
+      "ko": "잔디, 풀",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The grass is green.",
+        "ko": "잔디는 초록색이에요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:r-blends"
+      ]
+    },
+    {
+      "id": "w-truck",
+      "en": "truck",
+      "ko": "트럭",
+      "emoji": "🚚",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The truck is big.",
+        "ko": "트럭은 커요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:r-blends"
+      ]
+    },
+    {
+      "id": "w-brick",
+      "en": "brick",
+      "ko": "벽돌",
+      "emoji": "🧱",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The house is made of bricks.",
+        "ko": "그 집은 벽돌로 지었어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:r-blends"
+      ]
+    },
+    {
+      "id": "w-crib",
+      "en": "crib",
+      "ko": "아기 침대",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The baby sleeps in a crib.",
+        "ko": "아기가 아기 침대에서 자요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:r-blends"
+      ]
+    },
+    {
+      "id": "w-trip",
+      "en": "trip",
+      "ko": "여행",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "We go on a trip to Jeju.",
+        "ko": "우리는 제주로 여행을 가요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:r-blends"
+      ]
+    },
+    {
+      "id": "w-grin",
+      "en": "grin",
+      "ko": "활짝 웃다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Jun grins at me.",
+        "ko": "준이 나를 보고 활짝 웃어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:r-blends"
+      ]
+    },
+    {
+      "id": "w-step",
+      "en": "step",
+      "ko": "걸음, 계단",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Watch your step!",
+        "ko": "발밑을 조심해!"
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:s-blends"
+      ]
+    },
+    {
+      "id": "w-spin",
+      "en": "spin",
+      "ko": "빙빙 돌다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "The top can spin.",
+        "ko": "팽이가 빙빙 돌 수 있어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:s-blends"
+      ]
+    },
+    {
+      "id": "w-spot",
+      "en": "spot",
+      "ko": "점, 얼룩",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "My dog has a black spot.",
+        "ko": "우리 개는 검은 점이 있어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:s-blends"
+      ]
+    },
+    {
+      "id": "w-snack",
+      "en": "snack",
+      "ko": "간식",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "I eat a snack after school.",
+        "ko": "나는 학교 끝나고 간식을 먹어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:s-blends"
+      ]
+    },
+    {
+      "id": "w-skip",
+      "en": "skip",
+      "ko": "깡충깡충 뛰다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "The girls skip to the park.",
+        "ko": "여자아이들이 깡충깡충 뛰며 공원에 가요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:s-blends"
+      ]
+    },
+    {
+      "id": "w-smell",
+      "en": "smell",
+      "ko": "냄새 맡다",
+      "emoji": "",
+      "pos": "v",
+      "level": 2,
+      "ex": {
+        "en": "Smell this flower.",
+        "ko": "이 꽃 냄새를 맡아 봐."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:s-blends"
+      ]
+    },
+    {
+      "id": "w-stamp",
+      "en": "stamp",
+      "ko": "우표, 도장",
+      "emoji": "",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "Put a stamp on the letter.",
+        "ko": "편지에 우표를 붙여요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:s-blends"
+      ]
+    },
+    {
+      "id": "w-nest",
+      "en": "nest",
+      "ko": "둥지",
+      "emoji": "🪺",
+      "pos": "n",
+      "level": 2,
+      "ex": {
+        "en": "The bird has a nest.",
+        "ko": "새가 둥지를 가지고 있어요."
+      },
+      "tags": [
+        "theme:phonics",
+        "cefr:Pre-A1",
+        "phonics:s-blends"
+      ]
+    }
+  ]
+}

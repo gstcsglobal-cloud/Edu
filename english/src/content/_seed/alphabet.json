@@ -1,0 +1,212 @@
+{
+ "letters": [
+  {
+   "upper": "A",
+   "lower": "a",
+   "name": "ay",
+   "sound": "/æ/ 애",
+   "word": "apple",
+   "emoji": "🍎"
+  },
+  {
+   "upper": "B",
+   "lower": "b",
+   "name": "bee",
+   "sound": "/b/ 브",
+   "word": "ball",
+   "emoji": "⚽"
+  },
+  {
+   "upper": "C",
+   "lower": "c",
+   "name": "see",
+   "sound": "/k/ 크",
+   "word": "cat",
+   "emoji": "🐱"
+  },
+  {
+   "upper": "D",
+   "lower": "d",
+   "name": "dee",
+   "sound": "/d/ 드",
+   "word": "dog",
+   "emoji": "🐶"
+  },
+  {
+   "upper": "E",
+   "lower": "e",
+   "name": "ee",
+   "sound": "/ɛ/ 에",
+   "word": "egg",
+   "emoji": "🥚"
+  },
+  {
+   "upper": "F",
+   "lower": "f",
+   "name": "ef",
+   "sound": "/f/ 프",
+   "word": "fish",
+   "emoji": "🐟"
+  },
+  {
+   "upper": "G",
+   "lower": "g",
+   "name": "gee",
+   "sound": "/g/ 그",
+   "word": "goat",
+   "emoji": "🐐"
+  },
+  {
+   "upper": "H",
+   "lower": "h",
+   "name": "aitch",
+   "sound": "/h/ 흐",
+   "word": "hat",
+   "emoji": "🎩"
+  },
+  {
+   "upper": "I",
+   "lower": "i",
+   "name": "eye",
+   "sound": "/ɪ/ 이",
+   "word": "ink",
+   "emoji": ""
+  },
+  {
+   "upper": "J",
+   "lower": "j",
+   "name": "jay",
+   "sound": "/dʒ/ 즈",
+   "word": "jam",
+   "emoji": ""
+  },
+  {
+   "upper": "K",
+   "lower": "k",
+   "name": "kay",
+   "sound": "/k/ 크",
+   "word": "key",
+   "emoji": "🔑"
+  },
+  {
+   "upper": "L",
+   "lower": "l",
+   "name": "el",
+   "sound": "/l/ 르",
+   "word": "lion",
+   "emoji": "🦁"
+  },
+  {
+   "upper": "M",
+   "lower": "m",
+   "name": "em",
+   "sound": "/m/ 므",
+   "word": "moon",
+   "emoji": "🌙"
+  },
+  {
+   "upper": "N",
+   "lower": "n",
+   "name": "en",
+   "sound": "/n/ 느",
+   "word": "nut",
+   "emoji": "🥜"
+  },
+  {
+   "upper": "O",
+   "lower": "o",
+   "name": "oh",
+   "sound": "/ɑ/ 아",
+   "word": "octopus",
+   "emoji": "🐙"
+  },
+  {
+   "upper": "P",
+   "lower": "p",
+   "name": "pee",
+   "sound": "/p/ 프",
+   "word": "pig",
+   "emoji": "🐷"
+  },
+  {
+   "upper": "Q",
+   "lower": "q",
+   "name": "cue",
+   "sound": "/kw/ 쿠",
+   "word": "queen",
+   "emoji": "👑"
+  },
+  {
+   "upper": "R",
+   "lower": "r",
+   "name": "ar",
+   "sound": "/r/ 르",
+   "word": "rabbit",
+   "emoji": "🐰"
+  },
+  {
+   "upper": "S",
+   "lower": "s",
+   "name": "es",
+   "sound": "/s/ 스",
+   "word": "sun",
+   "emoji": "☀️"
+  },
+  {
+   "upper": "T",
+   "lower": "t",
+   "name": "tee",
+   "sound": "/t/ 트",
+   "word": "tree",
+   "emoji": "🌳"
+  },
+  {
+   "upper": "U",
+   "lower": "u",
+   "name": "you",
+   "sound": "/ʌ/ 어",
+   "word": "umbrella",
+   "emoji": "☂️"
+  },
+  {
+   "upper": "V",
+   "lower": "v",
+   "name": "vee",
+   "sound": "/v/ 브",
+   "word": "van",
+   "emoji": "🚐"
+  },
+  {
+   "upper": "W",
+   "lower": "w",
+   "name": "double-u",
+   "sound": "/w/ 우",
+   "word": "watch",
+   "emoji": "⌚"
+  },
+  {
+   "upper": "X",
+   "lower": "x",
+   "name": "ex",
+   "sound": "/ks/ 크스",
+   "word": "fox",
+   "emoji": "🦊"
+  },
+  {
+   "upper": "Y",
+   "lower": "y",
+   "name": "why",
+   "sound": "/j/ 이",
+   "word": "yo-yo",
+   "emoji": "🪀"
+  },
+  {
+   "upper": "Z",
+   "lower": "z",
+   "name": "zee",
+   "sound": "/z/ 즈",
+   "word": "zebra",
+   "emoji": "🦓"
+  }
+ ]
+}

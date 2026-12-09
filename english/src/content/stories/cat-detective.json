@@ -1,0 +1,242 @@
+{
+  "id": "cat-detective",
+  "level": 6,
+  "world": 5,
+  "title": "Detective Pepper and the Missing Hamster",
+  "titleKo": "탐정 고양이 페퍼와 사라진 햄스터",
+  "emoji": "🐈",
+  "mode": "branch",
+  "pages": [
+    {
+      "en": "Jun has a secret. His cat, Pepper, can talk, but only to him. And Pepper thinks she is a great detective.",
+      "ko": "준에게는 비밀이 있어요. 준의 고양이 페퍼는 말을 할 줄 알아요. 하지만 준에게만요. 그리고 페퍼는 자기가 대단한 탐정이라고 생각해요.",
+      "emoji": "🐈"
+    },
+    {
+      "en": "This weekend, Jun is taking care of Peanut, the class hamster. But one morning, Peanut's cage is empty! \"Don't look at me,\" says Pepper. \"I was sleeping on the sofa all night.\"",
+      "ko": "이번 주말, 준은 반 햄스터 땅콩이를 돌보고 있어요. 그런데 어느 아침, 땅콩이의 우리가 텅 비어 있어요! \"날 보지 마.\" 페퍼가 말해요. \"나는 밤새 소파에서 자고 있었다고.\"",
+      "emoji": "🐹"
+    },
+    {
+      "en": "Pepper sniffs the cage. \"The little door is open. Peanut walked out by himself. Now, where would a hamster go?\"",
+      "ko": "페퍼가 우리 냄새를 킁킁 맡아요. \"작은 문이 열려 있군. 땅콩이가 혼자 걸어 나간 거야. 자, 햄스터라면 어디로 갔을까?\"",
+      "emoji": "🔍",
+      "choices": [
+        {
+          "en": "Search the kitchen",
+          "ko": "부엌을 찾아본다",
+          "goto": 3
+        },
+        {
+          "en": "Search Jun's bedroom",
+          "ko": "준의 방을 찾아본다",
+          "goto": 9
+        }
+      ]
+    },
+    {
+      "en": "In the kitchen, Pepper finds tiny seeds on the floor. \"Sunflower seeds,\" she says. \"Our first clue!\"",
+      "ko": "부엌에서 페퍼가 바닥에 떨어진 작은 씨앗을 찾아내요. \"해바라기 씨군.\" 페퍼가 말해요. \"첫 번째 단서야!\"",
+      "emoji": "🌻"
+    },
+    {
+      "en": "The seeds lead to a cupboard. \"Shall we open it,\" asks Pepper, \"or wait quietly and listen?\"",
+      "ko": "씨앗이 찬장까지 이어져 있어요. \"문을 열어 볼까,\" 페퍼가 물어요. \"아니면 조용히 기다리며 귀를 기울여 볼까?\"",
+      "emoji": "🚪",
+      "choices": [
+        {
+          "en": "Open the cupboard",
+          "ko": "찬장 문을 연다",
+          "goto": 5
+        },
+        {
+          "en": "Wait quietly and listen",
+          "ko": "조용히 기다리며 듣는다",
+          "goto": 7
+        }
+      ]
+    },
+    {
+      "en": "Jun opens the door. There is Peanut, sitting in a bag of seeds with very full cheeks!",
+      "ko": "준이 문을 열어요. 볼이 빵빵해진 땅콩이가 씨앗 봉지 안에 앉아 있어요!",
+      "emoji": "🐹"
+    },
+    {
+      "en": "Jun gently lifts Peanut out. \"Case closed,\" says Pepper, licking her paw. \"And I did not eat even one seed.\"",
+      "ko": "준이 땅콩이를 살며시 꺼내요. \"사건 해결.\" 페퍼가 앞발을 핥으며 말해요. \"그리고 나는 씨앗 하나도 안 먹었어.\"",
+      "emoji": "✅",
+      "end": true
+    },
+    {
+      "en": "Jun and Pepper sit very still. Soon they hear a small sound: crunch, crunch, crunch.",
+      "ko": "준과 페퍼는 꼼짝 않고 앉아 있어요. 곧 작은 소리가 들려요. 오독, 오독, 오독.",
+      "emoji": "👂"
+    },
+    {
+      "en": "Peanut walks out of the cupboard with full cheeks and climbs right into Jun's hands. \"Patience,\" says Pepper, \"is a detective's best tool.\"",
+      "ko": "땅콩이가 볼이 빵빵한 채로 찬장에서 걸어 나와 준의 손 위로 쏙 올라와요. \"참을성이야말로,\" 페퍼가 말해요. \"탐정의 최고 도구지.\"",
+      "emoji": "🕵️",
+      "end": true
+    },
+    {
+      "en": "In the bedroom, everything is quiet. Pepper looks under the bed. \"Hmm. That sock is moving!\"",
+      "ko": "방 안은 조용해요. 페퍼가 침대 밑을 들여다봐요. \"흠. 저 양말이 움직이는데!\"",
+      "emoji": "🧦"
+    },
+    {
+      "en": "Inside the sock is Peanut, curled up like a little ball and fast asleep.",
+      "ko": "양말 속에서 땅콩이가 작은 공처럼 몸을 말고 쿨쿨 자고 있어요.",
+      "emoji": "😴",
+      "choices": [
+        {
+          "en": "Carry the sock back to the cage",
+          "ko": "양말째 우리로 옮긴다",
+          "goto": 11
+        },
+        {
+          "en": "Build Peanut a better home",
+          "ko": "땅콩이에게 더 좋은 집을 만들어 준다",
+          "goto": 13
+        }
+      ]
+    },
+    {
+      "en": "Jun carries the sock to the cage very, very slowly. Peanut never wakes up.",
+      "ko": "준은 양말을 아주, 아주 천천히 우리로 옮겨요. 땅콩이는 한 번도 깨지 않아요.",
+      "emoji": "🤫"
+    },
+    {
+      "en": "Jun closes the little door tightly. \"Another case solved,\" Pepper purrs. \"Now, about my fish snack...\"",
+      "ko": "준이 작은 문을 꼭 닫아요. \"또 하나의 사건 해결.\" 페퍼가 가르릉거려요. \"그럼 이제, 내 생선 간식 말인데…\"",
+      "emoji": "🐟",
+      "end": true
+    },
+    {
+      "en": "Jun and Pepper make a fun hamster home: a tube, a little box, and a soft sock bed. This time, the door locks tightly.",
+      "ko": "준과 페퍼는 재미있는 햄스터 집을 만들어요. 터널 관, 작은 상자, 그리고 푹신한 양말 침대까지요. 이번에는 문이 꼭 잠겨요.",
+      "emoji": "🏠"
+    },
+    {
+      "en": "When Peanut wakes up, he runs through his new tube happily. On Monday, the whole class loves Peanut's new home. Pepper just smiles. Cats are good at keeping secrets.",
+      "ko": "깨어난 땅콩이가 새 터널 관을 신나게 달려요. 월요일에 반 친구들 모두 땅콩이의 새집을 정말 좋아해요. 페퍼는 그냥 미소만 지어요. 고양이는 비밀을 잘 지키거든요.",
+      "emoji": "😺",
+      "end": true
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "choice",
+      "q": "What is Jun's secret?",
+      "qKo": "준의 비밀은 무엇인가요?",
+      "options": [
+        "His cat can talk.",
+        "His dog can fly.",
+        "He has a robot."
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": "Who is Peanut?",
+      "qKo": "땅콩이는 누구인가요?",
+      "options": [
+        "Jun's brother",
+        "the class hamster",
+        "a cat"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "blank",
+      "en": "One morning, Peanut's cage is ___.",
+      "ko": "어느 아침, 땅콩이의 우리가 텅 비어 있어요.",
+      "options": [
+        "full",
+        "empty",
+        "new"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": "How did Peanut get out?",
+      "qKo": "땅콩이는 어떻게 나왔나요?",
+      "options": [
+        "Pepper opened the door.",
+        "He walked out the open door.",
+        "Jun let him out."
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "order",
+      "ko": "나는 대단한 탐정이야.",
+      "tokens": [
+        "I",
+        "am",
+        "a",
+        "great",
+        "detective."
+      ],
+      "answer": "I am a great detective."
+    }
+  ],
+  "words": [
+    "detective",
+    "secret",
+    "hamster",
+    "cage",
+    "empty",
+    "clue",
+    "cupboard",
+    "cheek",
+    "patience"
+  ],
+  "vocab": [
+    {
+      "en": "detective",
+      "ko": "탐정",
+      "emoji": "🕵️"
+    },
+    {
+      "en": "secret",
+      "ko": "비밀",
+      "emoji": "🤫"
+    },
+    {
+      "en": "hamster",
+      "ko": "햄스터",
+      "emoji": "🐹"
+    },
+    {
+      "en": "cage",
+      "ko": "(동물) 우리",
+      "emoji": ""
+    },
+    {
+      "en": "empty",
+      "ko": "텅 빈",
+      "emoji": ""
+    },
+    {
+      "en": "clue",
+      "ko": "단서",
+      "emoji": "🔍"
+    },
+    {
+      "en": "cupboard",
+      "ko": "찬장",
+      "emoji": ""
+    },
+    {
+      "en": "cheek",
+      "ko": "볼",
+      "emoji": ""
+    },
+    {
+      "en": "patience",
+      "ko": "참을성",
+      "emoji": ""
+    }
+  ]
+}

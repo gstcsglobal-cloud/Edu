@@ -1,0 +1,936 @@
+{
+  "letters": [
+    {
+      "upper": "A",
+      "lower": "a",
+      "name": "A",
+      "sound": "/æ/ (애)",
+      "word": "w-apple",
+      "emoji": "🍎",
+      "tipKo": "이름은 «에이»지만 낱말 속에서는 «애» 소리가 많아요.",
+      "id": "abc-a",
+      "nameKo": "에이",
+      "ipa": "/æ/",
+      "soundKo": "애",
+      "words": [
+        "w-apple",
+        "w-ant"
+      ],
+      "examples": [
+        {
+          "id": "w-apple",
+          "en": "apple",
+          "ko": "사과",
+          "emoji": "🍎"
+        },
+        {
+          "id": "w-ant",
+          "en": "ant",
+          "ko": "개미",
+          "emoji": "🐜"
+        }
+      ]
+    },
+    {
+      "upper": "B",
+      "lower": "b",
+      "name": "B",
+      "sound": "/b/ (브)",
+      "word": "w-banana",
+      "emoji": "🍌",
+      "tipKo": "입술을 붙였다가 «브» 하고 터뜨려요.",
+      "id": "abc-b",
+      "nameKo": "비",
+      "ipa": "/b/",
+      "soundKo": "브",
+      "words": [
+        "w-banana",
+        "w-bear",
+        "w-ball"
+      ],
+      "examples": [
+        {
+          "id": "w-banana",
+          "en": "banana",
+          "ko": "바나나",
+          "emoji": "🍌"
+        },
+        {
+          "id": "w-bear",
+          "en": "bear",
+          "ko": "곰",
+          "emoji": "🐻"
+        },
+        {
+          "id": "w-ball",
+          "en": "ball",
+          "ko": "공",
+          "emoji": "⚽"
+        }
+      ]
+    },
+    {
+      "upper": "C",
+      "lower": "c",
+      "name": "C",
+      "sound": "/k/ (크)",
+      "word": "w-cat",
+      "emoji": "🐱",
+      "tipKo": "c 는 보통 «크» 소리예요. (e·i 앞에서는 «스» 소리도 나요.)",
+      "id": "abc-c",
+      "nameKo": "씨",
+      "ipa": "/k/",
+      "soundKo": "크",
+      "words": [
+        "w-cat",
+        "w-car",
+        "w-cake"
+      ],
+      "examples": [
+        {
+          "id": "w-cat",
+          "en": "cat",
+          "ko": "고양이",
+          "emoji": "🐱"
+        },
+        {
+          "id": "w-car",
+          "en": "car",
+          "ko": "자동차",
+          "emoji": "🚗"
+        },
+        {
+          "id": "w-cake",
+          "en": "cake",
+          "ko": "케이크",
+          "emoji": "🍰"
+        }
+      ]
+    },
+    {
+      "upper": "D",
+      "lower": "d",
+      "name": "D",
+      "sound": "/d/ (드)",
+      "word": "w-dog",
+      "emoji": "🐶",
+      "tipKo": "혀끝을 윗니 뒤에 댔다가 «드».",
+      "id": "abc-d",
+      "nameKo": "디",
+      "ipa": "/d/",
+      "soundKo": "드",
+      "words": [
+        "w-dog",
+        "w-duck",
+        "w-drum"
+      ],
+      "examples": [
+        {
+          "id": "w-dog",
+          "en": "dog",
+          "ko": "개",
+          "emoji": "🐶"
+        },
+        {
+          "id": "w-duck",
+          "en": "duck",
+          "ko": "오리",
+          "emoji": "🦆"
+        },
+        {
+          "id": "w-drum",
+          "en": "drum",
+          "ko": "북",
+          "emoji": "🥁"
+        }
+      ]
+    },
+    {
+      "upper": "E",
+      "lower": "e",
+      "name": "E",
+      "sound": "/ɛ/ (에)",
+      "word": "w-egg",
+      "emoji": "🥚",
+      "tipKo": "이름은 «이»지만 낱말 속에서는 짧은 «에» 소리가 많아요.",
+      "id": "abc-e",
+      "nameKo": "이",
+      "ipa": "/ɛ/",
+      "soundKo": "에",
+      "words": [
+        "w-egg",
+        "w-elephant"
+      ],
+      "examples": [
+        {
+          "id": "w-egg",
+          "en": "egg",
+          "ko": "달걀",
+          "emoji": "🥚"
+        },
+        {
+          "id": "w-elephant",
+          "en": "elephant",
+          "ko": "코끼리",
+          "emoji": "🐘"
+        }
+      ]
+    },
+    {
+      "upper": "F",
+      "lower": "f",
+      "name": "F",
+      "sound": "/f/ (프 (f))",
+      "word": "w-fish",
+      "emoji": "🐟",
+      "tipKo": "윗니로 아랫입술을 살짝 물고 바람을 내요. 우리말 «프»와 달라요.",
+      "id": "abc-f",
+      "nameKo": "에프",
+      "ipa": "/f/",
+      "soundKo": "프 (f)",
+      "words": [
+        "w-fish",
+        "w-fox",
+        "w-frog"
+      ],
+      "examples": [
+        {
+          "id": "w-fish",
+          "en": "fish",
+          "ko": "물고기",
+          "emoji": "🐟"
+        },
+        {
+          "id": "w-fox",
+          "en": "fox",
+          "ko": "여우",
+          "emoji": "🦊"
+        },
+        {
+          "id": "w-frog",
+          "en": "frog",
+          "ko": "개구리",
+          "emoji": "🐸"
+        }
+      ]
+    },
+    {
+      "upper": "G",
+      "lower": "g",
+      "name": "G",
+      "sound": "/g/ (그)",
+      "word": "w-goat",
+      "emoji": "🐐",
+      "tipKo": "목 안쪽에서 «그». (e·i 앞에서는 «쥐» 소리도 나요.)",
+      "id": "abc-g",
+      "nameKo": "지",
+      "ipa": "/g/",
+      "soundKo": "그",
+      "words": [
+        "w-goat",
+        "w-grape",
+        "w-girl"
+      ],
+      "examples": [
+        {
+          "id": "w-goat",
+          "en": "goat",
+          "ko": "염소",
+          "emoji": "🐐"
+        },
+        {
+          "id": "w-grape",
+          "en": "grape",
+          "ko": "포도",
+          "emoji": "🍇"
+        },
+        {
+          "id": "w-girl",
+          "en": "girl",
+          "ko": "여자아이",
+          "emoji": "👧"
+        }
+      ]
+    },
+    {
+      "upper": "H",
+      "lower": "h",
+      "name": "H",
+      "sound": "/h/ (흐)",
+      "word": "w-hat",
+      "emoji": "🎩",
+      "tipKo": "입을 벌리고 «하—» 하고 숨만 내쉬어요.",
+      "id": "abc-h",
+      "nameKo": "에이치",
+      "ipa": "/h/",
+      "soundKo": "흐",
+      "words": [
+        "w-hat",
+        "w-horse",
+        "w-hen"
+      ],
+      "examples": [
+        {
+          "id": "w-hat",
+          "en": "hat",
+          "ko": "모자",
+          "emoji": "🎩"
+        },
+        {
+          "id": "w-horse",
+          "en": "horse",
+          "ko": "말 (동물)",
+          "emoji": "🐴"
+        },
+        {
+          "id": "w-hen",
+          "en": "hen",
+          "ko": "암탉",
+          "emoji": "🐔"
+        }
+      ]
+    },
+    {
+      "upper": "I",
+      "lower": "i",
+      "name": "I",
+      "sound": "/ɪ/ (이)",
+      "word": "w-igloo",
+      "emoji": "",
+      "tipKo": "이름은 «아이»지만 낱말 속에서는 짧은 «이» 소리가 많아요.",
+      "id": "abc-i",
+      "nameKo": "아이",
+      "ipa": "/ɪ/",
+      "soundKo": "이",
+      "words": [
+        "w-igloo",
+        "w-insect"
+      ],
+      "examples": [
+        {
+          "id": "w-igloo",
+          "en": "igloo",
+          "ko": "이글루",
+          "emoji": ""
+        },
+        {
+          "id": "w-insect",
+          "en": "insect",
+          "ko": "곤충",
+          "emoji": ""
+        }
+      ]
+    },
+    {
+      "upper": "J",
+      "lower": "j",
+      "name": "J",
+      "sound": "/dʒ/ (쥐)",
+      "word": "w-jam",
+      "emoji": "",
+      "tipKo": "입술을 내밀고 «쥐».",
+      "id": "abc-j",
+      "nameKo": "제이",
+      "ipa": "/dʒ/",
+      "soundKo": "쥐",
+      "words": [
+        "w-jam",
+        "w-jet",
+        "w-juice"
+      ],
+      "examples": [
+        {
+          "id": "w-jam",
+          "en": "jam",
+          "ko": "잼",
+          "emoji": ""
+        },
+        {
+          "id": "w-jet",
+          "en": "jet",
+          "ko": "제트기",
+          "emoji": ""
+        },
+        {
+          "id": "w-juice",
+          "en": "juice",
+          "ko": "주스",
+          "emoji": "🧃"
+        }
+      ]
+    },
+    {
+      "upper": "K",
+      "lower": "k",
+      "name": "K",
+      "sound": "/k/ (크)",
+      "word": "w-kite",
+      "emoji": "🪁",
+      "tipKo": "c 와 같은 «크» 소리예요.",
+      "id": "abc-k",
+      "nameKo": "케이",
+      "ipa": "/k/",
+      "soundKo": "크",
+      "words": [
+        "w-kite",
+        "w-king",
+        "w-kangaroo"
+      ],
+      "examples": [
+        {
+          "id": "w-kite",
+          "en": "kite",
+          "ko": "연 (날리는 연)",
+          "emoji": "🪁"
+        },
+        {
+          "id": "w-king",
+          "en": "king",
+          "ko": "왕",
+          "emoji": ""
+        },
+        {
+          "id": "w-kangaroo",
+          "en": "kangaroo",
+          "ko": "캥거루",
+          "emoji": "🦘"
+        }
+      ]
+    },
+    {
+      "upper": "L",
+      "lower": "l",
+      "name": "L",
+      "sound": "/l/ (르 (l))",
+      "word": "w-lion",
+      "emoji": "🦁",
+      "tipKo": "혀끝을 윗니 뒤 잇몸에 붙이고 «을-르».",
+      "id": "abc-l",
+      "nameKo": "엘",
+      "ipa": "/l/",
+      "soundKo": "르 (l)",
+      "words": [
+        "w-lion",
+        "w-lemon",
+        "w-leg"
+      ],
+      "examples": [
+        {
+          "id": "w-lion",
+          "en": "lion",
+          "ko": "사자",
+          "emoji": "🦁"
+        },
+        {
+          "id": "w-lemon",
+          "en": "lemon",
+          "ko": "레몬",
+          "emoji": "🍋"
+        },
+        {
+          "id": "w-leg",
+          "en": "leg",
+          "ko": "다리",
+          "emoji": "🦵"
+        }
+      ]
+    },
+    {
+      "upper": "M",
+      "lower": "m",
+      "name": "M",
+      "sound": "/m/ (므)",
+      "word": "w-monkey",
+      "emoji": "🐵",
+      "tipKo": "입술을 다물고 «음—» 하고 코로 울려요.",
+      "id": "abc-m",
+      "nameKo": "엠",
+      "ipa": "/m/",
+      "soundKo": "므",
+      "words": [
+        "w-monkey",
+        "w-milk",
+        "w-moon"
+      ],
+      "examples": [
+        {
+          "id": "w-monkey",
+          "en": "monkey",
+          "ko": "원숭이",
+          "emoji": "🐵"
+        },
+        {
+          "id": "w-milk",
+          "en": "milk",
+          "ko": "우유",
+          "emoji": "🥛"
+        },
+        {
+          "id": "w-moon",
+          "en": "moon",
+          "ko": "달 (하늘의 달)",
+          "emoji": "🌙"
+        }
+      ]
+    },
+    {
+      "upper": "N",
+      "lower": "n",
+      "name": "N",
+      "sound": "/n/ (느)",
+      "word": "w-nose",
+      "emoji": "👃",
+      "tipKo": "혀끝을 윗니 뒤에 붙이고 «은—».",
+      "id": "abc-n",
+      "nameKo": "엔",
+      "ipa": "/n/",
+      "soundKo": "느",
+      "words": [
+        "w-nose",
+        "w-nut",
+        "w-nest"
+      ],
+      "examples": [
+        {
+          "id": "w-nose",
+          "en": "nose",
+          "ko": "코",
+          "emoji": "👃"
+        },
+        {
+          "id": "w-nut",
+          "en": "nut",
+          "ko": "견과, 땅콩",
+          "emoji": "🥜"
+        },
+        {
+          "id": "w-nest",
+          "en": "nest",
+          "ko": "둥지",
+          "emoji": "🪺"
+        }
+      ]
+    },
+    {
+      "upper": "O",
+      "lower": "o",
+      "name": "O",
+      "sound": "/ɑ/ (아)",
+      "word": "w-octopus",
+      "emoji": "🐙",
+      "tipKo": "이름은 «오»지만 낱말 속에서는 입을 크게 벌린 «아» 소리가 많아요.",
+      "id": "abc-o",
+      "nameKo": "오",
+      "ipa": "/ɑ/",
+      "soundKo": "아",
+      "words": [
+        "w-octopus",
+        "w-ox"
+      ],
+      "examples": [
+        {
+          "id": "w-octopus",
+          "en": "octopus",
+          "ko": "문어",
+          "emoji": "🐙"
+        },
+        {
+          "id": "w-ox",
+          "en": "ox",
+          "ko": "황소",
+          "emoji": "🐂"
+        }
+      ]
+    },
+    {
+      "upper": "P",
+      "lower": "p",
+      "name": "P",
+      "sound": "/p/ (프)",
+      "word": "w-pig",
+      "emoji": "🐷",
+      "tipKo": "입술을 붙였다가 바람과 함께 «프».",
+      "id": "abc-p",
+      "nameKo": "피",
+      "ipa": "/p/",
+      "soundKo": "프",
+      "words": [
+        "w-pig",
+        "w-pen",
+        "w-pizza"
+      ],
+      "examples": [
+        {
+          "id": "w-pig",
+          "en": "pig",
+          "ko": "돼지",
+          "emoji": "🐷"
+        },
+        {
+          "id": "w-pen",
+          "en": "pen",
+          "ko": "펜",
+          "emoji": "🖊️"
+        },
+        {
+          "id": "w-pizza",
+          "en": "pizza",
+          "ko": "피자",
+          "emoji": "🍕"
+        }
+      ]
+    },
+    {
+      "upper": "Q",
+      "lower": "q",
+      "name": "Q",
+      "sound": "/kw/ (크우)",
+      "word": "w-queen",
+      "emoji": "👸",
+      "tipKo": "q 는 거의 언제나 u 와 함께 «크우(qu)» 소리를 내요.",
+      "id": "abc-q",
+      "nameKo": "큐",
+      "ipa": "/kw/",
+      "soundKo": "크우",
+      "words": [
+        "w-queen",
+        "w-quilt"
+      ],
+      "examples": [
+        {
+          "id": "w-queen",
+          "en": "queen",
+          "ko": "여왕",
+          "emoji": "👸"
+        },
+        {
+          "id": "w-quilt",
+          "en": "quilt",
+          "ko": "누비이불",
+          "emoji": ""
+        }
+      ]
+    },
+    {
+      "upper": "R",
+      "lower": "r",
+      "name": "R",
+      "sound": "/r/ (르 (r))",
+      "word": "w-rabbit",
+      "emoji": "🐰",
+      "tipKo": "혀를 뒤로 말고 입술을 살짝 내밀어요. 혀가 입천장에 닿지 않아요.",
+      "id": "abc-r",
+      "nameKo": "아르",
+      "ipa": "/r/",
+      "soundKo": "르 (r)",
+      "words": [
+        "w-rabbit",
+        "w-ring",
+        "w-rain"
+      ],
+      "examples": [
+        {
+          "id": "w-rabbit",
+          "en": "rabbit",
+          "ko": "토끼",
+          "emoji": "🐰"
+        },
+        {
+          "id": "w-ring",
+          "en": "ring",
+          "ko": "반지",
+          "emoji": "💍"
+        },
+        {
+          "id": "w-rain",
+          "en": "rain",
+          "ko": "비",
+          "emoji": "🌧️"
+        }
+      ]
+    },
+    {
+      "upper": "S",
+      "lower": "s",
+      "name": "S",
+      "sound": "/s/ (스)",
+      "word": "w-sun",
+      "emoji": "☀️",
+      "tipKo": "뱀처럼 «스—».",
+      "id": "abc-s",
+      "nameKo": "에스",
+      "ipa": "/s/",
+      "soundKo": "스",
+      "words": [
+        "w-sun",
+        "w-socks",
+        "w-six"
+      ],
+      "examples": [
+        {
+          "id": "w-sun",
+          "en": "sun",
+          "ko": "해, 태양",
+          "emoji": "☀️"
+        },
+        {
+          "id": "w-socks",
+          "en": "socks",
+          "ko": "양말",
+          "emoji": "🧦"
+        },
+        {
+          "id": "w-six",
+          "en": "six",
+          "ko": "6, 여섯",
+          "emoji": "6️⃣"
+        }
+      ]
+    },
+    {
+      "upper": "T",
+      "lower": "t",
+      "name": "T",
+      "sound": "/t/ (트)",
+      "word": "w-tiger",
+      "emoji": "🐯",
+      "tipKo": "혀끝을 윗니 뒤에 댔다가 «트».",
+      "id": "abc-t",
+      "nameKo": "티",
+      "ipa": "/t/",
+      "soundKo": "트",
+      "words": [
+        "w-tiger",
+        "w-ten",
+        "w-tomato"
+      ],
+      "examples": [
+        {
+          "id": "w-tiger",
+          "en": "tiger",
+          "ko": "호랑이",
+          "emoji": "🐯"
+        },
+        {
+          "id": "w-ten",
+          "en": "ten",
+          "ko": "10, 열",
+          "emoji": "🔟"
+        },
+        {
+          "id": "w-tomato",
+          "en": "tomato",
+          "ko": "토마토",
+          "emoji": "🍅"
+        }
+      ]
+    },
+    {
+      "upper": "U",
+      "lower": "u",
+      "name": "U",
+      "sound": "/ʌ/ (어)",
+      "word": "w-umbrella",
+      "emoji": "☂️",
+      "tipKo": "이름은 «유»지만 낱말 속에서는 짧은 «어» 소리가 많아요.",
+      "id": "abc-u",
+      "nameKo": "유",
+      "ipa": "/ʌ/",
+      "soundKo": "어",
+      "words": [
+        "w-umbrella",
+        "w-up"
+      ],
+      "examples": [
+        {
+          "id": "w-umbrella",
+          "en": "umbrella",
+          "ko": "우산",
+          "emoji": "☂️"
+        },
+        {
+          "id": "w-up",
+          "en": "up",
+          "ko": "위로",
+          "emoji": ""
+        }
+      ]
+    },
+    {
+      "upper": "V",
+      "lower": "v",
+      "name": "V",
+      "sound": "/v/ (브 (v))",
+      "word": "w-van",
+      "emoji": "🚐",
+      "tipKo": "윗니로 아랫입술을 물고 목을 울려요. b 와 달라요.",
+      "id": "abc-v",
+      "nameKo": "브이",
+      "ipa": "/v/",
+      "soundKo": "브 (v)",
+      "words": [
+        "w-van",
+        "w-violin",
+        "w-vest"
+      ],
+      "examples": [
+        {
+          "id": "w-van",
+          "en": "van",
+          "ko": "승합차",
+          "emoji": "🚐"
+        },
+        {
+          "id": "w-violin",
+          "en": "violin",
+          "ko": "바이올린",
+          "emoji": "🎻"
+        },
+        {
+          "id": "w-vest",
+          "en": "vest",
+          "ko": "조끼",
+          "emoji": ""
+        }
+      ]
+    },
+    {
+      "upper": "W",
+      "lower": "w",
+      "name": "W",
+      "sound": "/w/ (우)",
+      "word": "w-window",
+      "emoji": "🪟",
+      "tipKo": "입술을 동그랗게 모았다가 «우-».",
+      "id": "abc-w",
+      "nameKo": "더블유",
+      "ipa": "/w/",
+      "soundKo": "우",
+      "words": [
+        "w-window",
+        "w-watermelon"
+      ],
+      "examples": [
+        {
+          "id": "w-window",
+          "en": "window",
+          "ko": "창문",
+          "emoji": "🪟"
+        },
+        {
+          "id": "w-watermelon",
+          "en": "watermelon",
+          "ko": "수박",
+          "emoji": "🍉"
+        }
+      ]
+    },
+    {
+      "upper": "X",
+      "lower": "x",
+      "name": "X",
+      "sound": "/ks/ (크스)",
+      "word": "w-box",
+      "emoji": "📦",
+      "tipKo": "x 는 낱말 끝에서 «크스» 소리가 나요.",
+      "id": "abc-x",
+      "nameKo": "엑스",
+      "ipa": "/ks/",
+      "soundKo": "크스",
+      "words": [
+        "w-box",
+        "w-fox",
+        "w-six"
+      ],
+      "examples": [
+        {
+          "id": "w-box",
+          "en": "box",
+          "ko": "상자",
+          "emoji": "📦"
+        },
+        {
+          "id": "w-fox",
+          "en": "fox",
+          "ko": "여우",
+          "emoji": "🦊"
+        },
+        {
+          "id": "w-six",
+          "en": "six",
+          "ko": "6, 여섯",
+          "emoji": "6️⃣"
+        }
+      ]
+    },
+    {
+      "upper": "Y",
+      "lower": "y",
+      "name": "Y",
+      "sound": "/j/ (이 (여))",
+      "word": "w-yo-yo",
+      "emoji": "🪀",
+      "tipKo": "낱말 앞에서 «이» 하고 다음 모음에 붙여요. yes 는 «예스».",
+      "id": "abc-y",
+      "nameKo": "와이",
+      "ipa": "/j/",
+      "soundKo": "이 (여)",
+      "words": [
+        "w-yo-yo",
+        "w-yellow"
+      ],
+      "examples": [
+        {
+          "id": "w-yo-yo",
+          "en": "yo-yo",
+          "ko": "요요",
+          "emoji": "🪀"
+        },
+        {
+          "id": "w-yellow",
+          "en": "yellow",
+          "ko": "노란색",
+          "emoji": "🟡"
+        }
+      ]
+    },
+    {
+      "upper": "Z",
+      "lower": "z",
+      "name": "Z",
+      "sound": "/z/ (즈)",
+      "word": "w-zebra",
+      "emoji": "🦓",
+      "tipKo": "벌처럼 «즈—» 하고 목을 울려요.",
+      "id": "abc-z",
+      "nameKo": "지 (제트)",
+      "ipa": "/z/",
+      "soundKo": "즈",
+      "words": [
+        "w-zebra",
+        "w-zoo",
+        "w-zip"
+      ],
+      "examples": [
+        {
+          "id": "w-zebra",
+          "en": "zebra",
+          "ko": "얼룩말",
+          "emoji": "🦓"
+        },
+        {
+          "id": "w-zoo",
+          "en": "zoo",
+          "ko": "동물원",
+          "emoji": ""
+        },
+        {
+          "id": "w-zip",
+          "en": "zip",
+          "ko": "지퍼를 잠그다",
+          "emoji": ""
+        }
+      ]
+    }
+  ]
+}

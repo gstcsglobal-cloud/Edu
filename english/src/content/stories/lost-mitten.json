@@ -1,0 +1,167 @@
+{
+  "id": "lost-mitten",
+  "level": 1,
+  "world": 5,
+  "title": "The Lost Mitten",
+  "titleKo": "잃어버린 장갑",
+  "emoji": "🧤",
+  "mode": "picture",
+  "pages": [
+    {
+      "en": "Mina has two red mittens.",
+      "ko": "미나는 빨간 벙어리장갑이 두 짝 있어요.",
+      "emoji": "🧤"
+    },
+    {
+      "en": "Oh no! One mitten is gone.",
+      "ko": "이런! 장갑 한 짝이 없어졌어요.",
+      "emoji": "😮"
+    },
+    {
+      "en": "Is it in the box? No, it is not.",
+      "ko": "상자 안에 있을까? 아니, 없어요.",
+      "emoji": "📦"
+    },
+    {
+      "en": "Is it under the bed? No, it is not.",
+      "ko": "침대 밑에 있을까? 아니, 없어요.",
+      "emoji": "🛏️"
+    },
+    {
+      "en": "Is it in the snow? No, it is not.",
+      "ko": "눈 속에 있을까? 아니, 없어요.",
+      "emoji": "❄️"
+    },
+    {
+      "en": "Is it on the dog? Yes, it is!",
+      "ko": "강아지에게 있을까? 응, 있어요!",
+      "emoji": "🐶"
+    },
+    {
+      "en": "The dog is cold. The dog likes the mitten.",
+      "ko": "강아지는 추워요. 강아지는 장갑이 좋아요.",
+      "emoji": "🥶"
+    },
+    {
+      "en": "Mina laughs. \"Here is a scarf for you!\"",
+      "ko": "미나가 웃어요. \"자, 너한테는 목도리를 줄게!\"",
+      "emoji": "🧣"
+    },
+    {
+      "en": "Two red mittens for Mina. One warm scarf for the dog.",
+      "ko": "미나에게는 빨간 장갑 두 짝. 강아지에게는 따뜻한 목도리 하나.",
+      "emoji": "😊",
+      "end": true
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "choice",
+      "q": "What color are Mina's mittens?",
+      "qKo": "미나의 장갑은 무슨 색인가요?",
+      "options": [
+        "blue",
+        "red",
+        "green"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "choice",
+      "q": "Where is the lost mitten?",
+      "qKo": "잃어버린 장갑은 어디에 있었나요?",
+      "options": [
+        "in the box",
+        "under the bed",
+        "on the dog"
+      ],
+      "answer": 2
+    },
+    {
+      "kind": "blank",
+      "en": "Is it ___ the bed?",
+      "ko": "침대 밑에 있을까?",
+      "options": [
+        "under",
+        "on",
+        "in"
+      ],
+      "answer": 0,
+      "why": "under = ~ 밑에"
+    },
+    {
+      "kind": "order",
+      "ko": "강아지는 추워요.",
+      "tokens": [
+        "The",
+        "dog",
+        "is",
+        "cold."
+      ],
+      "answer": "The dog is cold."
+    },
+    {
+      "kind": "choice",
+      "q": "What does Mina give the dog?",
+      "qKo": "미나는 강아지에게 무엇을 주나요?",
+      "options": [
+        "a hat",
+        "a scarf",
+        "a ball"
+      ],
+      "answer": 1
+    }
+  ],
+  "words": [
+    "mitten",
+    "red",
+    "box",
+    "bed",
+    "snow",
+    "dog",
+    "cold",
+    "scarf"
+  ],
+  "vocab": [
+    {
+      "en": "mitten",
+      "ko": "벙어리장갑",
+      "emoji": "🧤"
+    },
+    {
+      "en": "red",
+      "ko": "빨간",
+      "emoji": "🔴"
+    },
+    {
+      "en": "box",
+      "ko": "상자",
+      "emoji": "📦"
+    },
+    {
+      "en": "bed",
+      "ko": "침대",
+      "emoji": "🛏️"
+    },
+    {
+      "en": "snow",
+      "ko": "눈",
+      "emoji": "❄️"
+    },
+    {
+      "en": "dog",
+      "ko": "개",
+      "emoji": "🐶"
+    },
+    {
+      "en": "cold",
+      "ko": "추운",
+      "emoji": "🥶"
+    },
+    {
+      "en": "scarf",
+      "ko": "목도리",
+      "emoji": "🧣"
+    }
+  ]
+}

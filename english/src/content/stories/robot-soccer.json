@@ -1,0 +1,236 @@
+{
+  "id": "robot-soccer",
+  "level": 7,
+  "world": 5,
+  "title": "The Robot Soccer Cup",
+  "titleKo": "로봇 축구 대회",
+  "emoji": "⚽",
+  "mode": "branch",
+  "pages": [
+    {
+      "en": "Jun and Leo have built two soccer robots, Kicky and Blocky, for the Robot Soccer Cup. Today is the final match!",
+      "ko": "준과 레오는 로봇 축구 대회에 나가려고 축구 로봇 두 대, 키키와 블로키를 만들었어요. 오늘은 결승전이에요!",
+      "emoji": "🤖"
+    },
+    {
+      "en": "The other team's robot, Zoom, is very fast. In the first half, Zoom zips past Kicky and scores. The score is 1 to 0.",
+      "ko": "상대 팀 로봇 줌은 정말 빨라요. 전반전에 줌이 키키를 쌩 지나쳐 골을 넣어요. 점수는 1 대 0이에요.",
+      "emoji": "⚡"
+    },
+    {
+      "en": "At halftime, Jun looks at the tablet. \"Our batteries are at fifty percent. We can change one thing. What should it be?\"",
+      "ko": "하프타임에 준이 태블릿을 봐요. \"배터리가 50퍼센트 남았어. 딱 한 가지만 바꿀 수 있어. 뭘 바꿀까?\"",
+      "emoji": "🔋",
+      "choices": [
+        {
+          "en": "Make Kicky faster",
+          "ko": "키키를 더 빠르게 만든다",
+          "goto": 3
+        },
+        {
+          "en": "Teach the robots to pass",
+          "ko": "로봇들에게 패스를 가르친다",
+          "goto": 9
+        },
+        {
+          "en": "Make Blocky a super goalie",
+          "ko": "블로키를 최고의 골키퍼로 만든다",
+          "goto": 11
+        }
+      ]
+    },
+    {
+      "en": "Leo changes the program, and Kicky becomes much faster. But fast robots use more power.",
+      "ko": "레오가 프로그램을 바꾸자 키키가 훨씬 빨라져요. 하지만 빠른 로봇은 전기를 더 많이 써요.",
+      "emoji": "💨"
+    },
+    {
+      "en": "Kicky races down the field and kicks. Goal! The score is 1 to 1. But now Kicky's battery is very low.",
+      "ko": "키키가 경기장을 달려가 공을 차요. 골! 점수는 1 대 1이에요. 하지만 이제 키키의 배터리가 거의 없어요.",
+      "emoji": "😟",
+      "choices": [
+        {
+          "en": "Keep Kicky running",
+          "ko": "키키를 계속 뛰게 한다",
+          "goto": 5
+        },
+        {
+          "en": "Let Kicky rest while Blocky defends",
+          "ko": "키키는 쉬고 블로키가 막게 한다",
+          "goto": 7
+        }
+      ]
+    },
+    {
+      "en": "Kicky runs and runs. Then it slows down and stops in the middle of the field. Beep.",
+      "ko": "키키가 달리고 또 달려요. 그러다 점점 느려지더니 경기장 한가운데에서 멈춰요. 삐.",
+      "emoji": "😮"
+    },
+    {
+      "en": "Zoom's battery runs out, too! The game ends in a 1-to-1 tie, and both teams share the cup. Zoom's team teaches Jun and Leo a battery-saving trick. \"Next year, let's build a robot together!\" they say.",
+      "ko": "줌의 배터리도 다 떨어졌어요! 경기는 1 대 1 무승부로 끝나고, 두 팀이 함께 우승컵을 받아요. 줌의 팀이 준과 레오에게 배터리 아끼는 비법을 알려 줘요. \"내년에는 같이 로봇을 만들자!\" 그들이 말해요.",
+      "emoji": "🤝",
+      "end": true
+    },
+    {
+      "en": "Kicky rests in the corner. Zoom shoots again and again, but Blocky blocks every ball.",
+      "ko": "키키는 구석에서 쉬어요. 줌이 계속해서 슛을 쏘지만, 블로키가 공을 모두 막아 내요.",
+      "emoji": "🧤"
+    },
+    {
+      "en": "With one minute left, Kicky wakes up with fresh power and scores. 2 to 1! Jun and Leo win the cup. \"That was a smart plan,\" says the judge.",
+      "ko": "1분을 남기고 키키가 힘을 되찾아 골을 넣어요. 2 대 1! 준과 레오가 우승컵을 차지해요. \"아주 영리한 작전이었어요.\" 심판이 말해요.",
+      "emoji": "🏆",
+      "end": true
+    },
+    {
+      "en": "Jun and Leo write a new program. Now Kicky and Blocky send signals to each other: \"Pass!\" \"Got it!\"",
+      "ko": "준과 레오가 새 프로그램을 짜요. 이제 키키와 블로키가 서로 신호를 주고받아요. \"패스!\" \"받았어!\"",
+      "emoji": "📡"
+    },
+    {
+      "en": "Zoom is fast, but it plays alone. Kicky and Blocky pass, pass, pass and score twice! They win 2 to 1, and the judge gives them the \"Best Teamwork\" cup.",
+      "ko": "줌은 빠르지만 혼자 경기해요. 키키와 블로키는 패스, 패스, 패스를 해서 두 골을 넣어요! 2 대 1로 이기고, 심판이 \"최고의 팀워크\" 컵을 줘요.",
+      "emoji": "🏆",
+      "end": true
+    },
+    {
+      "en": "Leo makes Blocky's arms longer and teaches it to jump. Blocky becomes a super goalie.",
+      "ko": "레오가 블로키의 팔을 더 길게 만들고 점프하는 법을 가르쳐요. 블로키는 최고의 골키퍼가 돼요.",
+      "emoji": "🦘"
+    },
+    {
+      "en": "Zoom shoots ten times, but Blocky stops every ball. The score stays 1 to 0 until the end.",
+      "ko": "줌이 열 번이나 슛을 쏘지만, 블로키가 공을 모두 막아 내요. 점수는 끝까지 1 대 0이에요.",
+      "emoji": "🥅"
+    },
+    {
+      "en": "They don't win the cup, but Blocky sets a new record: ten saves in one half! The judges give Jun and Leo the \"Best Defense\" prize, and Zoom's team asks to learn their trick.",
+      "ko": "우승컵은 못 받았지만, 블로키는 후반전에만 열 번을 막아 새 기록을 세워요! 심판들은 준과 레오에게 \"최고의 수비\"상을 주고, 줌의 팀은 그 비법을 배우고 싶다고 해요.",
+      "emoji": "🏅",
+      "end": true
+    }
+  ],
+  "quiz": [
+    {
+      "kind": "choice",
+      "q": "What are the names of Jun and Leo's robots?",
+      "qKo": "준과 레오의 로봇 이름은 무엇인가요?",
+      "options": [
+        "Kicky and Blocky",
+        "Zoom and Kicky",
+        "Bolt and Beep"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": "What is special about Zoom?",
+      "qKo": "줌은 어떤 점이 특별한가요?",
+      "options": [
+        "It is very fast.",
+        "It is very big.",
+        "It can fly."
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "blank",
+      "en": "In the first half, the score is 1 ___ 0.",
+      "ko": "전반전 점수는 1 대 0이에요.",
+      "options": [
+        "to",
+        "and",
+        "for"
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": "How much battery is left at halftime?",
+      "qKo": "하프타임에 배터리는 얼마나 남았나요?",
+      "options": [
+        "ten percent",
+        "fifty percent",
+        "one hundred percent"
+      ],
+      "answer": 1
+    },
+    {
+      "kind": "order",
+      "ko": "오늘은 결승전이에요!",
+      "tokens": [
+        "Today",
+        "is",
+        "the",
+        "final",
+        "match!"
+      ],
+      "answer": "Today is the final match!"
+    }
+  ],
+  "words": [
+    "robot",
+    "soccer",
+    "match",
+    "score",
+    "battery",
+    "program",
+    "goalie",
+    "tie",
+    "teamwork",
+    "judge"
+  ],
+  "vocab": [
+    {
+      "en": "robot",
+      "ko": "로봇",
+      "emoji": "🤖"
+    },
+    {
+      "en": "soccer",
+      "ko": "축구",
+      "emoji": "⚽"
+    },
+    {
+      "en": "match",
+      "ko": "경기, 시합",
+      "emoji": ""
+    },
+    {
+      "en": "score",
+      "ko": "점수; 골을 넣다",
+      "emoji": ""
+    },
+    {
+      "en": "battery",
+      "ko": "배터리",
+      "emoji": "🔋"
+    },
+    {
+      "en": "program",
+      "ko": "프로그램",
+      "emoji": "💻"
+    },
+    {
+      "en": "goalie",
+      "ko": "골키퍼",
+      "emoji": "🧤"
+    },
+    {
+      "en": "tie",
+      "ko": "무승부, 동점",
+      "emoji": ""
+    },
+    {
+      "en": "teamwork",
+      "ko": "팀워크, 협동",
+      "emoji": "🤝"
+    },
+    {
+      "en": "judge",
+      "ko": "심판",
+      "emoji": ""
+    }
+  ]
+}

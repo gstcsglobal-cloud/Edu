@@ -1,0 +1,374 @@
+{
+  "pack": "l1-numbers",
+  "title": "숫자",
+  "world": 3,
+  "level": 1,
+  "words": [
+    {
+      "id": "w-zero",
+      "en": "zero",
+      "ko": "0, 영",
+      "emoji": "0️⃣",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Zero plus one is one.",
+        "ko": "0 더하기 1은 1이에요."
+      },
+      "tags": [
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-one",
+      "en": "one",
+      "ko": "1, 하나",
+      "emoji": "1️⃣",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "I have one nose.",
+        "ko": "나는 코가 하나 있어요."
+      },
+      "tags": [
+        "sight",
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-two",
+      "en": "two",
+      "ko": "2, 둘",
+      "emoji": "2️⃣",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "I have two eyes.",
+        "ko": "나는 눈이 두 개 있어요."
+      },
+      "tags": [
+        "sight",
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-three",
+      "en": "three",
+      "ko": "3, 셋",
+      "emoji": "3️⃣",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Leo has three cats.",
+        "ko": "레오는 고양이가 세 마리 있어요."
+      },
+      "tags": [
+        "sight",
+        "theme:number",
+        "cefr:Pre-A1",
+        "phonics:ee-ea"
+      ]
+    },
+    {
+      "id": "w-four",
+      "en": "four",
+      "ko": "4, 넷",
+      "emoji": "4️⃣",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "A dog has four legs.",
+        "ko": "개는 다리가 네 개예요."
+      },
+      "tags": [
+        "sight",
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-five",
+      "en": "five",
+      "ko": "5, 다섯",
+      "emoji": "5️⃣",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "I have five fingers on one hand.",
+        "ko": "나는 한 손에 손가락이 다섯 개 있어요."
+      },
+      "tags": [
+        "sight",
+        "theme:number",
+        "cefr:Pre-A1",
+        "phonics:i-e"
+      ]
+    },
+    {
+      "id": "w-six",
+      "en": "six",
+      "ko": "6, 여섯",
+      "emoji": "6️⃣",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Six ducks swim in the pond.",
+        "ko": "오리 여섯 마리가 연못에서 헤엄쳐요."
+      },
+      "tags": [
+        "sight",
+        "theme:number",
+        "cefr:Pre-A1",
+        "phonics:short-i"
+      ]
+    },
+    {
+      "id": "w-seven",
+      "en": "seven",
+      "ko": "7, 일곱",
+      "emoji": "7️⃣",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "There are seven days in a week.",
+        "ko": "일주일은 7일이에요."
+      },
+      "tags": [
+        "sight",
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-eight",
+      "en": "eight",
+      "ko": "8, 여덟",
+      "emoji": "8️⃣",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "An octopus has eight arms.",
+        "ko": "문어는 팔이 여덟 개예요."
+      },
+      "tags": [
+        "sight",
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-nine",
+      "en": "nine",
+      "ko": "9, 아홉",
+      "emoji": "9️⃣",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Sora is nine years old.",
+        "ko": "소라는 아홉 살이에요."
+      },
+      "tags": [
+        "theme:number",
+        "cefr:Pre-A1",
+        "phonics:i-e"
+      ]
+    },
+    {
+      "id": "w-ten",
+      "en": "ten",
+      "ko": "10, 열",
+      "emoji": "🔟",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "I can count to ten.",
+        "ko": "나는 10까지 셀 수 있어요."
+      },
+      "tags": [
+        "sight",
+        "theme:number",
+        "cefr:Pre-A1",
+        "phonics:short-e"
+      ]
+    },
+    {
+      "id": "w-eleven",
+      "en": "eleven",
+      "ko": "11, 열하나",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Jun is eleven years old.",
+        "ko": "준은 열한 살이에요."
+      },
+      "tags": [
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-twelve",
+      "en": "twelve",
+      "ko": "12, 열둘",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "A year has twelve months.",
+        "ko": "1년은 열두 달이에요."
+      },
+      "tags": [
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-thirteen",
+      "en": "thirteen",
+      "ko": "13, 열셋",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "I see thirteen birds.",
+        "ko": "새 열세 마리가 보여요."
+      },
+      "tags": [
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-fourteen",
+      "en": "fourteen",
+      "ko": "14, 열넷",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Mina has fourteen stickers.",
+        "ko": "미나는 스티커가 열네 장 있어요."
+      },
+      "tags": [
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-fifteen",
+      "en": "fifteen",
+      "ko": "15, 열다섯",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Fifteen kids are in the park.",
+        "ko": "공원에 아이들이 열다섯 명 있어요."
+      },
+      "tags": [
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-sixteen",
+      "en": "sixteen",
+      "ko": "16, 열여섯",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "My cousin is sixteen.",
+        "ko": "내 사촌은 열여섯 살이에요."
+      },
+      "tags": [
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-seventeen",
+      "en": "seventeen",
+      "ko": "17, 열일곱",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "There are seventeen books on the desk.",
+        "ko": "책상 위에 책이 열일곱 권 있어요."
+      },
+      "tags": [
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-eighteen",
+      "en": "eighteen",
+      "ko": "18, 열여덟",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Eighteen is a big number.",
+        "ko": "18은 큰 수예요."
+      },
+      "tags": [
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-nineteen",
+      "en": "nineteen",
+      "ko": "19, 열아홉",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Leo has nineteen marbles.",
+        "ko": "레오는 구슬이 열아홉 개 있어요."
+      },
+      "tags": [
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-twenty",
+      "en": "twenty",
+      "ko": "20, 스물",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Twenty apples are in the box.",
+        "ko": "상자에 사과가 스무 개 있어요."
+      },
+      "tags": [
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-hundred",
+      "en": "hundred",
+      "ko": "100, 백",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "I can count to one hundred.",
+        "ko": "나는 100까지 셀 수 있어요."
+      },
+      "tags": [
+        "theme:number",
+        "cefr:Pre-A1"
+      ]
+    }
+  ]
+}

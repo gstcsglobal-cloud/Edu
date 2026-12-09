@@ -1,0 +1,539 @@
+{
+  "pack": "l4-town",
+  "title": "우리 동네 장소",
+  "world": 4,
+  "level": 4,
+  "words": [
+    {
+      "id": "w-bank",
+      "en": "bank",
+      "ko": "은행",
+      "emoji": "🏦",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "My mom puts money in the bank.",
+        "ko": "엄마는 은행에 돈을 넣으신다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-bakery",
+      "en": "bakery",
+      "ko": "빵집",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The bakery smells so good in the morning.",
+        "ko": "아침에는 빵집 냄새가 정말 좋다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-bookstore",
+      "en": "bookstore",
+      "ko": "서점",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Jun bought a comic book at the bookstore.",
+        "ko": "준은 서점에서 만화책을 샀다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-post-office",
+      "en": "post office",
+      "ko": "우체국",
+      "emoji": "🏤",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "I sent a card at the post office.",
+        "ko": "나는 우체국에서 카드를 보냈다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-police-station",
+      "en": "police station",
+      "ko": "경찰서",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The police station is across the street.",
+        "ko": "경찰서는 길 건너편에 있다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-fire-station",
+      "en": "fire station",
+      "ko": "소방서",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "We visited the fire station on a field trip.",
+        "ko": "우리는 현장 학습으로 소방서에 갔다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-supermarket",
+      "en": "supermarket",
+      "ko": "슈퍼마켓",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Dad buys milk at the supermarket.",
+        "ko": "아빠는 슈퍼마켓에서 우유를 사신다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-market",
+      "en": "market",
+      "ko": "시장",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The market is busy on Saturdays.",
+        "ko": "시장은 토요일마다 붐빈다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-movie-theater",
+      "en": "movie theater",
+      "ko": "영화관",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The movie theater is on the third floor.",
+        "ko": "영화관은 3층에 있다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-drugstore",
+      "en": "drugstore",
+      "ko": "약국",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "You can buy a bandage at the drugstore.",
+        "ko": "약국에서 반창고를 살 수 있다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-gas-station",
+      "en": "gas station",
+      "ko": "주유소",
+      "emoji": "⛽",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The car needs gas, so we stopped at the gas station.",
+        "ko": "차에 기름이 필요해서 우리는 주유소에 들렀다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-train-station",
+      "en": "train station",
+      "ko": "기차역",
+      "emoji": "🚉",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Grandpa is waiting at the train station.",
+        "ko": "할아버지가 기차역에서 기다리고 계신다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-bus-stop",
+      "en": "bus stop",
+      "ko": "버스 정류장",
+      "emoji": "🚏",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The bus stop is next to the bakery.",
+        "ko": "버스 정류장은 빵집 옆에 있다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-airport",
+      "en": "airport",
+      "ko": "공항",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "We got to the airport two hours early.",
+        "ko": "우리는 공항에 두 시간 일찍 도착했다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-city-hall",
+      "en": "city hall",
+      "ko": "시청",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "There is a big tree in front of city hall.",
+        "ko": "시청 앞에 큰 나무가 있다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-street",
+      "en": "street",
+      "ko": "거리, 길",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Leo lives on Maple Street.",
+        "ko": "레오는 메이플 거리에 산다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-corner",
+      "en": "corner",
+      "ko": "모퉁이",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Turn left at the corner.",
+        "ko": "모퉁이에서 왼쪽으로 도세요."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-building",
+      "en": "building",
+      "ko": "건물",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "That building is very tall.",
+        "ko": "저 건물은 아주 높다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-bridge",
+      "en": "bridge",
+      "ko": "다리(건너는 다리)",
+      "emoji": "🌉",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "We walked across the bridge over the river.",
+        "ko": "우리는 강 위의 다리를 걸어서 건넜다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-shopping-mall",
+      "en": "shopping mall",
+      "ko": "쇼핑몰",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The shopping mall has a big toy store.",
+        "ko": "그 쇼핑몰에는 큰 장난감 가게가 있다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-toy-store",
+      "en": "toy store",
+      "ko": "장난감 가게",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Ben looked at robots in the toy store.",
+        "ko": "벤은 장난감 가게에서 로봇을 구경했다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-stadium",
+      "en": "stadium",
+      "ko": "경기장",
+      "emoji": "🏟️",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Thousands of fans came to the stadium.",
+        "ko": "수천 명의 팬이 경기장에 왔다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-swimming-pool",
+      "en": "swimming pool",
+      "ko": "수영장",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The swimming pool is open in summer.",
+        "ko": "수영장은 여름에 문을 연다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-apartment",
+      "en": "apartment",
+      "ko": "아파트",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Mina lives in an apartment on the tenth floor.",
+        "ko": "미나는 10층 아파트에 산다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-neighbor",
+      "en": "neighbor",
+      "ko": "이웃",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Our neighbor gave us some apples.",
+        "ko": "우리 이웃이 사과를 좀 주셨다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-village",
+      "en": "village",
+      "ko": "(시골) 마을",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "My grandma lives in a quiet village.",
+        "ko": "우리 할머니는 조용한 시골 마을에 사신다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-crosswalk",
+      "en": "crosswalk",
+      "ko": "횡단보도",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Always cross the street at the crosswalk.",
+        "ko": "길은 항상 횡단보도에서 건너라."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-traffic-light",
+      "en": "traffic light",
+      "ko": "신호등",
+      "emoji": "🚦",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Wait for the green traffic light.",
+        "ko": "초록 신호등을 기다려."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-turn-left",
+      "en": "turn left",
+      "ko": "왼쪽으로 돌다",
+      "emoji": "",
+      "pos": "phr",
+      "level": 4,
+      "ex": {
+        "en": "Go straight and turn left at the bank.",
+        "ko": "쭉 가서 은행에서 왼쪽으로 도세요."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1",
+        "direction"
+      ]
+    },
+    {
+      "id": "w-turn-right",
+      "en": "turn right",
+      "ko": "오른쪽으로 돌다",
+      "emoji": "",
+      "pos": "phr",
+      "level": 4,
+      "ex": {
+        "en": "Turn right, and you will see the park.",
+        "ko": "오른쪽으로 돌면 공원이 보일 거예요."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1",
+        "direction"
+      ]
+    },
+    {
+      "id": "w-go-straight",
+      "en": "go straight",
+      "ko": "곧장 가다",
+      "emoji": "",
+      "pos": "phr",
+      "level": 4,
+      "ex": {
+        "en": "Go straight for one block.",
+        "ko": "한 블록 곧장 가세요."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1",
+        "direction"
+      ]
+    },
+    {
+      "id": "w-aquarium",
+      "en": "aquarium",
+      "ko": "수족관",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "We saw sharks and turtles at the aquarium.",
+        "ko": "우리는 수족관에서 상어와 거북을 보았다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-gallery",
+      "en": "gallery",
+      "ko": "미술관, 갤러리",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Mina's painting is in the school gallery.",
+        "ko": "미나의 그림이 학교 갤러리에 걸려 있다."
+      },
+      "tags": [
+        "theme:town",
+        "cefr:A1"
+      ]
+    }
+  ]
+}

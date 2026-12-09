@@ -1,0 +1,510 @@
+{
+  "pack": "l1-food",
+  "title": "음식",
+  "world": 3,
+  "level": 1,
+  "words": [
+    {
+      "id": "w-food",
+      "en": "food",
+      "ko": "음식",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Korean food is yummy.",
+        "ko": "한국 음식은 맛있어요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-apple",
+      "en": "apple",
+      "ko": "사과",
+      "emoji": "🍎",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "I eat an apple every day.",
+        "ko": "나는 매일 사과를 먹어요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-banana",
+      "en": "banana",
+      "ko": "바나나",
+      "emoji": "🍌",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Monkeys like bananas.",
+        "ko": "원숭이는 바나나를 좋아해요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-grape",
+      "en": "grape",
+      "ko": "포도",
+      "emoji": "🍇",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "These grapes are sweet.",
+        "ko": "이 포도는 달아요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1",
+        "phonics:a-e"
+      ]
+    },
+    {
+      "id": "w-lemon",
+      "en": "lemon",
+      "ko": "레몬",
+      "emoji": "🍋",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "A lemon is sour.",
+        "ko": "레몬은 셔요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-peach",
+      "en": "peach",
+      "ko": "복숭아",
+      "emoji": "🍑",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The peach is soft.",
+        "ko": "복숭아는 말랑해요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1",
+        "phonics:ee-ea"
+      ]
+    },
+    {
+      "id": "w-strawberry",
+      "en": "strawberry",
+      "ko": "딸기",
+      "emoji": "🍓",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "I like strawberry cake.",
+        "ko": "나는 딸기 케이크를 좋아해요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-watermelon",
+      "en": "watermelon",
+      "ko": "수박",
+      "emoji": "🍉",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "We eat watermelon in summer.",
+        "ko": "우리는 여름에 수박을 먹어요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-melon",
+      "en": "melon",
+      "ko": "멜론",
+      "emoji": "🍈",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The melon is big and round.",
+        "ko": "멜론은 크고 둥글어요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-egg",
+      "en": "egg",
+      "ko": "달걀",
+      "emoji": "🥚",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Mom cooks an egg for me.",
+        "ko": "엄마가 나에게 달걀 요리를 해 주세요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1",
+        "phonics:short-e"
+      ]
+    },
+    {
+      "id": "w-milk",
+      "en": "milk",
+      "ko": "우유",
+      "emoji": "🥛",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "I drink milk in the morning.",
+        "ko": "나는 아침에 우유를 마셔요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-bread",
+      "en": "bread",
+      "ko": "빵",
+      "emoji": "🍞",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Jun eats bread with jam.",
+        "ko": "준은 빵에 잼을 발라 먹어요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-rice",
+      "en": "rice",
+      "ko": "밥, 쌀",
+      "emoji": "🍚",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "We eat rice for dinner.",
+        "ko": "우리는 저녁으로 밥을 먹어요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-cake",
+      "en": "cake",
+      "ko": "케이크",
+      "emoji": "🍰",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Here is a cake for you.",
+        "ko": "여기 너를 위한 케이크가 있어."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1",
+        "phonics:a-e"
+      ]
+    },
+    {
+      "id": "w-cookie",
+      "en": "cookie",
+      "ko": "쿠키",
+      "emoji": "🍪",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Can I have a cookie?",
+        "ko": "쿠키 하나 먹어도 돼요?"
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-candy",
+      "en": "candy",
+      "ko": "사탕",
+      "emoji": "🍬",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Too much candy is bad for your teeth.",
+        "ko": "사탕을 너무 많이 먹으면 이에 안 좋아요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-pizza",
+      "en": "pizza",
+      "ko": "피자",
+      "emoji": "🍕",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "We have pizza on Friday.",
+        "ko": "우리는 금요일에 피자를 먹어요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-juice",
+      "en": "juice",
+      "ko": "주스",
+      "emoji": "🧃",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Sora drinks orange juice.",
+        "ko": "소라는 오렌지 주스를 마셔요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-water",
+      "en": "water",
+      "ko": "물",
+      "emoji": "💧",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Drink some water.",
+        "ko": "물을 좀 마셔요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-cheese",
+      "en": "cheese",
+      "ko": "치즈",
+      "emoji": "🧀",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The mouse likes cheese.",
+        "ko": "생쥐는 치즈를 좋아해요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1",
+        "phonics:ch"
+      ]
+    },
+    {
+      "id": "w-carrot",
+      "en": "carrot",
+      "ko": "당근",
+      "emoji": "🥕",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "A carrot is orange.",
+        "ko": "당근은 주황색이에요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-corn",
+      "en": "corn",
+      "ko": "옥수수",
+      "emoji": "🌽",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Corn is yellow.",
+        "ko": "옥수수는 노래요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1",
+        "phonics:or"
+      ]
+    },
+    {
+      "id": "w-tomato",
+      "en": "tomato",
+      "ko": "토마토",
+      "emoji": "🍅",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The tomato is red.",
+        "ko": "토마토는 빨개요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-potato",
+      "en": "potato",
+      "ko": "감자",
+      "emoji": "🥔",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "I like potato soup.",
+        "ko": "나는 감자 수프를 좋아해요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-ice-cream",
+      "en": "ice cream",
+      "ko": "아이스크림",
+      "emoji": "🍦",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Let's eat ice cream!",
+        "ko": "아이스크림 먹자!"
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-sandwich",
+      "en": "sandwich",
+      "ko": "샌드위치",
+      "emoji": "🥪",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Mina makes a sandwich.",
+        "ko": "미나가 샌드위치를 만들어요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-soup",
+      "en": "soup",
+      "ko": "수프, 국",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "The soup is hot.",
+        "ko": "수프가 뜨거워요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-noodles",
+      "en": "noodles",
+      "ko": "국수, 면",
+      "emoji": "🍜",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Grandma makes noodles for us.",
+        "ko": "할머니가 우리에게 국수를 만들어 주세요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-honey",
+      "en": "honey",
+      "ko": "꿀",
+      "emoji": "🍯",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "Honey is sweet and sticky.",
+        "ko": "꿀은 달고 끈적해요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-breakfast",
+      "en": "breakfast",
+      "ko": "아침 식사",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "I eat breakfast at seven.",
+        "ko": "나는 7시에 아침을 먹어요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    },
+    {
+      "id": "w-dinner",
+      "en": "dinner",
+      "ko": "저녁 식사",
+      "emoji": "",
+      "pos": "n",
+      "level": 1,
+      "ex": {
+        "en": "We have dinner together.",
+        "ko": "우리는 함께 저녁을 먹어요."
+      },
+      "tags": [
+        "theme:food",
+        "cefr:Pre-A1"
+      ]
+    }
+  ]
+}

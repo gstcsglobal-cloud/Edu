@@ -1,0 +1,55 @@
+{
+ "units": [
+  {
+   "id": "ph-short-a",
+   "title": "짧은 a",
+   "sound": "short a",
+   "graphemes": [
+    "a"
+   ],
+   "words": [
+    "w-cat",
+    "w-hat",
+    "w-bag",
+    "w-map"
+   ],
+   "minimalPairs": [
+    [
+     "w-cat",
+     "w-hat"
+    ]
+   ],
+   "tipKo": "입을 크게 벌리고 «애» 하고 짧게 말해요."
+  },
+  {
+   "id": "ph-short-i",
+   "title": "짧은 i",
+   "sound": "short i",
+   "graphemes": [
+    "i"
+   ],
+   "words": [
+    "w-pig",
+    "w-pin",
+    "w-six",
+    "w-lip"
+   ],
+   "tipKo": "입을 살짝 벌리고 «이» 를 짧게 말해요."
+  },
+  {
+   "id": "ph-short-o",
+   "title": "짧은 o",
+   "sound": "short o",
+   "graphemes": [
+    "o"
+   ],
+   "words": [
+    "w-dog",
+    "w-box",
+    "w-fox",
+    "w-pot"
+   ],
+   "tipKo": "입을 동그랗게 벌리고 «아» 처럼 말해요."
+  }
+ ]
+}

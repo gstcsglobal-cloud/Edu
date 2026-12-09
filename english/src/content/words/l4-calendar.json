@@ -1,0 +1,455 @@
+{
+  "pack": "l4-calendar",
+  "title": "요일·달·시간",
+  "world": 4,
+  "level": 4,
+  "words": [
+    {
+      "id": "w-january",
+      "en": "January",
+      "ko": "1월",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "January is very cold in Korea.",
+        "ko": "한국에서 1월은 아주 춥다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1",
+        "month"
+      ]
+    },
+    {
+      "id": "w-february",
+      "en": "February",
+      "ko": "2월",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "February is the shortest month.",
+        "ko": "2월은 가장 짧은 달이다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1",
+        "month"
+      ]
+    },
+    {
+      "id": "w-march",
+      "en": "March",
+      "ko": "3월",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "School starts in March.",
+        "ko": "학교는 3월에 시작한다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1",
+        "month"
+      ]
+    },
+    {
+      "id": "w-april",
+      "en": "April",
+      "ko": "4월",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Flowers bloom in April.",
+        "ko": "4월에 꽃이 핀다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1",
+        "month"
+      ]
+    },
+    {
+      "id": "w-june",
+      "en": "June",
+      "ko": "6월",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "My birthday is in June.",
+        "ko": "내 생일은 6월이다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1",
+        "month"
+      ]
+    },
+    {
+      "id": "w-july",
+      "en": "July",
+      "ko": "7월",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "It is hot and rainy in July.",
+        "ko": "7월에는 덥고 비가 많이 온다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1",
+        "month"
+      ]
+    },
+    {
+      "id": "w-august",
+      "en": "August",
+      "ko": "8월",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "We go to the beach in August.",
+        "ko": "우리는 8월에 바닷가에 간다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1",
+        "month"
+      ]
+    },
+    {
+      "id": "w-september",
+      "en": "September",
+      "ko": "9월",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Chuseok is often in September.",
+        "ko": "추석은 9월에 있을 때가 많다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1",
+        "month"
+      ]
+    },
+    {
+      "id": "w-october",
+      "en": "October",
+      "ko": "10월",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The leaves turn red in October.",
+        "ko": "10월에 나뭇잎이 빨갛게 물든다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1",
+        "month"
+      ]
+    },
+    {
+      "id": "w-november",
+      "en": "November",
+      "ko": "11월",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "November is a cool month.",
+        "ko": "11월은 서늘한 달이다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1",
+        "month"
+      ]
+    },
+    {
+      "id": "w-december",
+      "en": "December",
+      "ko": "12월",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "It snows a lot in December.",
+        "ko": "12월에는 눈이 많이 온다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1",
+        "month"
+      ]
+    },
+    {
+      "id": "w-weekend",
+      "en": "weekend",
+      "ko": "주말",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "What did you do on the weekend?",
+        "ko": "주말에 뭐 했어?"
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-calendar",
+      "en": "calendar",
+      "ko": "달력",
+      "emoji": "📅",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Mina marked her birthday on the calendar.",
+        "ko": "미나는 달력에 자기 생일을 표시했다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-date",
+      "en": "date",
+      "ko": "날짜",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "What's the date today?",
+        "ko": "오늘 며칠이야?"
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-holiday",
+      "en": "holiday",
+      "ko": "휴일, 공휴일",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Tomorrow is a holiday, so there is no school.",
+        "ko": "내일은 휴일이라서 학교에 안 간다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-vacation",
+      "en": "vacation",
+      "ko": "방학, 휴가",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Summer vacation starts next week.",
+        "ko": "여름 방학은 다음 주에 시작한다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-oclock",
+      "en": "o'clock",
+      "ko": "~시(정각)",
+      "emoji": "",
+      "pos": "adv",
+      "level": 4,
+      "ex": {
+        "en": "I get up at seven o'clock.",
+        "ko": "나는 7시에 일어난다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-minute",
+      "en": "minute",
+      "ko": "분",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Wait a minute, please.",
+        "ko": "잠깐만 기다려 주세요."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-hour",
+      "en": "hour",
+      "ko": "시간",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The movie is two hours long.",
+        "ko": "그 영화는 두 시간짜리다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-half",
+      "en": "half",
+      "ko": "반, 절반",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "It's half past three.",
+        "ko": "3시 반이다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-tonight",
+      "en": "tonight",
+      "ko": "오늘 밤",
+      "emoji": "",
+      "pos": "adv",
+      "level": 4,
+      "ex": {
+        "en": "Let's look at the stars tonight.",
+        "ko": "오늘 밤에 별을 보자."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-early",
+      "en": "early",
+      "ko": "일찍, 이른",
+      "emoji": "",
+      "pos": "adv",
+      "level": 4,
+      "ex": {
+        "en": "Hana always comes to school early.",
+        "ko": "하나는 늘 학교에 일찍 온다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1",
+        "comp:earlier",
+        "sup:earliest"
+      ]
+    },
+    {
+      "id": "w-late",
+      "en": "late",
+      "ko": "늦게, 늦은",
+      "emoji": "",
+      "pos": "adv",
+      "level": 4,
+      "ex": {
+        "en": "I went to bed late last night.",
+        "ko": "나는 어젯밤 늦게 잤다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1",
+        "comp:later",
+        "sup:latest"
+      ]
+    },
+    {
+      "id": "w-noon",
+      "en": "noon",
+      "ko": "정오, 낮 12시",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "We eat lunch at noon.",
+        "ko": "우리는 정오에 점심을 먹는다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-midnight",
+      "en": "midnight",
+      "ko": "자정, 밤 12시",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Everyone was asleep at midnight.",
+        "ko": "자정에는 모두가 잠들어 있었다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-weekday",
+      "en": "weekday",
+      "ko": "평일",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "I go to bed at nine on weekdays.",
+        "ko": "나는 평일에는 9시에 잔다."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-second",
+      "en": "second",
+      "ko": "초(시간)",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Hold your breath for ten seconds.",
+        "ko": "10초 동안 숨을 참아 봐."
+      },
+      "tags": [
+        "theme:time",
+        "cefr:A1"
+      ]
+    }
+  ]
+}

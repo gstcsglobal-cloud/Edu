@@ -1,0 +1,520 @@
+{
+  "pack": "l4-jobs",
+  "title": "직업",
+  "world": 4,
+  "level": 4,
+  "words": [
+    {
+      "id": "w-job",
+      "en": "job",
+      "ko": "직업, 일",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "What is your dream job?",
+        "ko": "네 꿈의 직업은 뭐야?"
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-police-officer",
+      "en": "police officer",
+      "ko": "경찰관",
+      "emoji": "👮",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The police officer helped the lost child.",
+        "ko": "경찰관이 길 잃은 아이를 도와주었다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-firefighter",
+      "en": "firefighter",
+      "ko": "소방관",
+      "emoji": "🧑‍🚒",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Firefighters are brave and strong.",
+        "ko": "소방관은 용감하고 힘이 세다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-farmer",
+      "en": "farmer",
+      "ko": "농부",
+      "emoji": "🧑‍🌾",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The farmer grows corn and potatoes.",
+        "ko": "농부는 옥수수와 감자를 기른다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-chef",
+      "en": "chef",
+      "ko": "요리사, 셰프",
+      "emoji": "🧑‍🍳",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The chef makes great pasta.",
+        "ko": "그 셰프는 파스타를 아주 잘 만든다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-baker",
+      "en": "baker",
+      "ko": "제빵사",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The baker gets up very early.",
+        "ko": "제빵사는 아주 일찍 일어난다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-pilot",
+      "en": "pilot",
+      "ko": "비행기 조종사",
+      "emoji": "🧑‍✈️",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Sora wants to be a pilot.",
+        "ko": "소라는 비행기 조종사가 되고 싶어 한다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-singer",
+      "en": "singer",
+      "ko": "가수",
+      "emoji": "🧑‍🎤",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "She is my favorite singer.",
+        "ko": "그녀는 내가 가장 좋아하는 가수다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-dancer",
+      "en": "dancer",
+      "ko": "무용수, 댄서",
+      "emoji": "💃",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The dancer moves like the wind.",
+        "ko": "그 댄서는 바람처럼 움직인다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-artist",
+      "en": "artist",
+      "ko": "화가, 예술가",
+      "emoji": "🧑‍🎨",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The artist painted the sea.",
+        "ko": "그 화가는 바다를 그렸다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-scientist",
+      "en": "scientist",
+      "ko": "과학자",
+      "emoji": "🧑‍🔬",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "A scientist asks many questions.",
+        "ko": "과학자는 질문을 많이 한다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-writer",
+      "en": "writer",
+      "ko": "작가",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Leo wants to be a writer of funny stories.",
+        "ko": "레오는 웃긴 이야기를 쓰는 작가가 되고 싶다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-vet",
+      "en": "vet",
+      "ko": "수의사",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The vet took care of my sick dog.",
+        "ko": "수의사 선생님이 아픈 우리 개를 돌봐 주셨다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-dentist",
+      "en": "dentist",
+      "ko": "치과 의사",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "I visit the dentist twice a year.",
+        "ko": "나는 1년에 두 번 치과에 간다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-engineer",
+      "en": "engineer",
+      "ko": "기술자, 엔지니어",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "An engineer designed this bridge.",
+        "ko": "한 엔지니어가 이 다리를 설계했다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-programmer",
+      "en": "programmer",
+      "ko": "프로그래머",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The programmer made a fun game app.",
+        "ko": "그 프로그래머는 재미있는 게임 앱을 만들었다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-astronaut",
+      "en": "astronaut",
+      "ko": "우주 비행사",
+      "emoji": "🧑‍🚀",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The astronaut floated in the space station.",
+        "ko": "우주 비행사가 우주 정거장에서 둥둥 떠다녔다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-actor",
+      "en": "actor",
+      "ko": "배우",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The actor smiled at the camera.",
+        "ko": "그 배우는 카메라를 보고 웃었다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-musician",
+      "en": "musician",
+      "ko": "음악가",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Theo's uncle is a musician.",
+        "ko": "테오의 삼촌은 음악가다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-reporter",
+      "en": "reporter",
+      "ko": "기자",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The reporter asked the soccer player a question.",
+        "ko": "기자가 축구 선수에게 질문을 했다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-designer",
+      "en": "designer",
+      "ko": "디자이너",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "A designer drew a new shoe.",
+        "ko": "디자이너가 새 신발을 그렸다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-photographer",
+      "en": "photographer",
+      "ko": "사진작가",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The photographer took a picture of our class.",
+        "ko": "사진작가가 우리 반 사진을 찍었다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-zookeeper",
+      "en": "zookeeper",
+      "ko": "동물원 사육사",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The zookeeper feeds the pandas.",
+        "ko": "사육사가 판다에게 먹이를 준다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-mail-carrier",
+      "en": "mail carrier",
+      "ko": "우편집배원",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The mail carrier brought a letter for me.",
+        "ko": "집배원 아저씨가 나에게 온 편지를 가져다주셨다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-mechanic",
+      "en": "mechanic",
+      "ko": "정비사",
+      "emoji": "🧑‍🔧",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The mechanic fixed our car.",
+        "ko": "정비사가 우리 차를 고쳤다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-office-worker",
+      "en": "office worker",
+      "ko": "회사원",
+      "emoji": "🧑‍💼",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "My dad is an office worker.",
+        "ko": "우리 아빠는 회사원이시다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-judge",
+      "en": "judge",
+      "ko": "판사",
+      "emoji": "🧑‍⚖️",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The judge listens carefully to everyone.",
+        "ko": "판사는 모든 사람의 말을 주의 깊게 듣는다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-work",
+      "en": "work",
+      "ko": "일하다",
+      "emoji": "",
+      "pos": "v",
+      "level": 4,
+      "ex": {
+        "en": "My aunt works at a bank.",
+        "ko": "우리 이모는 은행에서 일하신다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-librarian",
+      "en": "librarian",
+      "ko": "사서",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The librarian helped me find a book about bugs.",
+        "ko": "사서 선생님이 곤충에 관한 책 찾는 것을 도와주셨다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-hairdresser",
+      "en": "hairdresser",
+      "ko": "미용사",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "The hairdresser cut my hair short.",
+        "ko": "미용사가 내 머리를 짧게 잘라 주었다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-coach",
+      "en": "coach",
+      "ko": "코치, 감독",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Our coach says, \"Never give up!\"",
+        "ko": "우리 코치님은 \"절대 포기하지 마!\"라고 말씀하신다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    },
+    {
+      "id": "w-captain",
+      "en": "captain",
+      "ko": "주장; 선장",
+      "emoji": "",
+      "pos": "n",
+      "level": 4,
+      "ex": {
+        "en": "Sora is the captain of our soccer team.",
+        "ko": "소라는 우리 축구팀 주장이다."
+      },
+      "tags": [
+        "theme:jobs",
+        "cefr:A1"
+      ]
+    }
+  ]
+}
