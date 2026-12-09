@@ -13,9 +13,11 @@ import { WORLDS } from '../engine/bank';
 import { Bar } from '../ui/kit';
 import { sfx } from '../ui/sfx';
 import { PinGate } from './Parent';
+import { useOnline } from '../online/OnlineProvider';
 
 export function ProfilePick() {
   const { state, update, loadError } = useStore();
+  const on = useOnline();
   const pickP = (id: string) => {
     const s = update((st) => ({ ...st, activeId: id }));
     const p = s.profiles.find((x) => x.id === id)!;
@@ -43,7 +45,12 @@ export function ProfilePick() {
           </button>
         )}
       </div>
-      <div className="center"><Btn variant="ghost" onClick={() => go('#/parent')} data-testid="parent-entry">🔒 부모 모드</Btn></div>
+      <div className="center row wrap">
+        <Btn variant="ghost" onClick={() => go('#/parent')} data-testid="parent-entry">🔒 부모 모드</Btn>
+        <Btn variant="ghost" onClick={() => go(on.status === 'signedIn' && on.pendingCount ? '#/family/parent' : '#/family')} data-testid="family-entry">
+          👨‍👩‍👧 가족 계정{on.status === 'signedIn' && on.pendingCount > 0 && <span className="badge-dot" data-testid="pending-badge">{on.pendingCount}</span>}
+        </Btn>
+      </div>
     </div>
   );
 }

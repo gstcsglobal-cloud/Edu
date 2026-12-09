@@ -1,6 +1,7 @@
 // 공용 화면 조각 — 큰 버튼, 윗줄(⭐·🪙), 이모지 그림, 진행 막대, 팡 터지는 효과.
 import { useEffect, useState, type ReactNode, type ButtonHTMLAttributes } from 'react';
 import { useStore } from './store';
+import { serverAvailable, useOnlineOpt } from '../online/OnlineProvider';
 import { available } from '../engine/wallet';
 import { speak, speakSeq, onSpeechHealth, speechLooksOk, hasSpeech } from './speech';
 import { sfx } from './sfx';
@@ -58,6 +59,7 @@ export function Hint({ ko, en }: { ko: string; en?: string }) {
 
 export function TopBar({ title, back = '#/home', right, onBack }: { title?: string; back?: string | null; right?: ReactNode; onBack?: () => void }) {
   const { state, profile } = useStore();
+  const online = serverAvailable(useOnlineOpt(), profile?.id);
   return (
     <header className="topbar">
       {back !== null ? <button className="iconbtn" aria-label="뒤로" onClick={() => (onBack ? onBack() : go(back))} data-testid="back">←</button> : <span className="iconbtn-space" />}
@@ -65,7 +67,7 @@ export function TopBar({ title, back = '#/home', right, onBack }: { title?: stri
       {right ?? (profile && (
         <div className="wallet-mini">
           <span data-testid="stars" title="별">⭐ {profile.stars}</span>
-          <span data-testid="coins" title="코인(쓸 수 있는)">🪙 {available(state, profile.id)}</span>
+          <span data-testid="coins" title="코인(쓸 수 있는)">🪙 {online ?? available(state, profile.id)}</span>
         </div>
       ))}
     </header>

@@ -362,3 +362,11 @@ label.toggle input { width: 26px; height: 26px; min-height: 0; }
   .games { grid-template-columns: repeat(3, 1fr); }
   .menu-btn { min-height: 120px; }
 }
+
+/* 가족 계정(온라인) */
+.badge-dot { display: inline-block; min-width: 22px; height: 22px; padding: 0 6px; margin-left: 6px; border-radius: 11px; background: var(--bad); color: #fff; font-size: 13px; font-weight: 900; line-height: 22px; text-align: center; vertical-align: middle; }
+.family .card.col, .family form.card { display: flex; flex-direction: column; gap: 10px; }
+.family label.col { display: flex; flex-direction: column; gap: 4px; font-weight: 700; }
+.family input, .parent input { min-height: 44px; font-size: 16px; }
+.parent-entry { display: block; width: 100%; text-align: left; border: none; cursor: pointer; font: inherit; }
+.parent-entry h3 { margin: 0 0 4px; }

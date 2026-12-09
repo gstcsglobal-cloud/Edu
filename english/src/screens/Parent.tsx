@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useStore } from '../ui/store';
 import { Btn, Emoji, TopBar } from '../ui/kit';
 import { go } from '../ui/router';
+import { useOnline } from '../online/OnlineProvider';
 import { makePinRecord, verifyPin, PIN_RE, setPin, isLegacyPin, guardFail, guardLocked, guardOk, guardWaitMs, makeRecoveryCode, makeRecoveryRecord, verifyRecovery } from '../engine/pin';
 import { decide, paidThisWeek, payoutCapFor, payoutRoom, rateFor, checkReceipt, defaultPayoutCap, isOpen, AllowanceError, type Decision, type DecideOpts } from '../engine/allowance';
 import { weeklyReport } from '../engine/report';
@@ -141,6 +142,7 @@ function ParentPanel() {
       <TopBar title="👨 부모 모드" back={null} right={<Btn variant="ghost" onClick={() => { setParentOk(false); go('#/'); }} data-testid="parent-exit">잠그기</Btn>} />
       {notice > 0 && <div className="note warn">🔐 지난번 이후 PIN 실패 {notice}회가 있었어요. <Btn variant="ghost" onClick={() => setNotice(0)}>확인</Btn></div>}
       {!clock.ok && <ClockWarn />}
+      <FamilyLinkNote />
       <div className="tabs scroll">
         {([['req', `💌 요청${pending ? ` ${pending}` : ''}`], ['kids', '👧 아이별'], ['set', '⚙️ 설정'], ['ledger', '📒 장부'], ['backup', '💾 백업']] as [Tab, string][]).map(([k, l]) => (
           <button key={k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)} data-testid={`ptab-${k}`}>{l}</button>
@@ -151,6 +153,18 @@ function ParentPanel() {
       {tab === 'set' && <SettingsForm />}
       {tab === 'ledger' && <Ledger />}
       {tab === 'backup' && <Backup />}
+    </div>
+  );
+}
+
+/** 가족 계정과 이어진 기기면 — 용돈 요청·돈 규칙은 서버(«가족 계정 → 부모 화면»)에서 */
+function FamilyLinkNote() {
+  const on = useOnline();
+  if (on.status !== 'signedIn') return <div className="small muted">👨‍👩‍👧 여러 기기·부모 폰으로 쓰려면 <a href="#/family" onClick={(e) => { e.preventDefault(); go('#/family'); }}>가족 계정</a>(선택)</div>;
+  return (
+    <div className="note" data-testid="family-link-note">
+      ☁️ 가족 계정({on.email})에 로그인한 기기예요.{on.meta.linked ? ' 이어진 아이의 용돈 요청·잔액·돈 규칙은 «가족 계정 → 부모 화면»에서 다뤄요(여기 장부는 이 기기의 기록).' : ''}
+      <Btn variant="soft" onClick={() => go('#/family/parent')}>부모 화면{on.pendingCount ? ` (${on.pendingCount})` : ''}</Btn>
     </div>
   );
 }

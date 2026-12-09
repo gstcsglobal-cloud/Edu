@@ -10,6 +10,8 @@ import { createRequest, cancelRequest, openRequest, toWon, rateFor, requestText,
 import { petEmoji } from '../engine/pet';
 import { sfx } from '../ui/sfx';
 import { go } from '../ui/router';
+import { useOnline } from '../online/OnlineProvider';
+import { MoneyOnline } from './Family';
 
 export function Shop() {
   const { profile, update } = useStore();
@@ -56,6 +58,14 @@ export function Shop() {
 }
 
 export function Money() {
+  const { profile } = useStore();
+  const on = useOnline();
+  // 가족 계정과 이어진 아이는 잔액·요청이 서버 기준(부모 폰으로 간다)
+  if (profile && on.linkedFor(profile.id)) return <MoneyOnline pid={profile.id} />;
+  return <MoneyLocal />;
+}
+
+function MoneyLocal() {
   const { profile, state, update } = useStore();
   const [coins, setCoins] = useState(state.settings.minRequestCoins);
   const [err, setErr] = useState('');

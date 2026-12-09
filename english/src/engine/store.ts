@@ -48,7 +48,7 @@ function cleanSettings(raw: unknown): Settings {
 }
 
 /** 빠진 칸을 기본값으로 채운다(앞으로 칸이 늘어도 옛 저장이 깨지지 않게) */
-function fillProfile(raw: Record<string, unknown>): Profile {
+export function fillProfile(raw: Record<string, unknown>): Profile {
   const base = newProfile({ name: String(raw.name || '친구'), avatar: String(raw.avatar || '🦊'), grade: Number(raw.grade) || 3, pet: 'dragon' }, new Date(0), String(raw.id || Math.random().toString(36).slice(2)));
   const p = { ...base, ...raw } as Profile;
   p.grade = base.grade;

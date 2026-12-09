@@ -5,7 +5,8 @@
 // 사용: npm run build && node scripts/smoke.mjs
 import { spawn } from 'node:child_process';
 import { createServer, get as httpGet } from 'node:http';
-import { readFile, stat } from 'node:fs/promises';
+import { readFile, stat, readdir } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, extname, normalize } from 'node:path';
 import pw from '/opt/node22/lib/node_modules/playwright/index.mjs';
@@ -47,6 +48,11 @@ try {
   page.on('console', (m) => { if (m.type() === 'error') errors.push(`console: ${m.text()}`); });
   page.on('pageerror', (e) => errors.push(`pageerror: ${e.message}`));
   const tid = (id) => page.locator(`[data-testid="${id}"]`);
+  // 로그인하지 않은 기기는 온라인 모듈(supabase-js 조각)을 내려받지도, 서버에 닿지도 않아야 한다
+  const onlineChunk = (await readdir(join(root, 'dist', 'assets'))).filter((f) => f.endsWith('.js')).find((f) => /GoTrueClient|auth-js/.test(readFileSync(join(root, 'dist', 'assets', f), 'utf8')) && !/createRoot/.test(readFileSync(join(root, 'dist', 'assets', f), 'utf8')));
+  if (!onlineChunk) fail('supabase-js 가 따로 떨어진 조각이 아니에요(첫 화면 번들에 섞임)');
+  const netSeen = [];
+  page.on('request', (r) => { const u = r.url(); if (u.includes('supabase.co') || u.endsWith(onlineChunk)) netSeen.push(u); });
   const pause = (ms) => page.waitForTimeout(ms);
 
   // ── 1. 처음 실행 → 프로필 ──
@@ -222,6 +228,27 @@ try {
   if (await tid('book').count()) { await tid('book').first().click(); await pause(500); }
   await page.goto(`${BASE}#/home`);
   await pause(300);
+
+  // ── 9b. 로그인 없이 쓰기 — 여기까지 온라인 조각·서버 요청이 하나도 없어야 ──
+  if (netSeen.length) fail(`로그인하지 않았는데 온라인 모듈/서버를 불렀어요: ${netSeen.join(', ')}`);
+  log('로그인 없이: 온라인 조각·서버 요청 0');
+
+  // ── 9c. 가족 계정 화면 — 누르면 그때 온라인 조각을 받아 로그인 화면(서버에는 아직 안 닿음) ──
+  await page.goto(BASE + '#/');
+  await tid('family-entry').click();
+  await tid('auth-email').waitFor({ timeout: 15000 });
+  await tid('auth-up').click();
+  await tid('auth-pw2').waitFor();
+  await tid('auth-email').fill('not-an-email');
+  await tid('auth-pw').fill('abcdefgh1');
+  await tid('auth-pw2').fill('abcdefgh1');
+  await tid('auth-submit').click();
+  if (!/이메일 주소/.test(await tid('auth-msg').innerText())) fail('가입: 이메일 형식 안내가 없어요');
+  if (!netSeen.some((u) => u.endsWith(onlineChunk))) fail('가족 계정 화면에서 온라인 조각을 받지 않았어요');
+  if (netSeen.some((u) => u.includes('supabase.co'))) fail(`형식이 틀린 이메일인데 서버를 불렀어요: ${netSeen.join(', ')}`);
+  await noOverflow('가족 계정');
+  // 돈 화면은 그대로 «이 기기» 판(잇지 않았으니)
+  log('가족 계정 화면: 로그인/가입 폼 · 형식 검사 · 서버 요청 0');
 
   // ── 10. 하위 경로(/Edu/english/)에 올려도 열리나 ──
   const dist = join(root, 'dist');

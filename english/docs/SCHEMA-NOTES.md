@@ -52,3 +52,11 @@ type Letter = {
 - 패턴 `frame: string[]` — `{이름}` 은 `slots[].name` 중 하나여야 한다. `{this/that}` 처럼 «/» 가 든 자리는 그 자리에서 고르는 보기로 본다(slots 불필요).
 - 패턴 `model[].who`: 'A'|'B'|'C'(말풍선). 문법 `mistakes: {wrong, right, ko}[]`(«이렇게 틀리기 쉬워요»).
 - SRS: 패턴·문법은 **확인 문제마다** 따로 기억한다(열쇠 `${id}#${문제 번호}`). 확인 문제 순서를 바꾸면 아이들 복습 기록이 엉키니 뒤에 덧붙이기만 할 것.
+
+## 6. 온라인 가족 연동 — 서버 표 (DESIGN.md §9 · 정본 `english/supabase/migrations/`)
+- 마이그레이션: `20261209000001_family_sync.sql`(표·함수·RLS) · `…02_fix_decide_request.sql`(변수 이름 겹침 수정) · `…03_advisor_fixes.sql`(`my_family()` 를 노출 안 되는 `private` 스키마로 · FK 색인).
+- 표(모두 RLS 켬, `authenticated` 는 **읽기만**, 자기 가족 줄만): `family`(owner=auth.uid() · settings · pin_hash/recovery_hash 는 열 권한에서 뺌) · `profile`(id=기기가 만든 프로필 id 그대로) · `coined_key`(익힘 코인 받은 열쇠) · `activity_day`(공부한 날, KST) · `ledger`(덧붙이기만) · `allowance_request` · `profile_state`(state=jsonb, rev) · `earn_event`(멱등 기록 — 정책 없음 = 직접 접근 없음) · `audit`(PIN 설정/실패·결정·옮김·정정·설정).
+- `profile_state.state` = 앱의 `Profile` JSON 그대로(타입 `english/src/engine/types.ts`). 받을 때는 `fillProfile`(저장소와 같은 검사)을 거친다. Profile 에 칸을 더하면: fillProfile 기본값 + `src/online/sync.ts` 의 `mergeProfile`(모으는 칸이면 합집합, 숫자면 큰 쪽)도 같이 본다.
+- 익힘 열쇠 = SRS 열쇠(`coinedKeys`, 1–80자). 콘텐츠 id 를 바꾸면 서버도 «새 열쇠»로 보아 코인을 다시 준다 — id 는 바꾸지 않는다(§5 의 SRS 열쇠 규칙과 같음).
+- 공개 함수(RPC): `ensure_family` · `set_pin` · `reset_pin` · `verify_pin` · `upsert_profile` · `set_profile_money` · `set_settings` · `put_state` · `earn` · `request_allowance` · `cancel_request` · `mark_seen` · `decide_request` · `add_correction` · `migrate_coins` · `family_overview`. 나머지 도우미(`fam_row`·`fam_pin_check`·`balance_of`·`locked_of`·`own_profile`·`kst_today`·`fam_setting`)는 `authenticated` 에서 실행 권한을 뺐다.
+- 기기 쪽 열쇠: `eq.auth`(로그인 세션 — 있으면 앱을 열 때 온라인 모듈을 깨움) · `eq.sync.v1`(이은 아이·대기열·rev).

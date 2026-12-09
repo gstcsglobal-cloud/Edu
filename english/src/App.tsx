@@ -9,6 +9,8 @@ import { Playground, FreePlay, Weekly, Dex, KidSettings } from './screens/Play';
 import { Bookshelf, StoryScreen } from './screens/Story';
 import { Shop, Money } from './screens/Money';
 import { Parent } from './screens/Parent';
+import { Family } from './screens/Family';
+import { OnlineProvider } from './online/OnlineProvider';
 import { shopItem } from './engine/shop';
 import { setRate } from './ui/speech';
 import type { GameId } from './engine/types';
@@ -44,6 +46,7 @@ function Router() {
     case 'shop': return <Shop />;
     case 'money': return <Money />;
     case 'parent': return <Parent />;
+    case 'family': return <Family sub={b} />;
     case 'settings': return <KidSettings />;
     default: return <ProfilePick />;
   }
@@ -67,7 +70,9 @@ class Catch extends Component<{ children: ReactNode }, { err: Error | null }> {
 export default function App() {
   return (
     <StoreProvider>
-      <Catch><Router /></Catch>
+      <OnlineProvider>
+        <Catch><Router /></Catch>
+      </OnlineProvider>
     </StoreProvider>
   );
 }
