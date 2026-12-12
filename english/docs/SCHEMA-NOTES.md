@@ -60,3 +60,11 @@ type Letter = {
 - 익힘 열쇠 = SRS 열쇠(`coinedKeys`, 1–80자). 콘텐츠 id 를 바꾸면 서버도 «새 열쇠»로 보아 코인을 다시 준다 — id 는 바꾸지 않는다(§5 의 SRS 열쇠 규칙과 같음).
 - 공개 함수(RPC): `ensure_family` · `set_pin` · `reset_pin` · `verify_pin` · `upsert_profile` · `set_profile_money` · `set_settings` · `put_state` · `earn` · `request_allowance` · `cancel_request` · `mark_seen` · `decide_request` · `add_correction` · `migrate_coins` · `family_overview`. 나머지 도우미(`fam_row`·`fam_pin_check`·`balance_of`·`locked_of`·`own_profile`·`kst_today`·`fam_setting`)는 `authenticated` 에서 실행 권한을 뺐다.
 - 기기 쪽 열쇠: `eq.auth`(로그인 세션 — 있으면 앱을 열 때 온라인 모듈을 깨움) · `eq.sync.v1`(이은 아이·대기열·rev).
+
+## 7. 발음 놀이 — `content/pronounce/*.json` (DESIGN.md §10 · 검사 `validatePronounce`)
+
+파일 이름은 자유, 칸 이름으로 읽는다(한 파일에 여러 칸 가능). id 는 모든 파일을 통틀어 겹치지 않게.
+
+- `pairs`: `{ id, label, tipKo, words: [[a, b, a뜻, b뜻], …] }` — 소리 짝꿍(1계단 🐣 소리 알). `tipKo` 는 한국어 입 모양 팁(8자 이상). 여섯 가지 이상.
+- `steps`: `{ step: 2–6, items: [{ id, en, ko, level: 1|2, twister? }] }` — 2계단 한 낱말 · 3계단 두 낱말 · 4계단부터 문장 · 5–6계단은 `twister: true`(그 아래 계단엔 쓰지 않음). 계단마다 3줄 이상, level 1(3학년용, 10낱말까지)이 하나 이상.
+- `accents`: `{ lang: "en-XX", flag, ko }` · `sentences`: `{ id, en, ko }` · `words`: `{ id, ko, emoji, us, uk }`(us ≠ uk, 4개 이상) · `sounds`: `{ id, word, us, uk, tipKo }`.

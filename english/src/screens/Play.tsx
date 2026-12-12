@@ -3,7 +3,8 @@ import { useMemo, useRef, useState } from 'react';
 import { useStore, roundCtx } from '../ui/store';
 import { Btn, Emoji, TopBar, Bar } from '../ui/kit';
 import { go } from '../ui/router';
-import { GAMES, GameView, gameFilter, GAME_MIN, GAME_N, BOSSES } from '../games/games';
+import { GAMES, GameView, gameFilter, GAME_MIN, GAME_N, BOSSES, VOICE_GAMES } from '../games/games';
+import { VoiceGameView } from '../games/voice';
 import { GAME_IDS, type GameId } from '../engine/types';
 import { playItems } from '../engine/progress';
 import { makeRng } from '../engine/rng';
@@ -28,8 +29,8 @@ export function Playground() {
       <TopBar title="놀이터" />
       {night ? <Empty emoji="🌙" text="밤에는 놀이터가 쉬어요. 내일 만나요!" /> : (
         <div className="games">
-          {GAME_IDS.map((g) => (
-            <button key={g} className="game-tile" onClick={() => go(g === 'story' ? '#/books' : `#/play/${g}`)} data-testid={`game-${g}`}>
+          {[...VOICE_GAMES, ...GAME_IDS.filter((g) => !VOICE_GAMES.includes(g))].map((g) => (
+            <button key={g} className={`game-tile ${VOICE_GAMES.includes(g) ? 'big' : ''}`} onClick={() => go(g === 'story' ? '#/books' : `#/play/${g}`)} data-testid={`game-${g}`}>
               <Emoji e={GAMES[g].emoji} size={44} />
               <b>{GAMES[g].name}</b>
               <small>{GAMES[g].desc}</small>
@@ -65,6 +66,9 @@ export function FreePlay({ game }: { game: GameId }) {
           <Btn big onClick={() => { setSum(null); setRound(round + 1); }} data-testid="again">한 판 더! 🔁</Btn>
           <Btn variant="soft" onClick={() => go('#/play')}>다른 놀이</Btn>
         </>} />
+      ) : VOICE_GAMES.includes(game) ? (
+        // 발음 놀이는 낱말 카드가 아니라 자기 내용을 쓴다 — 별만(엔진 STARS_ONLY 가 강제)
+        <VoiceGameView key={round} game={game as 'ladder' | 'accents'} onDone={done} onQuit={quit} />
       ) : items.length < GAME_MIN[game] ? (
         <Empty text="이 놀이에 쓸 문제가 아직 모자라요. 오늘의 모험으로 더 배워 볼까요?"><Btn onClick={() => go('#/adventure')}>오늘의 모험</Btn></Empty>
       ) : (

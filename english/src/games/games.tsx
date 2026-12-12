@@ -30,8 +30,12 @@ export const GAMES: Record<GameId, { name: string; emoji: string; desc: string; 
   phonics: { name: '소리 조립', emoji: '🧩', desc: '소리 조각 이어 읽기', who: '3학년' },
   speak: { name: '말해 봐!', emoji: '🎤', desc: '듣고 따라 말하기', who: '공통' },
   battle: { name: '몬스터 배틀', emoji: '👾', desc: '정답으로 공격! 콤보!', who: '공통' },
-  story: { name: '이야기 모험', emoji: '📖', desc: '갈림길 있는 이야기', who: '6학년' }
+  story: { name: '이야기 모험', emoji: '📖', desc: '갈림길 있는 이야기', who: '6학년' },
+  ladder: { name: '발음 챌린지 계단', emoji: '🪜', desc: '🐣 소리 알부터 🐉 혀꼬임 드래곤까지 한 계단씩', who: '공통' },
+  accents: { name: '억양 세계여행', emoji: '🌍', desc: '어느 나라 영어일까? 미국말·영국말', who: '공통' }
 };
+/** 문제 은행 대신 자기 콘텐츠로 도는 발음 놀이(놀이터에서 큰 칸) */
+export const VOICE_GAMES: readonly GameId[] = ['ladder', 'accents'];
 
 /** 그 놀이에 쓸 수 있는 항목인가 */
 export const gameFilter: Record<GameId, (it: Item) => boolean> = {
@@ -44,7 +48,9 @@ export const gameFilter: Record<GameId, (it: Item) => boolean> = {
   speak: (it) => it.type !== 'letter',
   rush: () => true,
   battle: () => true,
-  story: () => false
+  story: () => false,
+  ladder: () => false,
+  accents: () => false
 };
 
 /** 첫 답은 틀렸지만 다시 찾았다 — 별 반쪽(SRS·코인은 «틀림» 그대로) */
@@ -413,7 +419,7 @@ export function SpeakGame({ items, onDone, onQuit }: GameProps) {
 }
 
 /** 내 목소리 녹음해서 들어 보기(있는 기기에서만 · 저장하지 않는다) */
-function VoiceRecorder() {
+export function VoiceRecorder() {
   const [st, setSt] = useState<'idle' | 'rec' | 'done'>('idle');
   const [url, setUrl] = useState('');
   const mr = useRef<MediaRecorder | null>(null);
@@ -512,5 +518,5 @@ export function GameView({ game, ...p }: GameProps & { game: GameId }) {
 }
 
 /** 놀이에 필요한 최소 항목 수 */
-export const GAME_MIN: Record<GameId, number> = { pop: 3, match: 3, bingo: 9, rush: 4, phonics: 3, speak: 1, battle: 3, spell: 2, train: 1, story: 0 };
-export const GAME_N: Record<GameId, number> = { pop: 6, match: 6, bingo: 16, rush: 30, phonics: 6, speak: 5, battle: 6, spell: 5, train: 8, story: 0 };
+export const GAME_MIN: Record<GameId, number> = { pop: 3, match: 3, bingo: 9, rush: 4, phonics: 3, speak: 1, battle: 3, spell: 2, train: 1, story: 0, ladder: 0, accents: 0 };
+export const GAME_N: Record<GameId, number> = { pop: 6, match: 6, bingo: 16, rush: 30, phonics: 6, speak: 5, battle: 6, spell: 5, train: 8, story: 0, ladder: 0, accents: 0 };

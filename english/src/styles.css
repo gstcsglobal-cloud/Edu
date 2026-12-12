@@ -370,3 +370,33 @@ label.toggle input { width: 26px; height: 26px; min-height: 0; }
 .family input, .parent input { min-height: 44px; font-size: 16px; }
 .parent-entry { display: block; width: 100%; text-align: left; border: none; cursor: pointer; font: inherit; }
 .parent-entry h3 { margin: 0 0 4px; }
+
+/* ===== 발음 놀이(발음 챌린지 계단 · 억양 세계여행) — 별만 ===== */
+.game-tile.big { grid-column: 1 / -1; min-height: 120px; flex-direction: row; justify-content: center; gap: 14px; background: linear-gradient(135deg, #fff7ec, #eef6ff); }
+.game-tile.big b { font-size: 19px; }
+.ladder-rungs { list-style: none; margin: 0 auto; padding: 0; display: flex; flex-direction: column-reverse; gap: 6px; max-width: 420px; width: 100%; }
+.rung { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 14px; background: #fff; border: 2px solid var(--line); transition: transform .3s, background .3s; }
+.rung-no { font-weight: 900; color: var(--muted); min-width: 26px; }
+.rung-name { flex: 1; font-weight: 800; }
+.rung-best { font-size: 13px; color: var(--muted); }
+.rung.done { background: #eafff2; border-color: var(--ok); }
+.rung.cur { background: #fff1e6; border-color: var(--primary); transform: scale(1.03); }
+.rung .climber { font-size: 24px; }
+.pair-q { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.pair-opts, .flag-opts, .word-opts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; width: 100%; max-width: 440px; margin: 0 auto; }
+.pair-opt, .flag-opt { min-height: 72px; border-radius: 18px; border: 3px solid var(--line); background: #fff; font-size: 24px; font-weight: 900; padding: 8px; }
+.flag-opt { font-size: 17px; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.flag { font-size: 30px; line-height: 1; }
+.flag.big { font-size: 64px; }
+.pair-opt.right, .flag-opt.right, .chip.right { border-color: var(--ok); background: #eafff2; animation: pulse .4s; }
+.pair-opt.wrong, .flag-opt.wrong, .chip.wrong { border-color: var(--bad); background: #fff0f0; animation: shake .35s; }
+.say-q { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.prompt-text { font-size: 26px; font-weight: 900; text-align: center; overflow-wrap: anywhere; }
+.prompt-text.twister { font-size: 21px; color: #6b3fd1; }
+.acc-meter { width: 100%; max-width: 420px; }
+.acc-bar { position: relative; height: 18px; border-radius: 9px; background: #eee; overflow: hidden; }
+.acc-fill { height: 100%; background: var(--primary); transition: width .5s; }
+.acc-fill.ok { background: var(--ok); }
+.acc-mark { position: absolute; top: 0; bottom: 0; width: 3px; background: #333; opacity: .5; }
+.facts { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.facts li { background: #fff; border-radius: 14px; padding: 10px 12px; border: 2px solid var(--line); }

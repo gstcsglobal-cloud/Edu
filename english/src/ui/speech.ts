@@ -69,12 +69,12 @@ if (typeof window !== 'undefined') {
   window.addEventListener('keydown', h, { capture: true });
 }
 
-type Part = { text: string; lang: 'en' | 'ko'; rate?: number };
+type Part = { text: string; lang: 'en' | 'ko'; rate?: number; tag?: string; voice?: SpeechSynthesisVoice };
 
 function utter(p: Part): SpeechSynthesisUtterance {
   const u = new SpeechSynthesisUtterance(p.text);
-  u.lang = p.lang === 'ko' ? 'ko-KR' : 'en-US';
-  const v = bestVoice(p.lang);
+  u.lang = p.tag ?? (p.lang === 'ko' ? 'ko-KR' : 'en-US');
+  const v = p.voice ?? bestVoice(p.lang);
   if (v) u.voice = v;
   u.rate = p.lang === 'ko' ? 1 : p.rate ?? rate;
   u.pitch = 1.05;
@@ -116,6 +116,26 @@ export function speak(text: string, opts: { lang?: 'en' | 'ko'; rate?: number; i
 /** 한국어 지시문 → 영어 순서로 이어 읽기(앞 문장이 끝나야 다음이 나온다) */
 export function speakSeq(parts: { text: string; lang: 'en' | 'ko'; rate?: number }[]) {
   play(parts);
+}
+
+/** 이 기기의 목소리 목록(언어·이름) */
+export function allVoices(): SpeechSynthesisVoice[] {
+  if (!voices.length) refresh();
+  return voices;
+}
+/** 목소리가 바뀌면(처음 불러올 때 늦게 오는 브라우저가 많다) */
+export function onVoices(f: () => void): () => void {
+  const s = synth();
+  if (!s) return () => {};
+  const h = () => { refresh(); f(); };
+  try { s.addEventListener('voiceschanged', h); } catch { return () => {}; }
+  return () => { try { s.removeEventListener('voiceschanged', h); } catch { /* */ } };
+}
+/** 정해진 목소리로 말하기(억양·다른 나라 말) — 목소리가 없으면 말하지 않는다(엉뚱한 목소리로 읽지 않게) */
+export function speakWith(text: string, voice: SpeechSynthesisVoice | undefined, opts: { rate?: number } = {}) {
+  if (!text || !voice) return false;
+  play([{ text, lang: 'en', tag: voice.lang, voice, rate: opts.rate }]);
+  return true;
 }
 
 export function stopSpeech() {

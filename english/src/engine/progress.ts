@@ -70,8 +70,12 @@ export function pickGame(learn: Learn | null, grade: number, rng: Rng): GameId {
     k === 'phonics' ? ['phonics', 'pop', 'spell'] :
     k === 'pattern' || k === 'grammar' ? ['train', 'speak'] :
     young ? ['pop', 'match', 'bingo', 'spell'] : ['match', 'spell', 'rush', 'bingo'];
-  return opts[Math.floor(rng() * opts.length)];
+  const g = opts[Math.floor(rng() * opts.length)];
+  // 가끔(약 1/8) 발음 챌린지 계단 미니판(1–3계단) — 낱말 카드가 필요 없고 별만 준다. 글자 배우는 날은 빼고
+  if (k !== 'letters' && k !== 'phonics' && rng() < LADDER_CHANCE) return 'ladder';
+  return g;
 }
+export const LADDER_CHANCE = 0.125;
 
 export const WARMUP_MAX = 20;
 

@@ -211,6 +211,12 @@ export function mergeProfile(local: Profile, remote: Profile): Profile {
   out.streak = { ...newer.streak, best: Math.max(local.streak.best, remote.streak.best) };
   out.pet = { ...newer.pet, xp: Math.max(local.pet.xp, remote.pet.xp) };
   out.placementDone = local.placementDone || remote.placementDone;
+  if (local.ladder || remote.ladder) {
+    const a = local.ladder ?? { top: 0, acc: {}, plays: 0 }, b = remote.ladder ?? { top: 0, acc: {}, plays: 0 };
+    const acc: Record<string, number> = { ...a.acc };
+    for (const [k, v] of Object.entries(b.acc)) acc[k] = Math.max(acc[k] ?? 0, v);
+    out.ladder = { top: Math.max(a.top, b.top), acc, plays: Math.max(a.plays, b.plays) };
+  }
   // 돈은 서버 장부가 정본이라 덩어리에 싣지 않는다 — 기기마다의 환율·상한은 local 그대로
   out.wonPerCoin = local.wonPerCoin; out.payoutCapWon = local.payoutCapWon;
   if (out.wonPerCoin === undefined) delete out.wonPerCoin;

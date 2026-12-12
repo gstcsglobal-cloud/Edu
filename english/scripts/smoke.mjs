@@ -98,8 +98,13 @@ try {
   log('새로 배우기 끝');
   // 놀이 — 풍선 팡팡으로 고정(검사 안정)
   if (await tid('pick-game').count()) {
-    const cur = await page.locator('.chip.big').first().innerText();
-    if (!cur.includes('풍선')) { await tid('pick-game').click(); await tid('pick-pop').click(); }
+    // 모험 속 발음 챌린지 계단 미니판(1–3계단)이 열리는지 본 뒤 풍선으로
+    const cur0 = await page.locator('.chip.big').first().innerText();
+    if (!cur0.includes('계단')) { await tid('pick-game').click(); await tid('pick-ladder').click(); }
+    await tid('ladder').waitFor();
+    const rungs = await page.locator('[data-testid^="ladder-rung-"]').count();
+    if (rungs !== 3) fail(`모험 속 발음 챌린지 계단은 3계단 미니판이어야 해요(${rungs}계단)`);
+    await tid('pick-game').click(); await tid('pick-pop').click();
   }
   /** 화면에 있는 문제 하나를 정답으로(0.4초 넘게 기다렸다가 — 빠른 답 판정을 피해서) */
   async function answerOnce() {
@@ -224,6 +229,47 @@ try {
   }
   await page.goto(`${BASE}#/play/match`);
   await pause(400);
+
+  // ── 9a. 발음 놀이 둘 — 놀이터에서 열고 끝까지 한 판씩(별만: 코인 장부가 늘지 않아야) ──
+  const kid = () => page.evaluate(() => { const s = JSON.parse(localStorage.getItem('eq.v1') || '{}'); const p = (s.profiles || []).find((x) => x.name === 'Mina'); return { ledger: (s.ledger || []).length, stars: p?.starsTotal ?? 0, ladder: p?.ladder ?? null }; });
+  const before = await kid();
+  const openFromPlayground = async (g) => {
+    await page.goto(`${BASE}#/play`);
+    await tid(`game-${g}`).click();
+  };
+  // 발음 챌린지 계단: 1계단 소리 알(정답 고르기) → 2–6계단 따라 말하기(마이크 없으면 «잘 말했어요», 있으면 «말했어요(넘어가기)») → 꼭대기
+  await openFromPlayground('ladder');
+  await tid('ladder').waitFor();
+  await noOverflow('발음 챌린지 계단');
+  for (let step = 1; step <= 6; step++) {
+    for (let k = 0; k < 6 && !(await tid('ladder-step-end').count()) && !(await tid('ladder-top').count()); k++) {
+      if (step === 1) { await page.locator('[data-testid="pair-opt"][data-correct="1"]').first().click(); await pause(1800); }
+      else { await tid('ladder-self-ok').first().click(); await pause(120); }
+    }
+    if (step === 1 && !(await tid('ladder-step-end').count())) fail('발음 챌린지 계단: 1계단을 끝내지 못했어요');
+    if (step < 6) { await tid('ladder-climb').click(); await pause(150); }
+  }
+  await tid('ladder-top').waitFor({ timeout: 5000 });
+  if (!(await tid('ladder-share').count())) fail('발음 챌린지 계단: 꼭대기에 «도전장» 버튼이 없어요');
+  if (!/혀꼬임 드래곤/.test(await tid('ladder-top').innerText())) fail('발음 챌린지 계단: 꼭대기 문구가 우리 이름이 아니에요');
+  await noOverflow('발음 챌린지 계단 꼭대기');
+  await tid('ladder-finish').click();
+  await tid('again').waitFor();
+  // 억양 세계여행: 이 기기 목소리 수에 따라 억양 듣기 → 낱말 퀴즈 → 소리 차이
+  await openFromPlayground('accents');
+  for (let k = 0; k < 12 && !(await tid('accents-finish').count()); k++) {
+    const sel = (await tid('accent-opt').count()) ? '[data-testid="accent-opt"][data-correct="1"]' : '[data-testid="word-opt"][data-correct="1"]';
+    await page.locator(sel).first().click();
+    await pause(1700);
+  }
+  await noOverflow('억양 세계여행');
+  await tid('accents-finish').click();
+  await tid('again').waitFor();
+  const after = await kid();
+  if (after.ledger !== before.ledger) fail(`발음 놀이에서 코인 장부가 바뀌었어요(${before.ledger} → ${after.ledger}) — 별만이어야 해요`);
+  if (!(after.stars > before.stars)) fail('발음 놀이: 별이 늘지 않았어요');
+  if (after.ladder?.top !== 6) fail(`발음 챌린지 계단 기록이 남지 않았어요: ${JSON.stringify(after.ladder)}`);
+  log(`발음 놀이 둘: 챌린지 계단 6계단 · 억양 세계여행 — 별 +${after.stars - before.stars}, 코인 장부 그대로`);
   await page.goto(`${BASE}#/books`);
   if (await tid('book').count()) { await tid('book').first().click(); await pause(500); }
   await page.goto(`${BASE}#/home`);

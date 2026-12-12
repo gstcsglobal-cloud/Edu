@@ -2,6 +2,7 @@
 // 코인 규칙(DESIGN §4.1): 새 항목을 처음 익힐 때만 2코인(열쇠마다 평생 한 번 · 아이 수준 아래 월드는 별만) · 너무 빠른 답이 반복된 판은 코인 없음 ·
 // 익힘 코인만 하루 상한 · 말하기 «자기 체크»는 SRS·코인에 들어가지 않음 · 기기 시계가 이상하면 코인 쉼 · 틀려도 줄지 않음.
 import type { AppState, GameId, Profile } from './types';
+import { STARS_ONLY } from './types';
 import { review } from './srs';
 import { adapt } from './adaptive';
 import { COIN, awardCoins, isTapFlagged, earnedReasonOn, earnedReasonInWeek, FAST_MS, RUSH_FAST_MS } from './wallet';
@@ -59,10 +60,12 @@ export function applyRound(s0: AppState, pid: string, r: RoundInput, now: Date):
   const week = weekKey(today);
   let p: Profile = p0;
 
+  // 발음 놀이는 «별만» — 부른 쪽이 무엇을 넘기든 SRS·코인(익힘·복습 완료)에 들어가지 않는다
+  const starsOnly = (STARS_ONLY as readonly string[]).includes(r.kind);
   // 1) SRS — 같은 항목은 그 판의 «첫 답»만 센다
   const newlyMastered: string[] = [];
   let newSeen = 0;
-  if (r.srs !== false) {
+  if (r.srs !== false && !starsOnly) {
     const srs = { ...p.srs };
     const seen = new Set<string>();
     for (const a of r.answers) {
@@ -109,14 +112,14 @@ export function applyRound(s0: AppState, pid: string, r: RoundInput, now: Date):
   const floor = Math.max(p0.startWorld, defaultStartWorld(p0.grade));
   const coined = new Set(p0.coinedKeys ?? []);
   const payable = newlyMastered.filter((k) => !coined.has(k) && (!r.worldOf || (r.worldOf(k) ?? 0) >= floor));
-  if (!coinsVoided && payable.length) {
+  if (!starsOnly && !coinsVoided && payable.length) {
     const a = awardCoins(s, pid, 'mastered', payable.length * COIN.mastered, now, `${payable.length}개`);
     s = a.state; coins += a.granted; capped = a.capped; untrusted ||= a.untrusted;
     const paid = payable.slice(0, Math.floor(a.granted / COIN.mastered));
     if (paid.length) s = updateProfile(s, pid, (x) => ({ ...x, coinedKeys: [...(x.coinedKeys ?? []), ...paid] }));
   }
   // 오늘 복습을 다 했으면(남은 복습 0) 하루 한 번 10코인 — 어느 놀이로 끝냈든
-  if (!coinsVoided) {
+  if (!starsOnly && !coinsVoided) {
     const rv = rewardReviewDone(s, pid, now, r.known);
     s = rv.state; coins += rv.granted; capped ||= rv.capped; untrusted ||= rv.untrusted;
   }

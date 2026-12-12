@@ -1,0 +1,37 @@
+{
+  "accents": [
+    { "lang": "en-US", "flag": "🇺🇸", "ko": "미국" },
+    { "lang": "en-GB", "flag": "🇬🇧", "ko": "영국" },
+    { "lang": "en-AU", "flag": "🇦🇺", "ko": "호주" },
+    { "lang": "en-IN", "flag": "🇮🇳", "ko": "인도" },
+    { "lang": "en-IE", "flag": "🇮🇪", "ko": "아일랜드" },
+    { "lang": "en-ZA", "flag": "🇿🇦", "ko": "남아프리카공화국" },
+    { "lang": "en-CA", "flag": "🇨🇦", "ko": "캐나다" }
+  ],
+  "sentences": [
+    { "id": "a-water", "en": "Can I have a glass of water, please?", "ko": "물 한 잔 주시겠어요?" },
+    { "id": "a-tomato", "en": "I put a tomato in my lunch box.", "ko": "도시락에 토마토를 넣었어요." },
+    { "id": "a-dance", "en": "Let's dance in the garden after school.", "ko": "방과 후에 정원에서 춤추자." },
+    { "id": "a-car", "en": "My car is parked near the park.", "ko": "내 차는 공원 근처에 세워져 있어요." },
+    { "id": "a-bath", "en": "I can't find my banana.", "ko": "내 바나나를 못 찾겠어요." }
+  ],
+  "words": [
+    { "id": "d-elevator", "ko": "엘리베이터", "emoji": "🛗", "us": "elevator", "uk": "lift" },
+    { "id": "d-truck", "ko": "트럭", "emoji": "🚚", "us": "truck", "uk": "lorry" },
+    { "id": "d-apartment", "ko": "아파트", "emoji": "🏢", "us": "apartment", "uk": "flat" },
+    { "id": "d-cookie", "ko": "쿠키", "emoji": "🍪", "us": "cookie", "uk": "biscuit" },
+    { "id": "d-fries", "ko": "감자튀김", "emoji": "🍟", "us": "french fries", "uk": "chips" },
+    { "id": "d-soccer", "ko": "축구", "emoji": "⚽", "us": "soccer", "uk": "football" },
+    { "id": "d-candy", "ko": "사탕", "emoji": "🍬", "us": "candy", "uk": "sweets" },
+    { "id": "d-pants", "ko": "바지", "emoji": "👖", "us": "pants", "uk": "trousers" },
+    { "id": "d-eraser", "ko": "지우개", "emoji": "🧽", "us": "eraser", "uk": "rubber" },
+    { "id": "d-vacation", "ko": "방학·휴가", "emoji": "🏖️", "us": "vacation", "uk": "holiday" }
+  ],
+  "sounds": [
+    { "id": "o-water", "word": "water", "us": "워러", "uk": "워터", "tipKo": "미국은 가운데 t 를 «ㄹ»처럼 굴려요." },
+    { "id": "o-tomato", "word": "tomato", "us": "터메이토", "uk": "터마토", "tipKo": "미국은 «메이», 영국은 «마»." },
+    { "id": "o-cant", "word": "can't", "us": "캔트", "uk": "칸트", "tipKo": "영국은 a 를 «아»처럼 길게." },
+    { "id": "o-dance", "word": "dance", "us": "댄스", "uk": "단스", "tipKo": "영국 남부는 «아»." },
+    { "id": "o-car", "word": "car", "us": "카r", "uk": "카-", "tipKo": "미국은 끝의 r 을 굴리고, 영국은 소리 내지 않아요." }
+  ]
+}

@@ -16,6 +16,7 @@ import { isNightLocked } from '../engine/report';
 import { QuizRun, type GameResult } from '../games/QuizRun';
 import { GameView, GAMES, gameFilter, GAME_MIN, GAME_N } from '../games/games';
 import { LearnCards, RoundEnd } from './parts';
+import { LadderGame } from '../games/voice';
 import type { GameId } from '../engine/types';
 import type { Answer } from '../engine/round';
 import { petEmoji } from '../engine/pet';
@@ -215,12 +216,14 @@ export function Adventure() {
           </div>
           {picking && (
             <div className="pickrow">
-              {(['pop', 'match', 'bingo', 'spell', 'phonics', 'train', 'speak', 'rush'] as GameId[]).filter((g) => g !== game).map((g) => (
+              {(['pop', 'match', 'bingo', 'spell', 'phonics', 'train', 'speak', 'rush', 'ladder'] as GameId[]).filter((g) => g !== game).map((g) => (
                 <button key={g} className="chip soft big" data-testid={`pick-${g}`} onClick={() => { setGame(g); setPicking(false); }}>{GAMES[g].emoji} {GAMES[g].name}</button>
               ))}
             </div>
           )}
-          {!picking && (gameItems.length >= GAME_MIN[game]
+          {!picking && game === 'ladder' ? (
+            <LadderGame key="ladder" mini rng={rng} onQuit={quit(game)} onDone={(r) => { record(game, r); advance('game'); }} />
+          ) : !picking && (gameItems.length >= GAME_MIN[game]
             ? <GameView key={game} game={game} items={gameItems} bank={bank} difficulty={profile.difficulty} rng={rng} onQuit={quit(game)} onDone={(r) => { record(game, r); advance('game'); }} />
             : <div className="empty">이 놀이에 쓸 문제가 모자라요. <Btn onClick={() => advance('game')}>보스로 가기</Btn></div>)}
         </>

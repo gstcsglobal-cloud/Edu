@@ -1,0 +1,299 @@
+{
+  "steps": [
+    {
+      "step": 2,
+      "items": [
+        {
+          "id": "w-rabbit",
+          "en": "rabbit",
+          "ko": "토끼",
+          "level": 1
+        },
+        {
+          "id": "w-lemon",
+          "en": "lemon",
+          "ko": "레몬",
+          "level": 1
+        },
+        {
+          "id": "w-fish",
+          "en": "fish",
+          "ko": "물고기",
+          "level": 1
+        },
+        {
+          "id": "w-very",
+          "en": "very",
+          "ko": "아주",
+          "level": 1
+        },
+        {
+          "id": "w-three",
+          "en": "three",
+          "ko": "셋",
+          "level": 1
+        },
+        {
+          "id": "w-zebra",
+          "en": "zebra",
+          "ko": "얼룩말",
+          "level": 1
+        },
+        {
+          "id": "w-library",
+          "en": "library",
+          "ko": "도서관",
+          "level": 2
+        },
+        {
+          "id": "w-favorite",
+          "en": "favorite",
+          "ko": "가장 좋아하는",
+          "level": 2
+        },
+        {
+          "id": "w-thirsty",
+          "en": "thirsty",
+          "ko": "목마른",
+          "level": 2
+        },
+        {
+          "id": "w-vegetable",
+          "en": "vegetable",
+          "ko": "채소",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "items": [
+        {
+          "id": "p-red-lion",
+          "en": "red lion",
+          "ko": "빨간 사자",
+          "level": 1
+        },
+        {
+          "id": "p-fresh-fish",
+          "en": "fresh fish",
+          "ko": "싱싱한 물고기",
+          "level": 1
+        },
+        {
+          "id": "p-very-big",
+          "en": "very big",
+          "ko": "아주 큰",
+          "level": 1
+        },
+        {
+          "id": "p-thank-you",
+          "en": "thank you",
+          "ko": "고마워요",
+          "level": 1
+        },
+        {
+          "id": "p-blue-balloon",
+          "en": "blue balloon",
+          "ko": "파란 풍선",
+          "level": 1
+        },
+        {
+          "id": "p-free-throw",
+          "en": "free throw",
+          "ko": "자유투",
+          "level": 2
+        },
+        {
+          "id": "p-rolling-rock",
+          "en": "rolling rock",
+          "ko": "굴러가는 바위",
+          "level": 2
+        },
+        {
+          "id": "p-thirty-three",
+          "en": "thirty three",
+          "ko": "서른셋",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "items": [
+        {
+          "id": "s-red-apple",
+          "en": "I like red apples.",
+          "ko": "나는 빨간 사과가 좋아요.",
+          "level": 1
+        },
+        {
+          "id": "s-frog",
+          "en": "The frog can jump far.",
+          "ko": "개구리는 멀리 뛸 수 있어요.",
+          "level": 1
+        },
+        {
+          "id": "s-thumb",
+          "en": "This is my thumb.",
+          "ko": "이건 내 엄지예요.",
+          "level": 1
+        },
+        {
+          "id": "s-zoo",
+          "en": "We love the zoo.",
+          "ko": "우리는 동물원이 좋아요.",
+          "level": 1
+        },
+        {
+          "id": "s-library",
+          "en": "Let's read a book in the library.",
+          "ko": "도서관에서 책을 읽자.",
+          "level": 2
+        },
+        {
+          "id": "s-vegetables",
+          "en": "Vegetables are very good for you.",
+          "ko": "채소는 몸에 아주 좋아요.",
+          "level": 2
+        },
+        {
+          "id": "s-thursday",
+          "en": "I think it rains on Thursday.",
+          "ko": "목요일에 비가 올 것 같아요.",
+          "level": 2
+        },
+        {
+          "id": "f-ball",
+          "en": "Roll the blue ball to me.",
+          "ko": "파란 공을 나한테 굴려 줘.",
+          "level": 1
+        },
+        {
+          "id": "f-five",
+          "en": "Five fish swim fast.",
+          "ko": "물고기 다섯 마리가 빨리 헤엄쳐요.",
+          "level": 1
+        },
+        {
+          "id": "f-leaves",
+          "en": "Little leaves fall really slowly.",
+          "ko": "작은 잎들이 정말 천천히 떨어져요.",
+          "level": 1
+        },
+        {
+          "id": "f-violin",
+          "en": "Bella plays the violin very well every Friday.",
+          "ko": "벨라는 금요일마다 바이올린을 아주 잘 켜요.",
+          "level": 2
+        },
+        {
+          "id": "f-weather",
+          "en": "The weather is warmer than yesterday.",
+          "ko": "날씨가 어제보다 더 따뜻해요.",
+          "level": 2
+        },
+        {
+          "id": "f-rocket",
+          "en": "Our rocket flies over the rainbow.",
+          "ko": "우리 로켓은 무지개 위로 날아가요.",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "items": [
+        {
+          "id": "t-toy-boat",
+          "en": "Toy boat, toy boat, toy boat.",
+          "ko": "장난감 배, 장난감 배, 장난감 배.",
+          "level": 1,
+          "twister": true
+        },
+        {
+          "id": "t-red-lorry",
+          "en": "Red lorry, yellow lorry.",
+          "ko": "빨간 트럭, 노란 트럭(영국말 lorry = 트럭).",
+          "level": 1,
+          "twister": true
+        },
+        {
+          "id": "t-fresh-fried",
+          "en": "Fresh fried fish.",
+          "ko": "갓 튀긴 싱싱한 물고기.",
+          "level": 1,
+          "twister": true
+        },
+        {
+          "id": "t-seashells",
+          "en": "She sells seashells by the seashore.",
+          "ko": "그녀는 바닷가에서 조개껍데기를 팔아요.",
+          "level": 2,
+          "twister": true
+        },
+        {
+          "id": "t-free-throws",
+          "en": "Three free throws.",
+          "ko": "자유투 세 번.",
+          "level": 1,
+          "twister": true
+        },
+        {
+          "id": "t-woodchuck",
+          "en": "How much wood would a woodchuck chuck?",
+          "ko": "우드척(다람쥐 친구)은 나무를 얼마나 던질까?",
+          "level": 2,
+          "twister": true
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "items": [
+        {
+          "id": "x-red-lorry",
+          "en": "Red lorry, yellow lorry, red lorry, yellow lorry.",
+          "ko": "빨간 트럭, 노란 트럭 — 두 번 빨리!",
+          "level": 1,
+          "twister": true
+        },
+        {
+          "id": "x-toy-boat",
+          "en": "Toy boat, toy boat, toy boat, toy boat, toy boat.",
+          "ko": "장난감 배 — 다섯 번 빨리!",
+          "level": 1,
+          "twister": true
+        },
+        {
+          "id": "x-fresh-fried",
+          "en": "Fresh fried fish, fresh fried fish.",
+          "ko": "갓 튀긴 물고기 — 두 번 빨리!",
+          "level": 1,
+          "twister": true
+        },
+        {
+          "id": "x-peter",
+          "en": "Peter Piper picked a peck of pickled peppers.",
+          "ko": "피터 파이퍼는 절인 고추 한 바구니를 땄어요.",
+          "level": 2,
+          "twister": true
+        },
+        {
+          "id": "x-woodchuck",
+          "en": "How much wood would a woodchuck chuck if a woodchuck could chuck wood?",
+          "ko": "우드척이 나무를 던질 수 있다면 얼마나 던질까?",
+          "level": 2,
+          "twister": true
+        },
+        {
+          "id": "x-seashells",
+          "en": "She sells seashells by the seashore, the shells she sells are seashells.",
+          "ko": "그녀가 파는 조개껍데기는 바닷가 조개껍데기예요.",
+          "level": 2,
+          "twister": true
+        }
+      ]
+    }
+  ]
+}

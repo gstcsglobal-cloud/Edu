@@ -62,6 +62,11 @@ export function fillProfile(raw: Record<string, unknown>): Profile {
   if (!isObj(raw.storyLast)) delete p.storyLast;
   if (Array.isArray(raw.bossDex)) p.bossDex = [...new Set(raw.bossDex.filter(isStr))]; else delete p.bossDex;
   if (!isStr(raw.chestDay)) delete p.chestDay;
+  if (isObj(raw.ladder)) {
+    const acc: Record<string, number> = {};
+    if (isObj(raw.ladder.acc)) for (const [k, v] of Object.entries(raw.ladder.acc)) if (/^[1-6]$/.test(k)) acc[k] = clampInt(v, 0, 100, 0);
+    p.ladder = { top: clampInt(raw.ladder.top, 0, 6, 0), acc, plays: clampInt(raw.ladder.plays, 0, 1_000_000, 0) };
+  } else delete p.ladder;
   // 만든 날이 없으면(옛 자료) 비워 두고 화면은 «모름» — 1970년으로 보이지 않게
   if (!isStr(raw.createdAt) || !raw.createdAt) p.createdAt = '';
   for (const k of ['wonPerCoin', 'payoutCapWon'] as const) {

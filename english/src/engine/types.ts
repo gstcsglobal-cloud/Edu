@@ -2,8 +2,10 @@
 
 export const STATE_VERSION = 2; // v2: 장부 해시 사슬 · 시계 기준 · 익힘 코인 열쇠 · 아이별 상한 · PIN 보호(PBKDF2)
 
-export type GameId = 'pop' | 'match' | 'spell' | 'train' | 'bingo' | 'rush' | 'phonics' | 'speak' | 'battle' | 'story';
-export const GAME_IDS: GameId[] = ['pop', 'match', 'spell', 'train', 'bingo', 'rush', 'phonics', 'speak', 'battle', 'story'];
+export type GameId = 'pop' | 'match' | 'spell' | 'train' | 'bingo' | 'rush' | 'phonics' | 'speak' | 'battle' | 'story' | 'ladder' | 'accents';
+export const GAME_IDS: GameId[] = ['pop', 'match', 'spell', 'train', 'bingo', 'rush', 'phonics', 'speak', 'battle', 'story', 'ladder', 'accents'];
+/** 발음 놀이 — 별만(말소리는 확인할 수 없어 코인·SRS 익힘에 들어가지 않는다) */
+export const STARS_ONLY: readonly GameId[] = ['ladder', 'accents'];
 
 export type SrsCard = {
   box: 1 | 2 | 3 | 4 | 5;
@@ -78,6 +80,8 @@ export type Profile = {
   bossDex?: string[];
   /** 깜짝 상자를 연 날 */
   chestDay?: string;
+  /** 발음 챌린지 계단 — 오른 가장 높은 계단(0–6) · 계단별 최고 정확도(%) · 도전 횟수 */
+  ladder?: { top: number; acc: Record<string, number>; plays: number };
 };
 
 /** audit = 코인 0 인 기록 줄(PIN 설정·시계 재설정·백업 가져옴) */
