@@ -1,0 +1,25 @@
+/* PID 제어 시뮬레이터 — 공용 클래스(.sim-*, .conv-box, .chip-btn, .seg)를 쓰고 모자란 것만 여기. 접두어 pid- */
+.pid { display: grid; gap: 12px; width: 100%; min-width: 0; }
+.pid-lead, .pid-note { margin: 0; }
+.pid-presets { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.pid-preset, .pid-rule { min-width: 0; }
+.pid-preset.on, .pid-rule.on { border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+.pid-rules { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.pid-seg .seg-btn { padding: 0 4px; }
+.pid-charts { display: grid; }
+.pid-svg { cursor: default; }
+.pid-legend { column-gap: 12px; }
+.pid-legend svg { flex: 0 0 auto; }
+.pid-sw-band { background: #eef3fe; border-color: #bfd0f7; }
+.pid-read { grid-template-columns: 1fr 1fr; }
+.pid-read div { min-width: 0; }
+.pid-dd-sub { display: block; font-size: 0.75rem; color: var(--muted); font-weight: 600; }
+.pid-slider { display: grid; gap: 2px; min-width: 0; }
+.pid-slider-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 0.9rem; font-weight: 700; }
+.pid-slider-head .num { font-variant-numeric: tabular-nums; font-size: 1.05rem; white-space: nowrap; }
+.pid-slider-head small { font-weight: 600; color: var(--muted); }
+.pid-slider input[type="range"] { width: 100%; min-height: 36px; accent-color: var(--accent); margin: 0; }
+.pid-tasks { display: grid; gap: 6px; }
+.pid-h { font-size: 1.05rem; }
+.pid-task-list { display: grid; gap: 6px; line-height: 1.5; }
+.pid .step-lines li { overflow-wrap: anywhere; }

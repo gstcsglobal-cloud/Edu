@@ -1,0 +1,21 @@
+/* 펌프·팬 곡선 시뮬레이터 전용 */
+.pc { display: grid; gap: 12px; min-width: 0; }
+.pc-svg { width: 100%; height: auto; display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; touch-action: pan-y; }
+.pc-svg text { font-family: inherit; }
+.pc-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 0; font-size: 0.8rem; color: var(--muted); }
+.pc-legend span { display: inline-flex; align-items: center; gap: 4px; }
+.pc-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.pc-row2 .conv-unit { min-width: 0; }
+.pc-cmp { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.pc-cmp > div { border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; background: var(--panel); display: grid; gap: 2px; }
+.pc-cmp h3 { margin: 0; font-size: 0.85rem; }
+.pc-cmp .big { font-size: 1.25rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.pc-cmp .big small { font-size: 0.8rem; font-weight: 600; color: var(--muted); }
+.pc-save { border: 2px solid var(--ok); border-radius: 12px; padding: 10px 12px; background: var(--ok-bg); font-weight: 700; text-align: center; }
+.pc-save b { font-size: 1.3rem; color: var(--ok); font-variant-numeric: tabular-nums; }
+.pc-presets { display: flex; flex-wrap: wrap; gap: 6px; }
+.pc-presets .chip-btn { flex: 1 1 140px; }
+.pc-verdict-ok { border-color: var(--ok) !important; }
+.pc-verdict-thin { border-color: #d97706 !important; }
+.pc-verdict-short { border-color: var(--bad) !important; }
+.pc-sec-title { margin: 6px 2px 0; font-size: 1.05rem; }

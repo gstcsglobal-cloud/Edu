@@ -1,0 +1,20 @@
+/* 4–20 mA 환산기 전용 — 공용 클래스(.conv-box·.seg·.calc-out…) 위에 모자라는 것만 */
+.ma { min-width: 0; }
+.ma-presets { grid-template-columns: 1fr 1fr; }
+.ma-raw-presets { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.ma-raw-presets .chip-btn { align-items: center; padding: 6px 4px; }
+.ma-raw-presets .chip-btn.on, .ma-presets .chip-btn:focus-visible { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.ma .ma-text { text-align: left; }
+.ma-hero .hero-num { font-size: 1.9rem; color: var(--text); }
+.ma-hero.ma-tone-warn { border-color: #d97706; }
+.ma-small { font-size: 0.95rem; }
+.ma-zone { margin: 0; }
+.ma-formula { margin: 0; padding: 8px 10px; background: var(--panel-2); border-radius: 10px; overflow-wrap: anywhere; }
+.ma-bar { margin: 0; }
+.ma-bar svg { width: 100%; height: auto; display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.ma-bar text { font-family: inherit; }
+.ma-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; font-variant-numeric: tabular-nums; }
+.ma-table caption { text-align: left; padding-bottom: 4px; }
+.ma-table th, .ma-table td { border-bottom: 1px solid var(--line); padding: 6px 4px; text-align: right; }
+.ma-table th:first-child, .ma-table td:first-child { text-align: left; }
+.ma-table thead th { font-size: 0.8rem; color: var(--muted); }

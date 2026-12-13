@@ -1,0 +1,15 @@
+/* 단위 변환기 전용 — 공용 클래스(.conv-box·.seg·.calc-out·.step-lines…) 위에 모자라는 것만 */
+.un { min-width: 0; }
+.un-cats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.un-cat { min-height: 44px; padding: 4px 2px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); font: inherit; font-size: 0.86rem; font-weight: 700; cursor: pointer; touch-action: manipulation; line-height: 1.2; }
+.un-cat.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.un-pair { display: grid; gap: 8px; min-width: 0; }
+.un-swap { justify-self: center; min-height: 44px; padding: 0 18px; }
+.un .un-text { text-align: left; }
+.un-hero .hero-num { font-size: 1.8rem; color: var(--text); overflow-wrap: anywhere; }
+.un-ladder { display: grid; gap: 4px; min-width: 0; }
+.un-ladder .step-lines li { overflow-wrap: anywhere; }
+.un-all { grid-template-columns: 1fr 1fr; }
+.un-all dd { font-size: 0.98rem; overflow-wrap: anywhere; }
+.un-all .un-hit { border-color: var(--accent); background: var(--accent-soft); }
+.un .conv-select { min-width: 0; }

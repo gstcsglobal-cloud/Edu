@@ -1,0 +1,21 @@
+/* 끼워맞춤 계산기 전용 — 공용 클래스(.conv-box·.seg·.calc-out…) 위에 모자라는 것만 */
+.fit { display: grid; gap: 12px; min-width: 0; }
+.fit-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.fit-quick { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 6px; }
+.fit-quick .chip-btn { align-items: center; text-align: center; padding: 6px 4px; }
+.fit-quick .chip-btn.on { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.fit-quick small { font-weight: 600; color: var(--muted); font-size: 0.75rem; }
+.fit-hero .hero-num { font-size: 1.7rem; color: var(--text); }
+.fit-hero.tone-clear { border-color: var(--ok); }
+.fit-hero.tone-trans { border-color: #d97706; }
+.fit-hero.tone-int { border-color: var(--bad); }
+.fit-svg { width: 100%; height: auto; display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.fit-svg text { font-family: inherit; }
+.fit-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+.fit-table th, .fit-table td { border-bottom: 1px solid var(--line); padding: 6px 4px; text-align: right; }
+.fit-table th:first-child, .fit-table td:first-child { text-align: left; }
+.fit-table thead th { font-size: 0.78rem; color: var(--muted); }
+.fit-stack-row { display: grid; grid-template-columns: 1.4em 1fr 1fr 44px; gap: 6px; align-items: end; }
+.fit-stack-row .n { font-weight: 800; color: var(--muted); padding-bottom: 12px; }
+.fit-x { min-height: 44px; min-width: 44px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel-2); color: var(--text); font: inherit; font-weight: 700; cursor: pointer; }
+.fit-links { display: grid; gap: 6px; }
