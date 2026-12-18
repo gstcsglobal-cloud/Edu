@@ -964,6 +964,11 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
  ],
  "L25": [
   {
+   "href": "#/tool/safelab/flam",
+   "name": "안전 실험실",
+   "tab": "연소 범위"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
@@ -1047,6 +1052,11 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
   }
  ],
  "L35": [
+  {
+   "href": "#/tool/safelab/rca",
+   "name": "안전 실험실",
+   "tab": "5 Why·피시본"
+  },
   {
    "href": "#/tool/cases",
    "name": "고장 분기 시뮬레이터"
@@ -1418,7 +1428,50 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
+ "MN01": [
+  {
+   "href": "#/tool/mntlab/sort",
+   "name": "보전 실험실",
+   "tab": "방식 분류"
+  }
+ ],
+ "MN02": [
+  {
+   "href": "#/tool/mntlab/rel",
+   "name": "보전 실험실",
+   "tab": "신뢰성 지표"
+  }
+ ],
+ "MN03": [
+  {
+   "href": "#/tool/mntlab/weibull",
+   "name": "보전 실험실",
+   "tab": "와이블"
+  },
+  {
+   "href": "#/tool/mntlab/interval",
+   "name": "보전 실험실",
+   "tab": "교체 주기"
+  }
+ ],
+ "MN04": [
+  {
+   "href": "#/tool/mntlab/fmea",
+   "name": "보전 실험실",
+   "tab": "FMEA"
+  }
+ ],
  "MN05": [
+  {
+   "href": "#/tool/mntlab/spectrum",
+   "name": "보전 실험실",
+   "tab": "스펙트럼 퀴즈"
+  },
+  {
+   "href": "#/tool/mntlab/order",
+   "name": "보전 실험실",
+   "tab": "순서 맞추기"
+  },
   {
    "href": "#/tool/cases",
    "name": "고장 분기 시뮬레이터"
@@ -1430,6 +1483,16 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
  ],
  "MN07": [
   {
+   "href": "#/tool/mntlab/thermal",
+   "name": "보전 실험실",
+   "tab": "열화상 퀴즈"
+  },
+  {
+   "href": "#/tool/mntlab/order",
+   "name": "보전 실험실",
+   "tab": "순서 맞추기"
+  },
+  {
    "href": "#/tool/waves",
    "name": "파형 실험실"
   }
@@ -1439,6 +1502,11 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "href": "#/tool/mechlab/align",
    "name": "기계 계산기",
    "tab": "축 정렬"
+  },
+  {
+   "href": "#/tool/mntlab/order",
+   "name": "보전 실험실",
+   "tab": "순서 맞추기"
   },
   {
    "href": "#/tool/cases",
@@ -1456,11 +1524,47 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "tab": "pH 교정"
   },
   {
+   "href": "#/tool/mntlab/order",
+   "name": "보전 실험실",
+   "tab": "순서 맞추기"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
+ "MN10": [
+  {
+   "href": "#/tool/mntlab/interval",
+   "name": "보전 실험실",
+   "tab": "교체 주기"
+  }
+ ],
+ "MN11": [
+  {
+   "href": "#/tool/mntlab/rop",
+   "name": "보전 실험실",
+   "tab": "재주문점"
+  }
+ ],
+ "MN12": [
+  {
+   "href": "#/tool/mntlab/rel",
+   "name": "보전 실험실",
+   "tab": "신뢰성 지표"
+  },
+  {
+   "href": "#/tool/mntlab/pareto",
+   "name": "보전 실험실",
+   "tab": "파레토"
+  }
+ ],
  "MN13": [
+  {
+   "href": "#/tool/mntlab/order",
+   "name": "보전 실험실",
+   "tab": "순서 맞추기"
+  },
   {
    "href": "#/tool/cases",
    "name": "고장 분기 시뮬레이터"
@@ -1472,10 +1576,93 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "name": "고장 분기 시뮬레이터"
   }
  ],
+ "MT01": [
+  {
+   "href": "#/tool/matllab/fec",
+   "name": "재료 실험실",
+   "tab": "Fe–C 상태도"
+  }
+ ],
+ "MT02": [
+  {
+   "href": "#/tool/matllab/symbol",
+   "name": "재료 실험실",
+   "tab": "재질 기호"
+  }
+ ],
+ "MT03": [
+  {
+   "href": "#/tool/matllab/fec",
+   "name": "재료 실험실",
+   "tab": "Fe–C 상태도"
+  }
+ ],
+ "MT04": [
+  {
+   "href": "#/tool/matllab/fec",
+   "name": "재료 실험실",
+   "tab": "Fe–C 상태도"
+  }
+ ],
+ "MT05": [
+  {
+   "href": "#/tool/matllab/symbol",
+   "name": "재료 실험실",
+   "tab": "재질 기호"
+  }
+ ],
+ "MT06": [
+  {
+   "href": "#/tool/matllab/pren",
+   "name": "재료 실험실",
+   "tab": "PREN·농축"
+  },
+  {
+   "href": "#/tool/matllab/forms",
+   "name": "재료 실험실",
+   "tab": "부식 형태"
+  }
+ ],
+ "MT07": [
+  {
+   "href": "#/tool/matllab/select",
+   "name": "재료 실험실",
+   "tab": "재질 고르기"
+  },
+  {
+   "href": "#/tool/matllab/compare",
+   "name": "재료 실험실",
+   "tab": "재질 변경"
+  }
+ ],
+ "MT08": [
+  {
+   "href": "#/tool/matllab/derate",
+   "name": "재료 실험실",
+   "tab": "허용 압력"
+  }
+ ],
  "MT09": [
+  {
+   "href": "#/tool/matllab/select",
+   "name": "재료 실험실",
+   "tab": "재질 고르기"
+  },
+  {
+   "href": "#/tool/matllab/derate",
+   "name": "재료 실험실",
+   "tab": "허용 압력"
+  },
   {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "MT10": [
+  {
+   "href": "#/tool/matllab/elast",
+   "name": "재료 실험실",
+   "tab": "고무·O링"
   }
  ],
  "MT11": [
@@ -1484,7 +1671,36 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
+ "MT12": [
+  {
+   "href": "#/tool/matllab/galv",
+   "name": "재료 실험실",
+   "tab": "갈바닉 쌍"
+  },
+  {
+   "href": "#/tool/matllab/life",
+   "name": "재료 실험실",
+   "tab": "잔여 수명"
+  }
+ ],
+ "MT13": [
+  {
+   "href": "#/tool/matllab/forms",
+   "name": "재료 실험실",
+   "tab": "부식 형태"
+  },
+  {
+   "href": "#/tool/matllab/life",
+   "name": "재료 실험실",
+   "tab": "잔여 수명"
+  }
+ ],
  "MT14": [
+  {
+   "href": "#/tool/matllab/pren",
+   "name": "재료 실험실",
+   "tab": "PREN·농축"
+  },
   {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
@@ -1492,11 +1708,33 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
  ],
  "MT15": [
   {
+   "href": "#/tool/matllab/life",
+   "name": "재료 실험실",
+   "tab": "잔여 수명"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
+ "MT16": [
+  {
+   "href": "#/tool/matllab/select",
+   "name": "재료 실험실",
+   "tab": "재질 고르기"
+  },
+  {
+   "href": "#/tool/matllab/compare",
+   "name": "재료 실험실",
+   "tab": "재질 변경"
+  }
+ ],
  "SE01": [
+  {
+   "href": "#/tool/semilab/flow",
+   "name": "공정·배기 실험실",
+   "tab": "공정 지도"
+  },
   {
    "href": "#/tool/dilution",
    "name": "희석·혼합 계산기"
@@ -1506,7 +1744,19 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
+ "SE02": [
+  {
+   "href": "#/tool/semilab/gas",
+   "name": "공정·배기 실험실",
+   "tab": "가스 카드"
+  }
+ ],
  "SE03": [
+  {
+   "href": "#/tool/semilab/powder",
+   "name": "공정·배기 실험실",
+   "tab": "파우더·산"
+  },
   {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
@@ -1514,17 +1764,66 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
  ],
  "SE04": [
   {
+   "href": "#/tool/semilab/gas",
+   "name": "공정·배기 실험실",
+   "tab": "가스 카드"
+  },
+  {
+   "href": "#/tool/semilab/powder",
+   "name": "공정·배기 실험실",
+   "tab": "파우더·산"
+  },
+  {
+   "href": "#/tool/semilab/co2",
+   "name": "공정·배기 실험실",
+   "tab": "CO2 환산"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
  "SE05": [
   {
+   "href": "#/tool/semilab/gas",
+   "name": "공정·배기 실험실",
+   "tab": "가스 카드"
+  },
+  {
+   "href": "#/tool/semilab/powder",
+   "name": "공정·배기 실험실",
+   "tab": "파우더·산"
+  },
+  {
    "href": "#/tool/dilution",
    "name": "희석·혼합 계산기"
   }
  ],
+ "SE06": [
+  {
+   "href": "#/tool/semilab/clean",
+   "name": "공정·배기 실험실",
+   "tab": "세정 HF 곡선"
+  },
+  {
+   "href": "#/tool/semilab/co2",
+   "name": "공정·배기 실험실",
+   "tab": "CO2 환산"
+  }
+ ],
+ "SE07": [
+  {
+   "href": "#/tool/semilab/select",
+   "name": "공정·배기 실험실",
+   "tab": "방식 선택"
+  }
+ ],
  "SE08": [
+  {
+   "href": "#/tool/semilab/section",
+   "name": "공정·배기 실험실",
+   "tab": "스크러버 단면"
+  },
   {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
@@ -1532,11 +1831,21 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
  ],
  "SE09": [
   {
+   "href": "#/tool/semilab/dre",
+   "name": "공정·배기 실험실",
+   "tab": "DRE"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
  "SE10": [
+  {
+   "href": "#/tool/semilab/trend",
+   "name": "공정·배기 실험실",
+   "tab": "압력 추세"
+  },
   {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
@@ -1544,17 +1853,37 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
  ],
  "SE11": [
   {
+   "href": "#/tool/semilab/powder",
+   "name": "공정·배기 실험실",
+   "tab": "파우더·산"
+  },
+  {
+   "href": "#/tool/semilab/trade",
+   "name": "공정·배기 실험실",
+   "tab": "상충 지도"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
  "SE12": [
   {
+   "href": "#/tool/semilab/absorb",
+   "name": "공정·배기 실험실",
+   "tab": "흡수탑"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
  "SE13": [
+  {
+   "href": "#/tool/semilab/titr",
+   "name": "공정·배기 실험실",
+   "tab": "적정 곡선"
+  },
   {
    "href": "#/tool/cases",
    "name": "고장 분기 시뮬레이터"
@@ -1570,17 +1899,32 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
  ],
  "SE14": [
   {
+   "href": "#/tool/semilab/caf2",
+   "name": "공정·배기 실험실",
+   "tab": "CaF2 침전"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
  "SE15": [
   {
+   "href": "#/tool/semilab/sludge",
+   "name": "공정·배기 실험실",
+   "tab": "함수율·부피"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
  "SE16": [
+  {
+   "href": "#/tool/semilab/caf2",
+   "name": "공정·배기 실험실",
+   "tab": "CaF2 침전"
+  },
   {
    "href": "#/tool/dilution",
    "name": "희석·혼합 계산기"
@@ -1598,17 +1942,51 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
  ],
  "SE18": [
   {
+   "href": "#/tool/semilab/co2",
+   "name": "공정·배기 실험실",
+   "tab": "CO2 환산"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
+ "SE20": [
+  {
+   "href": "#/tool/semilab/trend",
+   "name": "공정·배기 실험실",
+   "tab": "압력 추세"
+  }
+ ],
+ "SF01": [
+  {
+   "href": "#/tool/safelab/risk",
+   "name": "안전 실험실",
+   "tab": "위험성 평가"
+  }
+ ],
  "SF03": [
+  {
+   "href": "#/tool/safelab/ppe",
+   "name": "안전 실험실",
+   "tab": "보호구 게임"
+  },
   {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
  "SF04": [
+  {
+   "href": "#/tool/safelab/loto",
+   "name": "안전 실험실",
+   "tab": "LOTO 지점"
+  },
+  {
+   "href": "#/tool/safelab/order",
+   "name": "안전 실험실",
+   "tab": "순서 카드"
+  },
   {
    "href": "#/tool/cases",
    "name": "고장 분기 시뮬레이터"
@@ -1618,7 +1996,19 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
+ "SF05": [
+  {
+   "href": "#/tool/safelab/order",
+   "name": "안전 실험실",
+   "tab": "순서 카드"
+  }
+ ],
  "SF06": [
+  {
+   "href": "#/tool/safelab/flam",
+   "name": "안전 실험실",
+   "tab": "연소 범위"
+  },
   {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
@@ -1626,11 +2016,21 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
  ],
  "SF07": [
   {
+   "href": "#/tool/safelab/aid",
+   "name": "안전 실험실",
+   "tab": "응급 카드"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
  "SF08": [
+  {
+   "href": "#/tool/safelab/aid",
+   "name": "안전 실험실",
+   "tab": "응급 카드"
+  },
   {
    "href": "#/tool/cases",
    "name": "고장 분기 시뮬레이터"
@@ -1638,11 +2038,41 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
  ],
  "SF10": [
   {
+   "href": "#/tool/safelab/risk",
+   "name": "안전 실험실",
+   "tab": "위험성 평가"
+  },
+  {
+   "href": "#/tool/safelab/hazop",
+   "name": "안전 실험실",
+   "tab": "HAZOP 표"
+  },
+  {
+   "href": "#/tool/safelab/fta",
+   "name": "안전 실험실",
+   "tab": "FTA 게이트"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
  "SF11": [
+  {
+   "href": "#/tool/safelab/order",
+   "name": "안전 실험실",
+   "tab": "순서 카드"
+  },
+  {
+   "href": "#/tool/safelab/fta",
+   "name": "안전 실험실",
+   "tab": "FTA 게이트"
+  },
+  {
+   "href": "#/tool/safelab/permit",
+   "name": "안전 실험실",
+   "tab": "허가서"
+  },
   {
    "href": "#/tool/cases",
    "name": "고장 분기 시뮬레이터"
@@ -1654,14 +2084,55 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
  ],
  "SF12": [
   {
+   "href": "#/tool/safelab/loto",
+   "name": "안전 실험실",
+   "tab": "LOTO 지점"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
+ "SF13": [
+  {
+   "href": "#/tool/safelab/permit",
+   "name": "안전 실험실",
+   "tab": "허가서"
+  }
+ ],
  "SF14": [
+  {
+   "href": "#/tool/safelab/order",
+   "name": "안전 실험실",
+   "tab": "순서 카드"
+  },
+  {
+   "href": "#/tool/safelab/aid",
+   "name": "안전 실험실",
+   "tab": "응급 카드"
+  },
   {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SF15": [
+  {
+   "href": "#/tool/safelab/order",
+   "name": "안전 실험실",
+   "tab": "순서 카드"
+  },
+  {
+   "href": "#/tool/safelab/rca",
+   "name": "안전 실험실",
+   "tab": "5 Why·피시본"
+  }
+ ],
+ "SF16": [
+  {
+   "href": "#/tool/safelab/order",
+   "name": "안전 실험실",
+   "tab": "순서 카드"
   }
  ],
  "TH01": [

@@ -1,0 +1,114 @@
+/* 공정·배기 실험실 전용 — 공용 클래스(.conv-box·.seg·.calc-out·.step-lines…) 위에 모자라는 것만 */
+.sl { min-width: 0; }
+.sl-tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+.sl-tab { min-height: 44px; padding: 4px 2px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); font: inherit; font-size: 0.78rem; font-weight: 700; line-height: 1.15; cursor: pointer; touch-action: manipulation; word-break: keep-all; }
+.sl-tab.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.sl-panel { display: grid; gap: 18px; min-width: 0; }
+.sl-sec { display: grid; gap: 10px; min-width: 0; }
+.sl-h { margin: 0; font-size: 1.02rem; line-height: 1.35; }
+.sl-presets { grid-template-columns: 1fr 1fr; }
+.sl-presets .chip-btn { min-width: 0; overflow-wrap: anywhere; }
+.sl-seg .seg-btn { font-size: 0.85rem; line-height: 1.2; padding: 4px 6px; min-width: 0; }
+.sl .conv-row2 > * { min-width: 0; }
+.sl-row3 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.sl-row3 > *, .sl-row3 .conv-unit { min-width: 0; }
+.sl-hero .hero-num { font-size: 1.8rem; color: var(--text); overflow-wrap: anywhere; }
+.sl-out dd { overflow-wrap: anywhere; }
+.sl-formula { margin: 0; padding: 8px 10px; background: var(--panel-2); border-radius: 10px; overflow-wrap: anywhere; }
+.sl-steps li { overflow-wrap: anywhere; }
+.sl-slider { display: grid; gap: 2px; }
+.sl-slider input[type="range"] { width: 100%; min-height: 36px; accent-color: var(--accent); }
+.sl-fig { margin: 0; display: grid; gap: 4px; }
+.sl-fig svg { width: 100%; height: auto; display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.sl-fig text { font-family: inherit; }
+.sl-fig figcaption { font-size: 0.8rem; color: var(--muted); }
+.sl-drag { touch-action: none; cursor: crosshair; user-select: none; -webkit-user-select: none; }
+.sl-card { border: 1px solid var(--line); border-radius: 12px; padding: 8px; display: grid; gap: 6px; background: var(--panel); }
+.sl-card-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+.sl-card-head b { font-size: 0.92rem; }
+.sl-del { min-height: 44px; padding: 0 12px; }
+.sl-add { min-height: 44px; }
+.sl-segs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; }
+.sl-segbtn { min-height: 48px; border-radius: 10px; border: 2px solid var(--line); background: var(--panel); color: var(--text); font: inherit; font-size: 0.8rem; font-weight: 700; line-height: 1.15; cursor: pointer; padding: 2px; }
+.sl-segbtn.on { border-color: #c2410c; background: #fff4ed; color: #9a3412; }
+.sl-segbtn.off { border-style: dashed; color: var(--muted); }
+.sl-see { display: grid; gap: 6px; }
+.sl-see-link { display: block; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; background: var(--panel); min-height: 44px; }
+.sl-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; font-variant-numeric: tabular-nums; }
+.sl-table caption { text-align: left; padding-bottom: 4px; font-size: 0.85rem; }
+.sl-table th, .sl-table td { border-bottom: 1px solid var(--line); padding: 5px 2px; text-align: right; }
+.sl-table th:first-child, .sl-table td:first-child { text-align: left; }
+.sl-table thead th { font-size: 0.75rem; color: var(--muted); }
+.sl-ok { color: var(--ok); font-weight: 700; }
+.sl-bad { color: var(--bad); font-weight: 700; }
+/* 탭 줄: 14개라 폰에서 네 칸씩 */
+.sl-tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (min-width: 640px) { .sl-tabs { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
+.sl-h3 { margin: 6px 0 0; font-size: 0.92rem; }
+.sl-lessons { margin: 0; overflow-wrap: anywhere; }
+.sl-lessons a { display: inline-block; min-height: 32px; padding: 4px 0; }
+/* 가스 카드 */
+.sl-gas-h { margin: 0; font-size: 1.05rem; }
+.sl-tags { margin: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.sl-tag { display: inline-block; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); font-size: 0.75rem; font-weight: 700; background: var(--panel-2); }
+.sl-tag-pyro { border-color: #c2410c; color: #9a3412; }
+.sl-tag-toxic { border-color: #7c3aed; color: #5b21b6; }
+.sl-tag-corr { border-color: #b45309; color: #92400e; }
+.sl-tag-oxid { border-color: #b91c1c; color: #991b1b; }
+.sl-tag-flam { border-color: #dc2626; color: #991b1b; }
+.sl-tag-ghg { border-color: #15803d; color: #166534; }
+.sl-tag-acidgas { border-color: #2563eb; color: #1e40af; }
+.sl-dl { margin: 0; display: grid; gap: 2px; font-size: 0.86rem; }
+.sl-dl dt { font-weight: 700; color: var(--muted); font-size: 0.78rem; margin-top: 4px; }
+.sl-dl dd { margin: 0; overflow-wrap: anywhere; }
+.sl-dl ul, .sl-card ul { margin: 0; padding-left: 1.1em; }
+.sl-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.sl-chip { min-height: 40px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); font: inherit; font-size: 0.85rem; cursor: pointer; touch-action: manipulation; }
+.sl-chip.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.sl-gaslist { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
+.sl-gasbtn { min-height: 48px; min-width: 0; display: grid; gap: 1px; align-content: center; padding: 2px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); font: inherit; font-size: 0.85rem; cursor: pointer; overflow-wrap: anywhere; }
+.sl-gasbtn span { font-size: 0.68rem; color: var(--muted); }
+.sl-gasbtn.on { border: 2px solid var(--accent); background: var(--panel-2); }
+/* 공정 흐름 */
+.sl-flow { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; counter-reset: st; }
+.sl-flow li { counter-increment: st; }
+.sl-flowbtn { width: 100%; min-height: 44px; text-align: left; padding: 6px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); font: inherit; font-weight: 700; cursor: pointer; }
+.sl-flowbtn::before { content: counter(st) ". "; color: var(--muted); }
+.sl-flowbtn small { font-weight: 400; color: var(--muted); margin-left: 6px; }
+.sl-flowbtn.on { border: 2px solid var(--accent); background: var(--panel-2); }
+/* 생성량 행 */
+.sl-row { display: grid; gap: 6px; min-width: 0; }
+.sl-eq { margin: 0; overflow-wrap: anywhere; color: var(--muted); }
+.sl-rowbtns { display: flex; gap: 6px; flex-wrap: wrap; }
+/* 방식 선택 */
+.sl-checks { display: grid; gap: 2px; }
+.sl-check { display: flex; gap: 8px; align-items: center; min-height: 40px; font-size: 0.88rem; }
+.sl-check input { width: 22px; height: 22px; flex: none; }
+.sl-methods { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.sl-method { border: 1px solid var(--line); border-left-width: 6px; border-radius: 10px; padding: 8px; background: var(--panel); display: grid; gap: 4px; }
+.sl-method.v-good { border-left-color: #15803d; }
+.sl-method.v-care { border-left-color: #b45309; }
+.sl-method.v-bad { border-left-color: #b91c1c; }
+.sl-method.v-none { border-left-color: var(--line); }
+.sl-method-head { display: flex; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+.sl-verdict { font-weight: 700; font-size: 0.85rem; }
+/* 단면도 */
+.sl-part { cursor: pointer; outline: none; }
+.sl-part:focus-visible rect { stroke-width: 4; }
+.sl-pmtable .sl-cell { width: 100%; min-width: 0; min-height: 40px; text-align: right; box-sizing: border-box; }
+.sl-seglist { margin: 0; padding-left: 1.1em; }
+/* 상충 계기 */
+.sl-gauges { display: grid; gap: 6px; }
+.sl-gauge { display: grid; grid-template-columns: minmax(0, 1fr) 110px; grid-template-areas: "n b" "v v"; gap: 2px 8px; align-items: center; border: 1px solid var(--line); border-radius: 10px; padding: 6px 8px; background: var(--panel); }
+.sl-gauge-name { grid-area: n; font-weight: 700; font-size: 0.88rem; }
+.sl-gauge-bar { grid-area: b; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; }
+.sl-gauge-bar i { height: 14px; border-radius: 3px; background: var(--panel-2); border: 1px solid var(--line); }
+.sl-gauge-bar i.mid { background: var(--muted); }
+.sl-gauge-bar i.good { background: #15803d; border-color: #15803d; }
+.sl-gauge-bar i.bad { background: #b91c1c; border-color: #b91c1c; }
+.sl-gauge-val { grid-area: v; font-size: 0.85rem; }
+/* 경고 상자·막대 */
+.sl-warnbox { border-color: #b45309; background: #fffbeb; }
+.sl-bars { display: grid; gap: 4px; }
+.sl-bars span { display: block; padding: 4px 6px; border-radius: 6px; background: #dbeafe; color: #1e3a8a; font-size: 0.78rem; font-weight: 700; white-space: nowrap; overflow: hidden; }
+.sl-bars span + span { background: #fde68a; color: #78350f; }
