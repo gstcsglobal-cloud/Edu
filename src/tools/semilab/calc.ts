@@ -167,7 +167,7 @@ type Rule = Partial<Record<Method, [Verdict, string]>>;
 export const RULES: Record<Cond, Rule> = {
   pfc: {
     wet: ['bad', 'PFC 는 물에 거의 안 녹고 물과 반응하지 않아 그대로 지나가요(SE07).'],
-    burn: ['good', '충분히 뜨거우면 CF4 까지 분해해요(대략 1,200~1,400 °C 이상, L28).'],
+    burn: ['good', '온도·체류 시간·H 공급이 함께 충분하면 CF4 까지 분해해요(L28).'],
     heater: ['care', 'CF4 를 높게 분해하기엔 온도가 모자란 경우가 많아요 — 장비 사양 확인(SE07).'],
     plasma: ['good', '연료 없이 CF4 같은 깨기 어려운 가스에 유리해요(SE07).'],
     adsorb: ['care', '레슨이 다루는 흡착 용도는 적은 유량의 독성 가스예요(SE05·SE07) — PFC 분해 수단으로 다루지 않았어요.'],

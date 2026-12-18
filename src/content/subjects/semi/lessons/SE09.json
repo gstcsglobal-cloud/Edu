@@ -104,7 +104,7 @@
           "more": [
             {
               "q": "그 창은 얼마나 넓어요?",
-              "a": "장비·가스·N2 양마다 달라서 한 숫자로 말할 수 없어요. 대략의 눈금만 보면, 연소식에서 CF4 를 높은 DRE 로 깨려면 보통 대략 1,200~1,400 °C 이상이 필요하다고 알려져 있고(L28), 열적 NOx 는 약 1,800 K(약 1,530 °C) 위에서 급격히 늘어요(L27). 둘이 그리 멀지 않아서 창이 좁기 쉬워요.",
+              "a": "장비·가스·N2 양마다 달라서 한 숫자로 말할 수 없어요. CF4 분해도 «몇 °C 에서 분해된다»는 끓는점처럼 정해진 값이 아니에요 — 온도·체류 시간·H 공급이 함께 정해요(L28). 한편 열적 NOx 는 약 1,800 K(약 1,530 °C) 위에서 급격히 늘어요(L27). CF4 를 깨려면 높은 온도가 필요하니 창이 좁기 쉬워요 — 그 장비의 창은 장비 사양과 출구 측정(DRE·NOx)이 알려 줘요.",
               "level": "deep",
               "more": [
                 {
@@ -443,7 +443,7 @@
     }
   ],
   "sources": [
-    "DRE = (1 − 나간 양 ÷ 들어간 양) × 100 %, 양 = 유량 × 농도, 부산물 CF4, 연소식 CF4 분해 대략 1,200~1,400 °C 이상, GWP-100(AR6) CF4 7,380: chem L28(IPCC AR6 WG1 7장 보충자료, IPCC 2006 지침 Vol.3 6장)",
+    "DRE = (1 − 나간 양 ÷ 들어간 양) × 100 %, 양 = 유량 × 농도, 부산물 CF4, 연소식 CF4 분해율은 온도·체류 시간·H 공급이 함께 정함, GWP-100(AR6) CF4 7,380: chem L28(IPCC AR6 WG1 7장 보충자료, IPCC 2006 지침 Vol.3 6장)",
     "DRE 측정(입구·출구 측정, 유량 결정): US EPA, Protocol for Measuring Destruction or Removal Efficiency of Fluorinated Greenhouse Gas Abatement Equipment in Electronics Manufacturing(2010) — chem L28 출처",
     "3T, 체류 시간, 1차 반응·플러그 흐름 DRE = 1 − e^(−kτ): chem L18 · 아레니우스 식: chem L14 · 열적 NOx 약 1,800 K 위 급증: chem L27",
     "측정 불확도: inst IN01(GUM — JCGM 100:2008 개념)",

@@ -151,7 +151,7 @@ export function PfcPage() {
       <fieldset className="conv-box">
         <legend>버너 조건</legend>
         <NumField id="pfc-t" label="목표 온도 (혼합 기체)" unit="°C" value={draft.targetC} onChange={setNum('targetC')} />
-        <p className={`small conv-hint ${gas.refRangeC ? 'muted' : 'pfc-ref'}`} data-testid="targetNote">{autoChem(gas.targetNote)}</p>
+        <p className="small conv-hint pfc-ref" data-testid="targetNote">{autoChem(gas.targetNote)}</p>
         <div className="conv-sub">
           <span className="sim-q">산화제</span>
           <div className="seg conv-seg" role="radiogroup" aria-label="산화제">

@@ -40,9 +40,10 @@ describe('SE07 처리 방식 총론', () => {
     expect((0.03 * 35.8).toFixed(2)).toBe('1.07');
     expect(((0.03 * 39.7 * 1000) / 60).toFixed(2)).toBe('19.85'); // 보기 «약 19.9»
   });
-  it('CF4 온도 범위는 chem L28 과 같은 글자', () => {
-    expect(JSON.stringify(load('L28'))).toContain('1,200~1,400 °C 이상');
-    expect(JSON.stringify(L)).toContain('1,200~1,400 °C 이상');
+  it('CF4 분해는 «정해진 온도»가 아니라 온도·체류 시간·H 공급 — chem L28 과 같은 글자', () => {
+    const k = '끓는점처럼 정해진 값이 아니에요';
+    expect(JSON.stringify(load('L28'))).toContain(k);
+    expect(JSON.stringify(L)).toContain(k);
   });
   it('CF4 1 kg ≈ CO2 7.4 t (GWP 7,380 — chem L28)', () => {
     expect((7380 / 1000).toFixed(1)).toBe('7.4');

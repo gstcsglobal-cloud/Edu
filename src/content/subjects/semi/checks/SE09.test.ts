@@ -80,10 +80,10 @@ describe('SE09 PFC 분해와 DRE — 장치 쪽', () => {
     expect(b).toContain('**98.8 ~ 99.2 %**');
     expect(correct(quiz(L, 'SE09-q7'))).toBe('약 98.8 ~ 99.2 %');
   });
-  it('chem 과 같은 글자: CF4 GWP 7,380 · 약 492 kJ/mol · 1,200~1,400 °C · 약 1,800 K(약 1,530 °C)', () => {
+  it('chem 과 같은 글자: CF4 GWP 7,380 · 약 492 kJ/mol · 정해진 분해 온도 없음 · 약 1,800 K(약 1,530 °C)', () => {
     const s = JSON.stringify(L);
     const l28 = JSON.stringify(load('L28'));
-    for (const v of ['7,380', '492 kJ/mol', '1,200~1,400 °C']) { expect(s).toContain(v); expect(l28).toContain(v); }
+    for (const v of ['7,380', '492 kJ/mol', '끓는점처럼 정해진 값이 아니에요']) { expect(s).toContain(v); expect(l28).toContain(v); }
     expect(s).toContain('약 1,800 K(약 1,530 °C)');
     expect(JSON.stringify(load('L27'))).toContain('1,800 K(약 1,530 °C)');
     expect((1800 - 273.15).toFixed(0)).toBe('1527'); // «약 1,530 °C»

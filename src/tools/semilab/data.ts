@@ -71,7 +71,7 @@ export const GASES: readonly Gas[] = [
     where: '스크러버 버너 연료(LNG 를 메탄으로 봄)', treat: ['버너에서 H 를 대 주어 F 를 HF 로 바꿔요.', '1 LPM ≈ 0.597 kW(저위발열량).'],
     eq: ['CH4 + 2 O2 → CO2 + 2 H2O'], lessons: ['SE07', 'SE08'] },
   { id: 'CF4', name: '사불화탄소', classes: ['ghg'], hazard: ['물에 거의 안 녹고 반응하지 않아요 — PFC 중 가장 깨기 어려워요.', '대기 중에서 수천 년 이상 버텨요.'],
-    where: '식각(불소계), 무거운 PFC 처리 때 재생성', treat: ['물로 씻어서는 없어지지 않아요 — 연소(대략 1,200~1,400 °C 이상) 또는 플라스마로 분해한 뒤 HF 를 물로.', '입구·출구에서 모든 PFC 종을 같이 재요(부산물 CF4 로 DRE 가 음수일 수도).'],
+    where: '식각(불소계), 무거운 PFC 처리 때 재생성', treat: ['물로 씻어서는 없어지지 않아요 — 연소(고온 + 충분한 체류 시간 + H 공급) 또는 플라스마로 분해한 뒤 HF 를 물로.', '입구·출구에서 모든 PFC 종을 같이 재요(부산물 CF4 로 DRE 가 음수일 수도).'],
     eq: ['CF4 + 2 H2O → CO2 + 4 HF'], gwp: 'CF4', calc: true, lessons: ['SE04', 'SE07', 'SE09'] },
   { id: 'C2F6', name: '육불화에탄', classes: ['ghg'], hazard: ['«무거운» PFC — 태우면 조각이 식으며 CF4 를 다시 만들 수 있어요.'],
     where: '식각·세정', treat: ['고온·충분한 H·O·체류 시간(3T + H 공급). 배출은 미분해분 + 부산물 CF4 로 셈해요.'], gwp: 'C2F6', calc: true, lessons: ['SE04', 'SE09'] },

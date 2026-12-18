@@ -116,7 +116,7 @@
       "kind": "field",
       "level": "basic",
       "title": "현장 — 번-웻(burn-wet) 스크러버와 HF 안전",
-      "body": "- **버너 온도·연료가 곧 CF4 분해율**이에요. 연소식에서 CF4를 높은 DRE로 깨려면 보통 대략 **1,200~1,400 °C 이상**이 필요하다고 알려져 있어요(장비·체류 시간·H 공급에 따라 달라요). LNG·O2가 부족하거나 N2 [[희석]]이 너무 많으면 CF4가 먼저 빠져나가요.\n- **세정수**: HF를 잡으면 pH가 내려가요 → NaOH로 [[중화]](HF + NaOH → NaF + H2O, L17). pH가 너무 낮으면 HF를 다시 내뿜을 수 있어요.\n- **HF 안전**: 세정부·배수·드레인 작업은 HF 노출 위험이 있어요. 내산 장갑·보안경·안면 보호, **칼슘 글루코네이트 겔** 위치 확인, 노출 의심 시 증상이 없어도 의료진(L17).\n\n점검 습관: 버너 상태(화염 온도·연료·O2) → 세정수 pH → 출구 측정을 한 줄로 이어서 본다.\n\n계산해 보기: 홈 › 도구 › **PFC 처리 계산기**에서 CF4 ppm과 N2 유량을 넣으면, 이 온도까지 데우는 데 드는 LNG·CDA(또는 O2)와 생기는 HF 양을 N2 유량별 표로 볼 수 있어요(열손실 0 가정의 하한값).",
+      "body": "- **버너 온도·연료가 곧 CF4 분해율**이에요. CF4는 PFC 중 가장 높은 온도가 필요해요. 다만 «몇 °C 에서 분해된다»는 끓는점처럼 정해진 값이 아니에요 — 분해율(DRE)은 **온도 × 체류 시간 × H 공급**(+ 농도·장치)이 함께 정해요. 같은 온도라도 체류 시간이 짧거나 H가 모자라면 덜 깨져요. 그래서 운전 온도는 **그 장비의 사양**(제조사가 그 장비의 체류 시간·연료 조건에서 시험해 정한 값)을 따르고, 실제로 깨졌는지는 **출구 측정(DRE)**으로 확인해요. LNG·O2가 부족하거나 N2 [[희석]]이 너무 많으면 CF4가 먼저 빠져나가요.\n- **세정수**: HF를 잡으면 pH가 내려가요 → NaOH로 [[중화]](HF + NaOH → NaF + H2O, L17). pH가 너무 낮으면 HF를 다시 내뿜을 수 있어요.\n- **HF 안전**: 세정부·배수·드레인 작업은 HF 노출 위험이 있어요. 내산 장갑·보안경·안면 보호, **칼슘 글루코네이트 겔** 위치 확인, 노출 의심 시 증상이 없어도 의료진(L17).\n\n점검 습관: 버너 상태(화염 온도·연료·O2) → 세정수 pH → 출구 측정을 한 줄로 이어서 본다.\n\n계산해 보기: 홈 › 도구 › **PFC 처리 계산기**에서 CF4 ppm과 N2 유량을 넣으면, 이 온도까지 데우는 데 드는 LNG·CDA(또는 O2)와 생기는 HF 양을 N2 유량별 표로 볼 수 있어요(열손실 0 가정의 하한값).",
       "whys": [
         {
           "q": "세정수 pH가 너무 낮으면 왜 HF를 다시 내뿜어요?",
@@ -128,7 +128,7 @@
       "kind": "concept",
       "level": "deep",
       "title": "왜 CF4는 깨기 어렵고 NF3는 쉬운가 — 결합 에너지로 보기",
-      "body": "생성 엔탈피(NIST·JANAF)로 «결합 하나를 끊는 평균 에너지»를 계산할 수 있어요.\nCF4(g) → C(g) + 4 F(g): ΔH = 716.68 + 4×79.38 − (−933.2) = 1,967.4 kJ/mol\n\n- **C–F (CF4)**: 1,967.4 ÷ 4 ≈ **492 kJ/mol** (일반 결합 에너지표의 평균 C–F ≈ 485 kJ/mol)\n- C–H (CH4): ≈ **416 kJ/mol**\n- **N–F (NF3)**: ≈ **281 kJ/mol**\n\n첫 C–F를 끊는 에너지(CF3–F)는 평균보다도 큰 약 546 kJ/mol이에요. 그래서 CF4는 PFC 중 **가장 깨기 어려운** 가스예요. NF3는 결합이 약해 훨씬 낮은 온도에서 분해되고, 연소식 장치에서 대개 CF4보다 쉽게 높은 DRE가 나와요.\n\n**NF3가 깨지면**: 2 NF3 → N2 + 3 F2. F2는 아주 강한 [[산화제]]예요. 화염에 H가 충분하면 F2·F가 곧 HF가 돼요(2 NF3 + 3 H2 → N2 + 6 HF, L16).\n\n**C2F6는 다르다**: C2F6의 C는 **+3**이라 CO2(+4)가 되려면 산화가 필요해요.\n2 C2F6 + 6 H2O + O2 → 4 CO2 + 12 HF\n\n⚠ 함정: «PFC는 모두 산소를 더 넣으면 잘 탄다»는 틀려요. CF4는 산화수 변화가 없고, C2F6는 일부 산화가 필요해요.",
+      "body": "생성 엔탈피(NIST·JANAF)로 «결합 하나를 끊는 평균 에너지»를 계산할 수 있어요.\nCF4(g) → C(g) + 4 F(g): ΔH = 716.68 + 4×79.38 − (−933.2) = 1,967.4 kJ/mol\n\n- **C–F (CF4)**: 1,967.4 ÷ 4 ≈ **492 kJ/mol** (일반 결합 에너지표의 평균 C–F ≈ 485 kJ/mol)\n- C–H (CH4): ≈ **416 kJ/mol**\n- **N–F (NF3)**: ≈ **281 kJ/mol**\n\n첫 C–F를 끊는 에너지(CF3–F)는 평균보다도 큰 약 546 kJ/mol이에요. 그래서 CF4는 PFC 중 **가장 깨기 어려운** 가스예요. NF3는 결합이 약해 같은 장치·조건이면 더 낮은 온도에서도 깨지고, 연소식 장치에서 대개 CF4보다 쉽게 높은 DRE가 나와요.\n\n**NF3가 깨지면**: 2 NF3 → N2 + 3 F2. F2는 아주 강한 [[산화제]]예요. 화염에 H가 충분하면 F2·F가 곧 HF가 돼요(2 NF3 + 3 H2 → N2 + 6 HF, L16).\n\n**C2F6는 다르다**: C2F6의 C는 **+3**이라 CO2(+4)가 되려면 산화가 필요해요.\n2 C2F6 + 6 H2O + O2 → 4 CO2 + 12 HF\n\n⚠ 함정: «PFC는 모두 산소를 더 넣으면 잘 탄다»는 틀려요. CF4는 산화수 변화가 없고, C2F6는 일부 산화가 필요해요.",
       "whys": [
         {
           "q": "첫 C–F(546)는 왜 평균(492)과 달라요? 네 개가 다 똑같은 결합 아니에요?",
@@ -406,7 +406,7 @@
     "생성 엔탈피 CF4(g) −933.2, C(g) 716.68, F(g) 79.38, NF3(g) −132.09, N(g) 472.68, H(g) 217.998, CH4 −74.87, CO2 −393.51, H2O(g) −241.826, HF(g) −273.30(JANAF −272.55) kJ/mol: NIST-JANAF 표·CODATA",
     "평균 C–F 결합 에너지 약 485 kJ/mol(일반 결합 에너지표), CF3–F 약 546 kJ/mol: Luo, Comprehensive Handbook of Chemical Bond Energies(2007)",
     "원자량 C 12.011, F 18.998: IUPAC 2021; 몰부피 22.414 L/mol(0 °C, 1 atm)",
-    "연소식 CF4 분해에 대략 1,200~1,400 °C 이상: 반도체 PFC 저감 기술 문헌의 일반 범위(장비·체류 시간에 따라 다름) — US EPA PFC Reduction/Climate Partnership for the Semiconductor Industry 자료, IPCC 2006 지침 Vol.3 6장",
+    "연소식 CF4 분해율은 온도·체류 시간·H 공급이 함께 정함(가스마다 정해진 «분해 온도»는 없음 — 운전 온도는 장비 사양): 반도체 PFC 저감 기술 문헌 — US EPA PFC Reduction/Climate Partnership for the Semiconductor Industry 자료, IPCC 2006 지침 Vol.3 6장",
     "배출 산정 구조(투입량·사용률·저감 장치 연결 비율·DRE·부산물 CF4): IPCC 2006 Guidelines Vol.3 Ch.6 Electronics Industry Emissions(Tier 2), 2019 Refinement",
     "DRE 측정: US EPA, Protocol for Measuring Destruction or Removal Efficiency of Fluorinated Greenhouse Gas Abatement Equipment in Electronics Manufacturing(2010)",
     "2 F2 + 2 NaOH → OF2 + 2 NaF + H2O: Greenwood & Earnshaw, Chemistry of the Elements(2nd ed.) 17장",

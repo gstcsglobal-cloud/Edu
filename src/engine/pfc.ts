@@ -37,36 +37,32 @@ export interface PfcGas {
    */
   gwp100: number;
   /**
-   * 연소식(burn-wet) 분해에 필요한 참고 온도 범위 [°C]. 확실히 말할 수 있는 가스만 둔다.
-   * CF4: «대략 1,200~1,400 °C 이상» — L28 현장 카드·sources 와 같은 글자
-   *   (US EPA PFC Reduction/Climate Partnership 자료, IPCC 2006 지침 Vol.3 6장의 일반 범위).
-   * 나머지는 장비·체류 시간에 따라 문헌 값이 크게 갈려 숫자를 적지 않는다(null) — 화면은 «참고 · 장비 사양 확인».
+   * 화면 기본 목표 온도 [°C] — 계산 예시용 «입력값»일 뿐, 그 가스의 «분해 온도»가 아니다.
+   * 분해율은 온도·체류 시간·H 공급·농도·장치가 함께 정해서 끓는점 같은 고정 온도가 없다(L28).
+   * 그래서 가스별 온도 숫자를 두지 않는다 — 조건 없는 숫자를 교육하지 않는다(사용자 지적).
    */
-  refRangeC: readonly [number, number] | null;
-  /** 화면 기본 목표 온도 [°C]. */
   defaultTargetC: number;
   /** 기본값의 근거(화면에 그대로) */
   targetNote: string;
 }
 
-/** CF4 범위 상단 — 범위의 위쪽을 기본으로 잡아 연료를 모자라게 잡지 않는다. */
-const CF4_TARGET_C = 1400;
-const REF_NOTE_OTHER =
-  '참고 · 장비 사양 확인 — 이 가스의 분해 온도는 앱에 숫자로 넣지 않았어요. ' +
-  '기본값은 가장 깨기 어려운 CF4(L28)의 1,400 °C 를 그대로 둔 보수적 값이에요. 제조사 사양·실측으로 바꿔 넣으세요.';
+/** 계산 예시 입력값. 장비 사양서의 운전 온도로 바꿔 넣는 자리. */
+const EXAMPLE_TARGET_C = 1400;
+const TARGET_NOTE =
+  '예시 입력값이에요 — 이 가스의 «분해 온도»가 아니에요. 분해율은 온도 × 체류 시간 × H 공급이 함께 정해서 ' +
+  '정해진 분해 온도가 없어요(L28). 장비 사양서의 운전 온도를 넣고, 실제로 깨졌는지는 출구 DRE 로 확인해요.';
 
 export const PFC_GASES: readonly PfcGas[] = [
   {
     id: 'CF4', label: 'CF4 사불화탄소', atoms: { C: 1, H: 0, F: 4, N: 0, S: 0 }, gwp100: 7380,
-    refRangeC: [1200, 1400], defaultTargetC: CF4_TARGET_C,
-    targetNote: '참고 범위 대략 1,200~1,400 °C 이상(L28) — 기본값은 범위 상단. 장비·체류 시간·H 공급에 따라 달라요.',
+    defaultTargetC: EXAMPLE_TARGET_C, targetNote: TARGET_NOTE,
   },
-  { id: 'C2F6', label: 'C2F6 육불화에탄', atoms: { C: 2, H: 0, F: 6, N: 0, S: 0 }, gwp100: 12400, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
-  { id: 'C3F8', label: 'C3F8 팔불화프로판', atoms: { C: 3, H: 0, F: 8, N: 0, S: 0 }, gwp100: 9290, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
-  { id: 'c-C4F8', label: 'c-C4F8 팔불화사이클로부탄', atoms: { C: 4, H: 0, F: 8, N: 0, S: 0 }, gwp100: 10200, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
-  { id: 'CHF3', label: 'CHF3 삼불화메탄(HFC-23)', atoms: { C: 1, H: 1, F: 3, N: 0, S: 0 }, gwp100: 14600, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
-  { id: 'NF3', label: 'NF3 삼불화질소', atoms: { C: 0, H: 0, F: 3, N: 1, S: 0 }, gwp100: 17400, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
-  { id: 'SF6', label: 'SF6 육불화황', atoms: { C: 0, H: 0, F: 6, N: 0, S: 1 }, gwp100: 25200, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
+  { id: 'C2F6', label: 'C2F6 육불화에탄', atoms: { C: 2, H: 0, F: 6, N: 0, S: 0 }, gwp100: 12400, defaultTargetC: EXAMPLE_TARGET_C, targetNote: TARGET_NOTE },
+  { id: 'C3F8', label: 'C3F8 팔불화프로판', atoms: { C: 3, H: 0, F: 8, N: 0, S: 0 }, gwp100: 9290, defaultTargetC: EXAMPLE_TARGET_C, targetNote: TARGET_NOTE },
+  { id: 'c-C4F8', label: 'c-C4F8 팔불화사이클로부탄', atoms: { C: 4, H: 0, F: 8, N: 0, S: 0 }, gwp100: 10200, defaultTargetC: EXAMPLE_TARGET_C, targetNote: TARGET_NOTE },
+  { id: 'CHF3', label: 'CHF3 삼불화메탄(HFC-23)', atoms: { C: 1, H: 1, F: 3, N: 0, S: 0 }, gwp100: 14600, defaultTargetC: EXAMPLE_TARGET_C, targetNote: TARGET_NOTE },
+  { id: 'NF3', label: 'NF3 삼불화질소', atoms: { C: 0, H: 0, F: 3, N: 1, S: 0 }, gwp100: 17400, defaultTargetC: EXAMPLE_TARGET_C, targetNote: TARGET_NOTE },
+  { id: 'SF6', label: 'SF6 육불화황', atoms: { C: 0, H: 0, F: 6, N: 0, S: 1 }, gwp100: 25200, defaultTargetC: EXAMPLE_TARGET_C, targetNote: TARGET_NOTE },
 ];
 
 /**

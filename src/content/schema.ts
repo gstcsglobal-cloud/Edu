@@ -71,7 +71,7 @@ export type VisualId =
   | 'flammability'     // 농도 축 위 LFL–UFL 범위(메탄 5–15 vol%), LOC
   | 'mechanism'        // 소수 반응식 → 수백 개 반응망(GRI-Mech 53종·325반응) 그림
   | 'nox-paths'        // 열적(Zeldovich)·즉발(Fenimore)·연료 NOx 경로
-  | 'pfc-destruction'  // CF4·NF3 분해 온도·생성물(HF) → 습식 스크러버
+  | 'pfc-destruction'  // CF4·NF3 분해 조건(온도·체류 시간·H)·생성물(HF) → 습식 스크러버
   // Part 4
   | 'mfc-units'        // MFC 표시값 → 기준상태(0/20/25 °C) 환산 · 가스 보정 계수 · 영점 이동
   | 'wet-dry'          // 같은 배기를 습가스/건가스로 잰 농도 차이(수분 빼기)

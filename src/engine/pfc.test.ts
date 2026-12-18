@@ -34,11 +34,11 @@ describe('PFC 표 — 몰질량·GWP·참고 온도', () => {
     expect(pfcOf('SF6').gwp100).toBe(25200);
   });
 
-  it('CF4 참고 범위는 L28 의 «대략 1,200~1,400 °C» · 나머지는 숫자를 지어내지 않는다', () => {
-    expect(pfcOf('CF4').refRangeC).toEqual([1200, 1400]);
-    for (const g of PFC_GASES.filter((x) => x.id !== 'CF4')) {
-      expect(g.refRangeC, g.id).toBeNull();
-      expect(g.targetNote, g.id).toContain('참고 · 장비 사양 확인');
+  it('가스별 «분해 온도» 숫자를 두지 않는다 — 기본값은 예시 입력값이라고 밝힌다', () => {
+    for (const g of PFC_GASES) {
+      expect(g, g.id).not.toHaveProperty('refRangeC');
+      expect(g.targetNote, g.id).toContain('«분해 온도»가 아니에요');
+      expect(g.targetNote, g.id).toContain('장비 사양서');
     }
   });
 });
