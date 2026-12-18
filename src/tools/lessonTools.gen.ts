@@ -1,0 +1,1777 @@
+// 자동 생성 — 손대지 말 것. node scripts/gen-lesson-tools.mjs 로 다시 만든다.
+export type LessonTool = { href: string; name: string; tab?: string };
+export const LESSON_TOOLS: Record<string, LessonTool[]> = {
+ "DR01": [
+  {
+   "href": "#/tool/drawlab/proj",
+   "name": "도면·측정 연습",
+   "tab": "투상 퍼즐"
+  },
+  {
+   "href": "#/tool/drawlab/section",
+   "name": "도면·측정 연습",
+   "tab": "단면 자르기"
+  },
+  {
+   "href": "#/tool/drawlab/symbols",
+   "name": "도면·측정 연습",
+   "tab": "기호 사전"
+  }
+ ],
+ "DR02": [
+  {
+   "href": "#/tool/drawlab/section",
+   "name": "도면·측정 연습",
+   "tab": "단면 자르기"
+  },
+  {
+   "href": "#/tool/drawlab/symbols",
+   "name": "도면·측정 연습",
+   "tab": "기호 사전"
+  }
+ ],
+ "DR03": [
+  {
+   "href": "#/tool/drawlab/dims",
+   "name": "도면·측정 연습",
+   "tab": "치수 읽기"
+  }
+ ],
+ "DR04": [
+  {
+   "href": "#/tool/drawlab/dims",
+   "name": "도면·측정 연습",
+   "tab": "치수 읽기"
+  },
+  {
+   "href": "#/tool/drawlab/gdt",
+   "name": "도면·측정 연습",
+   "tab": "기하 공차"
+  },
+  {
+   "href": "#/tool/fits",
+   "name": "끼워맞춤 계산기"
+  }
+ ],
+ "DR05": [
+  {
+   "href": "#/tool/drawlab/gdt",
+   "name": "도면·측정 연습",
+   "tab": "기하 공차"
+  }
+ ],
+ "DR06": [
+  {
+   "href": "#/tool/drawlab/symbols",
+   "name": "도면·측정 연습",
+   "tab": "기호 사전"
+  }
+ ],
+ "DR08": [
+  {
+   "href": "#/tool/drawlab/symbols",
+   "name": "도면·측정 연습",
+   "tab": "기호 사전"
+  },
+  {
+   "href": "#/tool/ladder",
+   "name": "래더 시뮬레이터"
+  }
+ ],
+ "DR09": [
+  {
+   "href": "#/tool/ladder",
+   "name": "래더 시뮬레이터"
+  }
+ ],
+ "DR10": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "DR11": [
+  {
+   "href": "#/tool/drawlab/symbols",
+   "name": "도면·측정 연습",
+   "tab": "기호 사전"
+  },
+  {
+   "href": "#/tool/drawlab/sld",
+   "name": "도면·측정 연습",
+   "tab": "단선도"
+  }
+ ],
+ "DR12": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "DR13": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "DR14": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "EL01": [
+  {
+   "href": "#/tool/circuitlab/flow",
+   "name": "회로 실험실",
+   "tab": "물·전기"
+  }
+ ],
+ "EL02": [
+  {
+   "href": "#/tool/circuitlab/flow",
+   "name": "회로 실험실",
+   "tab": "물·전기"
+  },
+  {
+   "href": "#/tool/elecalc/ohm",
+   "name": "전기 계산기",
+   "tab": "옴·전력"
+  },
+  {
+   "href": "#/tool/elecalc/vdrop",
+   "name": "전기 계산기",
+   "tab": "전압 강하"
+  }
+ ],
+ "EL03": [
+  {
+   "href": "#/tool/circuitlab/meter",
+   "name": "회로 실험실",
+   "tab": "멀티미터"
+  },
+  {
+   "href": "#/tool/elecalc/net",
+   "name": "전기 계산기",
+   "tab": "직렬·병렬"
+  }
+ ],
+ "EL04": [
+  {
+   "href": "#/tool/elecalc/ohm",
+   "name": "전기 계산기",
+   "tab": "옴·전력"
+  }
+ ],
+ "EL05": [
+  {
+   "href": "#/tool/circuitlab/meter",
+   "name": "회로 실험실",
+   "tab": "멀티미터"
+  }
+ ],
+ "EL07": [
+  {
+   "href": "#/tool/circuitlab/rc",
+   "name": "회로 실험실",
+   "tab": "RC·RL"
+  }
+ ],
+ "EL08": [
+  {
+   "href": "#/tool/circuitlab/induce",
+   "name": "회로 실험실",
+   "tab": "코일·자석"
+  }
+ ],
+ "EL09": [
+  {
+   "href": "#/tool/waves",
+   "name": "파형 실험실"
+  }
+ ],
+ "EL10": [
+  {
+   "href": "#/tool/waves",
+   "name": "파형 실험실"
+  }
+ ],
+ "EL11": [
+  {
+   "href": "#/tool/elecalc/power",
+   "name": "전기 계산기",
+   "tab": "역률"
+  },
+  {
+   "href": "#/tool/waves",
+   "name": "파형 실험실"
+  }
+ ],
+ "EL12": [
+  {
+   "href": "#/tool/elecalc/power",
+   "name": "전기 계산기",
+   "tab": "역률"
+  },
+  {
+   "href": "#/tool/waves",
+   "name": "파형 실험실"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "EL13": [
+  {
+   "href": "#/tool/circuitlab/xfmr",
+   "name": "회로 실험실",
+   "tab": "권수비"
+  }
+ ],
+ "EL14": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "EL15": [
+  {
+   "href": "#/tool/elecalc/motor",
+   "name": "전기 계산기",
+   "tab": "전동기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "EL16": [
+  {
+   "href": "#/tool/elecalc/motor",
+   "name": "전기 계산기",
+   "tab": "전동기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "EL17": [
+  {
+   "href": "#/tool/elecalc/motor",
+   "name": "전기 계산기",
+   "tab": "전동기"
+  },
+  {
+   "href": "#/tool/pumpcurve",
+   "name": "펌프·팬 곡선 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "EL18": [
+  {
+   "href": "#/tool/circuitlab/rect",
+   "name": "회로 실험실",
+   "tab": "정류"
+  }
+ ],
+ "EL19": [
+  {
+   "href": "#/tool/circuitlab/duty",
+   "name": "회로 실험실",
+   "tab": "듀티·온도"
+  },
+  {
+   "href": "#/tool/pid",
+   "name": "PID 제어 시뮬레이터"
+  }
+ ],
+ "EL20": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "EL21": [
+  {
+   "href": "#/tool/circuitlab/estop",
+   "name": "회로 실험실",
+   "tab": "비상정지"
+  },
+  {
+   "href": "#/tool/ladder",
+   "name": "래더 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "EL22": [
+  {
+   "href": "#/tool/ladder",
+   "name": "래더 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "EL23": [
+  {
+   "href": "#/tool/ladder",
+   "name": "래더 시뮬레이터"
+  },
+  {
+   "href": "#/tool/ma420",
+   "name": "4–20 mA 환산기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "EL24": [
+  {
+   "href": "#/tool/ladder",
+   "name": "래더 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "EL25": [
+  {
+   "href": "#/tool/circuitlab/estop",
+   "name": "회로 실험실",
+   "tab": "비상정지"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "EL26": [
+  {
+   "href": "#/tool/circuitlab/modbus",
+   "name": "회로 실험실",
+   "tab": "Modbus"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "EL27": [
+  {
+   "href": "#/tool/circuitlab/earth",
+   "name": "회로 실험실",
+   "tab": "접지 고장"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "EL28": [
+  {
+   "href": "#/tool/elecalc/vdrop",
+   "name": "전기 계산기",
+   "tab": "전압 강하"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "EL29": [
+  {
+   "href": "#/tool/circuitlab/earth",
+   "name": "회로 실험실",
+   "tab": "접지 고장"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "EL30": [
+  {
+   "href": "#/tool/circuitlab/meter",
+   "name": "회로 실험실",
+   "tab": "멀티미터"
+  },
+  {
+   "href": "#/tool/waves",
+   "name": "파형 실험실"
+  }
+ ],
+ "FL01": [
+  {
+   "href": "#/tool/fluidlab/props",
+   "name": "유체 계산기",
+   "tab": "물성"
+  }
+ ],
+ "FL02": [
+  {
+   "href": "#/tool/fluidlab/mano",
+   "name": "유체 계산기",
+   "tab": "마노미터"
+  }
+ ],
+ "FL04": [
+  {
+   "href": "#/tool/fluidlab/pipev",
+   "name": "유체 계산기",
+   "tab": "관 유속"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "FL05": [
+  {
+   "href": "#/tool/fluidlab/bern",
+   "name": "유체 계산기",
+   "tab": "베르누이"
+  }
+ ],
+ "FL07": [
+  {
+   "href": "#/tool/fluidlab/pipev",
+   "name": "유체 계산기",
+   "tab": "관 유속"
+  },
+  {
+   "href": "#/tool/fluidlab/re",
+   "name": "유체 계산기",
+   "tab": "Re"
+  }
+ ],
+ "FL08": [
+  {
+   "href": "#/tool/fluidlab/loss",
+   "name": "유체 계산기",
+   "tab": "관 손실"
+  }
+ ],
+ "FL09": [
+  {
+   "href": "#/tool/fluidlab/system",
+   "name": "유체 계산기",
+   "tab": "시스템 곡선"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "FL11": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "FL12": [
+  {
+   "href": "#/tool/fluidlab/choke",
+   "name": "유체 계산기",
+   "tab": "초크"
+  }
+ ],
+ "FL13": [
+  {
+   "href": "#/tool/pumpcurve",
+   "name": "펌프·팬 곡선 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "FL14": [
+  {
+   "href": "#/tool/fluidlab/system",
+   "name": "유체 계산기",
+   "tab": "시스템 곡선"
+  },
+  {
+   "href": "#/tool/pumpcurve",
+   "name": "펌프·팬 곡선 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "FL15": [
+  {
+   "href": "#/tool/pumpcurve",
+   "name": "펌프·팬 곡선 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "FL16": [
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pumpcurve",
+   "name": "펌프·팬 곡선 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "FL17": [
+  {
+   "href": "#/tool/fluidlab/hammer",
+   "name": "유체 계산기",
+   "tab": "수격"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "FL18": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "FL19": [
+  {
+   "href": "#/tool/fluidlab/duct",
+   "name": "유체 계산기",
+   "tab": "덕트 사다리"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "FL20": [
+  {
+   "href": "#/tool/fluidlab/nozzle",
+   "name": "유체 계산기",
+   "tab": "노즐"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "FL21": [
+  {
+   "href": "#/tool/units",
+   "name": "단위 변환기"
+  }
+ ],
+ "FL22": [
+  {
+   "href": "#/tool/fluidlab/leak",
+   "name": "유체 계산기",
+   "tab": "리크"
+  },
+  {
+   "href": "#/tool/units",
+   "name": "단위 변환기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "FL23": [
+  {
+   "href": "#/tool/units",
+   "name": "단위 변환기"
+  }
+ ],
+ "FL24": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN01": [
+  {
+   "href": "#/tool/instlab/band",
+   "name": "계측 실험실",
+   "tab": "오차 띠"
+  },
+  {
+   "href": "#/tool/instlab/cal",
+   "name": "계측 실험실",
+   "tab": "교정 기록"
+  }
+ ],
+ "IN02": [
+  {
+   "href": "#/tool/instlab/cal",
+   "name": "계측 실험실",
+   "tab": "교정 기록"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN03": [
+  {
+   "href": "#/tool/instlab/orifice",
+   "name": "계측 실험실",
+   "tab": "오리피스"
+  },
+  {
+   "href": "#/tool/instlab/trend",
+   "name": "계측 실험실",
+   "tab": "트렌드 퍼즐"
+  },
+  {
+   "href": "#/tool/ma420",
+   "name": "4–20 mA 환산기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN04": [
+  {
+   "href": "#/tool/instlab/impulse",
+   "name": "계측 실험실",
+   "tab": "임펄스 배관"
+  },
+  {
+   "href": "#/tool/instlab/trend",
+   "name": "계측 실험실",
+   "tab": "트렌드 퍼즐"
+  },
+  {
+   "href": "#/tool/units",
+   "name": "단위 변환기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN05": [
+  {
+   "href": "#/tool/instlab/tc",
+   "name": "계측 실험실",
+   "tab": "열전대"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN06": [
+  {
+   "href": "#/tool/instlab/rtd",
+   "name": "계측 실험실",
+   "tab": "RTD 결선"
+  }
+ ],
+ "IN07": [
+  {
+   "href": "#/tool/instlab/orifice",
+   "name": "계측 실험실",
+   "tab": "오리피스"
+  },
+  {
+   "href": "#/tool/ma420",
+   "name": "4–20 mA 환산기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN08": [
+  {
+   "href": "#/tool/units",
+   "name": "단위 변환기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN09": [
+  {
+   "href": "#/tool/instlab/level",
+   "name": "계측 실험실",
+   "tab": "수위"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN10": [
+  {
+   "href": "#/tool/dilution",
+   "name": "희석·혼합 계산기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN11": [
+  {
+   "href": "#/tool/instlab/ph",
+   "name": "계측 실험실",
+   "tab": "pH 교정"
+  },
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN12": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN13": [
+  {
+   "href": "#/tool/pid",
+   "name": "PID 제어 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN14": [
+  {
+   "href": "#/tool/dilution",
+   "name": "희석·혼합 계산기"
+  },
+  {
+   "href": "#/tool/pid",
+   "name": "PID 제어 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN15": [
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pid",
+   "name": "PID 제어 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN16": [
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pid",
+   "name": "PID 제어 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN17": [
+  {
+   "href": "#/tool/pid",
+   "name": "PID 제어 시뮬레이터"
+  }
+ ],
+ "IN18": [
+  {
+   "href": "#/tool/instlab/valve",
+   "name": "계측 실험실",
+   "tab": "밸브 특성"
+  },
+  {
+   "href": "#/tool/instlab/trend",
+   "name": "계측 실험실",
+   "tab": "트렌드 퍼즐"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN19": [
+  {
+   "href": "#/tool/instlab/vote",
+   "name": "계측 실험실",
+   "tab": "투표 논리"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "IN20": [
+  {
+   "href": "#/tool/instlab/trend",
+   "name": "계측 실험실",
+   "tab": "트렌드 퍼즐"
+  },
+  {
+   "href": "#/tool/ma420",
+   "name": "4–20 mA 환산기"
+  }
+ ],
+ "L04": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L09": [
+  {
+   "href": "#/tool/units",
+   "name": "단위 변환기"
+  }
+ ],
+ "L17": [
+  {
+   "href": "#/tool/instlab/ph",
+   "name": "계측 실험실",
+   "tab": "pH 교정"
+  },
+  {
+   "href": "#/tool/dilution",
+   "name": "희석·혼합 계산기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L18": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L19": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L20": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L21": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L22": [
+  {
+   "href": "#/tool/instlab/tc",
+   "name": "계측 실험실",
+   "tab": "열전대"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L23": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L24": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L25": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L27": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L28": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L29": [
+  {
+   "href": "#/tool/instlab/band",
+   "name": "계측 실험실",
+   "tab": "오차 띠"
+  },
+  {
+   "href": "#/tool/dilution",
+   "name": "희석·혼합 계산기"
+  },
+  {
+   "href": "#/tool/units",
+   "name": "단위 변환기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L30": [
+  {
+   "href": "#/tool/dilution",
+   "name": "희석·혼합 계산기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L31": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L32": [
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  }
+ ],
+ "L33": [
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L34": [
+  {
+   "href": "#/tool/mathlab/purge",
+   "name": "수학 실험실",
+   "tab": "퍼지"
+  },
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "L35": [
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  }
+ ],
+ "MA01": [
+  {
+   "href": "#/tool/mathlab/guess",
+   "name": "수학 실험실",
+   "tab": "어림 퀴즈"
+  }
+ ],
+ "MA02": [
+  {
+   "href": "#/tool/units",
+   "name": "단위 변환기"
+  }
+ ],
+ "MA03": [
+  {
+   "href": "#/tool/dilution",
+   "name": "희석·혼합 계산기"
+  }
+ ],
+ "MA04": [
+  {
+   "href": "#/tool/mathlab/power",
+   "name": "수학 실험실",
+   "tab": "거듭제곱"
+  },
+  {
+   "href": "#/tool/units",
+   "name": "단위 변환기"
+  }
+ ],
+ "MA05": [
+  {
+   "href": "#/tool/mathlab/log",
+   "name": "수학 실험실",
+   "tab": "로그 눈금"
+  }
+ ],
+ "MA06": [
+  {
+   "href": "#/tool/mathlab/dims",
+   "name": "수학 실험실",
+   "tab": "단위 퍼즐"
+  }
+ ],
+ "MA08": [
+  {
+   "href": "#/tool/mathlab/line",
+   "name": "수학 실험실",
+   "tab": "직선 맞추기"
+  }
+ ],
+ "MA09": [
+  {
+   "href": "#/tool/mathlab/sqrt",
+   "name": "수학 실험실",
+   "tab": "차압–유량"
+  }
+ ],
+ "MA10": [
+  {
+   "href": "#/tool/mathlab/line",
+   "name": "수학 실험실",
+   "tab": "직선 맞추기"
+  },
+  {
+   "href": "#/tool/mathlab/interp",
+   "name": "수학 실험실",
+   "tab": "보간"
+  }
+ ],
+ "MA11": [
+  {
+   "href": "#/tool/mathlab/purge",
+   "name": "수학 실험실",
+   "tab": "퍼지"
+  },
+  {
+   "href": "#/tool/pid",
+   "name": "PID 제어 시뮬레이터"
+  }
+ ],
+ "MA12": [
+  {
+   "href": "#/tool/mathlab/tank",
+   "name": "수학 실험실",
+   "tab": "관·탱크"
+  },
+  {
+   "href": "#/tool/units",
+   "name": "단위 변환기"
+  }
+ ],
+ "MA13": [
+  {
+   "href": "#/tool/waves",
+   "name": "파형 실험실"
+  }
+ ],
+ "MA14": [
+  {
+   "href": "#/tool/mathlab/vector",
+   "name": "수학 실험실",
+   "tab": "벡터"
+  },
+  {
+   "href": "#/tool/waves",
+   "name": "파형 실험실"
+  }
+ ],
+ "MA15": [
+  {
+   "href": "#/tool/mathlab/tangent",
+   "name": "수학 실험실",
+   "tab": "접선"
+  },
+  {
+   "href": "#/tool/units",
+   "name": "단위 변환기"
+  }
+ ],
+ "MA16": [
+  {
+   "href": "#/tool/mathlab/area",
+   "name": "수학 실험실",
+   "tab": "넓이 적산"
+  }
+ ],
+ "MA17": [
+  {
+   "href": "#/tool/units",
+   "name": "단위 변환기"
+  }
+ ],
+ "MA18": [
+  {
+   "href": "#/tool/mathlab/sankey",
+   "name": "수학 실험실",
+   "tab": "에너지 흐름"
+  },
+  {
+   "href": "#/tool/units",
+   "name": "단위 변환기"
+  }
+ ],
+ "MA19": [
+  {
+   "href": "#/tool/units",
+   "name": "단위 변환기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "MA20": [
+  {
+   "href": "#/tool/dilution",
+   "name": "희석·혼합 계산기"
+  },
+  {
+   "href": "#/tool/units",
+   "name": "단위 변환기"
+  }
+ ],
+ "MA21": [
+  {
+   "href": "#/tool/waves",
+   "name": "파형 실험실"
+  }
+ ],
+ "MA22": [
+  {
+   "href": "#/tool/mathlab/hist",
+   "name": "수학 실험실",
+   "tab": "히스토그램"
+  }
+ ],
+ "MD01": [
+  {
+   "href": "#/tool/mechlab/seesaw",
+   "name": "기계 계산기",
+   "tab": "시소·평형"
+  }
+ ],
+ "MD02": [
+  {
+   "href": "#/tool/mechlab/seesaw",
+   "name": "기계 계산기",
+   "tab": "시소·평형"
+  }
+ ],
+ "MD03": [
+  {
+   "href": "#/tool/mechlab/beam",
+   "name": "기계 계산기",
+   "tab": "보"
+  },
+  {
+   "href": "#/tool/mechlab/section",
+   "name": "기계 계산기",
+   "tab": "단면 I·Z"
+  }
+ ],
+ "MD04": [
+  {
+   "href": "#/tool/mechlab/axial",
+   "name": "기계 계산기",
+   "tab": "인장·열"
+  }
+ ],
+ "MD06": [
+  {
+   "href": "#/tool/mechlab/axial",
+   "name": "기계 계산기",
+   "tab": "인장·열"
+  }
+ ],
+ "MD07": [
+  {
+   "href": "#/tool/mechlab/shaft",
+   "name": "기계 계산기",
+   "tab": "축 토크"
+  }
+ ],
+ "MD08": [
+  {
+   "href": "#/tool/mechlab/beam",
+   "name": "기계 계산기",
+   "tab": "보"
+  }
+ ],
+ "MD09": [
+  {
+   "href": "#/tool/mechlab/beam",
+   "name": "기계 계산기",
+   "tab": "보"
+  }
+ ],
+ "MD10": [
+  {
+   "href": "#/tool/mechlab/buckle",
+   "name": "기계 계산기",
+   "tab": "좌굴"
+  }
+ ],
+ "MD11": [
+  {
+   "href": "#/tool/mechlab/vessel",
+   "name": "기계 계산기",
+   "tab": "압력 용기"
+  }
+ ],
+ "MD12": [
+  {
+   "href": "#/tool/mechlab/mohr",
+   "name": "기계 계산기",
+   "tab": "모어 원"
+  }
+ ],
+ "MD13": [
+  {
+   "href": "#/tool/mechlab/fatigue",
+   "name": "기계 계산기",
+   "tab": "피로"
+  }
+ ],
+ "MD15": [
+  {
+   "href": "#/tool/mechlab/bolt",
+   "name": "기계 계산기",
+   "tab": "볼트"
+  }
+ ],
+ "MD17": [
+  {
+   "href": "#/tool/mechlab/vib",
+   "name": "기계 계산기",
+   "tab": "진동"
+  },
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  }
+ ],
+ "MD18": [
+  {
+   "href": "#/tool/mechlab/bearing",
+   "name": "기계 계산기",
+   "tab": "베어링"
+  }
+ ],
+ "MD19": [
+  {
+   "href": "#/tool/mechlab/gear",
+   "name": "기계 계산기",
+   "tab": "기어"
+  }
+ ],
+ "MD21": [
+  {
+   "href": "#/tool/mechlab/oring",
+   "name": "기계 계산기",
+   "tab": "O링"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "MD23": [
+  {
+   "href": "#/tool/drawlab/gauge",
+   "name": "도면·측정 연습",
+   "tab": "버니어·마이크로"
+  },
+  {
+   "href": "#/tool/fits",
+   "name": "끼워맞춤 계산기"
+  }
+ ],
+ "MD24": [
+  {
+   "href": "#/tool/drawlab/gauge",
+   "name": "도면·측정 연습",
+   "tab": "버니어·마이크로"
+  }
+ ],
+ "MD25": [
+  {
+   "href": "#/tool/mechlab/vib",
+   "name": "기계 계산기",
+   "tab": "진동"
+  },
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "MN05": [
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "MN07": [
+  {
+   "href": "#/tool/waves",
+   "name": "파형 실험실"
+  }
+ ],
+ "MN08": [
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "MN09": [
+  {
+   "href": "#/tool/instlab/ph",
+   "name": "계측 실험실",
+   "tab": "pH 교정"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "MN13": [
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  }
+ ],
+ "MN14": [
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  }
+ ],
+ "MT09": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "MT11": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "MT14": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "MT15": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SE01": [
+  {
+   "href": "#/tool/dilution",
+   "name": "희석·혼합 계산기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SE03": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SE04": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SE05": [
+  {
+   "href": "#/tool/dilution",
+   "name": "희석·혼합 계산기"
+  }
+ ],
+ "SE08": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SE09": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SE10": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SE11": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SE12": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SE13": [
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  },
+  {
+   "href": "#/tool/dilution",
+   "name": "희석·혼합 계산기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SE14": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SE15": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SE16": [
+  {
+   "href": "#/tool/dilution",
+   "name": "희석·혼합 계산기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SE17": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SE18": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SF03": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SF04": [
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SF06": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SF07": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SF08": [
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  }
+ ],
+ "SF10": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SF11": [
+  {
+   "href": "#/tool/cases",
+   "name": "고장 분기 시뮬레이터"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SF12": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SF14": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "TH01": [
+  {
+   "href": "#/tool/dilution",
+   "name": "희석·혼합 계산기"
+  },
+  {
+   "href": "#/tool/units",
+   "name": "단위 변환기"
+  }
+ ],
+ "TH04": [
+  {
+   "href": "#/tool/heatlab/energy",
+   "name": "열 계산기 묶음",
+   "tab": "에너지 수지"
+  },
+  {
+   "href": "#/tool/heatlab/quench",
+   "name": "열 계산기 묶음",
+   "tab": "퀜치"
+  }
+ ],
+ "TH07": [
+  {
+   "href": "#/tool/heatlab/carnot",
+   "name": "열 계산기 묶음",
+   "tab": "카르노"
+  },
+  {
+   "href": "#/tool/heatlab/refrig",
+   "name": "열 계산기 묶음",
+   "tab": "냉동 COP"
+  }
+ ],
+ "TH09": [
+  {
+   "href": "#/tool/heatlab/steam",
+   "name": "열 계산기 묶음",
+   "tab": "증기"
+  }
+ ],
+ "TH10": [
+  {
+   "href": "#/tool/heatlab/psychro",
+   "name": "열 계산기 묶음",
+   "tab": "습공기"
+  },
+  {
+   "href": "#/tool/heatlab/pipe",
+   "name": "열 계산기 묶음",
+   "tab": "배관·결로"
+  }
+ ],
+ "TH11": [
+  {
+   "href": "#/tool/dilution",
+   "name": "희석·혼합 계산기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "TH12": [
+  {
+   "href": "#/tool/heatlab/refrig",
+   "name": "열 계산기 묶음",
+   "tab": "냉동 COP"
+  },
+  {
+   "href": "#/tool/heatlab/load",
+   "name": "열 계산기 묶음",
+   "tab": "열 부하"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "TH13": [
+  {
+   "href": "#/tool/heatlab/load",
+   "name": "열 계산기 묶음",
+   "tab": "열 부하"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "TH14": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "TH15": [
+  {
+   "href": "#/tool/heatlab/resist",
+   "name": "열 계산기 묶음",
+   "tab": "열저항"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "TH16": [
+  {
+   "href": "#/tool/heatlab/conv",
+   "name": "열 계산기 묶음",
+   "tab": "대류 h"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "TH17": [
+  {
+   "href": "#/tool/heatlab/rad",
+   "name": "열 계산기 묶음",
+   "tab": "복사 T⁴"
+  }
+ ],
+ "TH18": [
+  {
+   "href": "#/tool/heatlab/hx",
+   "name": "열 계산기 묶음",
+   "tab": "열교환기"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "TH19": [
+  {
+   "href": "#/tool/heatlab/warmup",
+   "name": "열 계산기 묶음",
+   "tab": "승온 곡선"
+  },
+  {
+   "href": "#/tool/pid",
+   "name": "PID 제어 시뮬레이터"
+  }
+ ],
+ "TH20": [
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "TH21": [
+  {
+   "href": "#/tool/heatlab/quench",
+   "name": "열 계산기 묶음",
+   "tab": "퀜치"
+  },
+  {
+   "href": "#/tool/pnid",
+   "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "TH22": [
+  {
+   "href": "#/tool/heatlab/resist",
+   "name": "열 계산기 묶음",
+   "tab": "열저항"
+  },
+  {
+   "href": "#/tool/heatlab/pipe",
+   "name": "열 계산기 묶음",
+   "tab": "배관·결로"
+  }
+ ]
+};

@@ -550,3 +550,4 @@ a.lesson-row:active { background: var(--panel-2); }
 .subj-chip.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .subj-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; color: var(--muted); background: var(--panel-2); border-radius: 999px; padding: 1px 8px; margin-left: 6px; vertical-align: middle; }
 .cert-group-title { font-size: 0.95rem; margin: 16px 2px 8px; }
+.lesson-tools { margin-top: 14px; }

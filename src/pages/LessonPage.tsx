@@ -18,6 +18,25 @@ import type { Level } from '../content/schema';
 import { WhyChain } from '../components/WhyChain';
 import { sanitizeWhys } from '../lib/whys';
 import { subjectOfLesson } from '../content/subjects';
+import { LESSON_TOOLS } from '../tools/lessonTools.gen';
+
+// 풀이 카드와 마지막 카드에 «이 레슨을 도구로» — 도구 탭이 이 레슨 숫자를 그대로 다시 낸다(도구 테스트가 대조).
+function LessonToolLinks({ id }: { id: string }) {
+  const list = (LESSON_TOOLS[id] ?? []).slice(0, 3);
+  if (list.length === 0) return null;
+  return (
+    <div className="lesson-tools">
+      <div className="sources-title">도구로 직접 해 보기</div>
+      {list.map((t) => (
+        <a key={t.href} className="tool-row" href={t.href}>
+          <span className="tool-ico" aria-hidden="true">⚙</span>
+          <span className="l-title">{t.name}{t.tab && <span className="l-min">{t.tab} 탭</span>}</span>
+          <span className="chev" aria-hidden="true">›</span>
+        </a>
+      ))}
+    </div>
+  );
+}
 
 export function LessonPage({ id }: { id: string }) {
   // 본문은 그 과목 묶음으로 받는다 — 받는 동안 제목은 목차에서
@@ -132,6 +151,7 @@ export function LessonPage({ id }: { id: string }) {
         {card.formula && <div className="formula" aria-label={card.formula}><Formula text={card.formula} /></div>}
         {card.kind === 'example' ? <WorkedExample card={card} /> : <RichText text={card.body ?? ''} />}
         {whys.length > 0 && <WhyChain whys={whys} level={level} lessonId={lesson.id} />}
+        {(card.kind === 'example' || last) && <LessonToolLinks id={lesson.id} />}
 
         {showReveal && reveal && (
           <button type="button" className={`btn btn-wide btn-deeper lvb-${reveal.level}`} onClick={() => raise(reveal.level)}>
