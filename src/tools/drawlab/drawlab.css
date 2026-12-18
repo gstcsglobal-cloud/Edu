@@ -1,0 +1,102 @@
+/* 도면·측정 연습장 — 공용 클래스(.seg·.calc-out·.step-lines·.conv-field…) 위에 모자라는 것만. 접두사 dl- */
+.dl { min-width: 0; }
+.dl-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
+.dl-tab { min-height: 44px; padding: 4px 2px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); font: inherit; font-size: 0.8rem; font-weight: 700; line-height: 1.15; cursor: pointer; touch-action: manipulation; word-break: keep-all; }
+.dl-tab.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.dl-panel { display: grid; gap: 18px; min-width: 0; }
+.dl-sec, .dl-sub { display: grid; gap: 10px; min-width: 0; }
+.dl-h { margin: 0; font-size: 1.02rem; line-height: 1.35; }
+.dl-h3 { margin: 8px 0 0; font-size: 0.95rem; }
+.dl-q { margin: 0; line-height: 1.5; }
+.dl-note { margin: 0; padding: 8px 10px; background: var(--panel-2); border-radius: 10px; line-height: 1.5; }
+.dl-row-between { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.dl-btnrow { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.dl-btnrow > :only-child { grid-column: 1 / -1; }
+.dl-row2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; align-items: end; }
+.dl-seg .seg-btn { font-size: 0.85rem; line-height: 1.2; padding: 4px 6px; min-width: 0; }
+.dl-steps li { overflow-wrap: anywhere; }
+.dl-fig { margin: 0; display: grid; gap: 4px; justify-items: center; min-width: 0; }
+.dl-fig figcaption { justify-self: stretch; }
+.dl-wide { width: 100%; height: auto; display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.dl-view { display: block; max-width: 100%; height: auto; }
+
+/* 투상 퍼즐 */
+.dl-isobox { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 8px; }
+.dl-iso { width: 100%; max-width: 260px; height: auto; display: block; }
+.dl-ask { display: flex; gap: 10px; align-items: center; }
+.dl-ask svg { flex: 0 0 auto; }
+.dl-ask-text { margin: 0; line-height: 1.45; }
+.dl-given { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 8px; }
+.dl-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.dl-opt { position: relative; display: grid; justify-items: center; align-content: center; gap: 4px; min-height: 96px; padding: 10px 6px 8px; border: 2px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--text); font: inherit; cursor: pointer; touch-action: manipulation; min-width: 0; }
+.dl-opt svg { max-width: 100%; height: auto; }
+.dl-opt-l { position: absolute; top: 4px; left: 8px; font-weight: 800; font-size: 0.85rem; color: var(--muted); }
+.dl-opt-tag { font-weight: 700; }
+.dl-opt.is-ok, .dl-choice.is-ok { border-color: var(--ok); background: var(--ok-bg); }
+.dl-opt.is-bad, .dl-choice.is-bad { border-color: var(--bad); background: var(--bad-bg); }
+.dl-opt.is-dim, .dl-choice.is-dim { opacity: 0.55; }
+.dl-verdict { margin: 0; padding: 10px 12px; border-radius: 10px; line-height: 1.5; border: 1px solid var(--line); }
+.dl-verdict.is-ok { background: var(--ok-bg); border-color: var(--ok); }
+.dl-verdict.is-bad { background: var(--bad-bg); border-color: var(--bad); }
+.dl-three { display: grid; gap: 6px 8px; justify-content: center; align-items: start; }
+.dl-three-cell { display: grid; justify-items: start; gap: 2px; }
+.dl-three-cell span { white-space: nowrap; }
+
+/* 단면 */
+.dl-slider { display: grid; gap: 4px; }
+.dl-slider input[type='range'] { width: 100%; min-height: 44px; accent-color: var(--accent); }
+
+/* 치수 퀴즈 */
+.dl-dimfig { width: 100%; max-width: 340px; height: auto; display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.dl-choices { display: grid; gap: 6px; }
+.dl-choice { min-height: 48px; padding: 8px 12px; border: 2px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); font: inherit; font-weight: 600; text-align: left; cursor: pointer; touch-action: manipulation; }
+.dl-answer { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: end; }
+.dl-answer .btn { min-height: 44px; }
+
+/* 기하 공차 */
+.dl-card { display: grid; justify-items: center; gap: 8px; padding: 14px 8px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.dl-frame { max-width: 100%; height: auto; }
+.dl-fs { border: 1px solid var(--line); border-radius: 12px; padding: 8px; margin: 0; display: grid; gap: 8px; min-width: 0; }
+.dl-glyphrow { display: grid; gap: 4px; }
+.dl-gname { font-weight: 700; }
+.dl-glyphs { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 4px; }
+.dl-glyph { display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 4px 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel-2); color: var(--text); font: inherit; font-size: 0.82rem; font-weight: 600; text-align: left; cursor: pointer; min-width: 0; }
+.dl-glyph span { min-width: 0; overflow-wrap: anywhere; line-height: 1.15; }
+.dl-glyph.on { border-color: var(--accent); background: var(--accent-soft); outline: 2px solid var(--accent); }
+.dl-toggles { display: grid; gap: 4px; }
+.dl-check { display: flex; align-items: center; gap: 8px; min-height: 40px; font-weight: 600; font-size: 0.9rem; }
+.dl-check input { width: 20px; height: 20px; }
+
+/* 기호 사전 */
+.dl-search { text-align: left; padding: 0 12px; }
+.dl-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.dl-chip { min-height: 40px; padding: 4px 12px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--panel); color: var(--text); font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; }
+.dl-chip.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.dl-symlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.dl-symcard { display: grid; gap: 4px; padding: 10px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; min-width: 0; }
+.dl-symhead { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.dl-pairmini { display: inline-flex; align-items: center; gap: 4px; padding: 2px 6px; border: 1px dashed var(--line-strong); border-radius: 8px; }
+.dl-sym { display: block; background: #fff; }
+.dl-symname { margin: 0; font-weight: 800; }
+.dl-symtext { margin: 0; line-height: 1.5; }
+.dl-badge { display: inline-block; padding: 1px 6px; border-radius: 6px; background: var(--panel-2); border: 1px solid var(--line-strong); font-size: 0.75rem; font-weight: 800; vertical-align: 1px; }
+.dl-lessonlink { color: var(--accent); font-weight: 700; text-decoration: none; min-height: 32px; display: inline-flex; align-items: center; }
+
+/* 단선도 */
+.dl-sld .dl-tap { cursor: pointer; }
+.dl-sld .dl-tap:focus { outline: none; }
+.dl-sld .dl-tap:focus-visible rect:first-child, .dl-sld .dl-tap.is-focus rect:first-child { stroke: var(--accent); stroke-width: 2; stroke-dasharray: 3 2; }
+.dl-focus { padding: 10px; background: var(--accent-soft); border-radius: 12px; }
+.dl-loadlist { margin: 0; padding-left: 1.1em; display: grid; gap: 4px; font-size: 0.9rem; }
+.dl-loadlist .is-off b { color: var(--bad); }
+.dl-loadlist .is-on b { color: var(--ok); }
+.dl-task { padding: 10px 12px; border: 2px dashed var(--line-strong); border-radius: 12px; display: grid; gap: 6px; }
+.dl-task.is-ok { border-style: solid; border-color: var(--ok); background: var(--ok-bg); }
+.dl-task p { margin: 0; line-height: 1.5; }
+
+/* 버니어·마이크로 */
+.dl-presets { grid-template-columns: 1fr 1fr; }
+.dl-presets .chip-btn { min-width: 0; overflow-wrap: anywhere; }
+.dl-gaugebox { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 6px 0; min-width: 0; }
+.dl-scroll { overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; }
+.dl-scroll svg { display: block; }

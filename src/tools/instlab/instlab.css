@@ -1,0 +1,65 @@
+/* 계측 실험실 전용 — 공용 클래스(.conv-box·.seg·.calc-out·.step-lines…) 위에 모자라는 것만. 접두사 il- */
+.il { min-width: 0; }
+.il-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
+.il-tab { min-height: 44px; padding: 4px 2px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); font: inherit; font-size: 0.8rem; font-weight: 700; line-height: 1.15; cursor: pointer; touch-action: manipulation; word-break: keep-all; }
+.il-tab.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.il-panel { display: grid; gap: 18px; min-width: 0; }
+.il-sec { display: grid; gap: 10px; min-width: 0; }
+.il-h { margin: 0; font-size: 1.02rem; line-height: 1.35; }
+.il-presets { grid-template-columns: 1fr 1fr; }
+.il-presets .chip-btn { min-width: 0; overflow-wrap: anywhere; }
+.il-seg .seg-btn { font-size: 0.85rem; line-height: 1.2; padding: 4px 6px; min-width: 0; }
+.il .conv-row2 > * { min-width: 0; }
+.il-row3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.il-row3 > * { min-width: 0; }
+.il-row3 .conv-unit, .il .conv-row2 .conv-unit { min-width: 0; }
+.il-input input { min-width: 0; }
+.il-hero .hero-num { font-size: 1.8rem; color: var(--text); overflow-wrap: anywhere; }
+.il-out dd { overflow-wrap: anywhere; }
+.il-formula { margin: 0; padding: 8px 10px; background: var(--accent-soft); border-radius: 10px; overflow-wrap: anywhere; }
+.il-steps li { overflow-wrap: anywhere; }
+.il-say { margin: 0; line-height: 1.55; }
+.il-story { margin: 0; padding: 10px 12px; border-radius: 10px; background: var(--accent-soft); line-height: 1.55; }
+.il-fig { margin: 0; display: grid; gap: 4px; }
+.il-chart { width: 100%; height: auto; display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.il-chart text { font-family: inherit; }
+.il-legend { margin: 0; }
+.il-slider-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.il-slider-head .num { white-space: nowrap; }
+.il-spec-h { margin: 2px 0 -4px; font-weight: 700; font-size: 0.88rem; display: flex; align-items: center; gap: 6px; }
+.il-dot { display: inline-block; width: 12px; height: 12px; border-radius: 3px; }
+.il-badge { display: inline-block; padding: 1px 7px; border-radius: 999px; font-size: 0.78rem; font-weight: 800; white-space: nowrap; }
+.il-badge.is-ok { background: var(--ok-bg); color: var(--ok); border: 1px solid #86d9a4; }
+.il-badge.is-bad { background: var(--bad-bg); color: var(--bad); border: 1px solid #fca5a5; }
+.il-verdict { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.il-table-wrap { overflow-x: auto; }
+.il-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; font-variant-numeric: tabular-nums; }
+.il-table caption { text-align: left; padding-bottom: 4px; }
+.il-table th, .il-table td { border-bottom: 1px solid var(--line); padding: 6px 3px; text-align: right; }
+.il-table th:first-child { text-align: left; font-weight: 600; }
+.il-table thead th { font-size: 0.78rem; color: var(--muted); }
+.il-cal-table td { padding: 4px 2px; vertical-align: middle; }
+.il-cal-table td:first-child, .il-cal-table td:nth-child(2), .il-cal-table td:nth-child(3) { width: 22%; }
+.il-cell { width: 100%; min-width: 0; min-height: 44px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--panel); color: var(--text); font: inherit; font-size: 16px; font-weight: 700; text-align: right; padding: 0 6px; font-variant-numeric: tabular-nums; }
+.il-cell:focus { outline: 2px solid var(--accent); }
+.il-cal-v { text-align: left !important; line-height: 1.3; }
+.il-cal-v .il-num { font-weight: 800; }
+.il-cal-v .il-badge { margin-top: 2px; }
+.il-left { display: block; color: var(--muted); }
+.il-ch { display: grid; gap: 4px; }
+.il-ch-h { margin: 0; font-weight: 700; font-size: 0.88rem; }
+.il-alarms { color: var(--expert); }
+.il-answers { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.il-answers-1 { grid-template-columns: 1fr; }
+.il-ans { justify-content: center; min-height: 48px; }
+.il-ans.is-right { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); }
+.il-ans.is-wrong { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
+.il-ans:disabled { opacity: 0.55; cursor: default; }
+.il-ans.is-right:disabled, .il-ans.is-wrong:disabled { opacity: 1; }
+.il-feedback { padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); line-height: 1.55; }
+.il-feedback p { margin: 0 0 6px; }
+.il-feedback.is-ok { background: var(--ok-bg); border-color: #86d9a4; }
+.il-feedback.is-bad { background: #fff7ed; border-color: #fdba74; }
+.il-quiz-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.il-quiz-foot .small { flex: 1 1 auto; }
+.il-quiz-foot .btn { min-height: 44px; }

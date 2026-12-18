@@ -1,0 +1,44 @@
+/* 기계 계산기 묶음 — 공용 클래스(.conv-box·.seg·.calc-out·.step-lines·.chip-btn·.warn) 위에 모자란 것만. 접두어 ml- */
+.ml { min-width: 0; }
+.ml-tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+.ml-tab { min-height: 44px; padding: 4px 2px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); font: inherit; font-size: 0.78rem; font-weight: 700; line-height: 1.15; cursor: pointer; touch-action: manipulation; word-break: keep-all; }
+.ml-tab.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.ml-panel { display: grid; gap: 18px; min-width: 0; }
+.ml-sec { display: grid; gap: 10px; min-width: 0; }
+.ml-h { margin: 0; font-size: 1.02rem; line-height: 1.35; }
+.ml-p { margin: 0; }
+.ml-presets { grid-template-columns: 1fr 1fr; }
+.ml-presets .chip-btn { min-width: 0; overflow-wrap: anywhere; }
+.ml-codes { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.ml-codes .chip-btn { padding: 6px 4px; align-items: center; font-size: 0.82rem; }
+.ml-seg .seg-btn { font-size: 0.82rem; line-height: 1.2; padding: 4px 4px; min-width: 0; }
+.ml .conv-row2 > * { min-width: 0; }
+.ml-row3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.ml-row3 > * { min-width: 0; }
+.ml-hero .hero-num { font-size: 1.8rem; color: var(--text); overflow-wrap: anywhere; }
+.ml-out dd { overflow-wrap: anywhere; }
+.ml-formula { margin: 0; padding: 8px 10px; background: var(--panel-2); border-radius: 10px; overflow-wrap: anywhere; }
+.ml-steps li { overflow-wrap: anywhere; }
+.ml-fig { margin: 0; display: grid; gap: 4px; min-width: 0; }
+.ml-fig svg { width: 100%; height: auto; display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.ml-fig text { font-family: inherit; }
+.ml-fig figcaption { margin: 0; }
+.ml-drag { cursor: grab; touch-action: none; }
+.ml-drag:active { cursor: grabbing; }
+.ml-load { display: grid; gap: 6px; padding: 8px; border-radius: 10px; background: var(--panel-2); min-width: 0; }
+.ml-load-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.ml-del { min-height: 40px; padding: 0 12px; font-size: 0.85rem; }
+.ml-slider { display: grid; gap: 2px; min-width: 0; }
+.ml-slider-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 0.9rem; font-weight: 700; }
+.ml-slider-head b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ml-slider-head small { font-weight: 600; color: var(--muted); }
+.ml-slider input[type="range"] { width: 100%; min-height: 36px; accent-color: var(--accent); margin: 0; }
+.ml-verdict { margin: 0; padding: 10px 12px; border-radius: 10px; line-height: 1.5; border: 1px solid var(--line); }
+.ml-good { background: var(--ok-bg); border-color: var(--ok); }
+.ml-bad { background: var(--bad-bg); border-color: var(--bad); }
+.ml-bar { position: relative; height: 14px; border-radius: 7px; background: var(--panel-2); border: 1px solid var(--line); overflow: hidden; }
+.ml-bar-fill { height: 100%; }
+.ml-dec { margin: 0; display: grid; gap: 6px; }
+.ml-dec div { display: grid; grid-template-columns: 5.2em minmax(0, 1fr); gap: 8px; padding: 8px 10px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.ml-dec dt { font-weight: 800; color: var(--accent); overflow-wrap: anywhere; }
+.ml-dec dd { margin: 0; overflow-wrap: anywhere; }

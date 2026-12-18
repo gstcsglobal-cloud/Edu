@@ -76,6 +76,17 @@ const DILUTION: SubjectTool = { href: '#/tool/dilution', name: '희석·혼합 �
 const PNID: SubjectTool = { href: '#/tool/pnid', name: '인터랙티브 P&ID', ico: '⌗', sub: '가상 Burn-Wet 장비 지도 — 누르면 무엇·고장·관련 레슨 · 흐름 따라가기' };
 const CASES: SubjectTool = { href: '#/tool/cases', name: '고장 분기 시뮬레이터', ico: '⎇', sub: '사례 5개를 골라 풀기 — 안전·시간·근거 점수 · 보고서 초안' };
 
+
+// 3차 실험실 — 탭 딥링크(#/tool/<id>/<tab>)로 파트마다 그 레슨에 맞는 탭을 바로 연다.
+const tab = (base: SubjectTool, t: string, sub: string): SubjectTool => ({ ...base, href: `${base.href}/${t}`, sub });
+const FLUIDLAB: SubjectTool = { href: '#/tool/fluidlab', name: '유체 계산기', ico: '≋', sub: '베르누이 관 · 물성 · 마노미터 · Re · 관 손실 · 시스템 곡선 · 수격 · 덕트 · 리크' };
+const HEATLAB: SubjectTool = { href: '#/tool/heatlab', name: '열 계산기 묶음', ico: '♨', sub: '습공기 선도 · 증기 포화 · 냉동 COP · 열저항 · 열교환기 · 승온 · 퀜치 · 배관 히터' };
+const INSTLAB: SubjectTool = { href: '#/tool/instlab', name: '계측 실험실', ico: '◔', sub: '투표 논리 게임 · 교정 판정 · 열전대 · RTD · 오리피스 · 수위 · pH · 밸브 · 트렌드 퍼즐' };
+const CIRCUITLAB: SubjectTool = { href: '#/tool/circuitlab', name: '회로 실험실', ico: 'Ω', sub: '가상 멀티미터 고장 찾기 · RC 충방전 · 정류 · 비상정지 고장 주입 · Modbus · 접지 고장' };
+const MECHLAB: SubjectTool = { href: '#/tool/mechlab', name: '기계 계산기', ico: '⊥', sub: '보 시뮬레이터(SFD·BMD·처짐) · 모어 원 · 좌굴 · 압력 용기 · 볼트 · 베어링 · 기어 · 진동' };
+const DRAWLAB: SubjectTool = { href: '#/tool/drawlab', name: '도면·측정 연습', ico: '⬚', sub: '투상 퍼즐 · 단면 자르기 · 치수 읽기 · 기하 공차 · 기호 사전 · 단선도 · 버니어·마이크로미터' };
+const MATHLAB: SubjectTool = { href: '#/tool/mathlab', name: '수학 실험실', ico: '∑', sub: '어림 퀴즈 · 로그 눈금 · 직선 맞추기 · 퍼지 · 벡터 · 접선·넓이 · 생키 · 히스토그램' };
+
 export const SUBJECTS: readonly Subject[] = [
   {
     id: 'math', title: '기초 수학·물리', prefix: 'MA',
@@ -88,7 +99,13 @@ export const SUBJECTS: readonly Subject[] = [
       { no: 5, title: "물리의 첫 장", lessons: ["힘과 뉴턴 법칙 — 질량과 무게", "일·에너지·동력·효율", "압력 — 절대·게이지·차압·수두", "열과 온도 — °C·K·열량", "진동과 파동 — 주기·주파수·실효값", "확률·통계 기초 — 평균·산포·분포"] },
     ],
     certs: ["대기환경기사 · 대기오염공정시험기준", "일반기계기사 · 기계유체역학", "수질환경기사 · 수질오염공정시험기준", "전기기능사 · 전기이론", "화공기사 · 단위공정관리", "가스기사 · 가스유체역학", "일반기계기사 · 기계열역학", "화공기사 · 화공계측제어", "수질환경기사 · 수질오염개론", "전기기사 · 회로이론 및 제어공학", "공조냉동기계기사 · 공조냉동설계", "가스기사 · 가스안전관리", "전기산업기사 · 회로이론", "일반기계기사 · 재료역학", "산업안전기사 · 화학설비 안전", "에너지관리기사 · 열역학", "일반기계기사 · 기계제작법 및 기계동력학", "공유압기능사 · 공유압 일반", "설비보전기사 · 설비진단 및 관리"],
-    tools: [UNITS, DILUTION, WAVES], partTools: { 1: [UNITS, DILUTION], 3: [WAVES], 5: [UNITS, WAVES] },
+    tools: [MATHLAB, UNITS, DILUTION, WAVES], partTools: {
+      1: [tab(MATHLAB, 'guess', '어림 퀴즈 — ×10ᵏ 만 다른 보기 고르기'), tab(MATHLAB, 'log', '로그 눈금 게임 — 리크율·ppm·pH'), tab(MATHLAB, 'dims', '단위 퍼즐 — 차원과 숫자 배율'), UNITS, DILUTION],
+      2: [tab(MATHLAB, 'line', '직선 맞추기 · 최소제곱'), tab(MATHLAB, 'sqrt', '차압–유량 √ 관계'), tab(MATHLAB, 'purge', '퍼지 시뮬레이터 — τ·LEL')],
+      3: [tab(MATHLAB, 'tank', '관 유속 · 세로·가로 탱크 부피'), tab(MATHLAB, 'vector', '벡터 끌기 · 슬링 장력'), WAVES],
+      4: [tab(MATHLAB, 'tangent', '접선 끌기 · 변화율'), tab(MATHLAB, 'area', '넓이 적산 — 트렌드 → 총량')],
+      5: [tab(MATHLAB, 'sankey', '에너지 흐름(생키) · kWh·비용'), tab(MATHLAB, 'hist', '히스토그램 · ±2s'), UNITS, WAVES],
+    },
   },
   {
     id: 'chem', title: '연소·화학', prefix: 'L',
@@ -120,7 +137,13 @@ export const SUBJECTS: readonly Subject[] = [
       { no: 5, title: "전기 설비·안전·진단", lessons: ["접지와 등전위", "차단기·퓨즈·전선 — 보호 협조와 전압 강하", "감전·아크 플래시·전기 작업 안전", "전기 계측기와 고장 진단"] },
     ],
     certs: ["전기기능사 · 전기이론", "전기기능사 · 전기기기", "전기기능사 · 전기설비", "전기산업기사 · 전기자기학", "전기산업기사 · 전력공학", "전기산업기사 · 전기기기", "전기산업기사 · 회로이론", "전기산업기사 · 전기설비기술기준", "전기기사 · 전기자기학", "전기기사 · 회로이론 및 제어공학", "자동화설비산업기사 · 자동제어", "자동화설비산업기사 · 자동화시스템", "공조냉동기계기사 · 시운전 및 안전관리", "설비보전기사 · 공유압 및 자동제어", "공유압기능사 · 기초전기일반", "산업안전기사 · 전기설비 안전", "전기응용기술사", "전기안전기술사", "반도체설비보전기능사", "설비보전기사 · 용접 및 안전관리", "설비보전기사 · 설비진단 및 관리"],
-    tools: [ELEC, WAVES, LADDER, MA420, PUMP], partTools: { 1: [E_OHM], 2: [WAVES, E_PF], 3: [E_MOTOR, PUMP], 4: [LADDER, MA420], 5: [E_VDROP, WAVES] },
+    tools: [CIRCUITLAB, ELEC, WAVES, LADDER, MA420, PUMP], partTools: {
+      1: [tab(CIRCUITLAB, 'flow', '물–전기 비유'), tab(CIRCUITLAB, 'meter', '가상 멀티미터 — 고장 위치 찾기'), tab(CIRCUITLAB, 'rc', 'RC·RL 충방전 곡선'), tab(CIRCUITLAB, 'induce', '전자기 유도'), E_OHM],
+      2: [tab(CIRCUITLAB, 'xfmr', '변압기 권수비'), WAVES, E_PF],
+      3: [tab(CIRCUITLAB, 'rect', '정류·평활 파형'), tab(CIRCUITLAB, 'duty', 'SSR 듀티비 → 히터 온도'), E_MOTOR, PUMP],
+      4: [tab(CIRCUITLAB, 'estop', '비상정지 단일 고장 주입'), tab(CIRCUITLAB, 'modbus', 'Modbus 프레임 해독기'), LADDER, MA420],
+      5: [tab(CIRCUITLAB, 'earth', '접지 고장 전류 경로'), tab(CIRCUITLAB, 'meter', '가상 멀티미터 — 고장 찾기 놀이'), E_VDROP, WAVES],
+    },
   },
   {
     id: 'inst', title: '계측·센서·제어', prefix: 'IN',
@@ -132,7 +155,12 @@ export const SUBJECTS: readonly Subject[] = [
       { no: 4, title: "시스템과 데이터", lessons: ["인터록·알람·안전 계장(SIS)", "데이터 읽기 — 트렌드·샘플링·필터"] },
     ],
     certs: ["전기기사 · 회로이론 및 제어공학", "자동화설비산업기사 · 자동제어", "공조냉동기계기사 · 시운전 및 안전관리", "설비보전기사 · 공유압 및 자동제어", "설비보전기사 · 설비진단 및 관리", "수질환경기사 · 수질오염공정시험기준", "에너지관리기사 · 계측방법", "가스기사 · 가스계측", "대기환경기사 · 대기오염공정시험기준", "화공기사 · 화공계측제어", "산업계측제어기술사", "자동화설비산업기사 · 자동화시스템", "일반기계기사 · 기계유체역학", "가스기사 · 가스안전관리", "산업안전기사 · 화학설비 안전"],
-    tools: [MA420, PID, UNITS, PNID], partTools: { 1: [MA420], 2: [MA420, UNITS], 3: [PID], 4: [PNID, WAVES] },
+    tools: [INSTLAB, MA420, PID, UNITS, PNID], partTools: {
+      1: [tab(INSTLAB, 'band', '%FS vs %RD 오차 띠'), tab(INSTLAB, 'cal', '5점 교정 판정 · 교정 주기'), MA420],
+      2: [tab(INSTLAB, 'impulse', '임펄스 배관 막힘·웻 레그'), tab(INSTLAB, 'tc', '열전대 냉접점·배선 실수'), tab(INSTLAB, 'rtd', 'RTD 2·3·4선'), tab(INSTLAB, 'orifice', '오리피스 √ΔP'), tab(INSTLAB, 'level', '수위계 셋 — 밀도·거품'), tab(INSTLAB, 'ph', 'pH 2점 교정'), MA420, UNITS],
+      3: [tab(INSTLAB, 'valve', '밸브 특성 · 설치 특성 · Kv'), PID],
+      4: [tab(INSTLAB, 'vote', '투표 논리 게임 1oo2·2oo3'), tab(INSTLAB, 'trend', '트렌드 → 원인 퍼즐'), PNID, WAVES],
+    },
   },
   {
     id: 'fluid', title: '유체역학', prefix: 'FL',
@@ -144,7 +172,12 @@ export const SUBJECTS: readonly Subject[] = [
       { no: 4, title: "배관·가스 공급·진공·공유압", lessons: ["배관과 튜빙", "가스 공급 계통과 리크 테스트", "진공 기초", "공기압·유압 기초"] },
     ],
     certs: ["자동화설비산업기사 · 자동화시스템", "일반기계기사 · 기계유체역학", "일반기계기사 · 기계재료 및 유압기기", "공조냉동기계기사 · 유지보수공사관리", "설비보전기사 · 공유압 및 자동제어", "설비보전기사 · 기계설비 일반", "공유압기능사 · 공유압 일반", "가스기사 · 가스유체역학", "가스기사 · 가스설비", "대기환경기사 · 대기오염방지기술", "화공기사 · 단위공정관리", "가스기술사", "산업기계설비기술사", "공조냉동기계기사 · 에너지관리", "공조냉동기계기사 · 공조냉동설계", "가스기사 · 가스안전관리"],
-    tools: [PUMP, UNITS], partTools: { 3: [PUMP], 4: [UNITS] },
+    tools: [FLUIDLAB, PUMP, UNITS], partTools: {
+      1: [tab(FLUIDLAB, 'props', '물·공기 물성 vs 온도'), tab(FLUIDLAB, 'mano', '마노미터 · 수위 ↔ 압력')],
+      2: [tab(FLUIDLAB, 'bern', '베르누이 관 시뮬레이터'), tab(FLUIDLAB, 'pipev', '관 지름 ↔ 유속'), tab(FLUIDLAB, 're', '레이놀즈 수'), tab(FLUIDLAB, 'loss', '관 마찰 손실 · 무디'), tab(FLUIDLAB, 'system', '시스템 곡선 · 운전점'), tab(FLUIDLAB, 'choke', '초크 유량')],
+      3: [tab(FLUIDLAB, 'hammer', '수격 압력'), tab(FLUIDLAB, 'duct', '덕트 압력 사다리'), tab(FLUIDLAB, 'nozzle', '노즐 √ΔP · 막힘 진단'), PUMP],
+      4: [tab(FLUIDLAB, 'leak', '리크 레이트 · 압력 강하법'), UNITS],
+    },
   },
   {
     id: 'thermo', title: '열역학·열전달·냉각', prefix: 'TH',
@@ -157,7 +190,13 @@ export const SUBJECTS: readonly Subject[] = [
       { no: 5, title: "열전달과 현장 열 문제", lessons: ["전도 — 푸리에 법칙과 열저항", "대류 — 뉴턴 냉각 법칙", "복사 — 스테판–볼츠만", "열교환기 — LMTD·효율·오염", "비정상 열전달 — 히터 승온과 냉각 시간", "연소 열수지와 열효율", "고온 배기 퀜치", "보온·히팅·결로 방지"] },
     ],
     certs: ["일반기계기사 · 기계열역학", "공조냉동기계기사 · 에너지관리", "공조냉동기계기사 · 공조냉동설계", "공조냉동기계기사 · 유지보수공사관리", "에너지관리기사 · 열역학", "에너지관리기사 · 열설비설계", "에너지관리기사 · 열설비재료 및 관계법규", "화공기사 · 단위공정관리", "공조냉동기계기술사", "에너지관리기사 · 연소공학", "대기환경기사 · 대기오염방지기술"],
-    tools: [PID, UNITS, DILUTION], partTools: { 3: [DILUTION], 5: [PID] },
+    tools: [HEATLAB, PID, UNITS, DILUTION], partTools: {
+      1: [tab(HEATLAB, 'energy', '정상 유동 에너지 수지')],
+      2: [tab(HEATLAB, 'carnot', '카르노 효율 · COP')],
+      3: [tab(HEATLAB, 'steam', '증기 포화 · 건도'), tab(HEATLAB, 'psychro', '습공기 선도 — 점 끌기'), DILUTION],
+      4: [tab(HEATLAB, 'refrig', 'p–h 냉동 사이클 COP'), tab(HEATLAB, 'load', '열 부하 · 칠러 용량')],
+      5: [tab(HEATLAB, 'resist', '열저항 회로 · 보온'), tab(HEATLAB, 'conv', '대류 h'), tab(HEATLAB, 'rad', '복사 T⁴'), tab(HEATLAB, 'hx', '열교환기 LMTD·ε'), tab(HEATLAB, 'warmup', '히터 승온 곡선'), tab(HEATLAB, 'quench', '퀜치 물 수지'), tab(HEATLAB, 'pipe', '배관 히터 · 냉점·결로'), PID],
+    },
   },
   {
     id: 'mech', title: '기계설계·재료역학', prefix: 'MD',
@@ -170,7 +209,13 @@ export const SUBJECTS: readonly Subject[] = [
       { no: 5, title: "기계 동력학과 제작", lessons: ["진동 기초 — 고유 진동수·공진·방진", "기계 제작법 개요"] },
     ],
     certs: ["기계설계산업기사 · 기계제도", "일반기계기사 · 재료역학", "일반기계기사 · 기계제작법 및 기계동력학", "설비보전기사 · 용접 및 안전관리", "설비보전기사 · 기계설비 일반", "공유압기능사 · 기계제도(비절삭) 및 기계요소", "산업안전기사 · 기계·기구 및 설비 안전", "에너지관리기사 · 열설비설계", "산업기계설비기술사", "기계기술사", "기계안전기술사", "일반기계기사 · 기계재료 및 유압기기", "가스기사 · 가스설비", "설비보전기사 · 설비진단 및 관리"],
-    tools: [FITS], partTools: { 4: [FITS] },
+    tools: [MECHLAB, FITS], partTools: {
+      1: [tab(MECHLAB, 'seesaw', '시소 · 지점 반력'), tab(MECHLAB, 'section', '단면 I·Z')],
+      2: [tab(MECHLAB, 'beam', '보 시뮬레이터 — 하중 끌기'), tab(MECHLAB, 'axial', '인장 · 열팽창'), tab(MECHLAB, 'shaft', '동력–토크 · 축 지름'), tab(MECHLAB, 'buckle', '좌굴'), tab(MECHLAB, 'vessel', '압력 용기 · 관 두께'), tab(MECHLAB, 'mohr', '모어 원 · 조합 응력')],
+      3: [tab(MECHLAB, 'fatigue', '피로 · 굿맨 · S–N')],
+      4: [tab(MECHLAB, 'bolt', '볼트 토크–축력'), tab(MECHLAB, 'bearing', '베어링 수명 L10'), tab(MECHLAB, 'gear', '기어비 · 맞물림 주파수'), tab(MECHLAB, 'oring', 'O링 압축률 · 홈'), tab(DRAWLAB, 'gauge', '버니어·마이크로미터 읽기'), FITS],
+      5: [tab(MECHLAB, 'vib', '스프링–질량 진동 · 방진')],
+    },
   },
   {
     id: 'draw', title: '도면 읽기(기계·전기·P&ID)', prefix: 'DR',
@@ -181,7 +226,11 @@ export const SUBJECTS: readonly Subject[] = [
       { no: 3, title: "P&ID 와 현장", lessons: ["P&ID 기호와 계기 태그", "스크러버 P&ID 통독", "도면에서 현장으로 — 레드라인·단위·변경 관리"] },
     ],
     certs: ["기계설계산업기사 · 기계제도", "공유압기능사 · 기계제도(비절삭) 및 기계요소", "설비보전기사 · 용접 및 안전관리", "전기기능사 · 전기설비", "공유압기능사 · 기초전기일반", "자동화설비산업기사 · 자동제어", "전기산업기사 · 전력공학", "화공기사 · 화공계측제어", "공유압기능사 · 공유압 일반", "대기환경기사 · 대기오염방지기술"],
-    tools: [PNID, FITS, LADDER], partTools: { 1: [FITS], 2: [LADDER], 3: [PNID] },
+    tools: [DRAWLAB, PNID, FITS, LADDER], partTools: {
+      1: [tab(DRAWLAB, 'proj', '투상 퍼즐 — 3각법 함정'), tab(DRAWLAB, 'section', '단면 자르기'), tab(DRAWLAB, 'dims', '치수 읽기 19문제'), tab(DRAWLAB, 'gdt', '기하 공차 틀'), tab(DRAWLAB, 'symbols', '기호 사전'), FITS],
+      2: [tab(DRAWLAB, 'symbols', '기호 사전 · IEC↔ANSI 퀴즈'), tab(DRAWLAB, 'sld', '단선도 — 차단기 열고 닫기'), LADDER],
+      3: [PNID],
+    },
   },
   {
     id: 'matl', title: '재료·부식', prefix: 'MT',

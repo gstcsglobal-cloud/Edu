@@ -1,0 +1,43 @@
+/* 열 계산기 묶음 전용 — 공용 클래스(.conv-box·.seg·.calc-out·.step-lines…) 위에 모자라는 것만 */
+.hl { min-width: 0; }
+.hl-tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+.hl-tab { min-height: 44px; padding: 4px 2px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); font: inherit; font-size: 0.78rem; font-weight: 700; line-height: 1.15; cursor: pointer; touch-action: manipulation; word-break: keep-all; }
+.hl-tab.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.hl-panel { display: grid; gap: 18px; min-width: 0; }
+.hl-sec { display: grid; gap: 10px; min-width: 0; }
+.hl-h { margin: 0; font-size: 1.02rem; line-height: 1.35; }
+.hl-presets { grid-template-columns: 1fr 1fr; }
+.hl-presets .chip-btn { min-width: 0; overflow-wrap: anywhere; }
+.hl-seg .seg-btn { font-size: 0.85rem; line-height: 1.2; padding: 4px 6px; min-width: 0; }
+.hl .conv-row2 > * { min-width: 0; }
+.hl-row3 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.hl-row3 > *, .hl-row3 .conv-unit { min-width: 0; }
+.hl-hero .hero-num { font-size: 1.8rem; color: var(--text); overflow-wrap: anywhere; }
+.hl-out dd { overflow-wrap: anywhere; }
+.hl-formula { margin: 0; padding: 8px 10px; background: var(--panel-2); border-radius: 10px; overflow-wrap: anywhere; }
+.hl-steps li { overflow-wrap: anywhere; }
+.hl-slider { display: grid; gap: 2px; }
+.hl-slider input[type="range"] { width: 100%; min-height: 36px; accent-color: var(--accent); }
+.hl-fig { margin: 0; display: grid; gap: 4px; }
+.hl-fig svg { width: 100%; height: auto; display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.hl-fig text { font-family: inherit; }
+.hl-fig figcaption { font-size: 0.8rem; color: var(--muted); }
+.hl-drag { touch-action: none; cursor: crosshair; }
+.hl-card { border: 1px solid var(--line); border-radius: 12px; padding: 8px; display: grid; gap: 6px; background: var(--panel); }
+.hl-card-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+.hl-card-head b { font-size: 0.92rem; }
+.hl-del { min-height: 44px; padding: 0 12px; }
+.hl-add { min-height: 44px; }
+.hl-segs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; }
+.hl-segbtn { min-height: 48px; border-radius: 10px; border: 2px solid var(--line); background: var(--panel); color: var(--text); font: inherit; font-size: 0.8rem; font-weight: 700; line-height: 1.15; cursor: pointer; padding: 2px; }
+.hl-segbtn.on { border-color: #c2410c; background: #fff4ed; color: #9a3412; }
+.hl-segbtn.off { border-style: dashed; color: var(--muted); }
+.hl-see { display: grid; gap: 6px; }
+.hl-see-link { display: block; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; background: var(--panel); min-height: 44px; }
+.hl-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; font-variant-numeric: tabular-nums; }
+.hl-table caption { text-align: left; padding-bottom: 4px; font-size: 0.85rem; }
+.hl-table th, .hl-table td { border-bottom: 1px solid var(--line); padding: 5px 2px; text-align: right; }
+.hl-table th:first-child, .hl-table td:first-child { text-align: left; }
+.hl-table thead th { font-size: 0.75rem; color: var(--muted); }
+.hl-ok { color: var(--ok); font-weight: 700; }
+.hl-bad { color: var(--bad); font-weight: 700; }
