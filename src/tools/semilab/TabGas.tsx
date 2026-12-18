@@ -2,6 +2,7 @@
 import { useMemo, useState } from 'react';
 import { autoChem } from '../../components/Formula';
 import { getLessonMeta } from '../../content/load';
+import { pfcOf } from '../../engine';
 import { gwpOf } from './calc';
 import { CLASSES, GASES, PROCS, gasOf, type HazClass } from './data';
 import { Sec } from './ui';
@@ -35,6 +36,12 @@ export function GasCard({ id, onCalc }: { id: string; onCalc?: () => void }) {
         {gas.eq && <><dt>반응</dt><dd><ul>{gas.eq.map((h) => <li key={h}>{autoChem(h)}</li>)}</ul></dd></>}
         {gas.expo && <><dt>노출 기준</dt><dd>{gas.expo}<br /><span className="muted small">참고용 — SE02 표(NIOSH REL·IDLH). 국내 고시 최신판·그 가스의 SDS 가 우선.</span></dd></>}
         {gas.gwp && <><dt>GWP-100</dt><dd>{gwpOf(gas.gwp).toLocaleString('en-US')} <span className="muted small">(IPCC AR6, chem PFC 표)</span></dd></>}
+        {gas.gwp && (() => {
+          const p = pfcOf(gas.gwp);
+          return <><dt>분해 온도(연소식)</dt><dd data-testid="sl-gas-temp">
+            {p.refRangeC ? `대략 ${p.refRangeC[0].toLocaleString('en-US')}~${p.refRangeC[1].toLocaleString('en-US')} °C` : '문헌 값 없음 — 장비 사양 확인'}
+            <br /><span className="muted small">참고용 — 제조사 표 우선. 근거는 <a href="#/pfc">PFC 처리 계산기</a>.</span></dd></>;
+        })()}
       </dl>
       {gas.calc && onCalc && <button type="button" className="btn btn-wide" onClick={onCalc}>이 가스로 생성량 계산 →</button>}
       <LessonLinks ids={gas.lessons} />
