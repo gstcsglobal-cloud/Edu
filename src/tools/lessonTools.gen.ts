@@ -28,6 +28,11 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "href": "#/tool/drawlab/symbols",
    "name": "도면·측정 연습",
    "tab": "기호 사전"
+  },
+  {
+   "href": "#/tool/drawlab/assy",
+   "name": "도면·측정 연습",
+   "tab": "조립도·부품표"
   }
  ],
  "DR03": [
@@ -67,6 +72,18 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "tab": "기호 사전"
   }
  ],
+ "DR07": [
+  {
+   "href": "#/tool/drawlab/assy",
+   "name": "도면·측정 연습",
+   "tab": "조립도·부품표"
+  },
+  {
+   "href": "#/tool/drawlab/redline",
+   "name": "도면·측정 연습",
+   "tab": "레드라인"
+  }
+ ],
  "DR08": [
   {
    "href": "#/tool/drawlab/symbols",
@@ -80,11 +97,26 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
  ],
  "DR09": [
   {
+   "href": "#/tool/drawlab/signal",
+   "name": "도면·측정 연습",
+   "tab": "신호 경로"
+  },
+  {
    "href": "#/tool/ladder",
    "name": "래더 시뮬레이터"
   }
  ],
  "DR10": [
+  {
+   "href": "#/tool/drawlab/signal",
+   "name": "도면·측정 연습",
+   "tab": "신호 경로"
+  },
+  {
+   "href": "#/tool/drawlab/redline",
+   "name": "도면·측정 연습",
+   "tab": "레드라인"
+  },
   {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
@@ -115,6 +147,11 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
   }
  ],
  "DR14": [
+  {
+   "href": "#/tool/drawlab/redline",
+   "name": "도면·측정 연습",
+   "tab": "레드라인"
+  },
   {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
@@ -1223,6 +1260,18 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "href": "#/tool/mechlab/axial",
    "name": "기계 계산기",
    "tab": "인장·열"
+  },
+  {
+   "href": "#/tool/mechlab/tensile",
+   "name": "기계 계산기",
+   "tab": "인장 시험"
+  }
+ ],
+ "MD05": [
+  {
+   "href": "#/tool/mechlab/tensile",
+   "name": "기계 계산기",
+   "tab": "인장 시험"
   }
  ],
  "MD06": [
@@ -1286,6 +1335,18 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "href": "#/tool/mechlab/bolt",
    "name": "기계 계산기",
    "tab": "볼트"
+  },
+  {
+   "href": "#/tool/mechlab/flange",
+   "name": "기계 계산기",
+   "tab": "체결 순서"
+  }
+ ],
+ "MD16": [
+  {
+   "href": "#/tool/mechlab/align",
+   "name": "기계 계산기",
+   "tab": "축 정렬"
   }
  ],
  "MD17": [
@@ -1374,6 +1435,11 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
   }
  ],
  "MN08": [
+  {
+   "href": "#/tool/mechlab/align",
+   "name": "기계 계산기",
+   "tab": "축 정렬"
+  },
   {
    "href": "#/tool/cases",
    "name": "고장 분기 시뮬레이터"
@@ -1608,6 +1674,20 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "name": "단위 변환기"
   }
  ],
+ "TH02": [
+  {
+   "href": "#/tool/heatlab/pv",
+   "name": "열 계산기 묶음",
+   "tab": "P–V 일"
+  }
+ ],
+ "TH03": [
+  {
+   "href": "#/tool/heatlab/pv",
+   "name": "열 계산기 묶음",
+   "tab": "P–V 일"
+  }
+ ],
  "TH04": [
   {
    "href": "#/tool/heatlab/energy",
@@ -1620,6 +1700,30 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "tab": "퀜치"
   }
  ],
+ "TH05": [
+  {
+   "href": "#/tool/heatlab/cp",
+   "name": "열 계산기 묶음",
+   "tab": "c_p(T)"
+  }
+ ],
+ "TH06": [
+  {
+   "href": "#/tool/heatlab/pv",
+   "name": "열 계산기 묶음",
+   "tab": "P–V 일"
+  },
+  {
+   "href": "#/tool/heatlab/process",
+   "name": "열 계산기 묶음",
+   "tab": "압축 과정"
+  },
+  {
+   "href": "#/tool/heatlab/stage",
+   "name": "열 계산기 묶음",
+   "tab": "다단 압축"
+  }
+ ],
  "TH07": [
   {
    "href": "#/tool/heatlab/carnot",
@@ -1630,6 +1734,18 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "href": "#/tool/heatlab/refrig",
    "name": "열 계산기 묶음",
    "tab": "냉동 COP"
+  }
+ ],
+ "TH08": [
+  {
+   "href": "#/tool/heatlab/process",
+   "name": "열 계산기 묶음",
+   "tab": "압축 과정"
+  },
+  {
+   "href": "#/tool/heatlab/ts",
+   "name": "열 계산기 묶음",
+   "tab": "T–s·엑서지"
   }
  ],
  "TH09": [
@@ -1689,6 +1805,11 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
   }
  ],
  "TH14": [
+  {
+   "href": "#/tool/heatlab/stage",
+   "name": "열 계산기 묶음",
+   "tab": "다단 압축"
+  },
   {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
@@ -1752,6 +1873,11 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
   }
  ],
  "TH21": [
+  {
+   "href": "#/tool/heatlab/ts",
+   "name": "열 계산기 묶음",
+   "tab": "T–s·엑서지"
+  },
   {
    "href": "#/tool/heatlab/quench",
    "name": "열 계산기 묶음",

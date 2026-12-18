@@ -191,10 +191,10 @@ export const SUBJECTS: readonly Subject[] = [
     ],
     certs: ["일반기계기사 · 기계열역학", "공조냉동기계기사 · 에너지관리", "공조냉동기계기사 · 공조냉동설계", "공조냉동기계기사 · 유지보수공사관리", "에너지관리기사 · 열역학", "에너지관리기사 · 열설비설계", "에너지관리기사 · 열설비재료 및 관계법규", "화공기사 · 단위공정관리", "공조냉동기계기술사", "에너지관리기사 · 연소공학", "대기환경기사 · 대기오염방지기술"],
     tools: [HEATLAB, PID, UNITS, DILUTION], partTools: {
-      1: [tab(HEATLAB, 'energy', '정상 유동 에너지 수지')],
-      2: [tab(HEATLAB, 'carnot', '카르노 효율 · COP')],
+      1: [tab(HEATLAB, 'pv', 'P–V 일 — 상태점 끌기'), tab(HEATLAB, 'cp', 'c_p(T) · 비열비'), tab(HEATLAB, 'process', '압축 과정 · 등온·단열·폴리트로픽'), tab(HEATLAB, 'energy', '정상 유동 에너지 수지')],
+      2: [tab(HEATLAB, 'carnot', '카르노 효율 · COP'), tab(HEATLAB, 'ts', 'T–s · 엑서지')],
       3: [tab(HEATLAB, 'steam', '증기 포화 · 건도'), tab(HEATLAB, 'psychro', '습공기 선도 — 점 끌기'), DILUTION],
-      4: [tab(HEATLAB, 'refrig', 'p–h 냉동 사이클 COP'), tab(HEATLAB, 'load', '열 부하 · 칠러 용량')],
+      4: [tab(HEATLAB, 'refrig', 'p–h 냉동 사이클 COP'), tab(HEATLAB, 'load', '열 부하 · 칠러 용량'), tab(HEATLAB, 'stage', '다단 압축 · 중간 냉각')],
       5: [tab(HEATLAB, 'resist', '열저항 회로 · 보온'), tab(HEATLAB, 'conv', '대류 h'), tab(HEATLAB, 'rad', '복사 T⁴'), tab(HEATLAB, 'hx', '열교환기 LMTD·ε'), tab(HEATLAB, 'warmup', '히터 승온 곡선'), tab(HEATLAB, 'quench', '퀜치 물 수지'), tab(HEATLAB, 'pipe', '배관 히터 · 냉점·결로'), PID],
     },
   },
@@ -211,9 +211,9 @@ export const SUBJECTS: readonly Subject[] = [
     certs: ["기계설계산업기사 · 기계제도", "일반기계기사 · 재료역학", "일반기계기사 · 기계제작법 및 기계동력학", "설비보전기사 · 용접 및 안전관리", "설비보전기사 · 기계설비 일반", "공유압기능사 · 기계제도(비절삭) 및 기계요소", "산업안전기사 · 기계·기구 및 설비 안전", "에너지관리기사 · 열설비설계", "산업기계설비기술사", "기계기술사", "기계안전기술사", "일반기계기사 · 기계재료 및 유압기기", "가스기사 · 가스설비", "설비보전기사 · 설비진단 및 관리"],
     tools: [MECHLAB, FITS], partTools: {
       1: [tab(MECHLAB, 'seesaw', '시소 · 지점 반력'), tab(MECHLAB, 'section', '단면 I·Z')],
-      2: [tab(MECHLAB, 'beam', '보 시뮬레이터 — 하중 끌기'), tab(MECHLAB, 'axial', '인장 · 열팽창'), tab(MECHLAB, 'shaft', '동력–토크 · 축 지름'), tab(MECHLAB, 'buckle', '좌굴'), tab(MECHLAB, 'vessel', '압력 용기 · 관 두께'), tab(MECHLAB, 'mohr', '모어 원 · 조합 응력')],
+      2: [tab(MECHLAB, 'beam', '보 시뮬레이터 — 하중 끌기'), tab(MECHLAB, 'tensile', '인장 시험 곡선 · 0.2 % 내력'), tab(MECHLAB, 'axial', '인장 · 열팽창'), tab(MECHLAB, 'shaft', '동력–토크 · 축 지름'), tab(MECHLAB, 'buckle', '좌굴'), tab(MECHLAB, 'vessel', '압력 용기 · 관 두께'), tab(MECHLAB, 'mohr', '모어 원 · 조합 응력')],
       3: [tab(MECHLAB, 'fatigue', '피로 · 굿맨 · S–N')],
-      4: [tab(MECHLAB, 'bolt', '볼트 토크–축력'), tab(MECHLAB, 'bearing', '베어링 수명 L10'), tab(MECHLAB, 'gear', '기어비 · 맞물림 주파수'), tab(MECHLAB, 'oring', 'O링 압축률 · 홈'), tab(DRAWLAB, 'gauge', '버니어·마이크로미터 읽기'), FITS],
+      4: [tab(MECHLAB, 'bolt', '볼트 토크–축력'), tab(MECHLAB, 'flange', '플랜지 볼트 체결 순서'), tab(MECHLAB, 'align', '축 정렬 · 발 심 계산'), tab(MECHLAB, 'bearing', '베어링 수명 L10'), tab(MECHLAB, 'gear', '기어비 · 맞물림 주파수'), tab(MECHLAB, 'oring', 'O링 압축률 · 홈'), tab(DRAWLAB, 'gauge', '버니어·마이크로미터 읽기'), FITS],
       5: [tab(MECHLAB, 'vib', '스프링–질량 진동 · 방진')],
     },
   },
@@ -227,9 +227,9 @@ export const SUBJECTS: readonly Subject[] = [
     ],
     certs: ["기계설계산업기사 · 기계제도", "공유압기능사 · 기계제도(비절삭) 및 기계요소", "설비보전기사 · 용접 및 안전관리", "전기기능사 · 전기설비", "공유압기능사 · 기초전기일반", "자동화설비산업기사 · 자동제어", "전기산업기사 · 전력공학", "화공기사 · 화공계측제어", "공유압기능사 · 공유압 일반", "대기환경기사 · 대기오염방지기술"],
     tools: [DRAWLAB, PNID, FITS, LADDER], partTools: {
-      1: [tab(DRAWLAB, 'proj', '투상 퍼즐 — 3각법 함정'), tab(DRAWLAB, 'section', '단면 자르기'), tab(DRAWLAB, 'dims', '치수 읽기 19문제'), tab(DRAWLAB, 'gdt', '기하 공차 틀'), tab(DRAWLAB, 'symbols', '기호 사전'), FITS],
-      2: [tab(DRAWLAB, 'symbols', '기호 사전 · IEC↔ANSI 퀴즈'), tab(DRAWLAB, 'sld', '단선도 — 차단기 열고 닫기'), LADDER],
-      3: [PNID],
+      1: [tab(DRAWLAB, 'proj', '투상 퍼즐 — 3각법 함정'), tab(DRAWLAB, 'section', '단면 자르기'), tab(DRAWLAB, 'dims', '치수 읽기 19문제'), tab(DRAWLAB, 'gdt', '기하 공차 틀'), tab(DRAWLAB, 'symbols', '기호 사전'), tab(DRAWLAB, 'assy', '조립도 · 부품표 풍선'), FITS],
+      2: [tab(DRAWLAB, 'symbols', '기호 사전 · IEC↔ANSI 퀴즈'), tab(DRAWLAB, 'sld', '단선도 — 차단기 열고 닫기'), tab(DRAWLAB, 'signal', '신호 경로 따라가기 — 단자 번호'), LADDER],
+      3: [tab(DRAWLAB, 'redline', '레드라인 연습 — 현장 대조'), PNID],
     },
   },
   {
@@ -276,7 +276,7 @@ export const SUBJECTS: readonly Subject[] = [
       { no: 3, title: "보전 관리와 데이터", lessons: ["PM 주기 최적화", "예비품·자재 관리", "데이터 기반 보전 — 기록·KPI·파레토", "트러블슈팅 방법론", "보전 보고와 기술 전수"] },
     ],
     certs: ["공조냉동기계기사 · 유지보수공사관리", "설비보전기사 · 설비진단 및 관리", "산업안전기사 · 인간공학 및 위험성 평가", "산업기계설비기술사", "반도체설비보전기능사", "설비보전기사 · 기계설비 일반", "가스기사 · 가스안전관리"],
-    tools: [CASES, WAVES], partTools: { 2: [WAVES], 3: [CASES] },
+    tools: [CASES, WAVES], partTools: { 2: [WAVES, tab(MECHLAB, 'align', '축 정렬 · 소프트 풋')], 3: [CASES] },
   },
 ];
 

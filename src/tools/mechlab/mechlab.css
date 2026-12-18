@@ -42,3 +42,9 @@
 .ml-dec div { display: grid; grid-template-columns: 5.2em minmax(0, 1fr); gap: 8px; padding: 8px 10px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
 .ml-dec dt { font-weight: 800; color: var(--accent); overflow-wrap: anywhere; }
 .ml-dec dd { margin: 0; overflow-wrap: anywhere; }
+.ml-checks { display: grid; grid-template-columns: 1fr; gap: 0; }
+.ml-check { min-height: 40px; font-size: 0.9rem; }
+.ml-check svg { vertical-align: middle; }
+.ml-h3 { margin: 6px 0 0; font-size: 0.95rem; }
+.ml-seq { overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.ml-cur { background: var(--accent-soft); border-radius: 8px; }

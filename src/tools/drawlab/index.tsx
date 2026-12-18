@@ -11,18 +11,24 @@ import TabGdt from './TabGdt';
 import TabSymbols from './TabSymbols';
 import TabSld from './TabSld';
 import TabGauge from './TabGauge';
+import TabAssy from './TabAssy';
+import TabSignal from './TabSignal';
+import TabRedline from './TabRedline';
 import './drawlab.css';
 
 export const meta: ToolMeta = { title: '도면·측정 연습', back: '#/s/draw', kicker: '도면 읽기' };
 
-type TabId = 'proj' | 'section' | 'dims' | 'gdt' | 'symbols' | 'sld' | 'gauge';
+type TabId = 'proj' | 'section' | 'dims' | 'gdt' | 'symbols' | 'assy' | 'signal' | 'sld' | 'redline' | 'gauge';
 const TABS: readonly { id: TabId; label: string; lessons: string[]; tools?: { href: string; name: string }[] }[] = [
   { id: 'proj', label: '투상 퍼즐', lessons: ['DR01'] },
   { id: 'section', label: '단면 자르기', lessons: ['DR02', 'DR01'] },
   { id: 'dims', label: '치수 읽기', lessons: ['DR03', 'DR04'], tools: [{ href: '#/tool/fits', name: '끼워맞춤 계산기(공차 해독)' }] },
   { id: 'gdt', label: '기하 공차', lessons: ['DR05', 'DR04'], tools: [{ href: '#/tool/fits', name: '끼워맞춤 계산기' }] },
   { id: 'symbols', label: '기호 사전', lessons: ['DR06', 'DR08', 'DR11', 'DR01', 'DR02'], tools: [{ href: '#/tool/ladder', name: '래더 시뮬레이터(DR09)' }, { href: '#/tool/pnid', name: '인터랙티브 P&ID(DR12–13)' }] },
+  { id: 'assy', label: '조립도·부품표', lessons: ['DR07', 'DR02'] },
+  { id: 'signal', label: '신호 경로', lessons: ['DR10', 'DR09'], tools: [{ href: '#/tool/ma420', name: '4–20 mA 환산기(루프 전류 → 값)' }] },
   { id: 'sld', label: '단선도', lessons: ['DR11'], tools: [{ href: '#/tool/elecalc/power', name: '전기 계산기 — 3상 전류' }] },
+  { id: 'redline', label: '레드라인', lessons: ['DR14', 'DR10', 'DR07'], tools: [{ href: '#/tool/units', name: '단위 변환기' }, { href: '#/tool/pnid', name: '인터랙티브 P&ID(DR12–13)' }] },
   { id: 'gauge', label: '버니어·마이크로', lessons: ['MD24', 'MD23'], tools: [{ href: '#/tool/fits', name: '끼워맞춤 계산기(한계 치수)' }] },
 ];
 const isTab = (s: string | undefined): s is TabId => TABS.some((t) => t.id === s);
@@ -38,6 +44,9 @@ const PREMISE: Record<TabId, string> = {
   gdt: '기호 14가지와 무리 나눔은 ISO 1101(레슨 DR05)대로예요. 해석은 기본 뜻만 — ISO 와 ASME 는 크기·모양의 관계(독립 원칙/규칙 1) 등 해석이 다를 수 있으니 표제란의 적용 규격과 판을 먼저 확인해요. 보너스 공차는 Ⓜ 이 붙은 경우만이에요.',
   symbols: '레슨에서 배운 기호만, 레슨의 뜻 그대로 모았어요. 실제 도면은 회사·판마다 모양이 조금씩 달라요 — 정본은 그 도면 묶음의 범례(LEGEND)예요.',
   sld: '레슨 DR11 의 가상 단선도예요(실제 설비 값 아님). 전류는 평형 3상, 역률·효율을 따로 넣지 않은 피상 전력 기준이에요. 실제 잠금 지점과 순서는 사이트 LOTO 절차서가 정하고, 잠근 뒤엔 검전으로 확인해요.',
+  assy: '일반적인 수동 볼 밸브를 단순하게 그린 가상 조립도예요(특정 제품·실제 치수 아님). 풍선·부품표·표제란·개정 표시의 약속은 DR07 그대로 — 부품표는 표제란 위라 아래에서 위로 번호를 매겼어요. 단면은 잘린 몸체·엔드 캡·볼·시트만 해칭하고, 스템(축)·볼트·너트는 길이 방향으로 해칭하지 않는 약속(DR02)대로 그렸어요. 가스켓 같은 작은 부품은 뺐어요. 실제 주문은 그 도면의 최신 판·관리본 부품표로 해요.',
+  signal: '가상 배선도예요. PT-101 의 길(W-101 → X2:5·X2:6 → 아날로그 입력 3번 채널)과 W-300 케이블 목록 줄은 레슨 DR10 그대로, 나머지 단자·채널 배치는 연습용이에요. 전선 번호는 «같은 점이면 같은 번호»(전위 번호) 방식 하나만 썼어요 — 실제 도면은 회사마다 규칙이 달라 첫 장의 범례가 정본이에요. 2선식 루프 전원·차폐 접지 단자는 그리지 않았어요.',
+  redline: '레슨 DR14 현장 카드(P-301 토출 순서 반대)를 본뜬 연습용 도면 조각이에요. 표시 약속(더한 것 빨강 · 없앤 것 한 줄로 긋기 · 구름 + 번호 · 날짜·직무·도번·개정·확인 방법)은 DR14 그대로이고, 세부는 사이트 규칙이 정본이에요(초록으로 지우는 회사도 있어요). 1 psi = 6.895 kPa, 대기압 101.325 kPa, 1 inch = 25.4 mm(정의값).',
   gauge: '버니어 0.05 mm(아들자 20 칸 = 39 mm)·0.02 mm(50 칸 = 49 mm), 마이크로미터 0.01 mm(피치 0.5 ÷ 50 칸) — MD24 그대로예요. 연습용 눈금은 언제나 선 하나가 딱 맞게 그렸어요. 실제로는 영점·측정력(래칫)·온도(20 °C 기준)·시차를 먼저 챙겨요.',
 };
 
@@ -71,7 +80,10 @@ export default function DrawLab() {
         {tab === 'dims' && <TabDims />}
         {tab === 'gdt' && <TabGdt />}
         {tab === 'symbols' && <TabSymbols />}
+        {tab === 'assy' && <TabAssy />}
+        {tab === 'signal' && <TabSignal />}
         {tab === 'sld' && <TabSld />}
+        {tab === 'redline' && <TabRedline />}
         {tab === 'gauge' && <TabGauge />}
       </div>
 

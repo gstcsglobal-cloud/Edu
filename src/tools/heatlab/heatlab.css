@@ -22,7 +22,7 @@
 .hl-fig svg { width: 100%; height: auto; display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
 .hl-fig text { font-family: inherit; }
 .hl-fig figcaption { font-size: 0.8rem; color: var(--muted); }
-.hl-drag { touch-action: none; cursor: crosshair; }
+.hl-drag { touch-action: none; cursor: crosshair; user-select: none; -webkit-user-select: none; }
 .hl-card { border: 1px solid var(--line); border-radius: 12px; padding: 8px; display: grid; gap: 6px; background: var(--panel); }
 .hl-card-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
 .hl-card-head b { font-size: 0.92rem; }

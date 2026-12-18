@@ -1,4 +1,4 @@
-// 기계 계산기 묶음 — 기계설계·재료역학 레슨의 «도구» 14개를 탭 하나씩. 계산·풀이 문장은 beam·statics·elements·vib.ts.
+// 기계 계산기 묶음 — 기계설계·재료역학 레슨의 «도구» 17개를 탭 하나씩. 계산·풀이 문장은 beam·statics·elements·vib.ts.
 // 탭은 주소 세 번째 조각으로 바로 열린다: #/tool/mechlab/beam (App 의 parseHash 는 parts[1] 만 도구 id 로 쓰고 뒤는 무시한다).
 import { useEffect, useState } from 'react';
 import type { ToolMeta } from '../registry';
@@ -8,22 +8,28 @@ import TabVib from './TabVib';
 import { TabAxial, TabSection, TabSeesaw, TabShaft } from './TabsBasic';
 import { TabBuckle, TabFatigue, TabMohr, TabVessel } from './TabsStrength';
 import { TabBearing, TabBolt, TabGear, TabOring } from './TabsElements';
+import { TabTensile } from './TabTensile';
+import { TabAlign } from './TabAlign';
+import { TabFlange } from './TabFlange';
 import './mechlab.css';
 
 export const meta: ToolMeta = { title: '기계 계산기', back: '#/s/mech', kicker: '기계설계·재료역학' };
 
-type TabId = 'seesaw' | 'section' | 'axial' | 'shaft' | 'beam' | 'buckle' | 'vessel' | 'mohr' | 'fatigue' | 'bolt' | 'bearing' | 'gear' | 'oring' | 'vib';
+type TabId = 'seesaw' | 'section' | 'axial' | 'shaft' | 'beam' | 'buckle' | 'vessel' | 'mohr' | 'fatigue' | 'bolt' | 'bearing' | 'gear' | 'oring' | 'vib' | 'tensile' | 'align' | 'flange';
 const TABS: readonly { id: TabId; label: string; lessons: string[] }[] = [
   { id: 'beam', label: '보', lessons: ['MD08', 'MD09', 'MD03'] },
   { id: 'seesaw', label: '시소·평형', lessons: ['MD01', 'MD02'] },
   { id: 'section', label: '단면 I·Z', lessons: ['MD03'] },
   { id: 'axial', label: '인장·열', lessons: ['MD04', 'MD06'] },
+  { id: 'tensile', label: '인장 시험', lessons: ['MD05', 'MD04'] },
   { id: 'shaft', label: '축 토크', lessons: ['MD07'] },
   { id: 'buckle', label: '좌굴', lessons: ['MD10'] },
   { id: 'vessel', label: '압력 용기', lessons: ['MD11'] },
   { id: 'mohr', label: '모어 원', lessons: ['MD12'] },
   { id: 'fatigue', label: '피로', lessons: ['MD13'] },
   { id: 'bolt', label: '볼트', lessons: ['MD15'] },
+  { id: 'flange', label: '체결 순서', lessons: ['MD15'] },
+  { id: 'align', label: '축 정렬', lessons: ['MD16', 'MN08'] },
   { id: 'bearing', label: '베어링', lessons: ['MD18'] },
   { id: 'gear', label: '기어', lessons: ['MD19'] },
   { id: 'oring', label: 'O링', lessons: ['MD21'] },
@@ -49,6 +55,9 @@ const PREMISE: Record<TabId, string> = {
   bearing: 'ISO 281 기본 정격 수명(신뢰도 90 %)이에요. 윤활·오염을 넣은 수정 수명(a_ISO)과 신뢰도 계수는 빠져 있어요 — 깨끗한 윤활이면 더 길고, 오염되면 훨씬 짧아요. X·Y 는 카탈로그 표에서. 해독기는 흔한 기호만 알고, 실 기호는 제조사마다 달라요.',
   gear: '표준 평기어(전위 없음)·압력각 20°·같은 모듈이에요. 효율은 넣은 값 그대로, 루이스 굽힘은 동하중·응력 집중을 뺀 기초식(Y 는 잇수별 표 값)이에요. 언더컷 한계 2/sin²α 는 이론값(20° → 17.1, 실용 약 14).',
   oring: '정적 실의 어림 범위(찌그러짐 15~30 %, 충전 85 % 이하, 늘림 5 % 이하)예요 — 정본은 실 제조사 설계 표와 ISO 3601·AS568 홈 치수예요. 공차·열팽창·팽윤은 따로 봐야 해요. 그림의 눌린 모양은 넓이를 같게 둔 어림이에요.',
+  tensile: '곡선의 이정표 값만 자료예요 — 연강은 MD05 풀이 ① 값(275 · 440.5 MPa · 23 %), 스테인리스 304 계열은 풀림 판재 규격 최소값(205 · 515 MPa · 40 %), 알루미늄 합금(6061-T6 계열)은 대표값(276 · 310 MPa · 12 %), E 는 MD04 값(200·193·70 GPa). 이정표 사이 모양(항복 평지 길이·균일 연신·넥킹 내리막·파단 응력)은 그림용 어림이에요. 응력은 처음 넓이 기준 공칭 응력, 상온·느린 당김(ISO 6892-1)이에요. 실제 재료는 제품·열처리마다 달라요 — 밀시트(재료 성적서) 값이 우선.',
+  align: '두 축 중심선을 곧은 직선으로 보고, 펌프(고정) 축을 기준선으로 모터만 옮긴다고 봐요(MD16 풀이 ②의 일차식). 다이얼 브래킷 처짐(sag)·축 끝 간격·열 성장은 빼고 계산해요(열 성장은 아래 따로). 다이얼 바늘의 +·− 규칙은 장비마다 달라 «모터가 높다/낮다»로 바로 고르게 했어요. 정렬 허용값은 회전수·커플링별 표와 사이트 기준이 정하고, 소프트 풋 0.05 mm 는 MN08 의 흔한 목표예요.',
+  flange: '번호는 12시에서 시계 방향, 별 순서는 «1번 → 맞은편 → 90° 옆 → 그 맞은편»을 그대로 짠 한 가지 예예요(실제 번호표는 사이트 절차·ASME PCC-1 같은 지침). 단계 30 · 60 · 100 % 와 둘레 확인은 MD15 의 예시 비율이에요. «쏠림»은 볼트 힘의 무게 중심이 가운데서 벗어난 정도를 보여 주는 그림용 지표이고, 옆 볼트를 조일 때 먼저 조인 볼트 축력이 빠지는 간섭(탄성 상호 작용)은 계산하지 않았어요.',
   vib: '1자유도(질량 하나·스프링 하나·점성 감쇠)이고 기초는 단단하다고 봐요. 실제 기계는 여러 모드·흔들기(로킹)가 있어요. 15.76 = √9,806.65 ÷ 2π 로 정적 처짐이 선형 스프링일 때만 맞아요. 방진 고르기는 감쇠 무시 어림이라 ζ 만큼 차단이 조금 덜 돼요. 움직이는 그림의 박자는 보기용으로 늦췄어요.',
 };
 
@@ -87,6 +96,9 @@ export default function MechLab() {
         {tab === 'gear' && <TabGear />}
         {tab === 'oring' && <TabOring />}
         {tab === 'vib' && <TabVib />}
+        {tab === 'tensile' && <TabTensile />}
+        {tab === 'align' && <TabAlign />}
+        {tab === 'flange' && <TabFlange />}
       </div>
       <p className="calc-note small"><b>이 값의 전제.</b> {PREMISE[tab]}</p>
       <section className="tools" aria-label="관련 레슨">
@@ -97,7 +109,7 @@ export default function MechLab() {
             if (!m) return null;
             return (
               <a key={id} className="tool-tile" href={`#/lesson/${id}`}>
-                <span className="tool-ico" aria-hidden="true">MD</span>
+                <span className="tool-ico" aria-hidden="true">{id.slice(0, 2)}</span>
                 <span className="tool-name">{id} {m.title}</span>
               </a>
             );

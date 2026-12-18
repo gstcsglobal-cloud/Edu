@@ -11,18 +11,28 @@ import { TabResist, TabConv, TabRad } from './TabTransfer';
 import { TabHx, TabWarmup } from './TabHx';
 import TabQuench from './TabQuench';
 import TabPipe from './TabPipe';
+import TabPV from './TabPV';
+import TabProcess from './TabProcess';
+import TabEntropy from './TabEntropy';
+import TabStage from './TabStage';
+import TabCp from './TabCp';
 import './heatlab.css';
 
 export const meta: ToolMeta = { title: '열 계산기 묶음', back: '#/s/thermo', kicker: '열역학·열전달·냉각' };
 
-type TabId = 'energy' | 'carnot' | 'steam' | 'psychro' | 'refrig' | 'load' | 'resist' | 'conv' | 'rad' | 'hx' | 'warmup' | 'quench' | 'pipe';
+type TabId = 'pv' | 'cp' | 'process' | 'ts' | 'stage' | 'energy' | 'carnot' | 'steam' | 'psychro' | 'refrig' | 'load' | 'resist' | 'conv' | 'rad' | 'hx' | 'warmup' | 'quench' | 'pipe';
 const TABS: readonly { id: TabId; label: string; lessons: string[] }[] = [
+  { id: 'pv', label: 'P–V 일', lessons: ['TH02', 'TH03', 'TH06'] },
   { id: 'energy', label: '에너지 수지', lessons: ['TH04'] },
+  { id: 'cp', label: 'c_p(T)', lessons: ['TH05'] },
+  { id: 'process', label: '압축 과정', lessons: ['TH06', 'TH08'] },
   { id: 'carnot', label: '카르노', lessons: ['TH07'] },
+  { id: 'ts', label: 'T–s·엑서지', lessons: ['TH08', 'TH21'] },
   { id: 'steam', label: '증기', lessons: ['TH09'] },
   { id: 'psychro', label: '습공기', lessons: ['TH10'] },
   { id: 'refrig', label: '냉동 COP', lessons: ['TH12', 'TH07'] },
   { id: 'load', label: '열 부하', lessons: ['TH13', 'TH12'] },
+  { id: 'stage', label: '다단 압축', lessons: ['TH14', 'TH06'] },
   { id: 'resist', label: '열저항', lessons: ['TH15', 'TH22'] },
   { id: 'conv', label: '대류 h', lessons: ['TH16'] },
   { id: 'rad', label: '복사 T⁴', lessons: ['TH17'] },
@@ -38,6 +48,11 @@ const tabFromHash = (): TabId | undefined => {
 };
 
 const PREMISE: Record<TabId, string> = {
+  pv: '준평형(천천히 움직여 매 순간 압력이 고르다) 과정만 선으로 그려요 — 자유 팽창처럼 빠른 과정은 선이 없고 일도 이 넓이가 아니에요(TH02). 압력은 절대 압력, kPa × m³ = kJ. ΔU·Q 는 같은 기체(닫힌 계, 이상기체, c_v 일정)라고 보고 ΔU = (c_v/R)(P₂V₂ − P₁V₁) 로 냈어요.',
+  cp: 'c_p(T) 는 chem 엔진과 같은 NASA 7계수 다항식(GRI-Mech 3.0)이에요 — 이상기체, 압력 영향 없음. 몰질량은 TH05 값. 범위는 200 ~ 3,500 K, 화학종마다 맞춘 범위 밖이면 외삽이라고 밝혀요. 상수 c_p 칸은 비교용으로 직접 넣어요(N2 1.04, TH04·TH05).',
+  process: '이상기체, 비열 일정, 정상유동 압축기 1 kg 당 «넣는 일»(흐름 일, 운동·위치 에너지 무시)이에요 — 닫힌 계의 경계일과는 식이 달라요(TH06 표). 레슨처럼 R 0.287 · c_p 1.005 · k 1.4 를 따로 써요(셋이 0.02 % 어긋나요). 실제 압축은 단열로 보고 등엔트로피 효율로만 나타냈어요.',
+  ts: '이상기체, c_p 일정, 압력은 주위와 같다고 본 흐르는 기체 1 kg 의 엑서지예요(운동·위치·화학 엑서지 빼고). 실제 배기는 c_p 가 크고 온도에 따라 변해 절대값은 달라지지만 «거의 다 파괴»라는 결론은 같아요(TH08). Δs 는 이상기체 식, S_gen 은 두 열원 온도가 일정할 때.',
+  stage: '각 단은 단열 압축(등엔트로피 효율로 손실), 단 사이는 흡입 온도까지 완전히 식히고 냉각기 압력 손실은 없다고 봐요. 단마다 압력비를 같게(√ 또는 N제곱근) 나눴어요. 건조 공기 이상기체 — 수분 응축과 드라이어는 TH14 본문, 실제 압축기의 체적 효율·기계 효율은 빠졌어요.',
   energy: '정상 상태(쌓임 없음), 상변화·반응 없음, 흐름마다 c_p 는 일정한 이상기체·액체로 봐요. 섞여 나가는 흐름은 하나이고 위치(높이) 몫은 뺐어요. SLM 은 0 °C·1 atm 기준(22.414 L/mol) — 20 °C 기준이면 24.055 로 바뀌어 약 7 % 차이 나요(TH04).',
   carnot: '두 열원 사이를 오가는 가역 기관의 «넘을 수 없는 상한»이에요. 온도는 반드시 켈빈으로 계산해요. 실제 기계는 마찰·온도 차 때문에 이보다 낮아요(TH07).',
   steam: '포화 압력·온도는 IAPWS-IF⁠97 의 포화선 식(30)·역식(31) 그대로예요(0 ~ 373.946 °C). 엔탈피·비체적은 TH09 가 적은 표 값만 쓰고, 표에 없는 칸은 만들지 않아요 — 보간은 레슨 표 두 줄 사이 직선이에요. 더 넓은 범위는 공인 증기표를 봐요.',
@@ -78,6 +93,11 @@ export default function HeatLab() {
       </div>
 
       <div id="hl-panel" role="tabpanel" aria-labelledby={`hl-tab-${tab}`} className="hl-panel">
+        {tab === 'pv' && <TabPV />}
+        {tab === 'cp' && <TabCp />}
+        {tab === 'process' && <TabProcess />}
+        {tab === 'ts' && <TabEntropy />}
+        {tab === 'stage' && <TabStage />}
         {tab === 'energy' && <TabEnergy />}
         {tab === 'carnot' && <TabCarnot />}
         {tab === 'steam' && <TabSteam />}
