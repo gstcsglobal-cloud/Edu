@@ -1,0 +1,77 @@
+/* 인터랙티브 P&ID — 라이트 · 폰(390 px) 먼저. 그림은 .pn-wrap 안에서만 옆으로 밀리고, 쪽 전체는 옆으로 넘치지 않는다. */
+.pn { display: grid; gap: 12px; min-width: 0; }
+.pn > p, .pn-intro { margin: 0; }
+.pn-tight { margin: 4px 0 0; }
+.pn-box { margin: 0; padding: 8px 10px 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); min-width: 0; }
+.pn-box legend { font-weight: 800; padding: 0 4px; font-size: 0.9rem; }
+.pn-layers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.pn-layer { display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 4px 8px; border-radius: 10px; border: 1px solid var(--line-strong); background: var(--panel-2); color: var(--muted); font: inherit; font-size: 0.88rem; font-weight: 700; cursor: pointer; touch-action: manipulation; text-align: left; line-height: 1.2; }
+.pn-layer.on { border-color: var(--accent); background: var(--accent-soft); color: var(--text); }
+.pn-check { display: inline-grid; place-items: center; flex: 0 0 18px; width: 18px; height: 18px; border-radius: 4px; border: 2px solid var(--line-strong); background: #fff; font-size: 0.8rem; line-height: 1; }
+.pn-layer.on .pn-check { border-color: var(--accent); background: var(--accent); color: #fff; }
+.pn-row { display: grid; gap: 8px; }
+.pn-row .seg-btn { font-size: 0.88rem; }
+
+.pn-wrap { overflow-x: auto; overflow-y: hidden; max-width: 100%; border: 1px solid var(--line); border-radius: 12px; background: #fff; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+.pn-wrap:focus { outline: none; }
+.pn-svg { display: block; height: auto; max-width: none; }
+.pn-fit .pn-svg { max-width: 100%; }
+.pn-svg text { font-family: inherit; }
+.pn-lbl { font-size: 11px; fill: #1f2937; }
+.pn-b { font-weight: 700; }
+.pn-mut { fill: #5b6472; font-size: 10px; }
+.pn-bg { paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+.pn-tag { font-size: 10px; font-weight: 700; fill: #1f2937; }
+.pn-fail { fill: #92400e; }
+.pn-act { font-size: 8.5px; font-weight: 800; fill: #1f2937; }
+.pn-bub { font-size: 9.5px; font-weight: 800; fill: #1f2937; }
+.pn-bub-s { font-size: 7.5px; }
+.pn-bubn { font-size: 8.5px; fill: #1f2937; }
+.pn-ilk { font-size: 9px; font-weight: 800; fill: #92400e; }
+.pn-ilkn { font-size: 7.5px; font-weight: 700; fill: #92400e; }
+.pn-title { font-size: 10px; fill: #5b6472; }
+.pn-hit { cursor: pointer; outline: none; }
+.pn-area { fill: transparent; pointer-events: all; }
+.pn-fat { fill: none; stroke: transparent; stroke-width: 14px; pointer-events: stroke; }
+.pn-hit:hover .pn-area { fill: rgba(37, 99, 235, 0.06); }
+.pn-hit:focus-visible .pn-area { fill: rgba(37, 99, 235, 0.1); stroke: #2563eb; stroke-width: 2px; stroke-dasharray: 3 2; }
+.pn-ring-sel { fill: none; stroke: #2563eb; stroke-width: 3px; stroke-dasharray: 6 3; pointer-events: none; }
+.pn-ring-hl { fill: rgba(249, 115, 22, 0.08); stroke: #c2410c; stroke-width: 3.5px; pointer-events: none; }
+.pn-badge circle { fill: #fff; stroke: #c2410c; stroke-width: 2px; }
+.pn-badge-now circle { fill: #c2410c; stroke: #fff; stroke-width: 2.5px; }
+.pn-badge text { font-size: 11px; font-weight: 800; fill: #c2410c; }
+.pn-badge-now text { fill: #fff; font-size: 13px; }
+.pn-dimming .pn-hit:not(.pn-hl):not(.pn-sel) { opacity: 0.45; }
+
+.pn-flow { position: sticky; bottom: calc(8px + env(safe-area-inset-bottom)); z-index: 5; display: grid; gap: 6px; padding: 8px 10px; border-radius: 12px; border: 2px solid #fdba74; background: #fff7ed; box-shadow: 0 6px 20px rgba(16, 24, 40, 0.16); }
+.pn-flow p { margin: 0; }
+.pn-flow-head { font-size: 1.05rem; }
+.pn-flow-no { display: inline-block; min-width: 3.2em; padding: 0 6px; border-radius: 8px; background: #c2410c; color: #fff; font-weight: 800; font-size: 0.85rem; text-align: center; font-variant-numeric: tabular-nums; }
+.pn-flow-text { line-height: 1.45; font-size: 0.92rem; }
+.pn-flow-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.pn-chip { min-height: 40px; padding: 2px 10px; border-radius: 999px; border: 1px solid #fdba74; background: #fff; color: var(--text); font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; }
+.pn-flow-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.pn-flow-btns .btn { min-height: 44px; }
+
+.pn-find { display: grid; gap: 4px; }
+.pn-find select { min-height: 46px; width: 100%; max-width: 100%; padding: 6px 10px; border-radius: 10px; border: 1px solid var(--line-strong); background: #fff; color: var(--text); font: inherit; font-size: 0.92rem; }
+.pn-legend { padding: 8px 12px; border-radius: 12px; background: var(--panel-2); }
+.pn-legend summary { font-weight: 800; cursor: pointer; min-height: 32px; }
+.pn-legend ul { margin: 6px 0 0; padding-left: 1.1em; display: grid; gap: 4px; line-height: 1.5; }
+
+.pn-study { padding: 12px; border-radius: 14px; background: var(--panel); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.pn-study h3 { font-size: 1.05rem; }
+.pn-sections { margin: 10px 0 0; padding-left: 1.3em; display: grid; gap: 12px; }
+.pn-sec-title { margin: 0 0 4px; line-height: 1.4; }
+.pn-lessons { margin: 0; padding: 0; list-style: none; counter-reset: pnl; display: grid; gap: 4px; }
+.pn-lessons > li { counter-increment: pnl; }
+.pn-lesson { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 4px 10px 4px 6px; border-radius: 10px; background: var(--panel-2); color: var(--text); text-decoration: none; line-height: 1.3; }
+.pn-lesson::before { content: counter(pnl); flex: 0 0 20px; font-size: 0.75rem; font-weight: 800; color: var(--muted); text-align: right; }
+.pn-lesson:active { background: var(--line); }
+.pn-lid { flex: 0 0 auto; min-width: 3.1em; padding: 1px 6px; border-radius: 6px; background: #fff; border: 1px solid var(--line-strong); font-weight: 800; font-size: 0.82rem; text-align: center; }
+.pn-ltitle { font-weight: 600; font-size: 0.92rem; min-width: 0; }
+.pn-facts { margin: 8px 0; display: grid; gap: 8px; }
+.pn-facts > div { display: grid; gap: 2px; }
+.pn-facts dt { font-weight: 800; font-size: 0.82rem; color: var(--muted); }
+.pn-facts dd { margin: 0; line-height: 1.5; }
+.pn-sheet-h { margin-top: 10px; }

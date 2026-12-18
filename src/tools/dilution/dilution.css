@@ -1,0 +1,20 @@
+/* 희석·혼합 계산기 전용 — 공용 클래스(.conv-box·.seg·.calc-out·.step-lines…) 위에 모자라는 것만 */
+.dl { display: grid; gap: 12px; min-width: 0; }
+.dl-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.dl-tab { min-height: 44px; padding: 4px 2px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); font: inherit; font-size: 0.86rem; font-weight: 700; cursor: pointer; touch-action: manipulation; line-height: 1.2; }
+.dl-tab.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.dl-in { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px; min-width: 0; }
+.dl-in.with-sel { grid-template-columns: minmax(0, 1fr) minmax(0, 8.5em); }
+.dl-in .conv-input { min-width: 0; width: 100%; }
+.dl-sel { min-width: 0; font-size: 0.95rem; }
+.dl .conv-select { min-width: 0; }
+.dl .conv-row2 > * { min-width: 0; }
+.dl .conv-row2 .calc-label { font-size: 0.8rem; }
+.dl-ex { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; }
+.dl-ex .chip-btn { min-width: 0; }
+.dl-ex small { font-weight: 600; color: var(--muted); font-size: 0.75rem; }
+.dl .hero-num { font-size: 1.7rem; overflow-wrap: anywhere; }
+.dl .calc-hero .calc-out { text-align: left; }
+.dl-steps li { overflow-wrap: anywhere; line-height: 1.55; }
+.dl-heat { display: grid; gap: 8px; padding: 8px; border-radius: 10px; background: var(--panel-2); }
+.dl-heat-out { margin: 0; overflow-wrap: anywhere; }

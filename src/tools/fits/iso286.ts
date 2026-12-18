@@ -35,7 +35,7 @@ export const SHAFT_FD_SUB: Record<'r' | 's', readonly number[]> = {
   s: [14, 19, 23, 28, 35, 43, 53, 59, 71, 79, 92, 100, 108, 122, 130, 140, 158, 170, 190, 208, 232, 252],
 };
 
-export const HOLES = ['H6', 'H7', 'H8', 'H9', 'G6', 'G7'] as const;
+export const HOLES = ['H6', 'H7', 'H8', 'H9', 'G6', 'G7', 'K6', 'K7', 'K8', 'M6', 'M7', 'N6', 'N7', 'N8', 'P6', 'P7'] as const;
 export const SHAFTS = [
   'e7', 'e8', 'e9', 'f6', 'f7', 'f8', 'g5', 'g6', 'h5', 'h6', 'h7', 'h8', 'h9',
   'js6', 'js7', 'k5', 'k6', 'm5', 'm6', 'n6', 'p6', 'r6', 's6',
@@ -105,17 +105,39 @@ export function holeZone(cls: HoleClass, size: number): Zone | undefined {
   const { letter, grade } = parseClass(cls);
   const it = IT_TABLE[grade][r.idx];
   const steps: string[] = [`구멍 ${cls}: 지름 ${size} mm 는 «${rangeLabel(r)}» 구간 → IT${grade} = ${it} µm`];
-  let EI: number;
+  let EI: number; let ES: number;
   if (letter === 'H') {
     EI = 0;
     steps.push('H 구멍은 아래 허용차 EI = 0 (아래 한계 = 기준 치수)');
-  } else {
+    ES = EI + it;
+    steps.push(`위 허용차 ES = EI + IT = ${fmtUm(EI)} + ${it} = ${fmtUm(ES)} µm`);
+  } else if (letter === 'G') {
     // G 구멍: EI = −es(g) — 같은 구간 g 축과 기준선을 사이에 두고 거울 대칭
     EI = -SHAFT_FD_MAIN.g[r.idx];
     steps.push(`G 구멍은 아래 허용차 EI = +${EI} µm (같은 구간 g 축 위 허용차 ${fmtUm(-EI)} 의 거울)`);
+    ES = EI + it;
+    steps.push(`위 허용차 ES = EI + IT = ${fmtUm(EI)} + ${it} = ${fmtUm(ES)} µm`);
+  } else {
+    // K·M·N(IT8 까지)·P(IT7 까지): ISO 286-1 «특별 규칙» ES = −ei(같은 글자 축) + Δ, Δ = ITn − IT(n−1).
+    // 구멍을 축의 단순한 거울로 두면 «구멍 IT n + 축 IT n−1» 짝(H7/k6 같은 흔한 짝)에서 같은 틈새가 안 나와서
+    // Δ 만큼 올려 맞춘다. 3 mm 이하는 Δ = 0(표).
+    const low = letter.toLowerCase() as 'k' | 'm' | 'n' | 'p';
+    const ei = SHAFT_FD_MAIN[low][r.idx];
+    const delta = r.idx === 0 ? 0 : it - IT_TABLE[(grade - 1) as ITGrade][r.idx];
+    ES = -ei + delta;
+    if (letter === 'M' && grade === 6 && r.lo === 250) {
+      // ISO 286-1 표 각주의 특례: M6 250 초과 315 이하는 ES = −9 µm(식으로는 −11).
+      steps.push(`M6 의 250~315 mm 구간은 규격 특례로 ES = −9 µm (식 −${ei} + ${delta} = ${fmtUm(ES)} 대신)`);
+      ES = -9;
+    } else if (r.idx === 0) {
+      steps.push(`${letter} 구멍 위 허용차 ES = −ei(${low} 축) = ${fmtUm(ES)} µm (3 mm 이하는 Δ = 0)`);
+    } else {
+      steps.push(`${letter} 구멍은 특별 규칙: ES = −ei(${low} 축) + Δ, Δ = IT${grade} − IT${grade - 1} = ${it} − ${it - delta} = ${delta} µm`);
+      steps.push(`ES = ${fmtUm(-ei)} + ${delta} = ${fmtUm(ES)} µm`);
+    }
+    EI = ES - it;
+    steps.push(`아래 허용차 EI = ES − IT = ${fmtUm(ES)} − ${it} = ${fmtUm(EI)} µm`);
   }
-  const ES = EI + it;
-  steps.push(`위 허용차 ES = EI + IT = ${fmtUm(EI)} + ${it} = ${fmtUm(ES)} µm`);
   const z: Zone = { cls, kind: 'hole', grade, it, upper: ES, lower: EI, max: mm(size, ES), min: mm(size, EI), rangeText: rangeLabel(r), steps };
   steps.push(`구멍 한계: ${fmtMM(z.min)} ~ ${fmtMM(z.max)} mm`);
   return z;

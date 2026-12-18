@@ -1,0 +1,40 @@
+/* 파형 실험실 — 공용 클래스(.conv-box·.seg·.calc-out·.step-lines·.chip-btn·.warn) 위에 모자란 것만. 접두어 wv- */
+.wv { display: grid; gap: 12px; width: 100%; min-width: 0; }
+.wv-lead, .wv-p { margin: 0; }
+.wv-panel { display: grid; gap: 12px; min-width: 0; }
+.wv-tabs, .wv-subtabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.wv-tab, .wv-subtab { min-height: 48px; padding: 4px 2px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); font: inherit; font-size: 0.84rem; font-weight: 700; line-height: 1.2; cursor: pointer; touch-action: manipulation; }
+.wv-tab.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.wv-subtab { min-height: 44px; font-size: 0.8rem; background: var(--panel-2); }
+.wv-subtab.on { border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); color: var(--accent); }
+.wv-presets { display: flex; flex-wrap: wrap; gap: 6px; }
+.wv-chip { font-size: 0.82rem; min-width: 0; }
+.wv-seg .seg-btn { padding: 0 4px; min-width: 0; }
+.wv-two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; min-width: 0; }
+.wv-two > div { display: grid; gap: 4px; min-width: 0; }
+.wv-slider { display: grid; gap: 2px; min-width: 0; }
+.wv-slider-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 0.9rem; font-weight: 700; }
+.wv-slider-head .num { font-variant-numeric: tabular-nums; font-size: 1.05rem; white-space: nowrap; }
+.wv-slider-head small { font-weight: 600; color: var(--muted); }
+.wv-slider input[type="range"] { width: 100%; min-height: 36px; accent-color: var(--accent); margin: 0; }
+.wv-fig { margin: 0; display: grid; gap: 4px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 8px; min-width: 0; }
+.wv-svg { width: 100%; height: auto; display: block; }
+.wv-cap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; }
+.wv-cap > span { flex: 1 1 180px; }
+.wv-play { min-height: 44px; padding: 0 14px; font-size: 0.88rem; }
+.wv-out dd { font-size: 1.02rem; overflow-wrap: anywhere; }
+.wv-sub { font-weight: 500; color: var(--muted); font-size: 0.78rem; }
+.wv-verdict { padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); line-height: 1.5; }
+.wv-verdict.wv-lag { border-color: #fdba74; background: #fff7ed; }
+.wv-verdict.wv-lead { border-color: #c4b5fd; background: #f5f3ff; }
+.wv-verdict.wv-in { border-color: #bfd0f7; background: var(--accent-soft); }
+.wv-orders { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; margin-top: 4px; }
+.wv-order { min-height: 44px; padding: 0 2px; border: 1px solid var(--line); border-radius: 9px; background: var(--panel-2); color: var(--text); font: inherit; font-size: 0.82rem; font-weight: 700; cursor: pointer; touch-action: manipulation; }
+.wv-order.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.wv-hrow { display: grid; gap: 4px; padding: 6px 8px; border-radius: 10px; background: var(--panel-2); }
+.wv-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; font-variant-numeric: tabular-nums; table-layout: fixed; }
+.wv-table th, .wv-table td { border: 1px solid var(--line); padding: 4px 2px; text-align: center; }
+.wv-table th[scope="row"], .wv-table thead th:first-child { width: 22%; font-size: 0.78rem; }
+.wv-h { font-size: 1.05rem; margin: 0 0 4px; }
+.wv .step-lines li { overflow-wrap: anywhere; }
+.wv-scope { border-radius: 8px; }

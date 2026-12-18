@@ -98,6 +98,67 @@ describe('잘 알려진 표 값(ISO 286-2) 몇 칸', () => {
   });
 });
 
+// K·M·N·P 구멍 — ISO 286-1 특별 규칙(ES = −ei + Δ). 기대값은 ISO 286-2 표 값(작성자가 확실히 아는 칸만).
+describe('K · M · N · P 구멍 (ISO 286-2 표 값)', () => {
+  const hz = (c: HoleClass, d: number) => { const z = holeZone(c, d)!; return [z.upper, z.lower]; };
+  it('φ25 (18~30): K7 +6/−15 · M7 0/−21 · N7 −7/−28 · P7 −14/−35 · K8 +10/−23 · P6 −18/−31', () => {
+    expect(hz('K7', 25)).toEqual([6, -15]);
+    expect(hz('M7', 25)).toEqual([0, -21]);
+    expect(hz('N7', 25)).toEqual([-7, -28]);
+    expect(hz('P7', 25)).toEqual([-14, -35]);
+    expect(hz('K8', 25)).toEqual([10, -23]);
+    expect(hz('P6', 25)).toEqual([-18, -31]);
+  });
+  it('φ40 (30~50): K6 +3/−13 · K7 +7/−18 · K8 +12/−27 · M6 −4/−20 · M7 0/−25 · N6 −12/−28 · N7 −8/−33 · N8 −3/−42 · P6 −21/−37 · P7 −17/−42', () => {
+    expect(hz('K6', 40)).toEqual([3, -13]);
+    expect(hz('K7', 40)).toEqual([7, -18]);
+    expect(hz('K8', 40)).toEqual([12, -27]);
+    expect(hz('M6', 40)).toEqual([-4, -20]);
+    expect(hz('M7', 40)).toEqual([0, -25]);
+    expect(hz('N6', 40)).toEqual([-12, -28]);
+    expect(hz('N7', 40)).toEqual([-8, -33]);
+    expect(hz('N8', 40)).toEqual([-3, -42]);
+    expect(hz('P6', 40)).toEqual([-21, -37]);
+    expect(hz('P7', 40)).toEqual([-17, -42]);
+  });
+  it('φ90 (80~120): K7 +10/−25 · M7 0/−35 · N7 −10/−45 · P7 −24/−59', () => {
+    expect(hz('K7', 90)).toEqual([10, -25]);
+    expect(hz('M7', 90)).toEqual([0, -35]);
+    expect(hz('N7', 90)).toEqual([-10, -45]);
+    expect(hz('P7', 90)).toEqual([-24, -59]);
+  });
+  it('3 mm 이하는 Δ = 0: K7 0/−10 · M7 −2/−12 · N7 −4/−14 · P7 −6/−16', () => {
+    expect(hz('K7', 3)).toEqual([0, -10]);
+    expect(hz('M7', 3)).toEqual([-2, -12]);
+    expect(hz('N7', 3)).toEqual([-4, -14]);
+    expect(hz('P7', 3)).toEqual([-6, -16]);
+  });
+  it('M7 은 3 mm 초과 모든 구간에서 ES = 0 (m = IT7 − IT6 이라 Δ 와 지워진다)', () => {
+    for (const d of [5, 8, 15, 25, 40, 60, 100, 150, 200, 300, 350, 450]) expect(holeZone('M7', d)!.upper).toBe(0);
+  });
+  it('M6 250~315 특례 ES = −9 (식 −11), 바로 옆 구간은 식대로', () => {
+    expect(hz('M6', 300)).toEqual([-9, -41]);
+    expect(holeZone('M6', 200)!.upper).toBe(-17 + 9);
+  });
+  it('짝: φ40 P7/h6 억지(죔새 1~42) · N7/h6 중간 · K7/h6 중간', () => {
+    const p = fit(40, 'P7', 'h6');
+    expect(p.type).toBe('interference');
+    expect([-p.maxClearance, -p.minClearance]).toEqual([1, 42]);
+    expect(fit(40, 'N7', 'h6').type).toBe('transition');
+    const k = fit(40, 'K7', 'h6');
+    expect([k.maxClearance, k.minClearance]).toEqual([23, -18]);
+    expect(k.type).toBe('transition');
+  });
+  it('Δ 규칙의 뜻: K7/h6 과 H7/k6 의 틈새·죔새가 같다(φ25·φ40·φ90)', () => {
+    for (const d of [25, 40, 90]) {
+      const a = fit(d, 'K7', 'h6'), b = fit(d, 'H7', 'k6');
+      expect([a.maxClearance, a.minClearance]).toEqual([b.maxClearance, b.minClearance]);
+      const c = fit(d, 'N7', 'h6'), e = fit(d, 'H7', 'n6');
+      expect([c.maxClearance, c.minClearance]).toEqual([e.maxClearance, e.minClearance]);
+    }
+  });
+});
+
 // ISO 286-1 의 식으로 표를 다시 만들어 «근처»인지 — 표를 옮겨 적다 생긴 오타를 잡는다(반올림 규칙 때문에 ±1~2 µm 는 정상).
 describe('표 ↔ ISO 286-1 식 (오타 검사)', () => {
   const geo = (lo: number, hi: number) => Math.sqrt((lo === 0 ? 1 : lo) * hi);
