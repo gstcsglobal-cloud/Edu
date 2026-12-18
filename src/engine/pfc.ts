@@ -37,13 +37,12 @@ export interface PfcGas {
    */
   gwp100: number;
   /**
-   * 연소식(burn-wet) 분해에 필요한 참고 온도 범위 [°C]. 문헌 근거가 있는 가스만 숫자를 둔다(refSources).
-   * 장비·체류 시간·H 공급에 따라 값이 크게 갈리므로 «보증값»이 아니라 «어림 범위»다 — 화면은 언제나 «장비 사양 확인».
-   * 근거를 찾지 못한 가스(C3F8 · c-C4F8)는 null 로 두고 지어내지 않는다.
+   * 연소식(burn-wet) 분해에 필요한 참고 온도 범위 [°C]. 확실히 말할 수 있는 가스만 둔다.
+   * CF4: «대략 1,200~1,400 °C 이상» — L28 현장 카드·sources 와 같은 글자
+   *   (US EPA PFC Reduction/Climate Partnership 자료, IPCC 2006 지침 Vol.3 6장의 일반 범위).
+   * 나머지는 장비·체류 시간에 따라 문헌 값이 크게 갈려 숫자를 적지 않는다(null) — 화면은 «참고 · 장비 사양 확인».
    */
   refRangeC: readonly [number, number] | null;
-  /** 숫자의 근거(문헌·조건) — 화면 «근거» 접기에 그대로. */
-  refSources: readonly string[];
   /** 화면 기본 목표 온도 [°C]. */
   defaultTargetC: number;
   /** 기본값의 근거(화면에 그대로) */
@@ -52,60 +51,22 @@ export interface PfcGas {
 
 /** CF4 범위 상단 — 범위의 위쪽을 기본으로 잡아 연료를 모자라게 잡지 않는다. */
 const CF4_TARGET_C = 1400;
+const REF_NOTE_OTHER =
+  '참고 · 장비 사양 확인 — 이 가스의 분해 온도는 앱에 숫자로 넣지 않았어요. ' +
+  '기본값은 가장 깨기 어려운 CF4(L28)의 1,400 °C 를 그대로 둔 보수적 값이에요. 제조사 사양·실측으로 바꿔 넣으세요.';
 
 export const PFC_GASES: readonly PfcGas[] = [
   {
     id: 'CF4', label: 'CF4 사불화탄소', atoms: { C: 1, H: 0, F: 4, N: 0, S: 0 }, gwp100: 7380,
     refRangeC: [1200, 1400], defaultTargetC: CF4_TARGET_C,
     targetNote: '참고 범위 대략 1,200~1,400 °C 이상(L28) — 기본값은 범위 상단. 장비·체류 시간·H 공급에 따라 달라요.',
-    refSources: ['L28 현장 카드 — US EPA PFC 감축 파트너십 자료 · IPCC 2006 지침 Vol.3 6장의 일반 범위'],
   },
-  {
-    id: 'C2F6', label: 'C2F6 육불화에탄', atoms: { C: 2, H: 0, F: 6, N: 0, S: 0 }, gwp100: 12400,
-    refRangeC: [1000, 1100], defaultTargetC: 1100,
-    targetNote: '참고 범위 대략 1,000~1,100 °C 이상 — 실험로에서 1,100 °C 에 90 % 넘게 분해. 기본값은 범위 상단. 식는 구간에서 CF4 가 다시 생길 수 있어 CF4 도 같이 재요(SE09). 장비 사양 확인.',
-    refSources: [
-      'C2F6 열분해 실험(950~1,100 °C 반응로, Ea 313.2 kJ/mol) — 1,100 °C 에서 분해율 90 % 이상 («Characteristics of perfluoroethane thermal decomposition»)',
-      '반도체 PFC 처리 특허 — 열분해 온도 «C2F6 는 1,000 °C 이상, CF4 는 1,100 °C 이상»',
-    ],
-  },
-  {
-    id: 'C3F8', label: 'C3F8 팔불화프로판', atoms: { C: 3, H: 0, F: 8, N: 0, S: 0 }, gwp100: 9290, refRangeC: null, defaultTargetC: CF4_TARGET_C,
-    targetNote: '참고 · 장비 사양 확인 — 연소식 분해 온도를 믿을 만한 문헌에서 찾지 못해 숫자를 넣지 않았어요. 플라스마 처리에선 C2F6 보다 잘 깨지는 편이라고 보고되지만, 기본값은 보수적으로 CF4 의 1,400 °C. 제조사 사양·실측으로 바꿔 넣으세요.',
-    refSources: ['플라스마 스크러버 비교 연구(같은 장치·조건) — C3F8 제거율이 C2F6 보다 높게 보고됨. 온도 값은 없음'],
-  },
-  {
-    id: 'c-C4F8', label: 'c-C4F8 팔불화사이클로부탄', atoms: { C: 4, H: 0, F: 8, N: 0, S: 0 }, gwp100: 10200, refRangeC: null, defaultTargetC: CF4_TARGET_C,
-    targetNote: '참고 · 장비 사양 확인 — 연소식 분해 온도를 믿을 만한 문헌에서 찾지 못해 숫자를 넣지 않았어요. 고리는 열에 C2F4 두 조각으로 갈라진다는 연구는 있지만 처리 온도 값은 아니라서, 기본값은 보수적으로 CF4 의 1,400 °C. 제조사 사양·실측으로 바꿔 넣으세요.',
-    refSources: ['충격파관 열분해 연구(약 880~2,030 °C 범위 실험) — 첫 단계는 거의 전부 c-C4F8 → 2 C2F4, 이어서 CF2. «분해가 시작되는 온도» 값은 아님'],
-  },
-  {
-    id: 'CHF3', label: 'CHF3 삼불화메탄(HFC-23)', atoms: { C: 1, H: 1, F: 3, N: 0, S: 0 }, gwp100: 14600,
-    refRangeC: [750, 1100], defaultTargetC: 1100,
-    targetNote: '참고 범위 대략 750~1,100 °C — 열분해는 약 650 °C 에서 시작하고 750 °C 위에서 HF 가 크게 늘어요. 처리 순위로는 C2F6 보다 쉽지 않다고 보고돼 기본값은 C2F6 와 같은 1,100 °C. 장비 사양 확인.',
-    refSources: [
-      'CHF3 열분해 연구(Procedia Engineering) — 분해 시작 약 650 °C, 750 °C 이상에서 HF 생성 급증',
-      '열 플라스마 토치 연구 — 분해 쉬운 순서 NF3 > C2F6 > CHF3 > SF6 ≫ CF4',
-    ],
-  },
-  {
-    id: 'NF3', label: 'NF3 삼불화질소', atoms: { C: 0, H: 0, F: 3, N: 1, S: 0 }, gwp100: 17400,
-    refRangeC: [800, 1000], defaultTargetC: 1000,
-    targetNote: '참고 범위 대략 800~1,000 °C — N–F 결합이 약해 PFC 중 가장 잘 깨져요. 연소식(번 박스)에서 1,000 °C 쯤이면 99 % 수준으로 보고돼요(같은 온도에서 CF4 는 50~70 %). 기본값은 범위 상단. 장비 사양 확인.',
-    refSources: [
-      '반도체 배기 처리 개요 — 번 박스 800~1,200 °C 에서 NF3 90~99 %, 1,000 °C 에서 99 % (같은 조건 CF4 50~70 %)',
-      '열 플라스마 토치 연구 — 분해 쉬운 순서 NF3 > C2F6 > CHF3 > SF6 ≫ CF4',
-    ],
-  },
-  {
-    id: 'SF6', label: 'SF6 육불화황', atoms: { C: 0, H: 0, F: 6, N: 0, S: 1 }, gwp100: 25200,
-    refRangeC: [1230, 1400], defaultTargetC: CF4_TARGET_C,
-    targetNote: '참고 범위 대략 1,230 °C 이상 — 순수 SF6 는 약 1,500 K(≈ 1,230 °C) 넘게 데워야 분해돼요. CF4 다음으로 어려운 편이라 기본값은 CF4 와 같은 1,400 °C. 장비 사양 확인.',
-    refSources: [
-      '열 플라스마 SF6 전환 연구(ISPC 19) — 순수 SF6 는 1,500 K 이상에서 분해',
-      '열 플라스마 토치 연구 — 분해 쉬운 순서 NF3 > C2F6 > CHF3 > SF6 ≫ CF4',
-    ],
-  },
+  { id: 'C2F6', label: 'C2F6 육불화에탄', atoms: { C: 2, H: 0, F: 6, N: 0, S: 0 }, gwp100: 12400, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
+  { id: 'C3F8', label: 'C3F8 팔불화프로판', atoms: { C: 3, H: 0, F: 8, N: 0, S: 0 }, gwp100: 9290, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
+  { id: 'c-C4F8', label: 'c-C4F8 팔불화사이클로부탄', atoms: { C: 4, H: 0, F: 8, N: 0, S: 0 }, gwp100: 10200, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
+  { id: 'CHF3', label: 'CHF3 삼불화메탄(HFC-23)', atoms: { C: 1, H: 1, F: 3, N: 0, S: 0 }, gwp100: 14600, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
+  { id: 'NF3', label: 'NF3 삼불화질소', atoms: { C: 0, H: 0, F: 3, N: 1, S: 0 }, gwp100: 17400, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
+  { id: 'SF6', label: 'SF6 육불화황', atoms: { C: 0, H: 0, F: 6, N: 0, S: 1 }, gwp100: 25200, refRangeC: null, defaultTargetC: CF4_TARGET_C, targetNote: REF_NOTE_OTHER },
 ];
 
 /**

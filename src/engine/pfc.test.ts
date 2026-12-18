@@ -34,28 +34,12 @@ describe('PFC 표 — 몰질량·GWP·참고 온도', () => {
     expect(pfcOf('SF6').gwp100).toBe(25200);
   });
 
-  it('참고 범위 — 근거 있는 가스만 숫자, 없는 가스(C3F8 · c-C4F8)는 지어내지 않는다', () => {
+  it('CF4 참고 범위는 L28 의 «대략 1,200~1,400 °C» · 나머지는 숫자를 지어내지 않는다', () => {
     expect(pfcOf('CF4').refRangeC).toEqual([1200, 1400]);
-    expect(pfcOf('C2F6').refRangeC).toEqual([1000, 1100]);
-    expect(pfcOf('CHF3').refRangeC).toEqual([750, 1100]);
-    expect(pfcOf('NF3').refRangeC).toEqual([800, 1000]);
-    expect(pfcOf('SF6').refRangeC).toEqual([1230, 1400]);
-    for (const id of ['C3F8', 'c-C4F8'] as const) {
-      expect(pfcOf(id).refRangeC, id).toBeNull();
-      expect(pfcOf(id).targetNote, id).toContain('참고 · 장비 사양 확인');
-      expect(pfcOf(id).defaultTargetC, id).toBe(1400);
+    for (const g of PFC_GASES.filter((x) => x.id !== 'CF4')) {
+      expect(g.refRangeC, g.id).toBeNull();
+      expect(g.targetNote, g.id).toContain('참고 · 장비 사양 확인');
     }
-    for (const g of PFC_GASES) {
-      expect(g.refSources.length, g.id).toBeGreaterThan(0);
-      expect(g.targetNote, g.id).toMatch(/장비 사양 확인|장비·체류 시간/);
-      // 기본값은 범위 안(상단) — 범위가 있는 가스는 연료를 모자라게 잡지 않는다
-      if (g.refRangeC) {
-        expect(g.defaultTargetC, g.id).toBeGreaterThanOrEqual(g.refRangeC[0]);
-        expect(g.defaultTargetC, g.id).toBeLessThanOrEqual(g.refRangeC[1]);
-      }
-    }
-    // 가장 깨기 어려운 CF4 보다 높은 기본값은 두지 않는다
-    for (const g of PFC_GASES) expect(g.defaultTargetC, g.id).toBeLessThanOrEqual(pfcOf('CF4').defaultTargetC);
   });
 });
 

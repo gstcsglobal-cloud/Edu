@@ -152,10 +152,6 @@ export function PfcPage() {
         <legend>버너 조건</legend>
         <NumField id="pfc-t" label="목표 온도 (혼합 기체)" unit="°C" value={draft.targetC} onChange={setNum('targetC')} />
         <p className={`small conv-hint ${gas.refRangeC ? 'muted' : 'pfc-ref'}`} data-testid="targetNote">{autoChem(gas.targetNote)}</p>
-        <details className="small muted conv-hint" data-testid="refSources">
-          <summary>온도 근거 · 참고용 — 제조사 표 우선</summary>
-          <ul className="calc-notes">{gas.refSources.map((r) => <li key={r}>{autoChem(r)}</li>)}</ul>
-        </details>
         <div className="conv-sub">
           <span className="sim-q">산화제</span>
           <div className="seg conv-seg" role="radiogroup" aria-label="산화제">
