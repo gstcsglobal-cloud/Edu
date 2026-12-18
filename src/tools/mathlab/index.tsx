@@ -34,7 +34,7 @@ const TABS: readonly { id: TabId; label: string; lessons: string[] }[] = [
   { id: 'interp', label: '보간', lessons: ['MA10'] },
   { id: 'purge', label: '퍼지', lessons: ['MA11', 'L34'] },
   { id: 'tank', label: '관·탱크', lessons: ['MA12'] },
-  { id: 'vector', label: '벡터', lessons: ['MA14'] },
+  { id: 'vector', label: '벡터', lessons: ['MA14', 'SF09'] },
   { id: 'tangent', label: '접선', lessons: ['MA15'] },
   { id: 'area', label: '넓이 적산', lessons: ['MA16'] },
   { id: 'sankey', label: '에너지 흐름', lessons: ['MA18'] },

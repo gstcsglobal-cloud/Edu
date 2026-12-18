@@ -112,3 +112,41 @@
 .sl-bars { display: grid; gap: 4px; }
 .sl-bars span { display: block; padding: 4px 6px; border-radius: 6px; background: #dbeafe; color: #1e3a8a; font-size: 0.78rem; font-weight: 700; white-space: nowrap; overflow: hidden; }
 .sl-bars span + span { background: #fde68a; color: #78350f; }
+/* 측정 기록 템플릿(SE17·SE18) · 사이트 이전 체크리스트(SE19) */
+.sl-rec-form { display: grid; gap: 10px; min-width: 0; }
+.sl .sl-rec-in { text-align: left; font-weight: 600; min-width: 0; }
+.sl-rec-in::placeholder { font-weight: 400; color: var(--muted); font-size: 0.85rem; }
+.sl-rec-hint { margin: 2px 0 0; padding: 4px 8px; border-radius: 8px; overflow-wrap: anywhere; }
+.sl-rec-need { background: var(--bad-bg); border: 1px solid var(--bad); }
+.sl-rec-warn { background: #fffbeb; border: 1px solid #f59e0b; }
+.sl-rec-sheet { display: grid; gap: 8px; padding: 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); min-width: 0; }
+.sl-rec-sheet-h { margin: 0; }
+.sl-rec-table { table-layout: fixed; }
+.sl-rec-table th { width: 46%; font-weight: 600; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.sl-rec-table td { text-align: left !important; overflow-wrap: anywhere; }
+.sl-rec-hints { margin: 0; padding-left: 1.1em; display: grid; gap: 2px; }
+.sl-rec-btns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.sl-rec-btns .btn { min-height: 44px; padding: 0 6px; }
+.sl-rec-fallback { width: 100%; box-sizing: border-box; font: inherit; font-size: 0.8rem; border: 1px solid var(--line-strong); border-radius: 10px; padding: 8px; }
+.sl-move-first { margin: 0; }
+.sl-move-prog { display: grid; gap: 4px; }
+.sl-move-prog p { margin: 0; }
+.sl-move-bar { height: 12px; border-radius: 6px; background: var(--panel-2); border: 1px solid var(--line); overflow: hidden; }
+.sl-move-bar i { display: block; height: 100%; background: var(--ok); }
+.sl-move-phase { display: grid; gap: 4px; min-width: 0; }
+.sl-move-why { margin: 0; }
+.sl-move-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.sl-move-item { border: 1px solid var(--line); border-radius: 10px; padding: 8px; background: var(--panel); display: grid; gap: 4px; min-width: 0; }
+.sl-move-item.done { border-color: var(--ok); background: var(--ok-bg); }
+.sl-move-check { display: flex; gap: 10px; align-items: flex-start; min-height: 44px; font-size: 0.9rem; line-height: 1.4; cursor: pointer; }
+.sl-move-check input { width: 24px; height: 24px; flex: none; margin: 2px 0 0; accent-color: var(--ok); }
+.sl-move-check span { min-width: 0; overflow-wrap: anywhere; }
+.sl-move-refs { margin: 0; overflow-wrap: anywhere; }
+.sl-move-refs a { display: inline-block; min-height: 28px; padding: 2px 0; }
+.sl-move-more { min-height: 40px; font-size: 0.85rem; justify-self: start; }
+.sl-move-fields { display: grid; gap: 6px; }
+@media print {
+  .sl-tabs, .sl-noprint, .sl .tools, .sl-see { display: none !important; }
+  .sl-rec-sheet, .sl-move-item { break-inside: avoid; }
+  .sl-move-item.done { background: none; }
+}

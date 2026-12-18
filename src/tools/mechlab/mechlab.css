@@ -48,3 +48,17 @@
 .ml-h3 { margin: 6px 0 0; font-size: 0.95rem; }
 .ml-seq { overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
 .ml-cur { background: var(--accent-soft); border-radius: 8px; }
+/* 결함 카드 맞히기(MD22) */
+.ml-defect-score { margin: 0; }
+.ml-defect-opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.ml-defect-opt { min-height: 52px; padding: 6px; border: 2px solid var(--line-strong); border-radius: 12px; background: var(--panel); color: var(--text); font: inherit; font-size: 0.95rem; font-weight: 700; cursor: pointer; touch-action: manipulation; overflow-wrap: anywhere; }
+.ml-defect-opt.right { border-color: var(--ok); background: var(--ok-bg); }
+.ml-defect-opt.wrong { border-color: var(--bad); background: var(--bad-bg); }
+.ml-defect-opt.dim { opacity: 0.55; }
+.ml-defect-opt:disabled { cursor: default; }
+.ml-defect-dl div { grid-template-columns: 6.2em minmax(0, 1fr); }
+.ml-defect-dl dt { color: var(--text); }
+.ml-defect-res { display: grid; gap: 8px; }
+.ml-defect-cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.ml-defect-card { display: grid; gap: 6px; padding: 8px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); min-width: 0; }
+.ml-defect-ndt ul { margin: 4px 0; padding-left: 1.1em; display: grid; gap: 2px; }

@@ -11,11 +11,13 @@ import { TabPowder, TabClean } from './TabLoad';
 import { TabSelect, TabSection, TabTrend } from './TabDevice';
 import { TabDre, TabTrade, TabCo2 } from './TabBurn';
 import { TabAbsorb, TabTitr, TabCaf2, TabSludge } from './TabWater';
+import { TabRecord } from './TabRecord';
+import { TabMove } from './TabMove';
 import './semilab.css';
 
 export const meta: ToolMeta = { title: '공정·배기 실험실', back: '#/s/semi', kicker: '반도체 배기가스·수처리' };
 
-type TabId = 'gas' | 'flow' | 'powder' | 'clean' | 'select' | 'section' | 'trend' | 'dre' | 'trade' | 'absorb' | 'titr' | 'caf2' | 'sludge' | 'co2';
+type TabId = 'gas' | 'flow' | 'powder' | 'clean' | 'select' | 'section' | 'trend' | 'dre' | 'trade' | 'absorb' | 'titr' | 'caf2' | 'sludge' | 'co2' | 'record' | 'move';
 const TABS: readonly { id: TabId; label: string; lessons: string[] }[] = [
   { id: 'gas', label: '가스 카드', lessons: ['SE02', 'SE04', 'SE05'] },
   { id: 'flow', label: '공정 지도', lessons: ['SE01'] },
@@ -31,6 +33,8 @@ const TABS: readonly { id: TabId; label: string; lessons: string[] }[] = [
   { id: 'caf2', label: 'CaF2 침전', lessons: ['SE14', 'SE16'] },
   { id: 'sludge', label: '함수율·부피', lessons: ['SE15'] },
   { id: 'co2', label: 'CO2 환산', lessons: ['SE18', 'SE04', 'SE06'] },
+  { id: 'record', label: '측정 기록 템플릿', lessons: ['SE17', 'SE18'] },
+  { id: 'move', label: '사이트 이전 체크리스트', lessons: ['SE19'] },
 ];
 const isTab = (s: string | undefined): s is TabId => TABS.some((t) => t.id === s);
 const seg = (i: number) => { try { return decodeURIComponent(location.hash.split('/')[i] ?? ''); } catch { return ''; } };
@@ -51,6 +55,8 @@ const PREMISE: Record<TabId, string> = {
   titr: '25 °C, 활동도 = 농도, 적정 중 부피 변화와 CO2 흡수는 무시한 전하 수지 정확해예요. HF 의 pKa 는 3.17. 실제 세정수에는 다른 산·염·완충 성분이 있어 곡선이 달라져요 — 약품량은 실측 pH 로 조절해요(SE13).',
   caf2: 'Ksp 3.45 × 10⁻¹¹(25 °C, CRC) 이론값이에요 — 활동도·착물·미세 입자 때문에 실제 잔류는 더 높은 일이 흔해요. 약품량은 이론 당량(과잉·중화 몫 제외). 방류 기준은 허가 조건·최신 법령으로(SE14·SE16).',
   sludge: '고체 무게는 그대로, 밀도는 물과 같다고 본 SE15 식이에요. 실제 케이크는 응집제·과잉 칼슘이 더해져 더 무거워요. 침전조는 이상적인 흐름(침강 속도 ≥ 표면 부하율이면 잡힘)으로 봤어요.',
+  record: '칸 이름은 SE17 «기록과 보고»·SE18 «DRE 근거» 카드 그대로예요. DRE 는 입·출구가 같은 기준(습/건·기준 온도)일 때만 «양 = 유량 × 농도»로 셈하고, 불확도 범위는 출구 «양»의 오차만 넣은 어림이에요(입구 오차 무시). 계산 도우미는 SE17 공식(SS·부하량·검량선·중복·회수율)이고, 판정 기준(허가 조건·정도 관리 기준)은 넣지 않았어요 — 허가 조건·최신 법령과 공정시험기준이 정본이에요.',
+  move: '항목은 SE19 레슨 본문에서만 뽑았어요 — 모든 사이트의 모든 확인을 담은 목록이 아니에요. 50/60 Hz 배율(0.833 · 0.694 · 0.579 / 1.2 · 1.44 · 1.728)은 직결·닮은 운전 상태(상사 법칙)를 가정한 값이에요. 기준값은 시행 시점 원문과 시설 허가 조건으로 확인해요.',
   co2: 'GWP-100 은 IPCC AR6(chem PFC 표)이에요. 장부는 IPCC Tier 2 꼴(사용률 · 장비 연결률 · 가동률 · DRE) 어림이고, 실제 보고는 그 해 적용 지침·산정 계수·인증된 측정값을 따라요(SE18). 굴뚝 환산은 이상기체 0 °C·1 atm(22.414) 기준이에요.',
 };
 
@@ -58,6 +64,7 @@ const PREMISE: Record<TabId, string> = {
 const EXTRA: Partial<Record<TabId, { href: string; label: string; sub: string }[]>> = {
   gas: [{ href: '#/tool/dilution', label: '희석·혼합 계산기', sub: 'H2 LEL 희석·질소 희석량(SE05)' }],
   trend: [{ href: '#/tool/cases', label: '고장 사례', sub: '팬·펌프·pH·CDA 사례로 원인 좁히기(SE20)' }],
+  record: [{ href: '#/tool/semilab/dre', label: 'DRE 탭', sub: '추적자 가스로 출구 유량 재기·체류 시간(SE09)' }, { href: '#/tool/semilab/co2', label: 'CO2 환산 탭', sub: '습/건·mg/Sm³·배출량(SE18)' }],
   caf2: [{ href: '#/tool/dilution', label: '희석·혼합 계산기', sub: '농축 배수·블로우다운 물수지(SE16)' }],
 };
 
@@ -111,6 +118,8 @@ export default function SemiLab() {
         {tab === 'caf2' && <TabCaf2 />}
         {tab === 'sludge' && <TabSludge />}
         {tab === 'co2' && <TabCo2 />}
+        {tab === 'record' && <TabRecord />}
+        {tab === 'move' && <TabMove />}
         {EXTRA[tab] && <SeeAlso items={EXTRA[tab]!} />}
       </div>
 

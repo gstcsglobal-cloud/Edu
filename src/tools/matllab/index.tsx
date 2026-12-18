@@ -1,4 +1,4 @@
-// 재료 실험실 — 화면만. 계산·판정 문장은 symbol·pren·fec·select·elast·galv·forms·life·derate·compare 모듈.
+// 재료 실험실 — 화면만. 계산·판정 문장은 crystal·symbol·pren·fec·select·elast·galv·forms·life·derate·compare 모듈.
 // 탭은 주소 세 번째 조각으로 바로 연다: #/tool/matllab/pren (App 은 parts[1] 만 도구 id 로 쓴다).
 import { useEffect, useState } from 'react';
 import type { ToolMeta } from '../registry';
@@ -14,12 +14,14 @@ import TabForms from './TabForms';
 import TabLife from './TabLife';
 import TabDerate from './TabDerate';
 import TabCompare from './TabCompare';
+import TabCrystal from './TabCrystal';
 import './matllab.css';
 
 export const meta: ToolMeta = { title: '재료 실험실', back: '#/s/matl', kicker: '재료·부식' };
 
-type TabId = 'symbol' | 'fec' | 'pren' | 'select' | 'derate' | 'elast' | 'galv' | 'forms' | 'life' | 'compare';
+type TabId = 'crystal' | 'symbol' | 'fec' | 'pren' | 'select' | 'derate' | 'elast' | 'galv' | 'forms' | 'life' | 'compare';
 const TABS: readonly { id: TabId; label: string; lessons: string[] }[] = [
+  { id: 'crystal', label: '결정 구조 3D', lessons: ['MT01'] },
   { id: 'symbol', label: '재질 기호', lessons: ['MT05', 'MT02'] },
   { id: 'fec', label: 'Fe–C 상태도', lessons: ['MT03', 'MT01', 'MT04'] },
   { id: 'pren', label: 'PREN·농축', lessons: ['MT06', 'MT14'] },
@@ -38,6 +40,7 @@ const tabFromHash = (): TabId | undefined => {
 };
 
 const PREMISE: Record<TabId, string> = {
+  crystal: '원자를 같은 크기의 단단한 공으로 본 모형이에요. 원자 수·이웃 수·채움 비율은 이 모형의 기하로 계산했고(HCP 는 이상적 c/a = 1.633 일 때 — 실제 금속은 조금 달라요), 어느 금속이 어느 구조인지는 1기압에서의 이야기예요(철처럼 온도에 따라 바뀌는 금속은 온도 범위를 붙였어요). 실제 결정에는 빈자리·전위 같은 결함이 있어요. 밀도 칸은 칸 길이 a 를 X선으로 잰 값(MT01 풀이 ① 은 상온 철 0.2866 nm)을 넣는 계산이에요.',
   symbol: '기호의 «문법»만 읽어요(KS·JIS·AISI·EN·ISO 볼트·ASTM). 성분 범위·시험값은 규격서와 재질 증명서(용해 번호로 연결된 3.1)가 정본이고, «대응» 기호는 «같다»가 아니에요 — 설계·압력 기기는 도면이 지정한 규격 그대로. 볼트 하중은 보통 나사 유효 단면적(ISO 898-1 표)×최소 인장 강도, 안전율·토크는 설계 기준을 따라요. 탄소 당량은 IIW 식, 0.40 은 문헌마다 다른 어림 기준이에요.',
   fec: '천천히 식힐 때(평형)의 지도예요. 레슨 값 0.77 %C·727 °C(공석), 0.02 %C(페라이트 최대), 6.67 %C(시멘타이트), 912 °C(순철), 약 2.1 %C·약 1,147 °C 를 직선으로 이었어요 — 실제 A3·Acm 선은 곡선이라 경계 근처는 어림이에요. 비율은 727 °C 바로 아래의 지렛대 원리만 내요. 빨리 식힌 조직(마르텐사이트·용접부)은 이 지도로 읽으면 틀려요(TTT·CCT 선도).',
   pren: 'PREN 은 염화물 점 부식에 버티는 «순위»일 뿐 수명이 아니에요. 성분은 재질 증명서 값으로 넣고, 염산·불산 같은 산에는 쓰지 않아요(MT06). 농축은 물만 증발하고 염·산은 남는다고 본 계산이고, pH 는 강산이 다 해리한다고 본 어림이에요(MT14).',
@@ -75,6 +78,7 @@ export default function MatlLab() {
       </div>
 
       <div id="mt-panel" role="tabpanel" aria-labelledby={`mt-tab-${tab}`} className="mt-panel">
+        {tab === 'crystal' && <TabCrystal />}
         {tab === 'symbol' && <TabSymbol />}
         {tab === 'fec' && <TabFec />}
         {tab === 'pren' && <TabPren />}

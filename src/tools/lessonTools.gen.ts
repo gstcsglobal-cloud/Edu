@@ -1053,6 +1053,11 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
  ],
  "L35": [
   {
+   "href": "#/tool/mntlab/report",
+   "name": "보전 실험실",
+   "tab": "보고서 템플릿"
+  },
+  {
    "href": "#/tool/safelab/rca",
    "name": "안전 실험실",
    "tab": "5 Why·피시본"
@@ -1104,6 +1109,12 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "href": "#/tool/mathlab/dims",
    "name": "수학 실험실",
    "tab": "단위 퍼즐"
+  }
+ ],
+ "MA07": [
+  {
+   "href": "#/tool/ma420",
+   "name": "4–20 mA 환산기"
   }
  ],
  "MA08": [
@@ -1395,6 +1406,13 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
+ "MD22": [
+  {
+   "href": "#/tool/mechlab/defect",
+   "name": "기계 계산기",
+   "tab": "결함 카드 맞히기"
+  }
+ ],
  "MD23": [
   {
    "href": "#/tool/drawlab/gauge",
@@ -1481,6 +1499,13 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "name": "인터랙티브 P&ID — 장비 지도"
   }
  ],
+ "MN06": [
+  {
+   "href": "#/tool/mntlab/lube",
+   "name": "보전 실험실",
+   "tab": "윤활 점검표"
+  }
+ ],
  "MN07": [
   {
    "href": "#/tool/mntlab/thermal",
@@ -1522,6 +1547,11 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "href": "#/tool/instlab/ph",
    "name": "계측 실험실",
    "tab": "pH 교정"
+  },
+  {
+   "href": "#/tool/mntlab/pmcard",
+   "name": "보전 실험실",
+   "tab": "센서별 PM 카드"
   },
   {
    "href": "#/tool/mntlab/order",
@@ -1572,11 +1602,21 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
  ],
  "MN14": [
   {
+   "href": "#/tool/mntlab/report",
+   "name": "보전 실험실",
+   "tab": "보고서 템플릿"
+  },
+  {
    "href": "#/tool/cases",
    "name": "고장 분기 시뮬레이터"
   }
  ],
  "MT01": [
+  {
+   "href": "#/tool/matllab/crystal",
+   "name": "재료 실험실",
+   "tab": "결정 구조 3D"
+  },
   {
    "href": "#/tool/matllab/fec",
    "name": "재료 실험실",
@@ -1936,6 +1976,11 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
  ],
  "SE17": [
   {
+   "href": "#/tool/semilab/record",
+   "name": "공정·배기 실험실",
+   "tab": "측정 기록 템플릿"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
@@ -1947,8 +1992,20 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "tab": "CO2 환산"
   },
   {
+   "href": "#/tool/semilab/record",
+   "name": "공정·배기 실험실",
+   "tab": "측정 기록 템플릿"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
+  }
+ ],
+ "SE19": [
+  {
+   "href": "#/tool/semilab/move",
+   "name": "공정·배기 실험실",
+   "tab": "사이트 이전 체크리스트"
   }
  ],
  "SE20": [
@@ -1963,6 +2020,13 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "href": "#/tool/safelab/risk",
    "name": "안전 실험실",
    "tab": "위험성 평가"
+  }
+ ],
+ "SF02": [
+  {
+   "href": "#/tool/safelab/verify",
+   "name": "안전 실험실",
+   "tab": "확인 경로"
   }
  ],
  "SF03": [
@@ -2021,6 +2085,11 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "tab": "응급 카드"
   },
   {
+   "href": "#/tool/safelab/leak",
+   "name": "안전 실험실",
+   "tab": "누출 대응"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
@@ -2034,6 +2103,13 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
   {
    "href": "#/tool/cases",
    "name": "고장 분기 시뮬레이터"
+  }
+ ],
+ "SF09": [
+  {
+   "href": "#/tool/mathlab/vector",
+   "name": "수학 실험실",
+   "tab": "벡터"
   }
  ],
  "SF10": [
@@ -2112,6 +2188,11 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "tab": "응급 카드"
   },
   {
+   "href": "#/tool/safelab/emergency",
+   "name": "안전 실험실",
+   "tab": "비상 대응"
+  },
+  {
    "href": "#/tool/pnid",
    "name": "인터랙티브 P&ID — 장비 지도"
   }
@@ -2133,9 +2214,19 @@ export const LESSON_TOOLS: Record<string, LessonTool[]> = {
    "href": "#/tool/safelab/order",
    "name": "안전 실험실",
    "tab": "순서 카드"
+  },
+  {
+   "href": "#/tool/safelab/tbm",
+   "name": "안전 실험실",
+   "tab": "TBM 대본"
   }
  ],
  "TH01": [
+  {
+   "href": "#/tool/heatlab/boundary",
+   "name": "열 계산기 묶음",
+   "tab": "계 경계 그리기"
+  },
   {
    "href": "#/tool/dilution",
    "name": "희석·혼합 계산기"

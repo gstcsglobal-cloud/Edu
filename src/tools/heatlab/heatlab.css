@@ -41,3 +41,20 @@
 .hl-table thead th { font-size: 0.75rem; color: var(--muted); }
 .hl-ok { color: var(--ok); font-weight: 700; }
 .hl-bad { color: var(--bad); font-weight: 700; }
+/* 계 경계 그리기(TH01) */
+.hl-bd-chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.hl-bd-chip { min-height: 44px; padding: 6px 8px; border: 2px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--text); font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; touch-action: manipulation; text-align: left; overflow-wrap: anywhere; }
+.hl-bd-chip[aria-pressed="true"] { border-color: #c2410c; background: #fff4ed; color: #9a3412; }
+.hl-bd-check { display: flex; gap: 8px; align-items: flex-start; font-size: 0.85rem; min-height: 44px; }
+.hl-bd-check input { width: 22px; height: 22px; flex: none; margin-top: 1px; accent-color: #c2410c; }
+.hl-bd-lists { display: grid; gap: 8px; }
+.hl-bd-box { border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; background: var(--panel); display: grid; gap: 4px; min-width: 0; }
+.hl-bd-box ul { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 4px; font-size: 0.85rem; }
+.hl-bd-box li { overflow-wrap: anywhere; }
+.hl-bd-box p { margin: 0; }
+.hl-bd-inner { background: var(--panel-2); }
+.hl-bd-no { display: inline-block; min-width: 1.5em; text-align: center; border-radius: 10px; border: 1px solid var(--line); font-size: 0.78rem; }
+.hl-bd-k { display: inline-block; padding: 0 6px; border-radius: 8px; font-size: 0.72rem; font-weight: 700; border: 1px solid currentColor; white-space: nowrap; }
+.hl-bd-mass { color: #1d4ed8; }
+.hl-bd-heat { color: #dc2626; border-style: dashed; }
+.hl-bd-work { color: #7c3aed; border-style: dotted; }

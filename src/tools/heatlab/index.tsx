@@ -1,4 +1,4 @@
-// 열 계산기 묶음 — 화면만. 계산·풀이 문장은 cycle.ts·steam.ts·heat.ts·quench.ts·pipe.ts.
+// 열 계산기 묶음 — 화면만. 계산·풀이 문장은 boundary.ts·cycle.ts·steam.ts·heat.ts·quench.ts·pipe.ts.
 // 탭은 주소 세 번째 조각으로 바로 열 수 있다: #/tool/heatlab/psychro (App 은 parts[1] 만 도구 id 로 쓰고 뒤는 무시한다).
 import { useEffect, useState } from 'react';
 import type { ToolMeta } from '../registry';
@@ -16,12 +16,14 @@ import TabProcess from './TabProcess';
 import TabEntropy from './TabEntropy';
 import TabStage from './TabStage';
 import TabCp from './TabCp';
+import TabBoundary from './TabBoundary';
 import './heatlab.css';
 
 export const meta: ToolMeta = { title: '열 계산기 묶음', back: '#/s/thermo', kicker: '열역학·열전달·냉각' };
 
-type TabId = 'pv' | 'cp' | 'process' | 'ts' | 'stage' | 'energy' | 'carnot' | 'steam' | 'psychro' | 'refrig' | 'load' | 'resist' | 'conv' | 'rad' | 'hx' | 'warmup' | 'quench' | 'pipe';
+type TabId = 'boundary' | 'pv' | 'cp' | 'process' | 'ts' | 'stage' | 'energy' | 'carnot' | 'steam' | 'psychro' | 'refrig' | 'load' | 'resist' | 'conv' | 'rad' | 'hx' | 'warmup' | 'quench' | 'pipe';
 const TABS: readonly { id: TabId; label: string; lessons: string[] }[] = [
+  { id: 'boundary', label: '계 경계 그리기', lessons: ['TH01'] },
   { id: 'pv', label: 'P–V 일', lessons: ['TH02', 'TH03', 'TH06'] },
   { id: 'energy', label: '에너지 수지', lessons: ['TH04'] },
   { id: 'cp', label: 'c_p(T)', lessons: ['TH05'] },
@@ -48,6 +50,7 @@ const tabFromHash = (): TabId | undefined => {
 };
 
 const PREMISE: Record<TabId, string> = {
+  boundary: '가상의 스크러버 모식도예요 — 실제 설비마다 블록·배관이 다르니 자기 설비 P&ID 로 같은 선 긋기를 해 봐요. 흐름 목록은 TH01 «버너 반응실을 개방계로 보기» 카드를 따랐고, 숫자(양)는 다루지 않아요. 블록 경계를 넘는 «있을 수 있는» 흐름을 모두 그렸어요(운전을 멈추면 일부는 0). 고립계는 «아주 잘 막고 짧은 시간만 볼 때»의 이상화예요.',
   pv: '준평형(천천히 움직여 매 순간 압력이 고르다) 과정만 선으로 그려요 — 자유 팽창처럼 빠른 과정은 선이 없고 일도 이 넓이가 아니에요(TH02). 압력은 절대 압력, kPa × m³ = kJ. ΔU·Q 는 같은 기체(닫힌 계, 이상기체, c_v 일정)라고 보고 ΔU = (c_v/R)(P₂V₂ − P₁V₁) 로 냈어요.',
   cp: 'c_p(T) 는 chem 엔진과 같은 NASA 7계수 다항식(GRI-Mech 3.0)이에요 — 이상기체, 압력 영향 없음. 몰질량은 TH05 값. 범위는 200 ~ 3,500 K, 화학종마다 맞춘 범위 밖이면 외삽이라고 밝혀요. 상수 c_p 칸은 비교용으로 직접 넣어요(N2 1.04, TH04·TH05).',
   process: '이상기체, 비열 일정, 정상유동 압축기 1 kg 당 «넣는 일»(흐름 일, 운동·위치 에너지 무시)이에요 — 닫힌 계의 경계일과는 식이 달라요(TH06 표). 레슨처럼 R 0.287 · c_p 1.005 · k 1.4 를 따로 써요(셋이 0.02 % 어긋나요). 실제 압축은 단열로 보고 등엔트로피 효율로만 나타냈어요.',
@@ -93,6 +96,7 @@ export default function HeatLab() {
       </div>
 
       <div id="hl-panel" role="tabpanel" aria-labelledby={`hl-tab-${tab}`} className="hl-panel">
+        {tab === 'boundary' && <TabBoundary />}
         {tab === 'pv' && <TabPV />}
         {tab === 'cp' && <TabCp />}
         {tab === 'process' && <TabProcess />}

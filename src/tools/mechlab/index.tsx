@@ -11,11 +11,12 @@ import { TabBearing, TabBolt, TabGear, TabOring } from './TabsElements';
 import { TabTensile } from './TabTensile';
 import { TabAlign } from './TabAlign';
 import { TabFlange } from './TabFlange';
+import { TabDefect } from './TabDefect';
 import './mechlab.css';
 
 export const meta: ToolMeta = { title: '기계 계산기', back: '#/s/mech', kicker: '기계설계·재료역학' };
 
-type TabId = 'seesaw' | 'section' | 'axial' | 'shaft' | 'beam' | 'buckle' | 'vessel' | 'mohr' | 'fatigue' | 'bolt' | 'bearing' | 'gear' | 'oring' | 'vib' | 'tensile' | 'align' | 'flange';
+type TabId = 'seesaw' | 'section' | 'axial' | 'shaft' | 'beam' | 'buckle' | 'vessel' | 'mohr' | 'fatigue' | 'bolt' | 'bearing' | 'gear' | 'oring' | 'vib' | 'tensile' | 'align' | 'flange' | 'defect';
 const TABS: readonly { id: TabId; label: string; lessons: string[] }[] = [
   { id: 'beam', label: '보', lessons: ['MD08', 'MD09', 'MD03'] },
   { id: 'seesaw', label: '시소·평형', lessons: ['MD01', 'MD02'] },
@@ -33,6 +34,7 @@ const TABS: readonly { id: TabId; label: string; lessons: string[] }[] = [
   { id: 'bearing', label: '베어링', lessons: ['MD18'] },
   { id: 'gear', label: '기어', lessons: ['MD19'] },
   { id: 'oring', label: 'O링', lessons: ['MD21'] },
+  { id: 'defect', label: '결함 카드 맞히기', lessons: ['MD22'] },
   { id: 'vib', label: '진동', lessons: ['MD25', 'MD17'] },
 ];
 const isTab = (s: string | undefined): s is TabId => TABS.some((t) => t.id === s);
@@ -58,6 +60,7 @@ const PREMISE: Record<TabId, string> = {
   tensile: '곡선의 이정표 값만 자료예요 — 연강은 MD05 풀이 ① 값(275 · 440.5 MPa · 23 %), 스테인리스 304 계열은 풀림 판재 규격 최소값(205 · 515 MPa · 40 %), 알루미늄 합금(6061-T6 계열)은 대표값(276 · 310 MPa · 12 %), E 는 MD04 값(200·193·70 GPa). 이정표 사이 모양(항복 평지 길이·균일 연신·넥킹 내리막·파단 응력)은 그림용 어림이에요. 응력은 처음 넓이 기준 공칭 응력, 상온·느린 당김(ISO 6892-1)이에요. 실제 재료는 제품·열처리마다 달라요 — 밀시트(재료 성적서) 값이 우선.',
   align: '두 축 중심선을 곧은 직선으로 보고, 펌프(고정) 축을 기준선으로 모터만 옮긴다고 봐요(MD16 풀이 ②의 일차식). 다이얼 브래킷 처짐(sag)·축 끝 간격·열 성장은 빼고 계산해요(열 성장은 아래 따로). 다이얼 바늘의 +·− 규칙은 장비마다 달라 «모터가 높다/낮다»로 바로 고르게 했어요. 정렬 허용값은 회전수·커플링별 표와 사이트 기준이 정하고, 소프트 풋 0.05 mm 는 MN08 의 흔한 목표예요.',
   flange: '번호는 12시에서 시계 방향, 별 순서는 «1번 → 맞은편 → 90° 옆 → 그 맞은편»을 그대로 짠 한 가지 예예요(실제 번호표는 사이트 절차·ASME PCC-1 같은 지침). 단계 30 · 60 · 100 % 와 둘레 확인은 MD15 의 예시 비율이에요. «쏠림»은 볼트 힘의 무게 중심이 가운데서 벗어난 정도를 보여 주는 그림용 지표이고, 옆 볼트를 조일 때 먼저 조인 볼트 축력이 빠지는 간섭(탄성 상호 작용)은 계산하지 않았어요.',
+  defect: '그림은 사진이 아닌 손그림이라 크기·모양을 과장했어요(V 개선 맞대기 용접 단면·비드 윗면). 이름·원인·검사는 MD22 레슨 본문에 적힌 것만 담았고, 레슨이 원인이나 검사를 짝짓지 않은 카드는 비워 두었어요. 실제 결함 판정·합격 기준은 적용 규격과 자격 있는 검사자가 정해요.',
   vib: '1자유도(질량 하나·스프링 하나·점성 감쇠)이고 기초는 단단하다고 봐요. 실제 기계는 여러 모드·흔들기(로킹)가 있어요. 15.76 = √9,806.65 ÷ 2π 로 정적 처짐이 선형 스프링일 때만 맞아요. 방진 고르기는 감쇠 무시 어림이라 ζ 만큼 차단이 조금 덜 돼요. 움직이는 그림의 박자는 보기용으로 늦췄어요.',
 };
 
@@ -99,6 +102,7 @@ export default function MechLab() {
         {tab === 'tensile' && <TabTensile />}
         {tab === 'align' && <TabAlign />}
         {tab === 'flange' && <TabFlange />}
+        {tab === 'defect' && <TabDefect />}
       </div>
       <p className="calc-note small"><b>이 값의 전제.</b> {PREMISE[tab]}</p>
       <section className="tools" aria-label="관련 레슨">

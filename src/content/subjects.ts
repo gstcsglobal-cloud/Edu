@@ -80,15 +80,15 @@ const CASES: SubjectTool = { href: '#/tool/cases', name: '고장 분기 시뮬�
 // 3차 실험실 — 탭 딥링크(#/tool/<id>/<tab>)로 파트마다 그 레슨에 맞는 탭을 바로 연다.
 const tab = (base: SubjectTool, t: string, sub: string): SubjectTool => ({ ...base, href: `${base.href}/${t}`, sub });
 const FLUIDLAB: SubjectTool = { href: '#/tool/fluidlab', name: '유체 계산기', ico: '≋', sub: '베르누이 관 · 물성 · 마노미터 · Re · 관 손실 · 시스템 곡선 · 수격 · 덕트 · 리크' };
-const HEATLAB: SubjectTool = { href: '#/tool/heatlab', name: '열 계산기 묶음', ico: '♨', sub: '습공기 선도 · 증기 포화 · 냉동 COP · 열저항 · 열교환기 · 승온 · 퀜치 · 배관 히터' };
+const HEATLAB: SubjectTool = { href: '#/tool/heatlab', name: '열 계산기 묶음', ico: '♨', sub: '계 경계 · 습공기 선도 · 증기 포화 · 냉동 COP · 열저항 · 열교환기 · 승온 · 퀜치 · 배관 히터' };
 const INSTLAB: SubjectTool = { href: '#/tool/instlab', name: '계측 실험실', ico: '◔', sub: '투표 논리 게임 · 교정 판정 · 열전대 · RTD · 오리피스 · 수위 · pH · 밸브 · 트렌드 퍼즐' };
 const CIRCUITLAB: SubjectTool = { href: '#/tool/circuitlab', name: '회로 실험실', ico: 'Ω', sub: '가상 멀티미터 고장 찾기 · RC 충방전 · 정류 · 비상정지 고장 주입 · Modbus · 접지 고장' };
-const MECHLAB: SubjectTool = { href: '#/tool/mechlab', name: '기계 계산기', ico: '⊥', sub: '보 시뮬레이터(SFD·BMD·처짐) · 모어 원 · 좌굴 · 압력 용기 · 볼트 · 베어링 · 기어 · 진동' };
+const MECHLAB: SubjectTool = { href: '#/tool/mechlab', name: '기계 계산기', ico: '⊥', sub: '보 시뮬레이터(SFD·BMD·처짐) · 모어 원 · 좌굴 · 압력 용기 · 볼트 · 베어링 · 기어 · 진동 · 용접 결함 카드' };
 const DRAWLAB: SubjectTool = { href: '#/tool/drawlab', name: '도면·측정 연습', ico: '⬚', sub: '투상 퍼즐 · 단면 자르기 · 치수 읽기 · 기하 공차 · 기호 사전 · 단선도 · 버니어·마이크로미터' };
-const MNTLAB: SubjectTool = { href: '#/tool/mntlab', name: '보전 실험실', ico: '⚒', sub: 'MTBF·가용도 · 와이블 · 교체 주기 · 재주문점 · 파레토 · FMEA · 스펙트럼·열화상 퀴즈' };
-const SEMILAB: SubjectTool = { href: '#/tool/semilab', name: '공정·배기 실험실', ico: '⌬', sub: '가스 카드 · 파우더·산 생성량 · 방식 선택 · 스크러버 단면 · 적정 곡선 · CaF2 · CO2 환산' };
-const SAFELAB: SubjectTool = { href: '#/tool/safelab', name: '안전 실험실', ico: '⛑', sub: '위험성 평가 · LOTO 지점 찾기 · 보호구 게임 · 연소 범위 · HAZOP · FTA·LOPA · 5 Why · 허가서' };
-const MATLLAB: SubjectTool = { href: '#/tool/matllab', name: '재료 실험실', ico: '◇', sub: '재질 기호 해독 · Fe–C 상태도 · PREN · 재질 고르기 · 고무 호환 · 갈바닉 게임 · 잔여 수명' };
+const MNTLAB: SubjectTool = { href: '#/tool/mntlab', name: '보전 실험실', ico: '⚒', sub: 'MTBF·가용도 · 와이블 · 교체 주기 · 재주문점 · 파레토 · FMEA · 스펙트럼·열화상 퀴즈 · 윤활 점검표 · PM 카드 · 보고서' };
+const SEMILAB: SubjectTool = { href: '#/tool/semilab', name: '공정·배기 실험실', ico: '⌬', sub: '가스 카드 · 파우더·산 생성량 · 방식 선택 · 스크러버 단면 · 적정 곡선 · CaF2 · CO2 환산 · 측정 기록 · 이전 체크리스트' };
+const SAFELAB: SubjectTool = { href: '#/tool/safelab', name: '안전 실험실', ico: '⛑', sub: '위험성 평가 · LOTO 지점 찾기 · 보호구 게임 · 연소 범위 · HAZOP · FTA·LOPA · 5 Why · 허가서 · 누출·비상 분기 · TBM' };
+const MATLLAB: SubjectTool = { href: '#/tool/matllab', name: '재료 실험실', ico: '◇', sub: '결정 구조 3D · 재질 기호 해독 · Fe–C 상태도 · PREN · 재질 고르기 · 고무 호환 · 갈바닉 게임 · 잔여 수명' };
 const MATHLAB: SubjectTool = { href: '#/tool/mathlab', name: '수학 실험실', ico: '∑', sub: '어림 퀴즈 · 로그 눈금 · 직선 맞추기 · 퍼지 · 벡터 · 접선·넓이 · 생키 · 히스토그램' };
 
 export const SUBJECTS: readonly Subject[] = [
@@ -195,7 +195,7 @@ export const SUBJECTS: readonly Subject[] = [
     ],
     certs: ["일반기계기사 · 기계열역학", "공조냉동기계기사 · 에너지관리", "공조냉동기계기사 · 공조냉동설계", "공조냉동기계기사 · 유지보수공사관리", "에너지관리기사 · 열역학", "에너지관리기사 · 열설비설계", "에너지관리기사 · 열설비재료 및 관계법규", "화공기사 · 단위공정관리", "공조냉동기계기술사", "에너지관리기사 · 연소공학", "대기환경기사 · 대기오염방지기술"],
     tools: [HEATLAB, PID, UNITS, DILUTION], partTools: {
-      1: [tab(HEATLAB, 'pv', 'P–V 일 — 상태점 끌기'), tab(HEATLAB, 'cp', 'c_p(T) · 비열비'), tab(HEATLAB, 'process', '압축 과정 · 등온·단열·폴리트로픽'), tab(HEATLAB, 'energy', '정상 유동 에너지 수지')],
+      1: [tab(HEATLAB, 'boundary', '계 경계 그리기 — 들어오고 나가는 것'), tab(HEATLAB, 'pv', 'P–V 일 — 상태점 끌기'), tab(HEATLAB, 'cp', 'c_p(T) · 비열비'), tab(HEATLAB, 'process', '압축 과정 · 등온·단열·폴리트로픽'), tab(HEATLAB, 'energy', '정상 유동 에너지 수지')],
       2: [tab(HEATLAB, 'carnot', '카르노 효율 · COP'), tab(HEATLAB, 'ts', 'T–s · 엑서지')],
       3: [tab(HEATLAB, 'steam', '증기 포화 · 건도'), tab(HEATLAB, 'psychro', '습공기 선도 — 점 끌기'), DILUTION],
       4: [tab(HEATLAB, 'refrig', 'p–h 냉동 사이클 COP'), tab(HEATLAB, 'load', '열 부하 · 칠러 용량'), tab(HEATLAB, 'stage', '다단 압축 · 중간 냉각')],
@@ -217,7 +217,7 @@ export const SUBJECTS: readonly Subject[] = [
       1: [tab(MECHLAB, 'seesaw', '시소 · 지점 반력'), tab(MECHLAB, 'section', '단면 I·Z')],
       2: [tab(MECHLAB, 'beam', '보 시뮬레이터 — 하중 끌기'), tab(MECHLAB, 'tensile', '인장 시험 곡선 · 0.2 % 내력'), tab(MECHLAB, 'axial', '인장 · 열팽창'), tab(MECHLAB, 'shaft', '동력–토크 · 축 지름'), tab(MECHLAB, 'buckle', '좌굴'), tab(MECHLAB, 'vessel', '압력 용기 · 관 두께'), tab(MECHLAB, 'mohr', '모어 원 · 조합 응력')],
       3: [tab(MECHLAB, 'fatigue', '피로 · 굿맨 · S–N')],
-      4: [tab(MECHLAB, 'bolt', '볼트 토크–축력'), tab(MECHLAB, 'flange', '플랜지 볼트 체결 순서'), tab(MECHLAB, 'align', '축 정렬 · 발 심 계산'), tab(MECHLAB, 'bearing', '베어링 수명 L10'), tab(MECHLAB, 'gear', '기어비 · 맞물림 주파수'), tab(MECHLAB, 'oring', 'O링 압축률 · 홈'), tab(DRAWLAB, 'gauge', '버니어·마이크로미터 읽기'), FITS],
+      4: [tab(MECHLAB, 'bolt', '볼트 토크–축력'), tab(MECHLAB, 'flange', '플랜지 볼트 체결 순서'), tab(MECHLAB, 'align', '축 정렬 · 발 심 계산'), tab(MECHLAB, 'bearing', '베어링 수명 L10'), tab(MECHLAB, 'gear', '기어비 · 맞물림 주파수'), tab(MECHLAB, 'oring', 'O링 압축률 · 홈'), tab(MECHLAB, 'defect', '용접 결함 카드 맞히기'), tab(DRAWLAB, 'gauge', '버니어·마이크로미터 읽기'), FITS],
       5: [tab(MECHLAB, 'vib', '스프링–질량 진동 · 방진')],
     },
   },
@@ -247,7 +247,7 @@ export const SUBJECTS: readonly Subject[] = [
     ],
     certs: ["일반기계기사 · 기계재료 및 유압기기", "일반기계기사 · 기계제작법 및 기계동력학", "에너지관리기사 · 열설비재료 및 관계법규", "가스기사 · 가스설비", "금속재료기술사", "수질환경기사 · 수질오염방지기술", "설비보전기사 · 기계설비 일반", "대기환경기사 · 대기오염방지기술"],
     tools: [MATLLAB], partTools: {
-      1: [tab(MATLLAB, 'fec', 'Fe–C 상태도 — 점 끌기')],
+      1: [tab(MATLLAB, 'crystal', '결정 구조 3D — BCC·FCC·HCP'), tab(MATLLAB, 'fec', 'Fe–C 상태도 — 점 끌기')],
       2: [tab(MATLLAB, 'symbol', '재질 기호 해독기'), tab(MATLLAB, 'pren', 'PREN · 농축'), tab(MATLLAB, 'select', '재질 고르기 도우미')],
       3: [tab(MATLLAB, 'derate', '온도–허용 압력'), tab(MATLLAB, 'elast', '고무·O링 호환')],
       4: [tab(MATLLAB, 'galv', '갈바닉 쌍 게임'), tab(MATLLAB, 'forms', '부식 형태 카드'), tab(MATLLAB, 'life', '두께 → 잔여 수명'), tab(MATLLAB, 'compare', '재질 변경 비교')],
@@ -266,8 +266,8 @@ export const SUBJECTS: readonly Subject[] = [
     tools: [SEMILAB, PNID, CASES, DILUTION], partTools: {
       1: [tab(SEMILAB, 'flow', '공정 흐름 지도'), tab(SEMILAB, 'gas', '가스 카드 사전'), tab(SEMILAB, 'powder', '파우더·산 생성량'), DILUTION],
       2: [tab(SEMILAB, 'clean', '세정 주기 HF 부하'), tab(SEMILAB, 'select', '처리 방식 선택 도우미'), tab(SEMILAB, 'section', '스크러버 단면도'), tab(SEMILAB, 'dre', 'DRE 판정'), tab(SEMILAB, 'trend', '압력 추세 → 정비일'), tab(SEMILAB, 'trade', '상충 지도'), PNID],
-      3: [tab(SEMILAB, 'absorb', '흡수탑 경향 · L/G'), tab(SEMILAB, 'titr', '중화 적정 곡선'), tab(SEMILAB, 'caf2', 'CaF2 침전'), tab(SEMILAB, 'sludge', '함수율 → 슬러지 부피'), DILUTION],
-      4: [tab(SEMILAB, 'co2', 'CO2 환산 · GWP'), CASES],
+      3: [tab(SEMILAB, 'absorb', '흡수탑 경향 · L/G'), tab(SEMILAB, 'titr', '중화 적정 곡선'), tab(SEMILAB, 'caf2', 'CaF2 침전'), tab(SEMILAB, 'sludge', '함수율 → 슬러지 부피'), tab(SEMILAB, 'record', '측정 기록 템플릿 — 배수·입출구'), DILUTION],
+      4: [tab(SEMILAB, 'co2', 'CO2 환산 · GWP'), tab(SEMILAB, 'move', '사이트 이전 체크리스트'), CASES],
     },
   },
   {
@@ -281,10 +281,10 @@ export const SUBJECTS: readonly Subject[] = [
     ],
     certs: ["공조냉동기계기사 · 시운전 및 안전관리", "설비보전기사 · 용접 및 안전관리", "산업안전기사 · 화학설비 안전", "산업안전기사 · 전기설비 안전", "산업안전기사 · 기계·기구 및 설비 안전", "산업안전기사 · 인간공학 및 위험성 평가", "산업안전기사 · 산업재해 예방 및 안전보건교육", "가스기사 · 가스안전관리", "위험물산업기사 · 화재예방과 소화방법", "가스기술사", "화공안전기술사", "전기안전기술사", "기계안전기술사", "산업위생관리기술사"],
     tools: [SAFELAB, CASES, PNID], partTools: {
-      1: [tab(SAFELAB, 'risk', '위험성 평가 행렬'), tab(SAFELAB, 'ppe', '작업 → 보호구 고르기')],
-      2: [tab(SAFELAB, 'loto', 'LOTO 지점 찾기 · 잔류 에너지'), tab(SAFELAB, 'order', '절차 순서 맞추기'), tab(SAFELAB, 'flam', '연소 범위 삼각 선도'), tab(SAFELAB, 'aid', '응급 절차 카드')],
+      1: [tab(SAFELAB, 'risk', '위험성 평가 행렬'), tab(SAFELAB, 'verify', '확인 경로 카드'), tab(SAFELAB, 'ppe', '작업 → 보호구 고르기')],
+      2: [tab(SAFELAB, 'loto', 'LOTO 지점 찾기 · 잔류 에너지'), tab(SAFELAB, 'order', '절차 순서 맞추기'), tab(SAFELAB, 'flam', '연소 범위 삼각 선도'), tab(SAFELAB, 'leak', '누출 대응 분기 연습'), tab(SAFELAB, 'aid', '응급 절차 카드'), tab(MATHLAB, 'vector', '슬링 각도 → 줄 장력')],
       3: [tab(SAFELAB, 'hazop', 'HAZOP 연습 표'), tab(SAFELAB, 'fta', 'FTA · 사건 나무 · LOPA'), tab(SAFELAB, 'permit', '허가서 빈칸 채우기'), PNID, CASES],
-      4: [tab(SAFELAB, 'rca', '5 Why · 피시본'), tab(SAFELAB, 'order', '비상 대응 순서')],
+      4: [tab(SAFELAB, 'emergency', '비상 대응 분기 연습'), tab(SAFELAB, 'order', '비상 대응 순서'), tab(SAFELAB, 'rca', '5 Why · 피시본'), tab(SAFELAB, 'tbm', 'TBM 대본 카드')],
     },
   },
   {
@@ -298,8 +298,8 @@ export const SUBJECTS: readonly Subject[] = [
     certs: ["공조냉동기계기사 · 유지보수공사관리", "설비보전기사 · 설비진단 및 관리", "산업안전기사 · 인간공학 및 위험성 평가", "산업기계설비기술사", "반도체설비보전기능사", "설비보전기사 · 기계설비 일반", "가스기사 · 가스안전관리"],
     tools: [MNTLAB, CASES, WAVES], partTools: {
       1: [tab(MNTLAB, 'sort', '부품 → 보전 방식 분류 게임'), tab(MNTLAB, 'rel', 'MTBF · MTTR · 가용도'), tab(MNTLAB, 'weibull', '와이블 플로터 — β·η'), tab(MNTLAB, 'fmea', 'FMEA 표 · RPN')],
-      2: [tab(MNTLAB, 'spectrum', '진동 스펙트럼 판독 퀴즈'), tab(MNTLAB, 'thermal', '열화상 판독 퀴즈'), tab(MNTLAB, 'order', '정비 절차 순서 맞추기'), tab(MECHLAB, 'align', '축 정렬 · 소프트 풋'), WAVES],
-      3: [tab(MNTLAB, 'interval', '교체 주기 비용 곡선'), tab(MNTLAB, 'rop', '예비품 재주문점'), tab(MNTLAB, 'pareto', '고장 파레토'), CASES],
+      2: [tab(MNTLAB, 'spectrum', '진동 스펙트럼 판독 퀴즈'), tab(MNTLAB, 'thermal', '열화상 판독 퀴즈'), tab(MNTLAB, 'lube', '윤활 점검표'), tab(MNTLAB, 'pmcard', '센서별 PM 카드'), tab(MNTLAB, 'order', '정비 절차 순서 맞추기'), tab(MECHLAB, 'align', '축 정렬 · 소프트 풋'), WAVES],
+      3: [tab(MNTLAB, 'interval', '교체 주기 비용 곡선'), tab(MNTLAB, 'rop', '예비품 재주문점'), tab(MNTLAB, 'pareto', '고장 파레토'), tab(MNTLAB, 'report', '보고서 템플릿'), CASES],
     },
   },
 ];

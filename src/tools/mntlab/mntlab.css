@@ -77,3 +77,47 @@
 .mn-check { display: flex; align-items: center; gap: 8px; min-height: 44px; }
 .mn-check input { width: 22px; height: 22px; }
 .mn-readout { font-variant-numeric: tabular-nums; }
+/* ── 윤활 점검표 · PM 카드 · 보고서 ── */
+.mn-p { margin: 0; overflow-wrap: anywhere; }
+.mn-badge.warn { border-color: #b45309; color: #92400e; background: #fffbeb; }
+.mn-judge { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.mn-judge-btn { min-height: 44px; border-radius: 10px; border: 2px solid var(--line); background: var(--panel); color: var(--text); font: inherit; font-size: 0.9rem; font-weight: 700; cursor: pointer; touch-action: manipulation; }
+.mn-judge-btn.on.j-ok { border-color: var(--ok); background: var(--ok-bg); color: var(--ok); }
+.mn-judge-btn.on.j-warn { border-color: #b45309; background: #fffbeb; color: #92400e; }
+.mn-judge-btn.on.j-act { border-color: var(--bad); background: var(--bad-bg); color: var(--bad); }
+.mn-lube.j-act { border-color: var(--bad); }
+.mn-lube.j-warn { border-color: #b45309; }
+.mn-guide summary { min-height: 36px; display: flex; align-items: center; cursor: pointer; }
+.mn-guide ul { margin: 4px 0 0; padding-left: 18px; display: grid; gap: 2px; }
+.mn-guide[open] { display: grid; gap: 8px; }
+.mn-helpers > summary, .mn-card > summary { min-height: 44px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px; cursor: pointer; }
+.mn-helpers[open] { gap: 16px; }
+.mn-pmcard { gap: 8px; }
+.mn-pmdl { margin: 0; display: grid; gap: 4px; font-size: 0.88rem; }
+.mn-pmdl dt { font-weight: 800; font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
+.mn-pmdl dd { margin: 0; overflow-wrap: anywhere; }
+.mn-pmdl ul { margin: 0; padding-left: 18px; display: grid; gap: 2px; }
+.mn-pmlinks { margin: 0; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.mn-pmlinks a { min-height: 32px; display: inline-flex; align-items: center; }
+.mn-retchk { align-items: flex-start; padding: 6px 0; }
+.mn-retchk input { flex: 0 0 auto; margin-top: 2px; }
+.mn-tips { margin: 0; padding-left: 18px; display: grid; gap: 2px; }
+.mn-rpf { display: grid; gap: 6px; }
+.mn-rpf .conv-field { display: grid; gap: 3px; }
+.mn-rp-text { min-height: 0; resize: vertical; }
+.mn-findings { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 0.88rem; }
+.mn-findings li { overflow-wrap: anywhere; }
+.mn-linkbtn { background: none; border: 0; padding: 0; font: inherit; color: var(--text); text-align: left; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; min-height: 32px; }
+.mn-pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: 0.85rem; line-height: 1.5; background: var(--panel-2); border-radius: 10px; padding: 8px; }
+.mn-print { display: none; }
+.mn-ptable { width: 100%; border-collapse: collapse; font-size: 9.5pt; }
+.mn-ptable th, .mn-ptable td { border: 1px solid #999; padding: 3px 4px; text-align: left; vertical-align: top; }
+@media print {
+  .mn-tabs, .mn > .calc-note, .mn-see, .mn > .tools, .mn-screen { display: none !important; }
+  .mn-print { display: block; background: none; padding: 0; }
+  .mn-print h2 { font-size: 13pt; margin: 0 0 4pt; }
+  .mn-ptable tr { break-inside: avoid; }
+}
+.mn-pmcard .mn-p { font-size: 0.95rem; }
+.mn-ptable td:nth-child(3), .mn-ptable th:nth-child(3) { white-space: nowrap; }
+.mn-ptable td:nth-child(4), .mn-ptable th:nth-child(4) { width: 28%; }

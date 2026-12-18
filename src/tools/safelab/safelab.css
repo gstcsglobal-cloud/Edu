@@ -116,3 +116,44 @@
 .sl-contacts { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
 .sl-contacts li { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; overflow-wrap: anywhere; }
 .sl-contacts a { font-weight: 800; font-size: 1.05rem; }
+
+/* 확인 경로(SF02) */
+.sl-vlist { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.sl-vcard { display: flex; gap: 10px; align-items: flex-start; width: 100%; min-height: 52px; padding: 8px 10px; text-align: left; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--text); font: inherit; cursor: pointer; touch-action: manipulation; overflow-wrap: anywhere; }
+.sl-vcard.on { border: 2px solid #15803d; background: #f0fdf4; }
+.sl-vcard.on .sl-onum { background: #15803d; border-color: #15803d; color: #fff; }
+.sl-vbody { display: grid; gap: 2px; min-width: 0; }
+.sl-vkind { justify-self: start; padding: 0 8px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; border: 1px solid; }
+.sl-vk-문서 { color: #1e3a8a; border-color: #93c5fd; background: #eff6ff; }
+.sl-vk-사람 { color: #78350f; border-color: #fcd34d; background: #fffbeb; }
+.sl-vk-표시 { color: #7f1d1d; border-color: #fca5a5; background: #fef2f2; }
+.sl-vk-원칙 { color: #374151; border-color: #d1d5db; background: #f9fafb; }
+
+/* 대응 분기(SF07 · SF14) */
+.sl-dnode { display: grid; gap: 8px; }
+.sl-dnode > p { margin: 0; overflow-wrap: anywhere; }
+.sl-dfb { padding: 8px 10px; border-radius: 12px; border: 1px solid var(--line); display: grid; gap: 4px; overflow-wrap: anywhere; }
+.sl-dfb p { margin: 0; }
+.sl-dk-fix { border-color: #16a34a; background: #f0fdf4; }
+.sl-dk-guess { border-color: #d97706; background: #fffbeb; }
+.sl-dk-unsafe { border: 2px dashed #dc2626; background: #fef2f2; }
+.sl-dtag { margin: 0; font-weight: 800; font-size: 0.85rem; }
+.sl-dend { display: grid; gap: 10px; }
+.sl-dout { padding: 10px 12px; border-radius: 12px; display: grid; gap: 6px; overflow-wrap: anywhere; }
+.sl-dout p { margin: 0; }
+.sl-do-ok { background: #f0fdf4; border: 2px solid #16a34a; }
+.sl-do-mid { background: #fffbeb; border: 2px solid #d97706; }
+.sl-do-bad { background: #fef2f2; border: 2px dashed #dc2626; }
+
+/* TBM 대본(SF16) */
+.sl-tbm-f .calc-label { line-height: 1.35; }
+.sl-ptab { width: 100%; border-collapse: collapse; font-size: 0.82rem; table-layout: fixed; }
+.sl-ptab th, .sl-ptab td { border: 1px solid var(--line); padding: 4px; text-align: left; overflow-wrap: anywhere; vertical-align: top; }
+.sl-ptab caption { text-align: left; padding-bottom: 4px; }
+.sl-tbm-sheet { margin: 0; padding: 10px; border: 2px solid #374151; border-radius: 12px; background: #fff; color: #111827; white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: 0.88rem; line-height: 1.5; }
+.sl .sl-field textarea.sl-ta { text-align: left; font-weight: 500; line-height: 1.45; }
+.sl-print-root { display: none; }
+@media print {
+  body.sl-printing > * { display: none !important; }
+  body.sl-printing > .sl-print-root { display: block !important; margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font-family: inherit; font-size: 11pt; line-height: 1.5; color: #000; }
+}

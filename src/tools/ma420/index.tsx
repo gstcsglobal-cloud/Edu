@@ -21,7 +21,7 @@ const parse = (s: string) => {
 };
 const draftOf = (i: Ma420Input) => Object.fromEntries(NUM_KEYS.map((k) => [k, show(i[k])])) as Record<NumKey, string>;
 
-const LESSONS = ['IN03', 'IN07', 'EL23', 'IN20'];
+const LESSONS = ['IN03', 'MA07', 'IN07', 'EL23', 'IN20'];
 
 function NumField({ id, label, unit, value, onChange }: { id: string; label: string; unit: string; value: string; onChange: (s: string) => void }) {
   return (

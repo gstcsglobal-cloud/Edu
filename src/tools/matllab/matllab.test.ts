@@ -125,7 +125,7 @@ describe('select — MT09·MT07', () => {
     expect(r.pp).toBe('o');
     expect(r.pvdf).toBe('o');
   });
-  it('약품 칸: PP+산화제 × · PVDF+알칼리 △ · 티타늄+HF × · 스테인리스+HCl × · 모넬+HF ○ · 알루미늄+NaOH × · 구리+NH3 × · 유리+HF ×', () => {
+  it('약품 칸: PP+산화제 × · PVDF+알칼리 △ · 티타늄+HF × · 스테인리스+HCl × · Ni–Cu 합금+HF ○ · 알루미늄+NaOH × · 구리+NH3 × · 유리+HF ×', () => {
     expect(v(40, ['ox']).pp).toBe('x');
     expect(v(40, ['naoh']).pvdf).toBe('c');
     const hf = v(40, ['hf']);
