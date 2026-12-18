@@ -86,6 +86,8 @@ describe('SE09 PFC 분해와 DRE — 장치 쪽', () => {
     for (const v of ['7,380', '492 kJ/mol', '끓는점처럼 정해진 값이 아니에요']) { expect(s).toContain(v); expect(l28).toContain(v); }
     expect(s).toContain('약 1,800 K(약 1,530 °C)');
     expect(JSON.stringify(load('L27'))).toContain('1,800 K(약 1,530 °C)');
+    // 열적 NOx 1,800 K 는 «문턱»이 아니라 속도 곡선의 눈금 — 조건(체류 시간·O 농도)과 함께 말한다
+    for (const t of [s, JSON.stringify(load('L27'))]) { expect(t).toContain('문턱이 아니에요'); expect(t).not.toMatch(/1,800 K[^—]{0,20}위에서 급격히/); }
     expect((1800 - 273.15).toFixed(0)).toBe('1527'); // «약 1,530 °C»
     expect((88.003 * 7380 / 1000 / 88.003).toFixed(2)).toBe('7.38'); // CF4 1 kg → 약 7.4 t
   });
