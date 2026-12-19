@@ -8,7 +8,12 @@
 //
 // 목소리 종류(자동·남자·여자·노인·아가씨·학생·직접 조절): 성별은 목소리 이름으로 짐작하고,
 // 나이는 높낮이(pitch)·빠르기(rate)로 흉내 낸다. 언어가 맞는 것이 언제나 성별보다 먼저다.
+// 단, 안드로이드 크롬은 언어마다 기기 목소리를 하나(대개 여자)만 주어 «남자»를 골라도 높낮이만 낮은 여자 목소리였다.
+// 그래서 남자·여자·노인·아가씨·학생은 앱에 담긴 «녹음 목소리»(clips.ts)가 있으면 그것으로 읽고, 없는 글만 기기 목소리로 읽는다.
+// 자동·직접 조절은 예전 그대로 기기 목소리.
 import type { Persona } from './settings';
+import type { LangCode } from './schema';
+import { clipIndexReady, findClip, isRecorded, loadClipIndex, type Clip } from './clips';
 import { PITCH_RANGE, RATE_RANGE } from './settings';
 
 export type SpeakResult = 'ok' | 'no-tts' | 'no-voice';
@@ -171,6 +176,8 @@ export interface SpeakOpts {
   voiceURI?: string;
   /** 같은 글을 몇 번(1–3) */
   times?: number;
+  /** 과정 언어 — 있으면 녹음 목소리를 찾는다(clips.ts). 없으면 기기 목소리만. */
+  clipLang?: LangCode;
 }
 const asOpts = (o: number | SpeakOpts | undefined): SpeakOpts => (typeof o === 'number' ? { rate: o } : o ?? {});
 
@@ -182,39 +189,136 @@ export function voiceStatus(tags: readonly string[], list: readonly SpeechSynthe
   return pickVoice(tags, l) ? 'ok' : 'no-voice';
 }
 
-/** 여러 줄을 차례로 읽는다. 맞는 목소리가 없으면 아무것도 읽지 않는다. */
-export function speakAll(texts: readonly string[], tags: readonly string[], o?: number | SpeakOpts): SpeakResult {
+/** 기기 목소리로 읽을 준비 — 맞는 목소리가 없으면 null 과 까닭 */
+function devicePlan(tags: readonly string[], opts: SpeakOpts): { voice: SpeechSynthesisVoice | null; rate: number; pitch: number } | Exclude<SpeakResult, 'ok'> {
   if (!hasTTS()) return 'no-tts';
-  const opts = asOpts(o);
-  try {
-    const synth = window.speechSynthesis;
-    const list = voices();
-    let voice: SpeechSynthesisVoice | null = null;
-    let matched: boolean | null = null;
-    if (list.length) {
-      const ch = chooseVoice(tags, list, { persona: opts.persona, voiceURI: opts.voiceURI });
-      if (!ch) { synth.cancel(); return 'no-voice'; } // 다른 언어 목소리로 읽지 않는다
-      voice = ch.voice;
-      matched = ch.genderMatched;
-    }
-    const tune = personaTune(opts.persona ?? 'auto', matched, opts.custom);
-    const rate = Math.min(1.6, Math.max(0.5, (opts.rate ?? 1) * tune.rate));
-    const times = Math.min(3, Math.max(1, Math.round(opts.times ?? 1)));
-    synth.cancel();
-    for (let k = 0; k < times; k++) {
-      for (const t of texts) {
-        const u = new SpeechSynthesisUtterance(t);
-        u.lang = voice?.lang ?? tags[0] ?? '';
-        if (voice) u.voice = voice;
-        u.rate = rate;
-        u.pitch = tune.pitch;
-        synth.speak(u);
-      }
-    }
-    return 'ok';
-  } catch {
-    return 'no-tts';
+  const list = voices();
+  let voice: SpeechSynthesisVoice | null = null;
+  let matched: boolean | null = null;
+  if (list.length) {
+    const ch = chooseVoice(tags, list, { persona: opts.persona, voiceURI: opts.voiceURI });
+    if (!ch) return 'no-voice'; // 다른 언어 목소리로 읽지 않는다
+    voice = ch.voice;
+    matched = ch.genderMatched;
   }
+  const tune = personaTune(opts.persona ?? 'auto', matched, opts.custom);
+  return { voice, rate: Math.min(1.6, Math.max(0.5, (opts.rate ?? 1) * tune.rate)), pitch: tune.pitch };
+}
+type DevicePlan = Exclude<ReturnType<typeof devicePlan>, string>;
+
+function utter(t: string, tags: readonly string[], p: DevicePlan): SpeechSynthesisUtterance {
+  const u = new SpeechSynthesisUtterance(t);
+  u.lang = p.voice?.lang ?? tags[0] ?? '';
+  if (p.voice) u.voice = p.voice;
+  u.rate = p.rate;
+  u.pitch = p.pitch;
+  return u;
+}
+
+// ── 녹음 재생(clips.ts) — 오디오 요소 하나를 돌려 쓴다(아이폰은 누른 순간 만든 요소만 소리를 낸다).
+let player: HTMLAudioElement | null = null;
+let playToken = 0;
+const warmed = new Set<string>();
+function audioEl(): HTMLAudioElement | null {
+  try {
+    if (typeof Audio === 'undefined') return null;
+    if (!(player instanceof Audio)) player = new Audio(); // (시험에서 Audio 를 갈아 끼우면 새로)
+    return player;
+  } catch { return null; }
+}
+function stopAll(): void {
+  playToken++;
+  try { player?.pause(); } catch { /* 무시 */ }
+  try { if (hasTTS()) window.speechSynthesis.cancel(); } catch { /* 무시 */ }
+}
+/** 재생한 녹음은 오프라인 저장소에 한 번 넣어 둔다 — 오디오 요소는 범위 요청(206)이라 서비스 워커가 저장하지 않는다 */
+function warm(url: string): void {
+  if (warmed.has(url)) return;
+  warmed.add(url);
+  try { if (typeof fetch === 'function') fetch(url).catch(() => undefined); } catch { /* 무시 */ }
+}
+
+/** 빠르기 — 목소리 종류 배수 × 듣기 속도. 종류 배수가 1 이 아니면 높낮이도 같이 바뀐다(노인은 낮게, 아가씨·학생은 높게). */
+export function clipRate(factor: number, rate = 1): { playbackRate: number; preservesPitch: boolean } {
+  const r = Number.isFinite(rate) ? rate : 1;
+  return { playbackRate: Math.min(2, Math.max(0.5, factor * r)), preservesPitch: factor === 1 };
+}
+
+type Step = { kind: 'clip'; text: string; clip: Clip } | { kind: 'device'; text: string };
+
+/**
+ * 여러 줄을 차례로 읽는다.
+ * 목소리 종류가 녹음(남자·여자·노인·아가씨·학생)이고 그 줄의 녹음이 있으면 녹음으로, 없는 줄만 기기 목소리로.
+ * 기기 목소리는 언어가 맞을 때만 — 맞는 목소리가 없는 줄은 읽지 않고 'no-voice'(녹음 있는 줄은 그대로 읽는다).
+ */
+export function speakAll(texts: readonly string[], tags: readonly string[], o?: number | SpeakOpts): SpeakResult {
+  const opts = asOpts(o);
+  const times = Math.min(3, Math.max(1, Math.round(opts.times ?? 1)));
+  const lang = opts.clipLang;
+  const persona = opts.persona ?? 'auto';
+  const clips = lang && isRecorded(persona) ? texts.map((t) => findClip(t, lang, persona)) : texts.map(() => null);
+  if (lang && isRecorded(persona) && !clipIndexReady()) void loadClipIndex(); // 다음 누름부터는 녹음으로
+  stopAll();
+  if (clips.every((c) => !c)) {
+    // 녹음이 하나도 없다 — 예전 그대로 기기 목소리(한꺼번에 줄 세운다)
+    const p = devicePlan(tags, opts);
+    if (typeof p === 'string') return p;
+    try {
+      const synth = window.speechSynthesis;
+      for (let k = 0; k < times; k++) for (const t of texts) synth.speak(utter(t, tags, p));
+      return 'ok';
+    } catch { return 'no-tts'; }
+  }
+  // 녹음과 기기 목소리가 섞인다 — 한 줄씩 차례로(끝나면 다음)
+  const needDevice = clips.some((c) => !c);
+  // 기기 목소리 계획 — 녹음 없는 줄이 있으면 지금, 아니면 녹음을 못 읽었을 때(404 등) 처음 쓸 때 만든다
+  let dp: ReturnType<typeof devicePlan> | null = needDevice ? devicePlan(tags, opts) : null;
+  const device = () => (dp ??= devicePlan(tags, opts));
+  const plan: Step[] = [];
+  for (let k = 0; k < times; k++) {
+    texts.forEach((t, i) => {
+      const c = clips[i];
+      if (c) plan.push({ kind: 'clip', text: t, clip: c });
+      else if (dp && typeof dp !== 'string') plan.push({ kind: 'device', text: t });
+    });
+  }
+  const token = playToken;
+  const next = (i: number): void => {
+    if (token !== playToken || i >= plan.length) return;
+    const s = plan[i];
+    const viaDevice = () => {
+      const p = device();
+      if (typeof p === 'string') { next(i + 1); return; } // 맞는 기기 목소리도 없으면 그 줄은 건너뛴다
+      try {
+        const u = utter(s.text, tags, p);
+        u.onend = () => next(i + 1);
+        u.onerror = () => next(i + 1);
+        window.speechSynthesis.speak(u);
+      } catch { next(i + 1); }
+    };
+    if (s.kind === 'device') { viaDevice(); return; }
+    const a = audioEl();
+    if (!a) { viaDevice(); return; }
+    const r = clipRate(s.clip.factor, opts.rate ?? 1);
+    let done = false;
+    const once = (fn: () => void) => () => { if (!done && token === playToken) { done = true; fn(); } };
+    a.onended = once(() => { warm(s.clip.url); next(i + 1); });
+    a.onerror = once(viaDevice); // 파일이 없거나 못 읽으면 그 줄은 기기 목소리로
+    try {
+      a.src = s.clip.url;
+      const pp = a as HTMLAudioElement & { webkitPreservesPitch?: boolean; mozPreservesPitch?: boolean };
+      pp.preservesPitch = r.preservesPitch;
+      pp.webkitPreservesPitch = r.preservesPitch;
+      pp.mozPreservesPitch = r.preservesPitch;
+      a.defaultPlaybackRate = r.playbackRate;
+      a.playbackRate = r.playbackRate;
+      const pr = a.play();
+      if (pr && typeof pr.catch === 'function') pr.catch(once(viaDevice));
+    } catch { once(viaDevice)(); }
+  };
+  next(0);
+  if (needDevice && typeof dp === 'string') return dp; // 녹음 없는 줄을 읽을 기기 목소리가 없다
+  return 'ok';
 }
 
 export function speak(text: string, tags: readonly string[], o?: number | SpeakOpts): SpeakResult {
@@ -222,7 +326,7 @@ export function speak(text: string, tags: readonly string[], o?: number | SpeakO
 }
 
 export function stopSpeaking(): void {
-  try { if (hasTTS()) window.speechSynthesis.cancel(); } catch { /* 무시 */ }
+  stopAll();
 }
 
 /** 목소리 목록이 늦게 오는 브라우저(크롬)를 위해 한 번 기다린다. */

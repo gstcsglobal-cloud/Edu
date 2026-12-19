@@ -1,6 +1,6 @@
 // 외국어 설정 화면(#/lang/settings) — 화면 · 표시 · 학습 · 목소리 · 관리.
 // 초기화·가져오기는 설정만 바꾼다. 끝낸 레슨·복습 상자·XP·단어장 기록은 건드리지 않는다.
-import { useRef, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { LANGS, LANG_META, type LangCode } from '../schema';
 import { library } from '../content';
 import {
@@ -11,6 +11,7 @@ import { RATES, setGoal, setRate, useLang } from '../store';
 import { DEFAULT_GOAL, GOALS } from '../engine/stats';
 import { chooseVoice, guessGender, hasTTS, rankVoices, speak, voices, wantedGender, type SpeakResult } from '../audio';
 import { TOPICS } from '../vocab/deck';
+import { findClip, isRecorded, loadClipIndex, onClipsChanged, personaClips } from '../clips';
 import { ACCENT_COLORS } from '../theme';
 import { TopBar, VoiceHelp, VOICE_LANG_NAME, href, useVoicesTick } from './common';
 
@@ -21,18 +22,19 @@ export const PERSONA_LABEL: Record<Persona, string> = {
 };
 const PERSONA_DESC: Record<Persona, string> = {
   auto: '기기가 고른 그 언어의 기본 목소리',
-  male: '남자 목소리를 찾아 쓴다',
-  female: '여자 목소리를 찾아 쓴다',
-  elder: '낮고 느리게 — 높낮이·빠르기로 흉내',
-  lady: '여자 목소리를 조금 높게',
-  student: '높고 조금 빠르게 — 높낮이·빠르기로 흉내',
+  male: '남자 녹음 목소리',
+  female: '여자 녹음 목소리',
+  elder: '남자 녹음 목소리를 낮고 느리게',
+  lady: '여자 녹음 목소리를 조금 높게',
+  student: '중국어는 젊은 남자 녹음, 그 밖엔 여자 녹음을 높고 조금 빠르게',
   custom: '높낮이·빠르기를 직접',
 };
 const SAMPLE: Record<LangCode, string> = {
-  en: 'Hello. Nice to meet you. I am the service engineer.',
-  ja: 'こんにちは。よろしくお願いします。',
-  zh: '你好，很高興認識你。',
-  zs: '你好，很高兴认识你。',
+  // 레슨에 있는 문장 — 녹음 목소리가 있으면 그것으로 들어 볼 수 있게
+  en: "Nice to meet you. I'm Kim, from the service team.",
+  ja: 'はじめまして。設備担当の田中です。',
+  zh: '你好，請問需要幫忙嗎？',
+  zs: '你好，请问需要帮忙吗？',
 };
 const GENDER_LABEL = { female: '여자', male: '남자' } as const;
 
@@ -132,10 +134,20 @@ export function SettingsPage() {
   );
 }
 
+/** 녹음 목록(index.json)이 도착하면 다시 그린다 */
+function useClipsTick(on: boolean): number {
+  const [n, setN] = useState(0);
+  useEffect(() => onClipsChanged(() => setN((x) => x + 1)), []);
+  useEffect(() => { if (on) void loadClipIndex(); }, [on]);
+  return n;
+}
+
 function VoiceSection() {
   const st = useSettings();
   const p = useLang();
   useVoicesTick();
+  const recorded = isRecorded(st.persona);
+  useClipsTick(recorded);
   const set = (patch: Partial<LangSettings>) => updateSettings(patch);
   return (
     <Section title="목소리">
@@ -152,10 +164,15 @@ function VoiceSection() {
           <label>빠르기 {st.rate.toFixed(2)}<input type="range" min={RATE_RANGE[0]} max={RATE_RANGE[1]} step={0.05} value={st.rate} onChange={(e) => set({ rate: Number(e.target.value) })} /></label>
         </div>
       )}
-      <p className="lg-muted small">기기에 깔린 목소리를 써요. 성별은 목소리 이름으로 짐작하고, 노인·아가씨·학생은 목소리의 높낮이와 빠르기를 바꿔 흉내 낸 것이에요. 언어가 맞는 목소리가 언제나 먼저예요 — 다른 언어 목소리로는 읽지 않아요.</p>
+      {recorded ? (
+        <p className="lg-muted small">남자·여자·노인·아가씨·학생은 앱에 담긴 녹음 목소리로 읽습니다(기기와 상관없이 같은 목소리). 중국어 녹음은 본토 발음이라 대만식 발음은 «자동»(기기 목소리)을 고르세요. 아직 녹음이 없는 문장은 기기 목소리로 읽습니다.</p>
+      ) : (
+        <p className="lg-muted small">기기에 깔린 목소리를 써요. 성별은 목소리 이름으로 짐작해요. 언어가 맞는 목소리가 언제나 먼저예요 — 다른 언어 목소리로는 읽지 않아요. (남자·여자·노인·아가씨·학생을 고르면 앱에 담긴 녹음 목소리로 읽어요.)</p>
+      )}
       <Seg label="읽기 속도" value={p.rate} options={RATES} onPick={(r) => setRate(r)} fmt={(r) => (r === 1 ? '보통 1.0' : r < 1 ? `느리게 ${r}` : `빠르게 ${r}`)} />
       {!hasTTS() && <VoiceHelp result="no-tts" lang="en" />}
       {hasTTS() && st.langs.map((l) => <LangVoice key={l} lang={l} />)}
+      <p className="lg-muted small">녹음 목소리: Kokoro-82M(Apache-2.0)으로 미리 만든 소리예요.</p>
     </Section>
   );
 }
@@ -172,7 +189,9 @@ function LangVoice({ lang }: { lang: LangCode }) {
   const counts = { female: 0, male: 0, unknown: 0 };
   for (const v of list) counts[guessGender(v) ?? 'unknown']++;
   const pick = (uri: string) => updateSettings({ voices: { ...st.voices, [lang]: uri || undefined } as LangSettings['voices'] });
-  const listen = () => setRes(speak(SAMPLE[lang], tags, { rate: p.rate, persona: st.persona, custom: { pitch: st.pitch, rate: st.rate }, voiceURI: st.voices[lang] }));
+  const listen = () => setRes(speak(SAMPLE[lang], tags, { rate: p.rate, persona: st.persona, custom: { pitch: st.pitch, rate: st.rate }, voiceURI: st.voices[lang], clipLang: lang }));
+  // 이 언어의 견본 문장에 녹음이 있으면 «녹음 목소리로 읽는다» — 높낮이만 바꾼다는 안내는 녹음이 없을 때(기기 목소리로 물러날 때)만
+  const clip = isRecorded(st.persona) ? findClip(SAMPLE[lang], lang, st.persona) : null;
   return (
     <div className="lg-voice">
       <p className="lg-voice-head"><b>{nameOf(lang)}</b> <span className="lg-muted small">
@@ -192,10 +211,11 @@ function LangVoice({ lang }: { lang: LangCode }) {
         </div>
       )}
       {all.length === 0 && <button type="button" className="lg-say" onClick={listen}><span aria-hidden="true">▶</span> 들어 보기</button>}
-      {choice && want && choice.genderMatched === false && (
+      {clip && <p className="lg-muted small">녹음 목소리로 읽어요({clip.voice}{personaClips(st.persona, lang)[0]?.voice !== clip.voice ? ' — 젊은 목소리 녹음이 없는 문장이라 대신' : ''}).</p>}
+      {!clip && choice && want && choice.genderMatched === false && (
         <p className="lg-muted small">이 기기에는 {VOICE_LANG_NAME[lang].replace(/\(.*\)/, '')} {GENDER_LABEL[want]} 목소리가 없어 기본 목소리({choice.voice.name})로 높낮이만 바꿉니다.</p>
       )}
-      {choice && <p className="lg-muted small">지금 쓰는 목소리: {choice.voice.name} ({choice.voice.lang})</p>}
+      {!clip && choice && <p className="lg-muted small">{isRecorded(st.persona) ? '녹음이 없는 문장은 이 기기 목소리로 읽어요' : '지금 쓰는 목소리'}: {choice.voice.name} ({choice.voice.lang})</p>}
       {res !== 'ok' && <VoiceHelp result={res} lang={lang} />}
     </div>
   );

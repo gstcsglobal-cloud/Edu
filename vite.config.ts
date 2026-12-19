@@ -28,7 +28,23 @@ export default defineConfig({
       // 오프라인에서도 모든 강의가 열리도록 과목별 콘텐츠 묶음까지 미리 받아 둔다(첫 화면은 기다리지 않는다 — 서비스 워커가 뒤에서 받는다).
       // 상한은 묶음 하나의 크기 — 과목 하나가 2 MiB 를 넘을 수 있어 넉넉히 둔다.
       // english/ 는 따로 빌드되는 독립 앱(자기 서비스 워커) — 이 앱의 워커가 그 주소를 가로채 학습 앱 첫 화면을 내주지 않게 막는다.
-      workbox: { globPatterns: ['**/*.{js,css,html,svg,json,png}'], maximumFileSizeToCacheInBytes: 16 * 1024 * 1024, navigateFallbackDenylist: [/\/english(\/|$)/] }
+      // 녹음 목소리(public/tts — mp3 수천 개)는 미리 받지 않는다: 들은 것만 저장(CacheFirst)해 오프라인에서도 다시 들린다.
+      //   목록 tts/index.json 은 녹음을 더할 때마다 바뀌니 NetworkFirst(오프라인이면 저장본).
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,svg,json,png}'],
+        globIgnores: ['**/tts/**'],
+        maximumFileSizeToCacheInBytes: 16 * 1024 * 1024,
+        navigateFallbackDenylist: [/\/english(\/|$)/],
+        runtimeCaching: [
+          { urlPattern: /\/tts\/index\.json$/, handler: 'NetworkFirst', options: { cacheName: 'tts-index', networkTimeoutSeconds: 4 } },
+          {
+            urlPattern: /\/tts\/[a-z]{2}\/[a-z_]+\/[0-9a-f]{16}\.mp3$/,
+            handler: 'CacheFirst',
+            // 오디오 요소는 범위 요청(206)을 보낸다 — 저장본에서 범위를 잘라 주고(rangeRequests), 저장은 온전한 200 만(재생 뒤 앱이 한 번 받아 둔다)
+            options: { cacheName: 'tts', rangeRequests: true, cacheableResponse: { statuses: [200] }, expiration: { maxEntries: 3000 } },
+          },
+        ],
+      }
     })
   ],
   build: {

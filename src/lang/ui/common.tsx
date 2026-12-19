@@ -2,6 +2,7 @@
 import { createContext, Fragment, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
 import type { Course, LangCode, LangWhy } from '../schema';
 import { onVoicesChanged, speak, speakAll, voiceStatus, type SpeakResult } from '../audio';
+import { isRecorded, loadClipIndex } from '../clips';
 import { toZhuyin } from '../engine/pinyin';
 import { useLang } from '../store';
 import { useSettings } from '../settings';
@@ -43,8 +44,10 @@ export function useSpeaker(): (text: string | readonly string[], o?: { slow?: bo
   const course = useCourse();
   const { rate } = useLang();
   const st = useSettings();
+  // 녹음 목소리를 고른 사람만 목록(index.json)을 미리 받는다 — 첫 누름부터 녹음으로 읽게
+  useEffect(() => { if (isRecorded(st.persona)) void loadClipIndex(); }, [st.persona]);
   return useCallback((text, o = {}) => {
-    const opts = { rate: o.slow ? 0.6 : rate, persona: st.persona, custom: { pitch: st.pitch, rate: st.rate }, voiceURI: st.voices[course.lang], times: o.times };
+    const opts = { rate: o.slow ? 0.6 : rate, persona: st.persona, custom: { pitch: st.pitch, rate: st.rate }, voiceURI: st.voices[course.lang], times: o.times, clipLang: course.lang };
     return typeof text === 'string' ? speak(text, course.tts, opts) : speakAll(text, course.tts, opts);
   }, [course.lang, course.tts, rate, st.persona, st.pitch, st.rate, st.voices]);
 }

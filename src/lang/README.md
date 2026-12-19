@@ -15,7 +15,8 @@ src/lang/
   store.ts             진도 저장(localStorage 'chemlab.lang.v1' — 깨져도 던지지 않음). 단어장 상자는 vocab 칸(레슨 상자와 따로)
   settings.ts          사용자 설정(localStorage 'chemlab.lang.settings.v1' — 진도와 다른 열쇠)
   theme.ts             라이트·다크 × 강조색 5가지(대비 4.5:1 검사)
-  audio.ts             speechSynthesis(읽기 · 목소리 종류) · SpeechRecognition(있을 때만, 선택)
+  audio.ts             speechSynthesis(읽기 · 목소리 종류) · 녹음 재생 · SpeechRecognition(있을 때만, 선택)
+  clips.ts             녹음 목소리(public/tts) — 열쇠(hash) · 목록(index.json) · 목소리 종류별 고르기
   contentRules.ts      중국어 글 규칙(zh 번체 · zs 간체 · 병음 · 얼화) — 단원 검사와 단어장 검사가 같이 쓴다
   engine/hanzi.ts      간체 전용·번체 전용 글자 표(OpenCC 에서 한 번 만들어 둔 고정 표)
   vocab/words.json     단어장 1,000 낱말(네 언어 한 줄) · vocab/deck.ts 거르기·오늘 카드·퀴즈
@@ -86,9 +87,29 @@ Course(언어) → Stage(단계) → Unit(단원) → Lesson(레슨) → Item(�
 - 맞는 언어 목소리가 없으면 **읽지 않고** `'no-voice'` → 화면에 «이 기기에 ○○ 목소리가 없습니다 — 설치 방법»(안드로이드·iPhone·PC).
   예전처럼 lang 만 정해 읽으면 많은 휴대폰이 한국어 목소리로 외국어를 읽었다(«한국인 발음»). 목록을 아예 안 주는 브라우저(일부 iOS)만 lang 으로 읽는다.
 - 중국어: zh 는 zh-TW → zh-CN → zh, zs 는 zh-CN·zh-Hans → zh → zh-TW. 광둥어(zh-HK·yue)는 어느 쪽에도 쓰지 않는다.
-- 목소리 종류: 자동·남자·여자·노인·아가씨·학생·직접 조절. 성별은 목소리 이름으로 짐작(모르면 «모름»), 나이는 높낮이·빠르기로 흉내.
+- 목소리 종류: 자동·남자·여자·노인·아가씨·학생·직접 조절. 남자~학생은 녹음 목소리가 먼저(아래 «녹음 목소리»). 기기 목소리로 읽을 때 성별은 목소리 이름으로 짐작(모르면 «모름»), 나이는 높낮이·빠르기로 흉내.
   언어 갈래가 성별보다 먼저 — 바라는 성별이 없으면 기본 목소리로 높낮이만 바꾸고, 설정 화면이 그렇다고 말한다. 언어마다 목소리를 직접 고를 수 있다.
 - 모든 듣기 단추는 `ui/common.tsx` 의 `useSpeaker()` 를 거친다(설정의 종류·속도·고른 목소리·자동 듣기 반복).
+
+## 녹음 목소리(clips.ts · public/tts)
+
+안드로이드 크롬은 언어마다 기기 목소리를 하나(대개 여자)만 준다 — «남자»를 골라도 높낮이만 낮은 여자 목소리였다.
+그래서 **남자·여자·노인·아가씨·학생**은 앱에 담긴 녹음(mp3)으로 읽는다. **자동·직접 조절**은 예전 그대로 기기 목소리.
+
+- **어디서**: `public/tts/<lang>/<voice>/<hash>.mp3`(배포 base 아래) + 목록 `public/tts/index.json` = `{ "<lang>/<voice>": "<정렬된 16자리 hash 이어 붙임>" }`.
+  hash = SHA-1(UTF-8(NFC(앞뒤 공백 뺀 글)))의 앞 16 자리. 목록이 없거나 깨졌으면 «녹음 없음» — 모두 기기 목소리로 읽는다.
+- **어떻게 만드나**: 오픈 소스 TTS 모델 Kokoro-82M(Apache-2.0)으로 레슨 글(대상 언어 글)과 단어장 낱말을 미리 읽혀 mp3(32 kbps 모노)로 만든다.
+  단어장 영어는 괄호 풀이를 뺀 글로 만들고(`check (bill)` → `check`), 앱도 같은 글로 읽는다(`vocab/deck.ts` `sayOf`).
+  만든 폴더에서 옮기기: `node scripts/tts-sync.mjs <원본 폴더>` — 같은 파일은 건너뛰고, 빈 파일·방금 바뀐 파일(만드는 중)은 빼고, 목록을 다시 만든다.
+- **목소리**: en `am_michael`(남)·`af_heart`(여) · ja `jm_kumo`·`jf_alpha` · zh·zs `zm_yunjian`·`zf_xiaoxiao`·`zm_yunxia`(젊은 남자).
+  남자 → 남 · 여자 → 여 · 노인 → 남 ×0.88(낮고 느리게) · 아가씨 → 여 ×1.04 · 학생 → 중국어는 젊은 남자, 없으면 여 ×1.1.
+  배수가 1 이 아니면 높낮이도 같이 바뀐다(`preservesPitch=false`). 듣기 속도(«천천히» 0.6 포함)는 그 위에 곱한다.
+- **없으면**: 그 글(대화는 그 줄)만 기기 목소리로 — 같은 «다른 언어로 읽지 않는다» 규칙. 파일을 못 읽어도(404) 그 줄은 기기 목소리로.
+- **중국어 녹음은 본토 발음**이다. 대만식 발음이 필요하면 «자동»(기기 목소리) — 설정 화면이 그렇게 말한다.
+- **오프라인**: mp3 는 미리 받지 않는다(서비스 워커 `globIgnores`). 들은 녹음만 `tts` 저장소(CacheFirst, 3,000 개)에 남는다.
+- 검사: `src/lang/clips.test.ts`(열쇠 · 고르기 · 섞어 읽기) · `scripts/tts-sync.test.mjs`.
+
+녹음 목소리: Kokoro-82M (hexgrad, Apache-2.0) — https://huggingface.co/hexgrad/Kokoro-82M
 
 ## 단어장(`#/lang/<언어>/words`)
 

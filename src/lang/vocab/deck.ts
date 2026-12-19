@@ -6,6 +6,7 @@ import { dueIds, MASTERED_BOX, type Deck } from '../engine/srs';
 import { dayKey } from '../engine/stats';
 import { pinyinKey } from '../engine/pinyin';
 import { makeChoices, shuffle, type Rng } from '../engine/quiz';
+import { stripParens } from '../clips';
 
 export interface Word {
   id: string;
@@ -41,6 +42,11 @@ export const wordKey = (lang: LangCode, id: string) => `${lang}:${id}`;
 /** 그 언어로 쓴 낱말 */
 export function termOf(w: Word, lang: LangCode): string {
   return lang === 'en' ? w.en : lang === 'ja' ? w.ja : lang === 'zh' ? w.zh : w.zs;
+}
+
+/** 소리 내어 읽을 글 — 영어는 괄호 풀이를 뺀다(«check (bill)» → «check»). 녹음도 이 글로 만들었다(clips.ts). */
+export function sayOf(w: Word, lang: LangCode): string {
+  return lang === 'en' ? stripParens(w.en) : termOf(w, lang);
 }
 
 /** 읽기 — 중국어: 병음(본토는 ps 가 있으면 그것) · 일본어: 가나(글자와 같으면 생략) + 로마자 · 영어: 없음 */

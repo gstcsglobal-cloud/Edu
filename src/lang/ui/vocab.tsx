@@ -7,7 +7,7 @@
 import { useMemo, useState } from 'react';
 import type { LangCode } from '../schema';
 import rawWords from '../vocab/words.json';
-import { LEVELS, TOPICS, TOPIC_LABEL, buildQuiz, buildSession, filterWords, freshLeft, readingOf, termOf, topicStats, wordKey, type VocabQuizMode, type Word, type WordFilter } from '../vocab/deck';
+import { LEVELS, TOPICS, TOPIC_LABEL, buildQuiz, buildSession, filterWords, freshLeft, readingOf, sayOf, termOf, topicStats, wordKey, type VocabQuizMode, type Word, type WordFilter } from '../vocab/deck';
 import { dueIds, masteredCount } from '../engine/srs';
 import { seeded } from '../engine/quiz';
 import { toZhuyin } from '../engine/pinyin';
@@ -55,7 +55,7 @@ function WordRow({ w, lang }: { w: Word; lang: LangCode }) {
         <span>{w.ko}</span>
         <span className="lg-muted small">{TOPIC_LABEL[w.t]} · {LEVELS[w.lv]}{c ? ` · 상자 ${c.box}` : ''}</span>
       </div>
-      <Say text={termOf(w, lang)} />
+      <Say text={sayOf(w, lang)} />
     </li>
   );
 }
@@ -229,16 +229,17 @@ export function VocabCards({ lang, topic, lv }: { lang: LangCode; topic: string;
 function FlashCard({ w, lang, flip }: { w: Word; lang: LangCode; flip: boolean }) {
   const { cardDir } = useSettings();
   const term = termOf(w, lang);
+  const spoken = sayOf(w, lang);
   const showTerm = cardDir === 'target' || flip;
   // 외국어가 앞면이면 바로, 뜻이 앞면이면 뒤집을 때 읽는다
-  useAutoSay(term, showTerm);
+  useAutoSay(spoken, showTerm);
   return (
     <div className="lg-card lg-flash" aria-live="polite">
       {showTerm ? (
         <>
           <div className={`lg-term${term.length > 12 ? ' long' : ''}`}><T>{term}</T></div>
           {flip && <WordReading w={w} lang={lang} />}
-          <div className="lg-row"><Say text={term} big /><Say text={term} label="천천히" slow /></div>
+          <div className="lg-row"><Say text={spoken} big /><Say text={spoken} label="천천히" slow /></div>
         </>
       ) : (
         <div className="lg-prompt-ko">{w.ko}</div>
@@ -283,10 +284,11 @@ export function VocabQuiz({ lang, mode, topic, lv }: { lang: LangCode; mode: str
   }
   const cur = qs[i];
   const term = termOf(cur.word, lang);
+  const spoken = sayOf(cur.word, lang);
   const r = readingOf(cur.word, lang);
   const q: ChoiceQ = m === 'listen'
-    ? { itemId: cur.word.id, audio: term, promptTarget: true, q: '들린 말의 뜻은?', choices: cur.choices, answer: cur.answer, choicesTarget: false, explain: `${term}${r.pinyin ? ` (${r.pinyin})` : r.kana ? ` (${r.kana})` : ''}` }
-    : { itemId: cur.word.id, prompt: term, promptTarget: true, revealAudio: term, q: '뜻은?', choices: cur.choices, answer: cur.answer, choicesTarget: false, explain: r.pinyin ?? r.romaji };
+    ? { itemId: cur.word.id, audio: spoken, promptTarget: true, q: '들린 말의 뜻은?', choices: cur.choices, answer: cur.answer, choicesTarget: false, explain: `${term}${r.pinyin ? ` (${r.pinyin})` : r.kana ? ` (${r.kana})` : ''}` }
+    : { itemId: cur.word.id, prompt: term, promptTarget: true, revealAudio: spoken, q: '뜻은?', choices: cur.choices, answer: cur.answer, choicesTarget: false, explain: r.pinyin ?? r.romaji };
   return (
     <div className="lg-page lg-page-play">
       <div className="lg-player-top">
