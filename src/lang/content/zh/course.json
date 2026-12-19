@@ -33,11 +33,14 @@
     {
       "id": "zh-s3",
       "title": "기초 문법",
-      "goal": "是·嗎·의문사·숫자·양사",
+      "goal": "是·嗎·의문사·숫자·양사·了·過·조동사·비교·把",
       "track": "main",
       "units": [
         "zh-gram-1",
-        "zh-gram-2"
+        "zh-gram-2",
+        "zh-gram-3",
+        "zh-gram-4",
+        "zh-gram-5"
       ]
     },
     {

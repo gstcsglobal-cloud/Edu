@@ -23,9 +23,9 @@
     {
       "id": "zs-s3",
       "title": "기초 문법",
-      "goal": "是·吗·의문사·숫자·양사",
+      "goal": "是·吗·의문사·숫자·양사·了·过·조동사·비교·把",
       "track": "main",
-      "units": ["zs-gram-1", "zs-gram-2"]
+      "units": ["zs-gram-1", "zs-gram-2", "zs-gram-3", "zs-gram-4", "zs-gram-5"]
     },
     {
       "id": "zs-s4",

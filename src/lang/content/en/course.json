@@ -34,11 +34,14 @@
     {
       "id": "en-s3",
       "title": "기초 문장",
-      "goal": "be동사·일반동사·질문·There is·can·need to",
+      "goal": "be동사·일반동사·질문·There is·can·need to·과거·미래·부탁·should·비교·빈도·숫자",
       "track": "main",
       "units": [
         "en-gram-1",
-        "en-gram-2"
+        "en-gram-2",
+        "en-gram-3",
+        "en-gram-4",
+        "en-gram-5"
       ]
     },
     {

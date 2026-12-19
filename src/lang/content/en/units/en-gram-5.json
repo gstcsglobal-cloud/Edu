@@ -1,0 +1,548 @@
+{
+  "id": "en-gram-5",
+  "lang": "en",
+  "stage": "en-s3",
+  "title": "비교와 빈도 — 더·가장 · 얼마나 자주 · 숫자와 단위",
+  "goal": "두 설비를 비교하고, 얼마나 자주·오래·많이인지 묻고, 숫자와 단위를 소리 내어 말한다",
+  "tags": [
+    "CEFR-A2"
+  ],
+  "lessons": [
+    {
+      "id": "en-gram-5-1",
+      "title": "비교급·최상급 · as ~ as",
+      "items": [
+        {
+          "id": "en-g5-g-comp",
+          "type": "grammar",
+          "title": "더 ~한(비교급) · 가장 ~한(최상급)",
+          "body": "**짧은 형용사**(한 음절, -y 로 끝나는 두 음절): **-er** / **the -est**\n- high → **higher** → **the highest**\n- hot → **hotter** → **the hottest** (자음 겹침)\n- noisy → **noisier** → **the noisiest** (y → i)\n\n**긴 형용사**: **more** / **the most**\n- stable → **more stable** → **the most stable**\n\n**불규칙**: good → **better** → **the best** · bad → **worse** → **the worst**\n\n비교 대상은 **than**: Unit B is hotter **than** Unit A.",
+          "examples": [
+            {
+              "t": "Unit B's temperature is higher than Unit A's.",
+              "ko": "B 설비의 온도가 A 설비보다 높습니다."
+            },
+            {
+              "t": "The pressure is more stable now.",
+              "ko": "이제 압력이 더 안정적입니다."
+            },
+            {
+              "t": "This is the most stable unit on the line.",
+              "ko": "이게 라인에서 가장 안정적인 설비입니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "more higher 는 왜 틀려요?",
+              "a": "higher 의 **-er 이 이미 «더»**다. more 를 또 붙이면 «더 더 높은»이 된다.\n\n-er 과 more 중 **하나만** 쓴다. 짧은 말은 -er, 긴 말은 more — 헷갈리면 소리 내어 보고 혀가 꼬이는 쪽(stabler?)을 버리면 된다.",
+              "more": [
+                {
+                  "q": "최상급에는 왜 the 가 붙어요?",
+                  "a": "«가장 ~한 것»은 **딱 하나**로 정해지기 때문이다. 정해진 하나를 가리킬 때 영어는 the 를 쓴다.\n\nthe highest temperature(가장 높은 온도) · the best way(가장 좋은 방법). 말할 때 빠뜨리기 쉬우니 the 까지 한 덩어리로 외운다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-g5-g-asas",
+          "type": "grammar",
+          "title": "as ~ as = ~만큼 · not as ~ as = ~만큼은 아니다",
+          "body": "같은 정도를 말할 때 **as + 형용사 원래 모양 + as**.\n\n- The new pump is **as quiet as** the old one. 새 펌프는 옛 것만큼 조용하다.\n- It's **not as cold as** yesterday. 어제만큼 춥지는 않다.\n\n가운데는 **원래 모양**이다: as quieter as (X).",
+          "examples": [
+            {
+              "t": "The new pump is as quiet as the old one.",
+              "ko": "새 펌프는 이전 것만큼 조용합니다."
+            },
+            {
+              "t": "Today's pressure is not as high as yesterday's.",
+              "ko": "오늘 압력은 어제만큼 높지 않습니다."
+            }
+          ]
+        },
+        {
+          "id": "en-g5-v-stable",
+          "type": "vocab",
+          "term": "stable",
+          "ko": "안정적인",
+          "note": "형용사 · more/the most 를 쓴다",
+          "ex": {
+            "t": "The pressure is more stable now.",
+            "ko": "이제 압력이 더 안정적입니다."
+          }
+        },
+        {
+          "id": "en-g5-v-usual",
+          "type": "vocab",
+          "term": "higher than usual",
+          "ko": "평소보다 높은",
+          "ex": {
+            "t": "The temperature is higher than usual.",
+            "ko": "온도가 평소보다 높습니다."
+          },
+          "phrase": true
+        },
+        {
+          "id": "en-g5-f-higher",
+          "type": "fill",
+          "text": "Unit B's temperature is ___ than Unit A's.",
+          "answer": "higher",
+          "ko": "B 설비의 온도가 A 설비보다 높습니다.",
+          "choices": [
+            "higher",
+            "high",
+            "highest"
+          ],
+          "explain": "than 이 있으면 비교급."
+        },
+        {
+          "id": "en-g5-f-most",
+          "type": "fill",
+          "text": "This is the ___ stable unit on the line.",
+          "answer": "most",
+          "ko": "이게 라인에서 가장 안정적인 설비입니다.",
+          "choices": [
+            "most",
+            "more",
+            "much"
+          ]
+        },
+        {
+          "id": "en-g5-f-better",
+          "type": "fill",
+          "text": "The new filter works ___ than the old one.",
+          "answer": "better",
+          "ko": "새 필터가 이전 것보다 잘 됩니다.",
+          "choices": [
+            "better",
+            "gooder",
+            "best"
+          ],
+          "explain": "good/well 의 비교급은 불규칙 better."
+        },
+        {
+          "id": "en-g5-f-asas",
+          "type": "fill",
+          "text": "The new pump is as ___ as the old one.",
+          "answer": "quiet",
+          "ko": "새 펌프는 이전 것만큼 조용합니다.",
+          "choices": [
+            "quiet",
+            "quieter",
+            "quietest"
+          ]
+        },
+        {
+          "id": "en-g5-b-highest",
+          "type": "build",
+          "ko": "3번 설비가 온도가 가장 높습니다.",
+          "tiles": [
+            "Unit 3",
+            "has",
+            "the highest",
+            "temperature"
+          ],
+          "extra": [
+            "higher"
+          ],
+          "sep": " ",
+          "answer": "Unit 3 has the highest temperature"
+        },
+        {
+          "id": "en-g5-r-notas",
+          "type": "read",
+          "prompt": "It's not as cold as yesterday.",
+          "q": "뜻은?",
+          "choices": [
+            "어제만큼 춥지는 않아요.",
+            "어제보다 더 추워요.",
+            "어제랑 똑같이 추워요."
+          ],
+          "answer": "어제만큼 춥지는 않아요."
+        }
+      ]
+    },
+    {
+      "id": "en-gram-5-2",
+      "title": "빈도 부사와 How often / long / much / many",
+      "items": [
+        {
+          "id": "en-g5-g-freq",
+          "type": "grammar",
+          "title": "얼마나 자주 — always · usually · sometimes · never",
+          "body": "자주 하는 순서: **always**(항상) > **usually**(보통) > **often**(자주) > **sometimes**(가끔) > **rarely**(드물게) > **never**(절대 안).\n\n**자리**가 중요하다.\n- **일반동사 앞**: I **usually** check the scrubbers on Monday.\n- **be동사 뒤**: The pump **is always** noisy.\n- **조동사 뒤**: I **can never** find a parking space.\n\n더 구체적으로: **once a week**(일주일에 한 번) · **twice a day**(하루 두 번) · **every month**(매달) — 문장 끝에 둔다.",
+          "examples": [
+            {
+              "t": "I usually start work at 8 a.m.",
+              "ko": "저는 보통 아침 8시에 일을 시작합니다."
+            },
+            {
+              "t": "The pump is always noisy in the morning.",
+              "ko": "그 펌프는 아침에 늘 시끄럽습니다."
+            },
+            {
+              "t": "We check this unit once a week.",
+              "ko": "이 설비는 일주일에 한 번 점검합니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "be동사일 때는 왜 뒤에 와요?",
+              "a": "빈도 부사는 **«주된 동작» 바로 앞**에 붙는다고 보면 쉽다. 일반동사 문장에서는 그 동사(check)가 주인공이라 앞에 오고, be동사 문장에서는 뒤의 상태(noisy)가 주인공이라 be동사 뒤·형용사 앞에 온다.\n\n틀려도 뜻은 통하지만 I always am late 보다 I **am always** late 가 자연스럽다.",
+              "more": [
+                {
+                  "q": "sometimes 는 문장 앞에 와도 돼요?",
+                  "a": "된다. **sometimes·usually** 는 문장 맨 앞도 자연스럽다: Sometimes the alarm goes off at night.\n\n반면 **always·never** 는 보통 문장 앞에 두지 않는다(Always I check X)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-g5-g-how",
+          "type": "grammar",
+          "title": "How + 낱말 하나로 묻기",
+          "body": "- **How often** = 얼마나 자주: How often do you replace the filter?\n- **How long** = 얼마나 오래: How long does the PM take?\n- **How many** + 셀 수 있는 것(복수): How many alarms did you get?\n- **How much** + 셀 수 없는 것 / 돈: How much water do we need? How much is it?",
+          "examples": [
+            {
+              "t": "How often do you replace the filter?",
+              "ko": "필터는 얼마나 자주 교체하나요?"
+            },
+            {
+              "t": "How long does the PM take? — About four hours.",
+              "ko": "예방 정비는 얼마나 걸리나요? — 네 시간쯤이요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "How much 와 How many 는 어떻게 구별해요?",
+              "a": "그 낱말에 **-s 를 붙여 여러 개로 셀 수 있나**를 본다.\n\n- units, alarms, parts, people → 셀 수 있다 → **How many**\n- water, gas, time, money → 덩어리로 본다 → **How much**\n\ntime 은 «시간의 양»이면 much(How much time?), «몇 번»이면 times 로 셀 수 있어 How many times? 가 된다."
+            }
+          ]
+        },
+        {
+          "id": "en-g5-v-once",
+          "type": "vocab",
+          "term": "once a week",
+          "ko": "일주일에 한 번",
+          "note": "twice = 두 번 · three times = 세 번",
+          "ex": {
+            "t": "We check this unit once a week.",
+            "ko": "이 설비는 일주일에 한 번 점검합니다."
+          },
+          "phrase": true
+        },
+        {
+          "id": "en-g5-f-often",
+          "type": "fill",
+          "text": "How ___ do you replace the filter?",
+          "answer": "often",
+          "ko": "필터는 얼마나 자주 교체하나요?",
+          "choices": [
+            "often",
+            "many",
+            "much"
+          ]
+        },
+        {
+          "id": "en-g5-f-long",
+          "type": "fill",
+          "text": "How ___ does the PM take? — About four hours.",
+          "answer": "long",
+          "ko": "예방 정비는 얼마나 걸리나요? — 네 시간쯤이요.",
+          "choices": [
+            "long",
+            "often",
+            "many"
+          ]
+        },
+        {
+          "id": "en-g5-f-many",
+          "type": "fill",
+          "text": "How ___ units are there on this floor?",
+          "answer": "many",
+          "ko": "이 층에 설비가 몇 대 있나요?",
+          "choices": [
+            "many",
+            "much",
+            "long"
+          ],
+          "explain": "units 는 셀 수 있는 복수 → many."
+        },
+        {
+          "id": "en-g5-f-much",
+          "type": "fill",
+          "text": "How ___ water do we need?",
+          "answer": "much",
+          "ko": "물이 얼마나 필요하죠?",
+          "choices": [
+            "much",
+            "many",
+            "often"
+          ],
+          "explain": "water 는 셀 수 없다 → much."
+        },
+        {
+          "id": "en-g5-b-usually",
+          "type": "build",
+          "ko": "저는 보통 아침 8시에 일을 시작합니다.",
+          "tiles": [
+            "I",
+            "usually",
+            "start work",
+            "at 8 a.m."
+          ],
+          "extra": [
+            "am"
+          ],
+          "sep": " ",
+          "answer": "I usually start work at 8 a.m."
+        },
+        {
+          "id": "en-g5-b-always",
+          "type": "build",
+          "ko": "그 펌프는 항상 시끄럽습니다.",
+          "tiles": [
+            "The pump",
+            "is",
+            "always",
+            "noisy"
+          ],
+          "extra": [
+            "does"
+          ],
+          "sep": " ",
+          "answer": "The pump is always noisy",
+          "explain": "be동사(is) 뒤에 always."
+        },
+        {
+          "id": "en-g5-r-never",
+          "type": "read",
+          "prompt": "The alarm never goes off at night.",
+          "q": "뜻은?",
+          "choices": [
+            "알람은 밤에 절대 울리지 않아요.",
+            "알람은 밤에 가끔 울려요.",
+            "알람은 밤에 항상 울려요."
+          ],
+          "answer": "알람은 밤에 절대 울리지 않아요.",
+          "explain": "go off = (알람이) 울리다."
+        },
+        {
+          "id": "en-g5-l-howlong",
+          "type": "listen",
+          "audio": "How long did the pump stop? — About twenty minutes.",
+          "q": "펌프가 멈춰 있던 시간은?",
+          "choices": [
+            "약 20분",
+            "약 2시간",
+            "약 12분"
+          ],
+          "answer": "약 20분",
+          "explain": "twenty(20)와 twelve(12)를 구별한다."
+        },
+        {
+          "id": "en-g5-s-often",
+          "type": "speak",
+          "text": "How often do you check this unit?",
+          "ko": "이 설비는 얼마나 자주 점검하세요?",
+          "tip": "How often 을 한 덩어리로 «하우 오픈». often 의 t 는 보통 소리 내지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "en-gram-5-3",
+      "title": "숫자와 단위를 소리 내어",
+      "items": [
+        {
+          "id": "en-g5-g-units",
+          "type": "grammar",
+          "title": "소수점·단위 읽기",
+          "body": "**이 레슨의 숫자는 말하기 연습용 예시 값이다 — 실제 설비 사양이나 기준값이 아니다.** 실제 값은 매뉴얼과 고객사 기준을 따른다.\n\n- **소수점 = point**: 3.5 → three **point** five · 0.5 → (zero) point five\n- **단위는 그대로 읽는다**: 3.5 bar → three point five **bar**\n- **/ = per**: 20 L/min → twenty liters **per minute**\n- **°C = degrees (Celsius)**: 850 °C → eight hundred (and) fifty **degrees**\n- **%** → percent: 15% → fifteen percent\n- 1보다 많으면 단위도 복수: one liter · two **liters** · ten **minutes**\n\n숫자는 잘못 들으면 사고로 이어진다. 중요한 숫자는 **되읊어 확인**한다: «Three point five, correct?»",
+          "examples": [
+            {
+              "t": "The pressure is three point five bar.",
+              "ko": "압력은 3.5 bar 입니다(예시 값)."
+            },
+            {
+              "t": "The flow is twenty liters per minute.",
+              "ko": "유량은 분당 20리터입니다(예시 값)."
+            },
+            {
+              "t": "Three point five, correct?",
+              "ko": "3.5 맞죠?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "13 과 30 은 어떻게 구별해요?",
+              "a": "**강세 자리**가 다르다. thir**TEEN**(13)은 뒤가 길고 세다, **THIR**ty(30)는 앞이 세고 끝이 짧다(미국식은 «써디»).\n\n전화·소음 속에서는 그래도 헷갈리니 **한 자리씩 다시 말해** 확인한다: «Thirteen — one, three?» «Thirty — three, zero?»",
+              "more": [
+                {
+                  "q": "850 은 eight fifty 라고 해도 돼요?",
+                  "a": "말로는 **eight fifty** 도 흔하다(시각 8:50 과 같은 방식). 하지만 숫자가 중요한 보고에서는 **eight hundred fifty** 로 또박또박 말하는 편이 오해가 적다.\n\n영국식은 eight hundred **and** fifty 처럼 and 를 넣는다. 둘 다 맞다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-g5-v-point",
+          "type": "vocab",
+          "term": "point",
+          "ko": "소수점",
+          "note": "3.5 = three point five",
+          "ex": {
+            "t": "The pressure is three point five bar.",
+            "ko": "압력은 3.5 bar 입니다(예시 값)."
+          }
+        },
+        {
+          "id": "en-g5-v-permin",
+          "type": "vocab",
+          "term": "per minute",
+          "ko": "분당",
+          "ex": {
+            "t": "The flow is twenty liters per minute.",
+            "ko": "유량은 분당 20리터입니다(예시 값)."
+          },
+          "phrase": true
+        },
+        {
+          "id": "en-g5-v-degrees",
+          "type": "vocab",
+          "term": "degrees",
+          "ko": "도(온도)",
+          "ex": {
+            "t": "It's about thirty degrees outside today.",
+            "ko": "오늘 바깥은 30도쯤이에요."
+          }
+        },
+        {
+          "id": "en-g5-l-35",
+          "type": "listen",
+          "audio": "The pressure is three point five bar.",
+          "q": "들린 압력 값은?",
+          "choices": [
+            "3.5 bar",
+            "5.3 bar",
+            "35 bar"
+          ],
+          "answer": "3.5 bar"
+        },
+        {
+          "id": "en-g5-l-13",
+          "type": "listen",
+          "audio": "The flow dropped to thirteen liters per minute.",
+          "q": "들린 숫자는?",
+          "choices": [
+            "13",
+            "30",
+            "3"
+          ],
+          "answer": "13",
+          "explain": "thirTEEN — 뒤에 강세. 30 은 THIRty."
+        },
+        {
+          "id": "en-g5-r-850",
+          "type": "read",
+          "prompt": "850 °C",
+          "q": "어떻게 읽나요?",
+          "choices": [
+            "eight hundred fifty degrees",
+            "eighty-five degrees",
+            "eight thousand fifty degrees"
+          ],
+          "answer": "eight hundred fifty degrees"
+        },
+        {
+          "id": "en-g5-r-20",
+          "type": "read",
+          "prompt": "20 L/min",
+          "q": "어떻게 읽나요?",
+          "choices": [
+            "twenty liters per minute",
+            "twelve liters per minute",
+            "twenty liter per minutes"
+          ],
+          "answer": "twenty liters per minute",
+          "explain": "20 은 복수라 liters, per 뒤는 «1분당»이라 minute(단수)."
+        },
+        {
+          "id": "en-g5-f-point",
+          "type": "fill",
+          "text": "Sorry, is that three ___ five bar?",
+          "answer": "point",
+          "ko": "죄송한데, 3.5 bar 맞나요?",
+          "choices": [
+            "point",
+            "dot",
+            "comma"
+          ],
+          "explain": "소수점은 point. dot 은 인터넷 주소(www.example.com)에서 쓴다."
+        },
+        {
+          "id": "en-g5-d-compare",
+          "type": "dialogue",
+          "title": "주간 보고 — 두 설비 비교",
+          "scene": "고객사 설비 담당 Sarah 에게 A·B 두 설비의 한 주를 보고한다. (대화 속 숫자는 연습용 예시)",
+          "role": "나",
+          "lines": [
+            {
+              "who": "Sarah",
+              "t": "How were the two units this week?",
+              "ko": "이번 주 두 설비는 어땠어요?"
+            },
+            {
+              "who": "나",
+              "t": "Unit A was more stable than Unit B.",
+              "ko": "A 설비가 B 설비보다 안정적이었습니다."
+            },
+            {
+              "who": "Sarah",
+              "t": "How many alarms did Unit B have?",
+              "ko": "B 설비는 알람이 몇 번 있었어요?"
+            },
+            {
+              "who": "나",
+              "t": "It had five alarms. Unit A had only one.",
+              "ko": "다섯 번이요. A 설비는 한 번뿐이었어요."
+            },
+            {
+              "who": "Sarah",
+              "t": "What about the pressure?",
+              "ko": "압력은요?"
+            },
+            {
+              "who": "나",
+              "t": "Unit B's pressure was higher than usual. Unit A's was the same as last week.",
+              "ko": "B 설비 압력이 평소보다 높았습니다. A 설비는 지난주와 같았어요."
+            },
+            {
+              "who": "Sarah",
+              "t": "How often do you check Unit B?",
+              "ko": "B 설비는 얼마나 자주 점검하세요?"
+            },
+            {
+              "who": "나",
+              "t": "Usually once a week. But this week, I'm going to check it every day.",
+              "ko": "보통 일주일에 한 번이요. 그런데 이번 주에는 매일 점검할 예정입니다."
+            },
+            {
+              "who": "Sarah",
+              "t": "Good idea. Thank you.",
+              "ko": "좋은 생각이에요. 고마워요."
+            }
+          ]
+        },
+        {
+          "id": "en-g5-s-flow",
+          "type": "speak",
+          "text": "The flow is twenty liters per minute, and the pressure is three point five bar.",
+          "ko": "유량은 분당 20리터, 압력은 3.5 bar 입니다(예시 값).",
+          "tip": "숫자와 단위를 한 덩어리씩 끊어서 — 듣는 사람이 받아 적을 수 있게. 값은 연습용 예시다."
+        }
+      ]
+    }
+  ]
+}

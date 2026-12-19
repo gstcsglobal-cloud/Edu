@@ -1,0 +1,457 @@
+{
+  "id": "en-gram-4",
+  "lang": "en",
+  "stage": "en-s3",
+  "title": "앞으로 할 일 — will · be going to · 진행형 · 부탁 · should",
+  "goal": "계획과 약속을 말하고, 공손하게 부탁하고, 권고와 의무를 구별한다",
+  "tags": [
+    "CEFR-A2"
+  ],
+  "lessons": [
+    {
+      "id": "en-gram-4-1",
+      "title": "will · be going to · 지금 하는 중(-ing)",
+      "items": [
+        {
+          "id": "en-g4-g-future",
+          "type": "grammar",
+          "title": "미래 — will 과 be going to",
+          "body": "둘 다 «~할 것이다»지만 쓰임이 조금 다르다.\n\n- **will** + 원형 = **지금 막 정한 것·약속·예측**: I**'ll** call you back. (다시 전화드릴게요)\n- **be going to** + 원형 = **미리 정해 둔 계획**: We**'re going to** replace the pump next week.\n\n부정: **won't**(= will not) / I'm **not going to** ~. 질문: **Will** you ~? / **Are** you **going to** ~?\n\n때를 알리는 말: **tomorrow**(내일) · **next week**(다음 주) · **in 10 minutes**(10분 뒤에).",
+          "examples": [
+            {
+              "t": "I'll call you back in 10 minutes.",
+              "ko": "10분 뒤에 다시 전화드릴게요."
+            },
+            {
+              "t": "We're going to replace the pump next week.",
+              "ko": "다음 주에 펌프를 교체할 예정입니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "will 과 be going to 를 바꿔 쓰면 틀려요?",
+              "a": "대부분은 **뜻이 통한다**. 원어민도 자주 섞어 쓴다.\n\n다만 **그 자리에서 정한 것**은 will 이 자연스럽다: 전화가 울릴 때 «I'll get it.»(제가 받을게요). 회의에서 이미 정한 일정을 알릴 때는 going to 가 «계획되어 있다»는 느낌을 준다.",
+              "more": [
+                {
+                  "q": "gonna 는 써도 돼요?",
+                  "a": "말할 때 going to 는 빠르게 **gonna**(거나)로 들린다. 듣고 알아들을 수 있으면 충분하다.\n\n보고서·메일처럼 **글에는 going to** 로 적는다. gonna 는 친한 사이의 말투다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-g4-g-ing",
+          "type": "grammar",
+          "title": "지금 하는 중 = be + 동사-ing",
+          "body": "**am/is/are + 동사-ing** = 바로 지금 하고 있는 일.\n\n- I**'m checking** the log right now. 지금 기록을 확인하는 중이에요.\n- The unit **is running** normally. 설비는 정상으로 돌고 있습니다.\n\n**가까운 미래의 확정 일정**에도 쓴다(달력에 적힌 일): I**'m visiting** the customer tomorrow.",
+          "examples": [
+            {
+              "t": "Please wait. I'm checking the log right now.",
+              "ko": "잠시만요. 지금 기록을 확인하고 있어요."
+            },
+            {
+              "t": "I'm visiting the customer tomorrow afternoon.",
+              "ko": "내일 오후에 고객사를 방문합니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "I check the pump 와 I'm checking the pump 는 뭐가 달라요?",
+              "a": "- **I check** the pump every week. = **습관·반복**(매주 점검한다)\n- **I'm checking** the pump. = **지금 이 순간** 하는 중\n\n전화로 «지금 뭐 해요?»에 I check the pump 라고 하면 «저는 (평소에) 펌프를 점검하는 사람이에요»처럼 들린다."
+            }
+          ]
+        },
+        {
+          "id": "en-g4-v-tomorrow",
+          "type": "vocab",
+          "term": "tomorrow morning",
+          "ko": "내일 아침",
+          "ex": {
+            "t": "I'll be at the site tomorrow morning.",
+            "ko": "내일 아침에 현장에 있을게요."
+          },
+          "phrase": true
+        },
+        {
+          "id": "en-g4-v-nextweek",
+          "type": "vocab",
+          "term": "next week",
+          "ko": "다음 주",
+          "ex": {
+            "t": "We're going to replace the pump next week.",
+            "ko": "다음 주에 펌프를 교체할 예정입니다."
+          },
+          "phrase": true
+        },
+        {
+          "id": "en-g4-v-in10",
+          "type": "vocab",
+          "term": "in 10 minutes",
+          "ko": "10분 뒤에",
+          "note": "in + 시간 = 지금부터 ~ 뒤(«~ 안에»보다 «~ 뒤»)",
+          "ex": {
+            "t": "I'll be there in 10 minutes.",
+            "ko": "10분 뒤에 도착할게요."
+          },
+          "phrase": true
+        },
+        {
+          "id": "en-g4-f-will",
+          "type": "fill",
+          "text": "I ___ call you back in 10 minutes.",
+          "answer": "will",
+          "ko": "10분 뒤에 다시 전화드릴게요.",
+          "choices": [
+            "will",
+            "am",
+            "going"
+          ]
+        },
+        {
+          "id": "en-g4-f-going",
+          "type": "fill",
+          "text": "We are ___ to visit the customer next week.",
+          "answer": "going",
+          "ko": "다음 주에 고객사를 방문할 예정입니다.",
+          "choices": [
+            "going",
+            "go",
+            "will"
+          ]
+        },
+        {
+          "id": "en-g4-f-checking",
+          "type": "fill",
+          "text": "Please wait. I'm ___ the log right now.",
+          "answer": "checking",
+          "ko": "잠시만요. 지금 기록을 확인하고 있어요.",
+          "choices": [
+            "checking",
+            "check",
+            "checked"
+          ]
+        },
+        {
+          "id": "en-g4-b-nextweek",
+          "type": "build",
+          "ko": "다음 주에 펌프를 교체할 예정입니다.",
+          "tiles": [
+            "We",
+            "are going to",
+            "replace",
+            "the pump",
+            "next week"
+          ],
+          "extra": [
+            "will to"
+          ],
+          "sep": " ",
+          "answer": "We are going to replace the pump next week"
+        },
+        {
+          "id": "en-g4-r-in10",
+          "type": "read",
+          "prompt": "I'll be there in 10 minutes.",
+          "q": "뜻은?",
+          "choices": [
+            "10분 뒤에 도착할게요.",
+            "10분 동안 거기 있을게요.",
+            "10분 전에 도착했어요."
+          ],
+          "answer": "10분 뒤에 도착할게요."
+        },
+        {
+          "id": "en-g4-l-tomorrow",
+          "type": "listen",
+          "audio": "I'm visiting the customer tomorrow afternoon.",
+          "q": "고객사에 가는 때는?",
+          "choices": [
+            "내일 오후",
+            "오늘 오후",
+            "내일 아침"
+          ],
+          "answer": "내일 오후",
+          "explain": "진행형(I'm visiting)이 확정된 가까운 일정을 말한다."
+        }
+      ]
+    },
+    {
+      "id": "en-gram-4-2",
+      "title": "부탁과 허락 — Could you · Can I · May I",
+      "items": [
+        {
+          "id": "en-g4-g-request",
+          "type": "grammar",
+          "title": "Could you ~? = 해 주시겠어요 · May I ~? = 제가 해도 될까요",
+          "body": "누가 하느냐로 나뉜다.\n\n- **상대에게 부탁**: **Could you** + 원형 ~? — Could you send me the drawing?\n- **내가 해도 되는지(허락)**: **Can I** / **May I** + 원형 ~? — May I take a photo?\n\n공손함: Can you < **Could you** · Can I < **May I**. 고객사·처음 보는 사람에게는 Could you / May I 가 무난하다. 끝에 **please** 를 붙이면 더 부드럽다.\n\n대답: **Sure.** / **Of course.** / **No problem.** — 거절은 **Sorry, ~** 로 시작한다.",
+          "examples": [
+            {
+              "t": "Could you show me the alarm history, please?",
+              "ko": "알람 이력을 보여 주시겠어요?"
+            },
+            {
+              "t": "May I take a photo of the panel?",
+              "ko": "패널 사진을 찍어도 될까요?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "Can you 라고 하면 무례해요?",
+              "a": "무례하지는 않다. **동료·친구끼리는 Can you** 가 보통이다.\n\n다만 고객·윗사람·처음 보는 사람에게는 **Could you** 가 한 걸음 물러선 말투라 더 안전하다. 모르면 Could you 를 쓴다.",
+              "more": [
+                {
+                  "q": "May I 와 Can I 는 뜻이 달라요?",
+                  "a": "허락을 묻는 뜻은 같다. **May I** 가 더 격식 있고 공손하다.\n\n고객사 출입·사진 촬영·자료 열람처럼 **허락이 꼭 필요한 일**은 May I 로 물으면 좋다. 친한 사이에서는 Can I 로 충분하다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-g4-v-couldyou",
+          "type": "vocab",
+          "term": "Could you show me ~?",
+          "ko": "~을 보여 주시겠어요?",
+          "ex": {
+            "t": "Could you show me the alarm history?",
+            "ko": "알람 이력을 보여 주시겠어요?"
+          },
+          "phrase": true
+        },
+        {
+          "id": "en-g4-v-mayi",
+          "type": "vocab",
+          "term": "May I come in?",
+          "ko": "들어가도 될까요?",
+          "ex": {
+            "t": "Excuse me. May I come in?",
+            "ko": "실례합니다. 들어가도 될까요?"
+          },
+          "phrase": true
+        },
+        {
+          "id": "en-g4-f-could",
+          "type": "fill",
+          "text": "___ you send me the drawing, please?",
+          "answer": "Could",
+          "ko": "도면 좀 보내 주시겠어요?",
+          "choices": [
+            "Could",
+            "May",
+            "Should"
+          ],
+          "explain": "상대에게 해 달라는 부탁 → Could you. May I 는 «내가» 해도 되는지 묻는 말."
+        },
+        {
+          "id": "en-g4-f-may",
+          "type": "fill",
+          "text": "___ I take a photo of the panel?",
+          "answer": "May",
+          "ko": "패널 사진을 찍어도 될까요?",
+          "choices": [
+            "May",
+            "Should",
+            "Will"
+          ],
+          "explain": "고객사 설비 사진은 반드시 먼저 허락을 받는다 — May I ~?"
+        },
+        {
+          "id": "en-g4-b-slowly",
+          "type": "build",
+          "ko": "조금 더 천천히 말씀해 주시겠어요?",
+          "tiles": [
+            "Could you",
+            "speak",
+            "a little",
+            "more slowly"
+          ],
+          "extra": [
+            "speaking"
+          ],
+          "sep": " ",
+          "answer": "Could you speak a little more slowly"
+        },
+        {
+          "id": "en-g4-r-reply",
+          "type": "read",
+          "prompt": "Could you check the flow rate? — Sure, no problem.",
+          "q": "대답의 뜻은?",
+          "choices": [
+            "네, 문제없어요.",
+            "아니요, 못 해요.",
+            "잘 모르겠어요."
+          ],
+          "answer": "네, 문제없어요."
+        },
+        {
+          "id": "en-g4-s-mayi",
+          "type": "speak",
+          "text": "May I take a photo of the panel?",
+          "ko": "패널 사진을 찍어도 될까요?",
+          "tip": "May I 는 «메이 아이»를 붙여 한 박자로. 공장 안 사진은 허락이 먼저다."
+        }
+      ]
+    },
+    {
+      "id": "en-gram-4-3",
+      "title": "should = 권고 · must / have to = 의무",
+      "items": [
+        {
+          "id": "en-g4-g-should",
+          "type": "grammar",
+          "title": "should 와 must 는 무게가 다르다",
+          "body": "- **should** + 원형 = **~하는 게 좋겠다**(권고·조언, 선택 여지가 있다): You **should** check the manual first.\n- **must / have to** + 원형 = **꼭 ~해야 한다**(규정·의무): Visitors **must** wear safety glasses.\n\n부정은 더 크게 갈린다.\n- **shouldn't** = 안 하는 게 좋다\n- **must not** = **절대 하면 안 된다(금지)**\n- **don't have to** = 안 해도 된다(의무 없음)",
+          "examples": [
+            {
+              "t": "You should check the manual before you start.",
+              "ko": "시작하기 전에 매뉴얼을 확인하는 게 좋겠어요."
+            },
+            {
+              "t": "Visitors must wear safety glasses in this area.",
+              "ko": "이 구역에서 방문자는 반드시 보안경을 써야 합니다."
+            },
+            {
+              "t": "You don't have to wait.",
+              "ko": "기다리지 않아도 됩니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "규칙을 should 로 말하면 안 돼요?",
+              "a": "뜻이 **약해진다**. should 는 «하면 좋다» 정도라서, 안전 규칙을 should 로 전하면 듣는 사람이 «선택이구나»로 받아들일 수 있다.\n\n**규정·안전 수칙은 must / have to** 로 말한다. 반대로 고객에게 권할 때 must 를 쓰면 명령처럼 들리니 **should** 나 **I recommend ~** 가 낫다.",
+              "more": [
+                {
+                  "q": "You'd better 는요?",
+                  "a": "**had better**(줄여 'd better) = «~하는 게 좋을 거야, 안 그러면 곤란해» — 경고의 느낌이 섞인다.\n\n친구·동료에게는 괜찮지만 **고객·윗사람에게는 피한다**. 권할 때는 should 가 무난하다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-g4-f-should",
+          "type": "fill",
+          "text": "You ___ check the manual before you start.",
+          "answer": "should",
+          "ko": "시작하기 전에 매뉴얼을 확인하는 게 좋겠어요.",
+          "choices": [
+            "should",
+            "must not",
+            "don't"
+          ]
+        },
+        {
+          "id": "en-g4-f-must",
+          "type": "fill",
+          "text": "Visitors ___ wear safety glasses in this area.",
+          "answer": "must",
+          "ko": "이 구역에서 방문자는 반드시 보안경을 써야 합니다(규정).",
+          "choices": [
+            "must",
+            "should",
+            "may"
+          ],
+          "explain": "규정·의무 → must(또는 have to). should 는 권고로 들린다."
+        },
+        {
+          "id": "en-g4-r-mustnot",
+          "type": "read",
+          "prompt": "You must not open this cover.",
+          "q": "뜻은?",
+          "choices": [
+            "이 덮개를 열면 안 됩니다(금지).",
+            "이 덮개를 열지 않아도 됩니다.",
+            "이 덮개를 여는 게 좋겠습니다."
+          ],
+          "answer": "이 덮개를 열면 안 됩니다(금지).",
+          "explain": "must not = 금지. «안 해도 된다»는 don't have to."
+        },
+        {
+          "id": "en-g4-r-donthave",
+          "type": "read",
+          "prompt": "You don't have to wait.",
+          "q": "뜻은?",
+          "choices": [
+            "기다리지 않아도 됩니다.",
+            "기다리면 안 됩니다.",
+            "기다려야 합니다."
+          ],
+          "answer": "기다리지 않아도 됩니다."
+        },
+        {
+          "id": "en-g4-b-rest",
+          "type": "build",
+          "ko": "오늘은 쉬는 게 좋겠어요.",
+          "tiles": [
+            "You",
+            "should",
+            "take a rest",
+            "today"
+          ],
+          "extra": [
+            "must"
+          ],
+          "sep": " ",
+          "answer": "You should take a rest today"
+        },
+        {
+          "id": "en-g4-d-plan",
+          "type": "dialogue",
+          "title": "방문 전 통화 — 오늘 할 일과 부탁",
+          "scene": "고객사로 가는 길에 설비 담당 Mike 가 전화했다. 나는 현장 엔지니어.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "Mike",
+              "t": "Hi, this is Mike from the facility team. Are you coming today?",
+              "ko": "안녕하세요, 설비팀 Mike 예요. 오늘 오시나요?"
+            },
+            {
+              "who": "나",
+              "t": "Yes, I'm on my way. I'll be there in 20 minutes.",
+              "ko": "네, 가는 중이에요. 20분 뒤에 도착할게요."
+            },
+            {
+              "who": "Mike",
+              "t": "Great. What are you going to do today?",
+              "ko": "좋아요. 오늘 무엇을 하실 예정이에요?"
+            },
+            {
+              "who": "나",
+              "t": "I'm going to check the scrubber and replace the filter.",
+              "ko": "스크러버를 점검하고 필터를 교체할 예정입니다."
+            },
+            {
+              "who": "나",
+              "t": "Could you prepare a work permit for us?",
+              "ko": "작업 허가서를 준비해 주시겠어요?"
+            },
+            {
+              "who": "Mike",
+              "t": "Sure. Should I tell the operators?",
+              "ko": "물론이죠. 운전원들에게도 알릴까요?"
+            },
+            {
+              "who": "나",
+              "t": "Yes, you should. And may I park near the gate?",
+              "ko": "네, 그러시는 게 좋겠어요. 그리고 정문 근처에 주차해도 될까요?"
+            },
+            {
+              "who": "Mike",
+              "t": "Of course. See you soon.",
+              "ko": "그럼요. 곧 봬요."
+            }
+          ]
+        },
+        {
+          "id": "en-g4-s-onmyway",
+          "type": "speak",
+          "text": "I'm on my way. I'll be there in 20 minutes.",
+          "ko": "가는 중이에요. 20분 뒤에 도착할게요.",
+          "tip": "I'll 은 «아일» 한 박자. twenty 의 t 는 미국식으로 약하게 «트웨니»처럼 들린다."
+        }
+      ]
+    }
+  ]
+}

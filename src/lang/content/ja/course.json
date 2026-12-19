@@ -35,12 +35,15 @@
     {
       "id": "ja-s3",
       "title": "기초 문법",
-      "goal": "です·ます, は·が, 숫자·세는 말·시각",
+      "goal": "です·ます, は·が, 숫자·세는 말·시각, 조사, 과거·부정, て형",
       "track": "main",
       "units": [
         "ja-gram-1",
         "ja-gram-2",
-        "ja-gram-3"
+        "ja-gram-3",
+        "ja-gram-4",
+        "ja-gram-5",
+        "ja-gram-6"
       ]
     },
     {

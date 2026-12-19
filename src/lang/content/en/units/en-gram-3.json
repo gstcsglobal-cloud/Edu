@@ -1,0 +1,513 @@
+{
+  "id": "en-gram-3",
+  "lang": "en",
+  "stage": "en-s3",
+  "title": "과거 — was/were · -ed · 불규칙 동사 · did",
+  "goal": "어제·지난밤 일어난 일을 과거형으로 보고하고 묻는다",
+  "tags": [
+    "CEFR-A2"
+  ],
+  "lessons": [
+    {
+      "id": "en-gram-3-1",
+      "title": "was / were — «~였다, ~에 있었다»",
+      "items": [
+        {
+          "id": "en-g3-g-was",
+          "type": "grammar",
+          "title": "be동사의 과거 = was / were",
+          "body": "**am·is → was**, **are → were**. 주어에 맞춰 둘 중 하나만 고르면 된다.\n\n- I / he / she / it / 한 개 → **was**: The pump **was** very hot.\n- you / we / they / 여러 개 → **were**: The alarms **were** on all night.\n- 부정: **wasn't** / **weren't** — I **wasn't** at the site yesterday.\n- 질문: 주어 앞으로 — **Were** you busy yesterday? **Was** the unit OK?\n\n때를 알리는 말과 같이 쓴다: **yesterday**(어제) · **last night**(어젯밤) · **two hours ago**(두 시간 전).",
+          "examples": [
+            {
+              "t": "The pump was very hot yesterday.",
+              "ko": "어제 펌프가 아주 뜨거웠습니다."
+            },
+            {
+              "t": "We were at the customer site all day.",
+              "ko": "우리는 하루 종일 고객사 현장에 있었습니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "«어제 바빴다»는 왜 busy 에 -ed 를 안 붙여요?",
+              "a": "busy·hot·OK 같은 **형용사는 시제가 없다**. 시제는 앞의 be동사가 짊어진다: I **was** busy (O), I busied (X).\n\n한국어는 «바쁘**었**다»처럼 형용사 자체가 바뀌지만, 영어는 **was/were 하나만 바꾸면 끝**이다."
+            },
+            {
+              "q": "ago 와 before 는 같아요?",
+              "a": "**ago** = 지금부터 거슬러 «~ 전»: two hours **ago**(두 시간 전). 반드시 시간 길이 **뒤**에 온다.\n\n**before** = «~보다 전에», 기준이 따로 있다: before lunch(점심 전에). «2시간 전»을 before two hours 라고 하면 틀린다."
+            }
+          ]
+        },
+        {
+          "id": "en-g3-v-yesterday",
+          "type": "vocab",
+          "term": "yesterday",
+          "ko": "어제",
+          "ex": {
+            "t": "I was off yesterday.",
+            "ko": "저는 어제 쉬었습니다."
+          }
+        },
+        {
+          "id": "en-g3-v-lastnight",
+          "type": "vocab",
+          "term": "last night",
+          "ko": "어젯밤",
+          "ex": {
+            "t": "The alarm was on last night.",
+            "ko": "어젯밤에 알람이 켜져 있었습니다."
+          },
+          "phrase": true
+        },
+        {
+          "id": "en-g3-v-ago",
+          "type": "vocab",
+          "term": "two hours ago",
+          "ko": "두 시간 전",
+          "note": "시간 길이 + ago",
+          "ex": {
+            "t": "The pressure was normal two hours ago.",
+            "ko": "두 시간 전에는 압력이 정상이었습니다."
+          },
+          "phrase": true
+        },
+        {
+          "id": "en-g3-f-was",
+          "type": "fill",
+          "text": "The pump ___ very hot yesterday.",
+          "answer": "was",
+          "ko": "어제 펌프가 아주 뜨거웠습니다.",
+          "choices": [
+            "was",
+            "were",
+            "is"
+          ]
+        },
+        {
+          "id": "en-g3-f-were",
+          "type": "fill",
+          "text": "The alarms ___ on all night.",
+          "answer": "were",
+          "ko": "알람이 밤새 켜져 있었습니다.",
+          "choices": [
+            "were",
+            "was",
+            "are"
+          ],
+          "explain": "alarms 는 여러 개 → were. 밤새(all night)는 지난 일이니 are 가 아니다."
+        },
+        {
+          "id": "en-g3-b-wasnt",
+          "type": "build",
+          "ko": "저는 어제 현장에 없었습니다.",
+          "tiles": [
+            "I",
+            "was not",
+            "at the site",
+            "yesterday"
+          ],
+          "extra": [
+            "were"
+          ],
+          "sep": " ",
+          "answer": "I was not at the site yesterday"
+        },
+        {
+          "id": "en-g3-r-where",
+          "type": "read",
+          "prompt": "Where were you last night?",
+          "q": "뜻은?",
+          "choices": [
+            "어젯밤에 어디 있었어요?",
+            "오늘 밤에 어디 있을 거예요?",
+            "어젯밤에 뭐 했어요?"
+          ],
+          "answer": "어젯밤에 어디 있었어요?"
+        }
+      ]
+    },
+    {
+      "id": "en-gram-3-2",
+      "title": "규칙 동사 -ed 와 발음 /t/ /d/ /ɪd/",
+      "items": [
+        {
+          "id": "en-g3-g-ed",
+          "type": "grammar",
+          "title": "규칙 동사의 과거 = 동사 + -ed",
+          "body": "대부분의 동사는 끝에 **-ed** 만 붙이면 과거다. 주어가 누구든 모양이 같다(-s 걱정이 없다).\n\n- check → **checked** · clean → **cleaned** · report → **reported**\n- e 로 끝나면 **-d** 만: replace → **replaced**\n- 짧은 모음 + 자음 하나면 자음을 겹친다: stop → **stopped**\n- 자음 + y 면 y → i: try → **tried**\n\n**발음은 세 가지**다(철자는 모두 -ed):\n1. **/t/** — p·k·s·sh·ch·f 같은 «바람 소리» 뒤: stopped, checked, fixed\n2. **/d/** — 모음이나 l·n·m·r 같은 «목이 울리는 소리» 뒤: cleaned, called, opened\n3. **/ɪd/** («이드») — **t·d 로 끝나는 동사** 뒤에서만: reported, started, needed",
+          "examples": [
+            {
+              "t": "The pump stopped at 3 a.m.",
+              "ko": "펌프가 새벽 3시에 멈췄습니다."
+            },
+            {
+              "t": "I checked the valve this morning.",
+              "ko": "오늘 아침에 밸브를 점검했습니다."
+            },
+            {
+              "t": "We reported the problem to the customer.",
+              "ko": "우리는 그 문제를 고객사에 보고했습니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "stopped 는 왜 «스탑드»가 아니라 «스탑트»예요?",
+              "a": "p 는 목이 울리지 않는 소리라서, 바로 뒤의 d 도 힘이 빠져 **/t/** 로 난다. 혀와 목을 한 번에 바꾸기 어려워 앞소리를 따라가는 것이다.\n\n그래서 stopped = «스탑트», checked = «첵트». 한 음절로 짧게 끊는다 — «스타페드»처럼 늘리면 원어민은 다른 낱말로 듣는다.",
+              "more": [
+                {
+                  "q": "-ed 를 «이드»로 읽는 건 언제예요?",
+                  "a": "동사가 **t 나 d 로 끝날 때만**이다: report**ed**(리포**티드**), start**ed**, need**ed**, add**ed**.\n\nt 뒤에 또 t/d 를 붙이면 구별이 안 되니까 모음 하나를 끼워 넣는 것이다. 그 밖의 동사에 «이드»를 붙이면(checkid) 어색하게 들린다."
+                }
+              ]
+            },
+            {
+              "q": "과거형은 he 일 때도 -s 가 필요 없어요?",
+              "a": "필요 없다. -s 는 **현재 시제**에서만 붙는다. 과거는 I checked, he checked, they checked — 전부 같다.\n\nHe checkeds (X). 현재보다 과거가 오히려 쉽다."
+            }
+          ]
+        },
+        {
+          "id": "en-g3-r-pron-t",
+          "type": "read",
+          "prompt": "checked",
+          "q": "-ed 끝소리는?",
+          "choices": [
+            "/t/",
+            "/d/",
+            "/ɪd/"
+          ],
+          "answer": "/t/",
+          "explain": "k 는 바람 소리 → /t/. «첵트»."
+        },
+        {
+          "id": "en-g3-r-pron-d",
+          "type": "read",
+          "prompt": "cleaned",
+          "q": "-ed 끝소리는?",
+          "choices": [
+            "/d/",
+            "/t/",
+            "/ɪd/"
+          ],
+          "answer": "/d/",
+          "explain": "n 은 목이 울리는 소리 → /d/. «클린드»."
+        },
+        {
+          "id": "en-g3-r-pron-id",
+          "type": "read",
+          "prompt": "reported",
+          "q": "-ed 끝소리는?",
+          "choices": [
+            "/ɪd/",
+            "/t/",
+            "/d/"
+          ],
+          "answer": "/ɪd/",
+          "explain": "t 로 끝나는 동사 → /ɪd/. «리포티드»."
+        },
+        {
+          "id": "en-g3-l-stopped",
+          "type": "listen",
+          "audio": "The pump stopped at 3 a.m.",
+          "q": "펌프가 멈춘 시각은?",
+          "choices": [
+            "새벽 3시",
+            "오후 3시",
+            "새벽 2시"
+          ],
+          "answer": "새벽 3시",
+          "explain": "a.m. = 오전(자정~정오), p.m. = 오후."
+        },
+        {
+          "id": "en-g3-f-checked",
+          "type": "fill",
+          "text": "I ___ the valve this morning.",
+          "answer": "checked",
+          "ko": "오늘 아침에 밸브를 점검했습니다.",
+          "choices": [
+            "checked",
+            "check",
+            "checking"
+          ]
+        },
+        {
+          "id": "en-g3-f-stopped",
+          "type": "fill",
+          "text": "The fan ___ suddenly.",
+          "answer": "stopped",
+          "ko": "팬이 갑자기 멈췄습니다.",
+          "explain": "stop → stopped. 짧은 모음 + 자음 하나(p)라서 p 를 겹친다."
+        },
+        {
+          "id": "en-g3-b-stopped",
+          "type": "build",
+          "ko": "펌프가 새벽 3시에 멈췄습니다.",
+          "tiles": [
+            "The pump",
+            "stopped",
+            "at 3 a.m."
+          ],
+          "extra": [
+            "stops"
+          ],
+          "sep": " ",
+          "answer": "The pump stopped at 3 a.m."
+        },
+        {
+          "id": "en-g3-s-reported",
+          "type": "speak",
+          "text": "We reported the problem to the customer.",
+          "ko": "우리는 그 문제를 고객사에 보고했습니다.",
+          "tip": "reported 의 -ed 는 «이드» — 리포티드. 끝을 흐리지 말고 또박또박."
+        }
+      ]
+    },
+    {
+      "id": "en-gram-3-3",
+      "title": "불규칙 동사와 did — 묻고 부정하기",
+      "items": [
+        {
+          "id": "en-g3-g-irreg",
+          "type": "grammar",
+          "title": "자주 쓰는 불규칙 동사",
+          "body": "자주 쓰는 동사일수록 -ed 가 아닌 **제 모양**이 있다. 현장 보고에 꼭 나오는 것부터 외운다.\n\n- go → **went** (갔다) · come → **came** (왔다)\n- see → **saw** (봤다) · find → **found** (찾았다·발견했다)\n- do → **did** (했다) · have → **had** (있었다·가졌다)\n- make → **made** (만들었다) · leave → **left** (떠났다)\n\ncheck 처럼 규칙인 동사와 섞어 쓴다: I **went** to the site and **checked** the unit.",
+          "examples": [
+            {
+              "t": "I went to the customer site on Monday.",
+              "ko": "월요일에 고객사 현장에 갔습니다."
+            },
+            {
+              "t": "We found a lot of dust in the filter.",
+              "ko": "필터에서 먼지를 많이 발견했습니다."
+            },
+            {
+              "t": "The pump made a strange noise.",
+              "ko": "펌프에서 이상한 소리가 났습니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "go 는 왜 goed 가 아니에요?",
+              "a": "가장 자주 쓰는 동사들은 옛날 영어의 모양이 그대로 남았다. 너무 자주 써서 규칙으로 바뀔 틈이 없었던 것이다.\n\n다행히 개수는 많지 않다. **자주 쓰는 20~30개**만 익혀도 일상·현장 대화 대부분이 된다. 나머지는 사전에서 «불규칙» 표시를 보면 된다."
+            }
+          ]
+        },
+        {
+          "id": "en-g3-g-did",
+          "type": "grammar",
+          "title": "did 로 묻고, didn't 로 부정한다",
+          "body": "일반동사의 과거 질문·부정은 **did** 가 맡는다. 그러면 뒤의 동사는 **원형**으로 돌아간다.\n\n- 질문: **Did** you **check** the filter? (checked X)\n- 부정: I **didn't see** any alarm. (saw X)\n- 무엇을 했나: What **did** you **find**?\n- 짧은 대답: Yes, I **did**. / No, I **didn't**.\n\n**What happened?**(무슨 일이었어요?)은 예외 — 무엇이 주어라서 did 없이 happened 를 그대로 쓴다.",
+          "examples": [
+            {
+              "t": "Did you check the filter yesterday?",
+              "ko": "어제 필터 점검했어요?"
+            },
+            {
+              "t": "I didn't see any alarm on the screen.",
+              "ko": "화면에서 알람은 못 봤습니다."
+            },
+            {
+              "t": "What did you find?",
+              "ko": "무엇을 발견했나요?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "Did you checked 는 왜 틀려요?",
+              "a": "과거라는 표시는 **did 가 이미 했다**. 동사에 또 -ed 를 붙이면 과거를 두 번 말하는 셈이다.\n\n현재의 Does he works? (X) → Does he work? (O) 와 같은 원리다. **do/does/did 뒤에는 늘 원형.**",
+              "more": [
+                {
+                  "q": "Were you ~ 와 Did you ~ 는 어떻게 골라요?",
+                  "a": "뒤에 오는 말을 보면 된다.\n\n- 형용사·장소(busy, at the site) → **Were** you busy? Were you at the site?\n- 동작(check, go, find) → **Did** you check it? Did you go there?\n\nDid you busy? (X) / Were you check? (X) — 현재의 Are you / Do you 와 똑같이 나뉜다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-g3-v-went",
+          "type": "vocab",
+          "term": "went",
+          "ko": "갔다 (go 의 과거)",
+          "note": "불규칙",
+          "ex": {
+            "t": "We went to the site yesterday.",
+            "ko": "우리는 어제 현장에 갔습니다."
+          }
+        },
+        {
+          "id": "en-g3-v-saw",
+          "type": "vocab",
+          "term": "saw",
+          "ko": "봤다 (see 의 과거)",
+          "note": "불규칙",
+          "ex": {
+            "t": "I saw a high-temperature alarm on the screen.",
+            "ko": "화면에서 고온 알람을 봤습니다."
+          }
+        },
+        {
+          "id": "en-g3-v-found",
+          "type": "vocab",
+          "term": "found",
+          "ko": "찾았다·발견했다 (find 의 과거)",
+          "note": "불규칙",
+          "ex": {
+            "t": "We found the cause.",
+            "ko": "원인을 찾았습니다."
+          }
+        },
+        {
+          "id": "en-g3-f-went",
+          "type": "fill",
+          "text": "We ___ to the customer site yesterday.",
+          "answer": "went",
+          "ko": "우리는 어제 고객사 현장에 갔습니다.",
+          "choices": [
+            "went",
+            "goed",
+            "go"
+          ]
+        },
+        {
+          "id": "en-g3-f-did",
+          "type": "fill",
+          "text": "___ you check the filter yesterday?",
+          "answer": "Did",
+          "ko": "어제 필터 점검했어요?",
+          "choices": [
+            "Did",
+            "Do",
+            "Were"
+          ],
+          "explain": "yesterday → 과거, check 는 동작 → Did."
+        },
+        {
+          "id": "en-g3-f-didnt",
+          "type": "fill",
+          "text": "I didn't ___ any alarm.",
+          "answer": "see",
+          "ko": "알람은 못 봤습니다.",
+          "choices": [
+            "see",
+            "saw",
+            "seeing"
+          ],
+          "explain": "didn't 뒤에는 원형. 과거 표시는 didn't 가 이미 했다."
+        },
+        {
+          "id": "en-g3-b-did",
+          "type": "build",
+          "ko": "어제 고객사에 가셨어요?",
+          "tiles": [
+            "Did",
+            "you",
+            "go",
+            "to the customer site",
+            "yesterday"
+          ],
+          "extra": [
+            "went"
+          ],
+          "sep": " ",
+          "answer": "Did you go to the customer site yesterday"
+        },
+        {
+          "id": "en-g3-b-found",
+          "type": "build",
+          "ko": "필터에서 먼지를 많이 발견했습니다.",
+          "tiles": [
+            "We",
+            "found",
+            "a lot of dust",
+            "in the filter"
+          ],
+          "extra": [
+            "find"
+          ],
+          "sep": " ",
+          "answer": "We found a lot of dust in the filter"
+        },
+        {
+          "id": "en-g3-l-left",
+          "type": "listen",
+          "audio": "The technician came at nine and left at noon.",
+          "q": "기술자가 떠난 때는?",
+          "choices": [
+            "정오",
+            "9시",
+            "오후 1시"
+          ],
+          "answer": "정오",
+          "explain": "came = 왔다, left = 떠났다(leave 의 과거). noon = 정오(낮 12시)."
+        },
+        {
+          "id": "en-g3-d-report",
+          "type": "dialogue",
+          "title": "아침 보고 — 지난밤 무슨 일이?",
+          "scene": "아침에 고객사 설비 담당 Sarah 가 지난밤 알람을 묻는다. 나는 현장 엔지니어.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "Sarah",
+              "t": "Good morning. What happened last night?",
+              "ko": "좋은 아침이에요. 어젯밤에 무슨 일이 있었어요?"
+            },
+            {
+              "who": "나",
+              "t": "The pump stopped at 3 a.m. There was a high-temperature alarm.",
+              "ko": "새벽 3시에 펌프가 멈췄습니다. 고온 알람이 있었어요."
+            },
+            {
+              "who": "Sarah",
+              "t": "Did the operator call you?",
+              "ko": "운전원이 연락했나요?"
+            },
+            {
+              "who": "나",
+              "t": "Yes, he did. I came to the site at four.",
+              "ko": "네, 했습니다. 저는 4시에 현장에 왔어요."
+            },
+            {
+              "who": "Sarah",
+              "t": "What did you find?",
+              "ko": "무엇을 발견했어요?"
+            },
+            {
+              "who": "나",
+              "t": "I checked the alarm log. The exhaust filter was clogged.",
+              "ko": "알람 기록을 확인했어요. 배기 필터가 막혀 있었습니다."
+            },
+            {
+              "who": "Sarah",
+              "t": "Is it running now?",
+              "ko": "지금은 돌아가나요?"
+            },
+            {
+              "who": "나",
+              "t": "Yes. We replaced the filter with the site team, and it's normal now.",
+              "ko": "네. 현장 팀과 같이 필터를 교체했고, 지금은 정상입니다."
+            },
+            {
+              "who": "Sarah",
+              "t": "Great. Please send me the report.",
+              "ko": "좋아요. 보고서 보내 주세요."
+            },
+            {
+              "who": "나",
+              "t": "Sure. I'll send it by noon.",
+              "ko": "네, 정오까지 보내 드릴게요."
+            }
+          ]
+        },
+        {
+          "id": "en-g3-s-happened",
+          "type": "speak",
+          "text": "What happened last night?",
+          "ko": "어젯밤에 무슨 일이 있었어요?",
+          "tip": "happened 의 -ed 는 /d/ — «해펀드». What did happen 이 아니라 What happened."
+        }
+      ]
+    }
+  ]
+}
