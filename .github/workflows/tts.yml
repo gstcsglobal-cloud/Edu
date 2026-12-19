@@ -1,0 +1,60 @@
+name: tts
+# 녹음 목소리(오픈소스 Kokoro · Apache-2.0)를 만들어 public/tts 에 올린다. 손으로만 돌린다(workflow_dispatch).
+# 이미 있는 파일은 건너뛰니 글이 늘면 다시 돌리면 된다. 기기 목소리는 안드로이드에서 언어마다 하나(여자)뿐이라 남자 목소리가 없었다.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tts
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        lv: ['en am_michael', 'en af_heart', 'ja jm_kumo', 'ja jf_alpha', 'zs zm_yunjian', 'zs zf_xiaoxiao', 'zh zm_yunjian', 'zh zf_xiaoxiao', 'zs zm_yunxia', 'zh zm_yunxia']
+        shard: [0, 1]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - run: pip install -q kokoro-onnx==0.6.1 'misaki[ja,zh]==0.9.4' soundfile==0.14.0 && python -m unidic download
+      - run: |
+          curl -sSLo kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -sSLo voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+      - run: node scripts/tts/collect.mjs . texts.json
+      - name: gen
+        run: |
+          set -- ${{ matrix.lv }}
+          echo "LANGV=$1-$2" >> "$GITHUB_ENV"
+          mkdir -p "public/tts/$1/$2"
+          python scripts/tts/gen.py texts.json $1 $2 "public/tts/$1/$2" ${{ matrix.shard }} 2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tts-${{ env.LANGV }}-${{ matrix.shard }}
+          path: public/tts
+          retention-days: 3
+  commit:
+    needs: gen
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tts-*
+          path: public/tts
+          merge-multiple: true
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add public/tts
+          git commit -qm "녹음 목소리 mp3 갱신(tts 워크플로)" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
