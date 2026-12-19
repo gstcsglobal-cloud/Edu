@@ -1,10 +1,11 @@
 // 첫 화면 = 과목 고르기. 정해진 시작 순서는 없다 — 학습자가 고른다(사용자 결정).
-// 언어(영어·일본어·중국어)는 주 영역이라 맨 위, 그 아래 기술 과목 12개, 끝에 모든 과목을 가로지르는 복습·용어집·왜?·자격증.
+// 언어(영어·일본어·중국어 대만·본토)는 주 영역이라 맨 위, 그 아래 기술 과목 12개, 끝에 모든 과목을 가로지르는 복습·용어집·왜?·자격증.
 import { hasQuiz, lessonsOf, lessonTotal } from '../content/load';
 import { LANGUAGES, SUBJECTS, subjectHref } from '../content/subjects';
 import { useProgress } from '../lib/storage';
 import { dueQuestions } from '../lib/srs';
 import { getLastSubject } from '../lib/lastSubject';
+import { visibleLangs } from '../lang/settings';
 
 const GLOBAL_TOOLS: { href: string; name: string; ico: string }[] = [
   { href: '#/glossary', name: '용어집', ico: '가' },
@@ -16,6 +17,8 @@ export function Home() {
   const progress = useProgress();
   const due = dueQuestions(progress.srs, Date.now()).filter((id) => hasQuiz(id));
   const last = getLastSubject();
+  // 언어 설정의 «보이는 언어»(깨진 저장소면 전부)
+  const shown = visibleLangs();
 
   return (
     <main className="page">
@@ -35,7 +38,7 @@ export function Home() {
       <section className="subj-group" aria-labelledby="g-lang">
         <h2 id="g-lang" className="group-title">언어</h2>
         <div className="lang-grid">
-          {LANGUAGES.map((l) => (
+          {LANGUAGES.filter((l) => shown.includes(l.id)).map((l) => (
             <a key={l.id} className="subj-card lang-card" href={`#/lang/${l.id}`}>
               <span className="subj-title">{l.title}</span>
               <span className="subj-desc">{l.description}</span>

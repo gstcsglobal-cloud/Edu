@@ -1,0 +1,460 @@
+{
+  "id": "zs-daily-3",
+  "lang": "zs",
+  "stage": "zs-s4",
+  "title": "교통과 길 묻기",
+  "goal": "지하철·버스·택시를 타고, 길을 묻고 알아듣는다",
+  "tags": [
+    "HSK-2"
+  ],
+  "lessons": [
+    {
+      "title": "지하철·버스 타기 — 怎么去 · 从…到…",
+      "items": [
+        {
+          "id": "zs-dl-jieyun",
+          "type": "vocab",
+          "term": "地铁",
+          "reading": "dìtiě",
+          "ko": "지하철",
+          "note": "본토 말. 대만에서는 捷运(jiéyùn)이라고 한다"
+        },
+        {
+          "id": "zs-dl-gongche",
+          "type": "vocab",
+          "term": "公交车",
+          "reading": "gōngjiāochē",
+          "ko": "버스",
+          "note": "말로는 公交(gōngjiāo)라고 줄이기도 한다. 대만은 公车"
+        },
+        {
+          "id": "zs-dl-jichengche",
+          "type": "vocab",
+          "term": "出租车",
+          "reading": "chūzūchē",
+          "ko": "택시",
+          "note": "택시를 잡다·부르다는 打车(dǎchē). 대만은 计程车"
+        },
+        {
+          "id": "zs-dl-jiaotache",
+          "type": "vocab",
+          "term": "自行车",
+          "reading": "zìxíngchē",
+          "ko": "자전거",
+          "note": "공유 자전거는 共享单车(gòngxiǎng dānchē). 대만은 脚踏车"
+        },
+        {
+          "id": "zs-dl-da",
+          "type": "vocab",
+          "term": "搭",
+          "reading": "dā",
+          "ko": "(교통편을) 타다",
+          "note": "본토에서는 坐가 훨씬 흔하다. 搭는 搭车(차를 얻어 타다)·搭飞机 정도"
+        },
+        {
+          "id": "zs-dl-qi",
+          "type": "vocab",
+          "term": "骑",
+          "reading": "qí",
+          "ko": "(걸터) 타다",
+          "note": "骑自行车·骑电动车"
+        },
+        {
+          "id": "zs-dl-zhan",
+          "type": "vocab",
+          "term": "站",
+          "reading": "zhàn",
+          "ko": "역·정류장"
+        },
+        {
+          "id": "zs-dl-xiache",
+          "type": "vocab",
+          "term": "下车",
+          "reading": "xiàchē",
+          "ko": "(차에서) 내리다"
+        },
+        {
+          "id": "zs-dl-zhuanche",
+          "type": "vocab",
+          "term": "换乘",
+          "reading": "huànchéng",
+          "ko": "갈아타다",
+          "note": "구어로 倒车(dǎochē)라고도 한다"
+        },
+        {
+          "id": "zs-dl-g-zenme",
+          "type": "grammar",
+          "title": "怎么去 · 怎么走 · 从 A 到 B · 坐/骑",
+          "body": "가는 방법 묻기: **怎么去**？ / **怎么走**？\n\n- 火车站**怎么去**？ 기차역은 어떻게 가요?(교통수단)\n- 去火车站**怎么走**？ 기차역은 어떻게 가요?(길)\n- **从**这里**到**机场要多久？ 여기서 공항까지 얼마나 걸려요?\n\n탈것 동사는 둘로 나뉜다.\n\n- 앉아서 타는 것: **坐** + 地铁·公交车·出租车·高铁(고속철)\n- 걸터 타는 것: **骑** + 自行车·电动车(전동 스쿠터)\n\n어디서 내리는지: **在** + 역 이름 + **下车**.",
+          "examples": [
+            {
+              "t": "我们坐地铁去吧。",
+              "r": "wǒmen zuò dìtiě qù ba.",
+              "ko": "우리 지하철 타고 가요."
+            },
+            {
+              "t": "从这里到机场要多久？",
+              "r": "cóng zhèlǐ dào jīchǎng yào duōjiǔ?",
+              "ko": "여기서 공항까지 얼마나 걸려요?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "대만에서는 지하철을 다르게 부른다던데, 본토에서는 뭐라고 해요?",
+              "a": "같은 도시철도인데 지역마다 이름이 굳었다. 본토는 **地铁**, 대만은 捷运. 버스 **公交车**(대만 公车), 택시 **出租车**(대만 计程车), 자전거 **自行车**(대만 脚踏车)도 다르다. 본토에서는 본토 낱말을 쓰자 — 대만 낱말도 알아듣기는 하지만 바로 «대만식»으로 들린다."
+            },
+            {
+              "q": "搭 도 «타다»라던데, 坐 와 뭐가 달라요?",
+              "a": "**坐**는 «앉다»에서 온 가장 일반적인 말이라 본토에서는 坐地铁·坐公交车·坐出租车가 기본이다. **搭**는 搭车(차를 얻어 타다)·搭飞机처럼 일부에서만 쓰고, «搭地铁»는 대만식으로 들린다. 자전거·오토바이처럼 걸터 타는 것은 꼭 **骑**."
+            }
+          ]
+        },
+        {
+          "id": "zs-dl-f-qi",
+          "type": "fill",
+          "text": "我每天___自行车上班。",
+          "answer": "骑",
+          "ko": "저는 매일 자전거를 타고 출근해요.",
+          "choices": [
+            "骑",
+            "搭",
+            "坐"
+          ],
+          "reading": "qí"
+        },
+        {
+          "id": "zs-dl-f-xiache",
+          "type": "fill",
+          "text": "请在下一站___。",
+          "answer": "下车",
+          "ko": "다음 역에서 내리세요.",
+          "choices": [
+            "下车",
+            "上车",
+            "开车"
+          ],
+          "reading": "xiàchē"
+        },
+        {
+          "id": "zs-dl-b-zenme",
+          "type": "build",
+          "ko": "타이베이역은 어떻게 가요?",
+          "tiles": [
+            "去",
+            "火车站",
+            "怎么",
+            "走"
+          ],
+          "extra": [
+            "什么"
+          ],
+          "sep": "",
+          "answer": "去火车站怎么走",
+          "reading": "qù Huǒchēzhàn zěnme zǒu"
+        },
+        {
+          "id": "zs-dl-b-congdao",
+          "type": "build",
+          "ko": "여기서 공항까지 얼마나 걸려요?",
+          "tiles": [
+            "从",
+            "这里",
+            "到",
+            "机场",
+            "要多久"
+          ],
+          "extra": [
+            "在"
+          ],
+          "sep": "",
+          "answer": "从这里到机场要多久",
+          "reading": "cóng zhèlǐ dào jīchǎng yào duōjiǔ"
+        },
+        {
+          "id": "zs-dl-l-jicheng",
+          "type": "listen",
+          "audio": "我们坐出租车吧。",
+          "q": "들은 말은?",
+          "choices": [
+            "택시 타자.",
+            "버스 타자.",
+            "걸어가자."
+          ],
+          "answer": "택시 타자."
+        },
+        {
+          "id": "zs-dl-d-jieyun",
+          "type": "dialogue",
+          "title": "지하철역에서",
+          "scene": "지하철역 안내소에서 동물원 가는 법을 묻는다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "역무원",
+              "t": "你好，请问需要帮忙吗？",
+              "r": "nǐ hǎo, qǐngwèn xūyào bāngmáng ma?",
+              "ko": "안녕하세요, 도와드릴까요?"
+            },
+            {
+              "who": "나",
+              "t": "请问，去动物园怎么走？",
+              "r": "qǐngwèn, qù dòngwùyuán zěnme zǒu?",
+              "ko": "실례지만, 동물원은 어떻게 가요?"
+            },
+            {
+              "who": "역무원",
+              "t": "坐地铁最方便。在下一站换乘。",
+              "r": "zuò dìtiě zuì fāngbiàn. zài xià yí zhàn huànchéng.",
+              "ko": "지하철이 제일 편해요. 다음 역에서 갈아타세요."
+            },
+            {
+              "who": "나",
+              "t": "从这里到动物园要多久？",
+              "r": "cóng zhèlǐ dào dòngwùyuán yào duōjiǔ?",
+              "ko": "여기서 동물원까지 얼마나 걸려요?"
+            },
+            {
+              "who": "역무원",
+              "t": "大概二十分钟。",
+              "r": "dàgài èrshí fēnzhōng.",
+              "ko": "20분쯤이요."
+            },
+            {
+              "who": "나",
+              "t": "好，谢谢你！",
+              "r": "hǎo, xièxie nǐ!",
+              "ko": "네, 감사합니다!"
+            }
+          ]
+        },
+        {
+          "id": "zs-dl-s-zenme",
+          "type": "speak",
+          "text": "请问，去火车站怎么走？",
+          "reading": "qǐngwèn, qù Huǒchēzhàn zěnme zǒu?",
+          "ko": "실례지만, 기차역은 어떻게 가요?"
+        }
+      ],
+      "id": "zs-daily-3-1"
+    },
+    {
+      "title": "길 묻기 — 离 · 在",
+      "items": [
+        {
+          "id": "zs-dl-wangqian",
+          "type": "vocab",
+          "term": "往前走",
+          "reading": "wǎng qián zǒu",
+          "ko": "앞으로 쭉 가다",
+          "phrase": true,
+          "note": "往은 3성 wǎng"
+        },
+        {
+          "id": "zs-dl-youzhuan",
+          "type": "vocab",
+          "term": "右转",
+          "reading": "yòu zhuǎn",
+          "ko": "오른쪽으로 돌다"
+        },
+        {
+          "id": "zs-dl-zuozhuan",
+          "type": "vocab",
+          "term": "左转",
+          "reading": "zuǒ zhuǎn",
+          "ko": "왼쪽으로 돌다"
+        },
+        {
+          "id": "zs-dl-lukou",
+          "type": "vocab",
+          "term": "路口",
+          "reading": "lùkǒu",
+          "ko": "교차로·길모퉁이"
+        },
+        {
+          "id": "zs-dl-honglvdeng",
+          "type": "vocab",
+          "term": "红绿灯",
+          "reading": "hónglǜdēng",
+          "ko": "신호등"
+        },
+        {
+          "id": "zs-dl-duimian",
+          "type": "vocab",
+          "term": "对面",
+          "reading": "duìmiàn",
+          "ko": "맞은편"
+        },
+        {
+          "id": "zs-dl-fujin",
+          "type": "vocab",
+          "term": "附近",
+          "reading": "fùjìn",
+          "ko": "근처"
+        },
+        {
+          "id": "zs-dl-bianli",
+          "type": "vocab",
+          "term": "便利店",
+          "reading": "biànlìdiàn",
+          "ko": "편의점"
+        },
+        {
+          "id": "zs-dl-yuan",
+          "type": "vocab",
+          "term": "远",
+          "reading": "yuǎn",
+          "ko": "멀다"
+        },
+        {
+          "id": "zs-dl-g-li",
+          "type": "grammar",
+          "title": "离 · 在 — 거리와 위치",
+          "body": "위치는 **A + 在 + 장소(+방향)**: 厕所**在**便利店旁边(화장실은 편의점 옆에 있어요).\n\n거리는 **A + 离 + B + 远/近**: 这里**离**车站很近(여기는 역에서 가까워요) · **离**这里远吗？(여기서 멀어요?)\n\n길 안내 말: **往前走** → 到第二个**路口** → **右转**. 걸어서 얼마: **走路**五分钟(걸어서 5분).",
+          "examples": [
+            {
+              "t": "这里离车站很近。",
+              "r": "zhèlǐ lí chēzhàn hěn jìn.",
+              "ko": "여기는 역에서 가까워요."
+            },
+            {
+              "t": "往前走，到第二个路口右转。",
+              "r": "wǎng qián zǒu, dào dì èr ge lùkǒu yòu zhuǎn.",
+              "ko": "앞으로 가다가 두 번째 교차로에서 우회전하세요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "离 와 从 은 둘 다 «~에서» 아니에요?",
+              "a": "**从**은 움직임의 출발점(从这里走 — 여기서부터 걸어가다), **离**는 두 곳 사이의 거리(离这里很远 — 여기서 멀다)다. 远·近 앞에는 거의 언제나 **离**. 从这里很远은 틀린 문장."
+            },
+            {
+              "q": "在 는 «있다» 예요, «~에서» 예요?",
+              "a": "둘 다다. 동사로는 «(어디에) 있다»: 他在公司. 동사 앞에 오면 «~에서»: 我**在**车站等你(역에서 기다릴게요). 有는 «무엇이 있다»(这里有便利店), 在는 «그것이 어디에 있다»(便利店在对面)로 나눠 쓴다."
+            }
+          ]
+        },
+        {
+          "id": "zs-dl-f-li",
+          "type": "fill",
+          "text": "这里___车站很近。",
+          "answer": "离",
+          "ko": "여기는 역에서 가까워요.",
+          "choices": [
+            "离",
+            "从",
+            "在"
+          ],
+          "reading": "lí"
+        },
+        {
+          "id": "zs-dl-f-zai",
+          "type": "fill",
+          "text": "便利店___对面。",
+          "answer": "在",
+          "ko": "편의점은 맞은편에 있어요.",
+          "choices": [
+            "在",
+            "有",
+            "离"
+          ],
+          "reading": "zài"
+        },
+        {
+          "id": "zs-dl-b-wangqian",
+          "type": "build",
+          "ko": "앞으로 가다가 두 번째 교차로에서 우회전하세요.",
+          "tiles": [
+            "往前走",
+            "到",
+            "第二个路口",
+            "右转"
+          ],
+          "extra": [
+            "左转"
+          ],
+          "sep": "",
+          "answer": "往前走到第二个路口右转",
+          "reading": "wǎng qián zǒu dào dì èr ge lùkǒu yòu zhuǎn"
+        },
+        {
+          "id": "zs-dl-l-zuozhuan",
+          "type": "listen",
+          "audio": "到红绿灯左转。",
+          "q": "어디로?",
+          "choices": [
+            "신호등에서 좌회전",
+            "신호등에서 우회전",
+            "신호등을 건너서 직진"
+          ],
+          "answer": "신호등에서 좌회전"
+        },
+        {
+          "id": "zs-dl-r-zoulu",
+          "type": "read",
+          "prompt": "走路大概十分钟。",
+          "reading": "zǒulù dàgài shí fēnzhōng.",
+          "q": "뜻은?",
+          "choices": [
+            "걸어서 10분쯤이요.",
+            "차로 10분쯤이요.",
+            "10분 뒤에 와요."
+          ],
+          "answer": "걸어서 10분쯤이요."
+        },
+        {
+          "id": "zs-dl-d-wenlu",
+          "type": "dialogue",
+          "title": "편의점 찾기",
+          "scene": "길에서 지나가는 사람에게 편의점을 묻는다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "나",
+              "t": "不好意思，请问附近有没有便利店？",
+              "r": "bù hǎoyìsi, qǐngwèn fùjìn yǒu méiyǒu biànlìdiàn?",
+              "ko": "실례지만, 근처에 편의점 있어요?"
+            },
+            {
+              "who": "행인",
+              "t": "有啊。往前走，到第一个路口右转，就在对面。",
+              "r": "yǒu a. wǎng qián zǒu, dào dì yī ge lùkǒu yòu zhuǎn, jiù zài duìmiàn.",
+              "ko": "있어요. 앞으로 가서 첫 번째 교차로에서 우회전하면 바로 맞은편이에요."
+            },
+            {
+              "who": "나",
+              "t": "离这里远吗？",
+              "r": "lí zhèlǐ yuǎn ma?",
+              "ko": "여기서 멀어요?"
+            },
+            {
+              "who": "행인",
+              "t": "不远，走路两三分钟。",
+              "r": "bù yuǎn, zǒulù liǎng sān fēnzhōng.",
+              "ko": "안 멀어요, 걸어서 2~3분이요."
+            },
+            {
+              "who": "나",
+              "t": "谢谢你！",
+              "r": "xièxie nǐ!",
+              "ko": "고맙습니다!"
+            },
+            {
+              "who": "행인",
+              "t": "不客气。",
+              "r": "bú kèqi.",
+              "ko": "천만에요."
+            }
+          ]
+        },
+        {
+          "id": "zs-dl-s-yuan",
+          "type": "speak",
+          "text": "请问，离这里远吗？",
+          "reading": "qǐngwèn, lí zhèlǐ yuǎn ma?",
+          "ko": "실례지만, 여기서 멀어요?"
+        }
+      ],
+      "id": "zs-daily-3-2"
+    }
+  ]
+}

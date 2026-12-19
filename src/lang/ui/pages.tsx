@@ -1,17 +1,17 @@
 // 외국어 화면들 — 언어 고르기 · 과정 지도 · 단원 · 레슨 · 복습 · 연습 · 표현집 · 글자표 · 배치 시험.
 import { useMemo, useState, type ReactNode } from 'react';
 import type { Course, Item, LangCode, Lesson, ScriptItem, Stage, Track, Unit } from '../schema';
-import { LANGS, isQuiz } from '../schema';
+import { EXAM_TAGS, LANG_META, isChinese, isQuiz } from '../schema';
 import { library, tagsOf, unitsOf, type Library } from '../content';
 import { buildSteps, reviewStep, seeded, shuffle, srsIdsOf, type Step } from '../engine/quiz';
 import { dueIds, masteredCount } from '../engine/srs';
-import { currentStreak, todayXp, GOALS, XP_CORRECT, XP_LESSON } from '../engine/stats';
+import { currentStreak, todayXp, XP_CORRECT, XP_LESSON } from '../engine/stats';
 import { buildPlacement, scorePlacement, type PlacementQ } from '../engine/placement';
 import { normText } from '../engine/check';
 import { pinyinKey } from '../engine/pinyin';
-import { finishLesson, placeUnits, setGoal, setRate, useLang, type LangProgress } from '../store';
-import { speak } from '../audio';
-import { Bar, CourseProvider, HTML_LANG, Reading, Say, T, TopBar, VoiceBanner, go, href, useCourse } from './common';
+import { finishLesson, placeUnits, useLang, type LangProgress } from '../store';
+import { useSettings } from '../settings';
+import { Bar, CourseProvider, HTML_LANG, Reading, Say, T, TopBar, VoiceBanner, go, href, useCourse, useSpeaker } from './common';
 import { Player, type PlayResult } from './Player';
 import { ChoiceView, type Verdict } from './items';
 
@@ -53,17 +53,22 @@ const LANG_BLURB: Record<LangCode, string> = {
   en: '발음(R/L·F·V·TH·강세)부터 직장 표현, OPIc·토익 스피킹까지',
   ja: '히라가나·가타카나부터 です·ます, 현장 설비 용어까지',
   zh: '번체자·주음부호·병음·성조부터 대만식 생존 표현까지',
+  zs: '간체자·병음·성조부터 본토식 생존 표현·HSK까지',
 };
+
+/** 글자표 이름 — 대만은 주음부호, 본토는 병음(주음부호를 쓰지 않는다), 일본어는 가나 */
+export const CHART_NAME: Record<LangCode, string> = { en: '소리 표', ja: '가나 표', zh: '주음부호 표', zs: '병음 표' };
 
 // ── 언어 고르기
 export function Picker() {
   const L = lib();
   const p = useLang();
+  const st = useSettings();
   const now = Date.now();
   const streak = currentStreak(p.stats, now);
   return (
     <div className="lg-page">
-      <TopBar back="#/" title="외국어" />
+      <TopBar back="#/" title="외국어" right={<a className="lg-top-link" href={href('settings')}>설정</a>} />
       <section className="lg-hero">
         <h2>현장에서 통하는 외국어</h2>
         <p className="lg-muted">소리와 글자부터 차근차근. 하루 {p.goal} XP를 목표로 조금씩.</p>
@@ -74,7 +79,7 @@ export function Picker() {
         </div>
       </section>
       <ul className="lg-langs">
-        {LANGS.map((lang) => {
+        {st.langs.map((lang) => {
           const c = L.courses.get(lang);
           if (!c) return null;
           const s = langStats(L, lang, p, now);
@@ -91,28 +96,8 @@ export function Picker() {
           );
         })}
       </ul>
-      <Settings p={p} />
+      <p className="lg-muted small">보이는 언어·글자 크기·목소리(남자·여자·노인·아가씨·학생) 등은 <a href={href('settings')}>설정</a>에서 바꿔요.</p>
     </div>
-  );
-}
-
-function Settings({ p }: { p: LangProgress }) {
-  return (
-    <section className="lg-settings" aria-label="설정">
-      <h3 className="lg-h3">설정</h3>
-      <div className="lg-setting">
-        <span>하루 목표</span>
-        <div className="lg-seg" role="group" aria-label="하루 목표">
-          {GOALS.map((g) => <button key={g} type="button" className={p.goal === g ? 'on' : ''} aria-pressed={p.goal === g} onClick={() => setGoal(g)}>{g} XP</button>)}
-        </div>
-      </div>
-      <div className="lg-setting">
-        <span>읽기 속도</span>
-        <div className="lg-seg" role="group" aria-label="읽기 속도">
-          {([0.7, 1] as const).map((r) => <button key={r} type="button" className={p.rate === r ? 'on' : ''} aria-pressed={p.rate === r} onClick={() => setRate(r)}>{r === 1 ? '보통 1.0' : '느리게 0.7'}</button>)}
-        </div>
-      </div>
-    </section>
   );
 }
 
@@ -132,7 +117,7 @@ export function CourseMap({ lang, track }: { lang: LangCode; track: Track }) {
   const hasChart = (L.byLang.get(lang) ?? []).some((i) => i.type === 'script');
   return (
     <div className="lg-page">
-      <TopBar back={href()} title={course.title} right={<span className="lg-streak" title="연속 학습일">{currentStreak(p.stats, now)}일</span>} />
+      <TopBar back={href()} title={course.title} right={<><span className="lg-streak" title="연속 학습일">{currentStreak(p.stats, now)}일</span><a className="lg-top-link" href={href('settings')} aria-label="설정">설정</a></>} />
       <VoiceBanner />
       <section className="lg-today">
         <div className="lg-today-row">
@@ -145,8 +130,9 @@ export function CourseMap({ lang, track }: { lang: LangCode; track: Track }) {
           <a className={`lg-btn${s.due ? ' lg-due' : ''}`} href={href(lang, 'review')}>복습 {s.due ? `${s.due}장` : ''}</a>
         </div>
         <div className="lg-links">
+          <a href={href(lang, 'words')}>단어장 1,000</a>
           <a href={href(lang, 'book')}>표현집·찾기</a>
-          {hasChart && <a href={href(lang, 'chart')}>{lang === 'ja' ? '가나 표' : '주음부호 표'}</a>}
+          {hasChart && <a href={href(lang, 'chart')}>{CHART_NAME[lang]}</a>}
           <a href={href(lang, 'place')}>이미 아는 사람 — 배치 시험</a>
         </div>
       </section>
@@ -196,6 +182,7 @@ function StageBlock({ stage, n, p, nextUnit }: { stage: Stage; n: number | null;
 
 function ExamTags({ lang }: { lang: LangCode }) {
   const L = lib();
+  const { quizLen } = useSettings();
   const counts = useMemo(() => {
     const m = new Map<string, number>();
     for (const it of L.byLang.get(lang) ?? []) {
@@ -209,9 +196,9 @@ function ExamTags({ lang }: { lang: LangCode }) {
   return (
     <section className="lg-stage">
       <h3 className="lg-stage-title">꼬리표로 연습</h3>
-      <p className="lg-muted small">시험 등급 꼬리표가 붙은 문항만 모아 15문제씩 풀어요.</p>
+      <p className="lg-muted small">시험 등급 꼬리표가 붙은 문항만 모아 {quizLen}문제씩 풀어요.</p>
       <div className="lg-chips">
-        {counts.map(([t, n]) => <a key={t} className="lg-chip" href={href(lang, 'practice', t)}>{t} <span className="lg-muted">{n}</span></a>)}
+        {counts.map(([t, n]) => <a key={t} className="lg-chip" href={href(lang, 'practice', t)}>{EXAM_TAGS[t] ?? t} <span className="lg-muted">{n}</span></a>)}
       </div>
     </section>
   );
@@ -230,7 +217,7 @@ export function UnitPage({ id }: { id: string }) {
     <div className="lg-page">
       <TopBar back={back} title={u.title} />
       <p className="lg-goal">{u.goal}</p>
-      {u.tags?.length ? <div className="lg-chips">{u.tags.map((t) => <span key={t} className="lg-chip static">{t}</span>)}</div> : null}
+      {u.tags?.length ? <div className="lg-chips">{u.tags.map((t) => <span key={t} className="lg-chip static">{EXAM_TAGS[t] ?? t}</span>)}</div> : null}
       <ol className="lg-lessons">
         {u.lessons.map((l, i) => {
           const done = !!p.done[l.id] || !!p.placed[u.id];
@@ -337,15 +324,18 @@ export function ReviewPage({ lang }: { lang: LangCode }) {
 
 export function PracticePage({ lang, tag }: { lang: LangCode; tag: string }) {
   const L = lib();
+  const { quizLen } = useSettings();
   const steps = useMemo(() => {
     const items = (L.byLang.get(lang) ?? []).filter((it) => isQuiz(it) && tagsOf(L.items.get(it.id)!).includes(tag));
-    return toSteps(L, lang, shuffle(items, Math.random).slice(0, 15));
+    return toSteps(L, lang, shuffle(items, Math.random).slice(0, quizLen));
+    // 푸는 도중 설정이 바뀌어도 문제 목록은 그대로
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [L, lang, tag]);
   return (
     <div className="lg-page lg-page-play">
       {steps.length ? (
         <Player steps={steps} exitHref={href(lang, 'exam')} onFinish={() => undefined}
-          end={(r) => <EndCard title={`${tag} 연습 끝!`} r={r}><a className="lg-btn lg-primary lg-wide" href={href(lang, 'practice', tag)}>한 번 더</a><a className="lg-btn lg-wide" href={href(lang, 'exam')}>시험 대비로</a></EndCard>} />
+          end={(r) => <EndCard title={`${EXAM_TAGS[tag] ?? tag} 연습 끝!`} r={r}><a className="lg-btn lg-primary lg-wide" href={href(lang, 'practice', tag)}>한 번 더</a><a className="lg-btn lg-wide" href={href(lang, 'exam')}>시험 대비로</a></EndCard>} />
       ) : <Missing lang={lang} />}
     </div>
   );
@@ -375,7 +365,7 @@ export function BookPage({ lang }: { lang: LangCode }) {
     return out;
   }, [L, lang, course]);
   const nq = normText(q, lang);
-  const key = lang === 'zh' ? pinyinKey(q) : null;
+  const key = isChinese(lang) ? pinyinKey(q) : null;
   const shown = rows.filter(({ it, track }) => {
     if (filter === 'phrase' && !it.phrase) return false;
     if (filter === 'field' && track !== 'field') return false;
@@ -388,7 +378,7 @@ export function BookPage({ lang }: { lang: LangCode }) {
   return (
     <div className="lg-page">
       <TopBar back={href(lang)} title="표현집·찾기" />
-      <input className="lg-search" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={`한국어·${course.title}${lang === 'zh' ? '·병음' : lang === 'ja' ? '·가나' : ''}로 찾기`} aria-label="찾기" />
+      <input className="lg-search" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={`한국어·${course.title}${isChinese(lang) ? '·병음' : lang === 'ja' ? '·가나' : ''}로 찾기`} aria-label="찾기" />
       <div className="lg-seg" role="group" aria-label="거르기">
         {([['all', '전체'], ['phrase', '상황 표현'], ['field', '현장']] as const).map(([k, label]) => (
           <button key={k} type="button" className={filter === k ? 'on' : ''} aria-pressed={filter === k} onClick={() => setFilter(k)}>{label}</button>
@@ -415,21 +405,24 @@ export function BookPage({ lang }: { lang: LangCode }) {
 // ── 글자표
 export function ChartPage({ lang }: { lang: LangCode }) {
   const L = lib();
-  const course = useCourse();
   const p = useLang();
+  const say = useSpeaker();
   const scripts = (L.byLang.get(lang) ?? []).filter((i): i is ScriptItem => i.type === 'script');
   const sets = [...new Set(scripts.map((s) => s.set ?? ''))];
-  const SET_NAME: Record<string, string> = { hira: '히라가나', kata: '가타카나', zhuyin: '주음부호' };
+  const SET_NAME: Record<string, string> = {
+    hira: '히라가나', kata: '가타카나', zhuyin: '주음부호',
+    pinyin: '병음', initial: '성모(첫소리)', initials: '성모(첫소리)', final: '운모(끝소리)', finals: '운모(끝소리)', tone: '성조', tones: '성조',
+  };
   return (
     <div className="lg-page">
-      <TopBar back={href(lang)} title={lang === 'ja' ? '가나 표' : '주음부호 표'} />
+      <TopBar back={href(lang)} title={CHART_NAME[lang]} />
       <p className="lg-muted small">글자를 누르면 소리가 나요. 테두리가 진한 글자는 복습 상자에서 «외운» 글자예요.</p>
       {sets.map((set) => (
         <section key={set} className="lg-stage">
           <h3 className="lg-stage-title">{SET_NAME[set] ?? set}</h3>
           <div className="lg-chart" lang={HTML_LANG[lang]}>
             {scripts.filter((s) => (s.set ?? '') === set).map((s) => (
-              <button key={s.id} type="button" className={`lg-cell${(p.deck[s.id]?.box ?? 0) >= 4 ? ' known' : ''}`} onClick={() => speak(s.say ?? s.char, course.tts, p.rate)} aria-label={`${s.char} ${s.answer}`}>
+              <button key={s.id} type="button" className={`lg-cell${(p.deck[s.id]?.box ?? 0) >= 4 ? ' known' : ''}`} onClick={() => say(s.say ?? s.char)} aria-label={`${s.char} ${s.answer}`}>
                 <span className="lg-cell-char">{s.char}</span>
                 <span className="lg-cell-rom">{s.answer}</span>
               </button>
@@ -502,8 +495,9 @@ export function Missing({ lang }: { lang?: LangCode }) {
   );
 }
 
-export function WithCourse({ lang, children }: { lang: LangCode; children: ReactNode }) {
-  const c = lib().courses.get(lang);
+/** 과정이 있는 언어만 연다. fallback: 과정 파일이 아직 없어도(단어장) 언어 기본값(LANG_META)으로 연다. */
+export function WithCourse({ lang, children, fallback = false }: { lang: LangCode; children: ReactNode; fallback?: boolean }) {
+  const c = lib().courses.get(lang) ?? (fallback ? { lang, ...LANG_META[lang], stages: [] } : undefined);
   if (!c) return <Missing />;
   return <CourseProvider course={c}>{children}</CourseProvider>;
 }

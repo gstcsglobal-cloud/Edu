@@ -305,11 +305,12 @@ export const SUBJECTS: readonly Subject[] = [
 ];
 
 /** 언어 학습(주 영역 — src/lang/** 가 맡는다). 홈 카드와 #/lang/<id> 경로. */
-export interface LanguageEntry { id: 'en' | 'ja' | 'zh'; title: string; description: string }
+export interface LanguageEntry { id: 'en' | 'ja' | 'zh' | 'zs'; title: string; description: string }
 export const LANGUAGES: readonly LanguageEntry[] = [
   { id: 'en', title: '영어', description: '현장 영어·회화·발음' },
   { id: 'ja', title: '일본어', description: '글자부터 현장 회화까지' },
   { id: 'zh', title: '중국어(번체·대만)', description: '번체자·주음·대만 현장 회화' },
+  { id: 'zs', title: '중국어(간체·본토)', description: '간체자·병음·본토 현장 회화' },
 ];
 
 const byId = new Map<string, Subject>(SUBJECTS.map((s) => [s.id, s]));

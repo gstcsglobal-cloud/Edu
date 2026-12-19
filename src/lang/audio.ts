@@ -1,9 +1,21 @@
 // 소리 — 브라우저 내장 음성 합성(speechSynthesis)과, 있으면 음성 인식. 서버·API 키 없음.
-// 음성이 없으면 «없다»고 말하고 진행은 막지 않는다. 음성 인식은 언제나 선택 사항.
+//
+// 규칙 하나가 가장 중요하다: **다른 언어의 목소리로는 절대 읽지 않는다.**
+// 예전에는 맞는 목소리가 없어도 lang 만 정해 읽혔는데, 많은 휴대폰이 그러면 기본(한국어) 목소리로 외국어를 읽어
+// «듣기를 누르면 한국인 발음»이 났다. 이제 맞는 목소리가 없으면 읽지 않고 'no-voice' 를 돌려주고,
+// 화면이 «이 기기에 ○○ 목소리가 없습니다 — 설치 방법»을 보여 준다.
+// 예외: 목소리 목록을 아예 주지 않는 브라우저(일부 iOS)는 고를 수가 없으니 lang 만 정해 읽는다(그 브라우저가 언어로 고른다).
+//
+// 목소리 종류(자동·남자·여자·노인·아가씨·학생·직접 조절): 성별은 목소리 이름으로 짐작하고,
+// 나이는 높낮이(pitch)·빠르기(rate)로 흉내 낸다. 언어가 맞는 것이 언제나 성별보다 먼저다.
+import type { Persona } from './settings';
+import { PITCH_RANGE, RATE_RANGE } from './settings';
 
 export type SpeakResult = 'ok' | 'no-tts' | 'no-voice';
+export type Gender = 'female' | 'male';
 
-const norm = (tag: string) => tag.replace('_', '-').toLowerCase();
+const norm = (tag: string) => tag.replace(/_/g, '-').toLowerCase().replace(/^cmn(?=-|$)/, 'zh');
+const base = (tag: string) => norm(tag).split('-')[0];
 
 export function hasTTS(): boolean {
   try {
@@ -11,21 +23,206 @@ export function hasTTS(): boolean {
   } catch { return false; }
 }
 
-function voices(): SpeechSynthesisVoice[] {
+export function voices(): SpeechSynthesisVoice[] {
   try { return window.speechSynthesis.getVoices() ?? []; } catch { return []; }
 }
 
-/** 언어 태그 목록(앞 것 우선)에 맞는 목소리. 광둥어(zh-HK)는 표준 중국어 대신 쓰지 않는다. */
+/** 중국어 목소리의 갈래 — tw 대만 · cn 본토(간체·싱가포르 포함) · hk 광둥어(쓰지 않는다) · plain 그냥 zh */
+export function zhVariant(lang: string): 'tw' | 'cn' | 'hk' | 'plain' {
+  const t = norm(lang);
+  if (t.startsWith('yue') || /(^|-)(yue|hk|mo)(-|$)/.test(t)) return 'hk';
+  if (/(^|-)(tw|hant)(-|$)/.test(t)) return 'tw';
+  if (/(^|-)(cn|hans|sg)(-|$)/.test(t)) return 'cn';
+  return 'plain';
+}
+
+/**
+ * 언어 태그 목록(앞 것 우선)에 맞는 목소리를 «가까운 순»으로. 다른 언어는 하나도 들어오지 않는다.
+ * 중국어: 태그에 zh-TW 가 먼저면 대만 → 본토 → 그냥 zh, zh-CN 이 먼저면 본토 → 그냥 zh → 대만. 광둥어(hk·yue)는 늘 뺀다.
+ * 그 밖의 언어: 태그와 똑같은 지역 → 같은 언어의 다른 지역(en-AU 등).
+ * 같은 자리 안에서는 기기 안 목소리(localService)가 먼저.
+ */
+export function rankVoices(tags: readonly string[], list: readonly SpeechSynthesisVoice[] = voices()): SpeechSynthesisVoice[] {
+  const first = tags[0];
+  if (!first) return [];
+  const b = base(first);
+  const want = tags.map((t) => zhVariant(t)).filter((x) => x !== 'hk');
+  const zhOrder = [...new Set([...want, ...(want[0] === 'tw' ? ['tw', 'cn', 'plain'] : ['cn', 'plain', 'tw'])])];
+  const rankOf = (v: SpeechSynthesisVoice): number => {
+    const vl = norm(v.lang ?? '');
+    if (base(vl) !== b && !(b === 'zh' && vl.startsWith('yue'))) return -1;
+    if (b === 'zh') {
+      const k = zhVariant(vl);
+      return k === 'hk' ? -1 : zhOrder.indexOf(k);
+    }
+    const exact = tags.findIndex((t) => norm(t) === vl);
+    return exact >= 0 ? exact : tags.length;
+  };
+  return list
+    .map((v, i) => ({ v, i, r: rankOf(v) }))
+    .filter((x) => x.r >= 0)
+    .sort((x, y) => x.r - y.r || Number(!!y.v.localService) - Number(!!x.v.localService) || x.i - y.i)
+    .map((x) => x.v);
+}
+
+/** 언어 태그 목록에 맞는 가장 가까운 목소리. 없으면 null — 다른 언어로 대신하지 않는다. */
 export function pickVoice(tags: readonly string[], list: readonly SpeechSynthesisVoice[] = voices()): SpeechSynthesisVoice | null {
-  for (const tag of tags) {
-    const t = norm(tag);
-    const exact = list.filter((v) => norm(v.lang) === t);
-    if (exact.length) return exact.find((v) => v.localService) ?? exact[0];
+  return rankVoices(tags, list)[0] ?? null;
+}
+
+// ── 성별 짐작 — 흔한 Microsoft · Apple · Google 목소리 이름과 «female/male/女/男» 낱말, 안드로이드 목소리 부호.
+// 확실한 것만 담았다. 모르면 null(«모름»)이라고 화면에 그대로 보인다.
+const FEMALE_NAMES = [
+  // Microsoft
+  'zira', 'aria', 'jenny', 'michelle', 'sonia', 'libby', 'natasha', 'clara', 'emma', 'ava', 'hazel', 'susan', 'catherine', 'linda', 'heather',
+  'nanami', 'ayumi', 'haruka', 'sayaka', 'mayu', 'shiori', 'aoi', 'huihui', 'yaoyao', 'xiaoxiao', 'xiaoyi', 'xiaohan', 'xiaomo', 'xiaorui',
+  'xiaoxuan', 'xiaoqiu', 'xiaoshuang', 'xiaoyan', 'xiaochen', 'hanhan', 'yating', 'hsiaochen', 'hsiaoyu', 'zhiyu', 'tracy',
+  // Apple
+  'samantha', 'karen', 'moira', 'tessa', 'fiona', 'victoria', 'allison', 'kate', 'serena', 'kyoko', 'o-ren', 'mei-jia', 'meijia', 'ting-ting',
+  'tingting', 'yu-shu', 'yushu', 'lili', 'lilian', 'shasha', 'flo', 'sandy', 'shelley', 'grandma',
+];
+const MALE_NAMES = [
+  // Microsoft
+  'david', 'mark', 'guy', 'ryan', 'george', 'eric', 'christopher', 'roger', 'steffan', 'brian', 'andrew', 'davis', 'tony', 'jason',
+  'ichiro', 'keita', 'daichi', 'naoki', 'kangkang', 'yunxi', 'yunyang', 'yunjian', 'yunfeng', 'yunhao', 'yunze', 'yunye',
+  'zhiwei', 'yunjhe',
+  // Apple
+  'alex', 'daniel', 'fred', 'tom', 'aaron', 'arthur', 'oliver', 'rishi', 'otoya', 'hattori', 'li-mu', 'limu', 'reed', 'rocko', 'eddy', 'grandpa', 'ralph',
+];
+/** 안드로이드(구글 TTS) 목소리 부호 — «언어-x-부호-local/network» */
+const ANDROID_CODES: Record<string, Gender> = {
+  'en-us-x-tpc': 'female', 'en-us-x-sfg': 'female', 'en-us-x-iob': 'female', 'en-us-x-iog': 'female', 'en-us-x-tpf': 'female',
+  'en-us-x-tpd': 'male', 'en-us-x-iol': 'male', 'en-us-x-iom': 'male',
+  'en-gb-x-gba': 'female', 'en-gb-x-gbc': 'female', 'en-gb-x-gbg': 'female', 'en-gb-x-rjs': 'male', 'en-gb-x-gbb': 'male', 'en-gb-x-gbd': 'male',
+  'ja-jp-x-htm': 'female', 'ja-jp-x-jab': 'female', 'ja-jp-x-jac': 'male', 'ja-jp-x-jad': 'male',
+  'cmn-cn-x-ccc': 'female', 'cmn-cn-x-ccd': 'male', 'cmn-cn-x-cce': 'female',
+  'cmn-tw-x-ctc': 'female', 'cmn-tw-x-ctd': 'male', 'cmn-tw-x-cte': 'female',
+};
+const words = (s: string) => s.toLowerCase().replace(/[()（）,]/g, ' ').split(/[\s_]+/).filter(Boolean);
+
+/** 목소리 이름으로 성별 짐작. 모르면 null. */
+export function guessGender(v: Pick<SpeechSynthesisVoice, 'name' | 'voiceURI'>): Gender | null {
+  const name = `${v.name ?? ''} ${v.voiceURI ?? ''}`;
+  const low = name.toLowerCase();
+  if (/female|woman|女/.test(low)) return 'female';
+  if (/\bmale\b|\bman\b|男/.test(low)) return 'male';
+  for (const [code, g] of Object.entries(ANDROID_CODES)) if (low.includes(code)) return g;
+  // «Google US English» 같은 구글 기본 목소리는 여자 목소리다(이름에 성별이 없다)
+  if (/^google (us english|日本語|普通话|國語)/.test(low)) return 'female';
+  const ws = words(name).flatMap((w) => [w, ...w.split('-')]);
+  if (ws.some((w) => FEMALE_NAMES.includes(w))) return 'female';
+  if (ws.some((w) => MALE_NAMES.includes(w))) return 'male';
+  return null;
+}
+
+/** 목소리 종류가 바라는 성별. 노인·학생·자동·직접 조절은 성별을 따지지 않는다. */
+export function wantedGender(p: Persona): Gender | null {
+  return p === 'male' ? 'male' : p === 'female' || p === 'lady' ? 'female' : null;
+}
+
+export interface VoiceChoice {
+  voice: SpeechSynthesisVoice;
+  /** 바라는 성별을 찾았나(바라는 성별이 없으면 null) */
+  genderMatched: boolean | null;
+}
+
+/**
+ * 목소리 고르기: ① 사람이 고른 목소리(그 언어가 맞을 때만) ② 가장 가까운 언어 갈래 안에서 바라는 성별 ③ 가장 가까운 목소리.
+ * 성별 때문에 언어 갈래를 넘지 않는다(대만 과정에 본토 남자 목소리를 쓰지 않는다 — 영어는 지역이 달라도 같은 갈래).
+ */
+export function chooseVoice(tags: readonly string[], list: readonly SpeechSynthesisVoice[], opts: { persona?: Persona; voiceURI?: string } = {}): VoiceChoice | null {
+  const ranked = rankVoices(tags, list);
+  if (!ranked.length) return null;
+  const want = wantedGender(opts.persona ?? 'auto');
+  if (opts.voiceURI) {
+    const mine = ranked.find((v) => v.voiceURI === opts.voiceURI);
+    if (mine) return { voice: mine, genderMatched: want ? guessGender(mine) === want : null };
   }
-  const base = norm(tags[0] ?? '').split('-')[0];
-  if (!base) return null;
-  const loose = list.filter((v) => norm(v.lang).split('-')[0] === base && !(base === 'zh' && /hk|yue/.test(norm(v.lang))));
-  return loose[0] ?? null;
+  if (!want) return { voice: ranked[0], genderMatched: null };
+  const top = ranked[0];
+  const sameGroup = (v: SpeechSynthesisVoice) => (base(top.lang) === 'zh' ? zhVariant(v.lang) === zhVariant(top.lang) : true);
+  const hit = ranked.find((v) => sameGroup(v) && guessGender(v) === want);
+  return hit ? { voice: hit, genderMatched: true } : { voice: top, genderMatched: false };
+}
+
+/**
+ * 목소리 종류 → 높낮이·빠르기 배수. 바라는 성별을 못 찾았으면 높낮이로 흉내만 낸다
+ * (남자 → 낮게, 여자·아가씨 → 높게). 노인·학생은 언제나 높낮이·빠르기로 흉내 낸 것이다.
+ */
+export function personaTune(p: Persona, genderMatched: boolean | null, custom: { pitch: number; rate: number } = { pitch: 1, rate: 1 }): { pitch: number; rate: number } {
+  const c = (v: number, [lo, hi]: readonly [number, number]) => Math.min(hi, Math.max(lo, Number.isFinite(v) ? v : 1));
+  switch (p) {
+    case 'male': return { pitch: genderMatched ? 1 : 0.75, rate: 1 };
+    case 'female': return { pitch: genderMatched ? 1 : 1.2, rate: 1 };
+    case 'lady': return { pitch: genderMatched ? 1.25 : 1.35, rate: 1.02 };
+    case 'elder': return { pitch: 0.7, rate: 0.85 };
+    case 'student': return { pitch: 1.4, rate: 1.08 };
+    case 'custom': return { pitch: c(custom.pitch, PITCH_RANGE), rate: c(custom.rate, RATE_RANGE) };
+    default: return { pitch: 1, rate: 1 };
+  }
+}
+
+export interface SpeakOpts {
+  /** 기본 빠르기(설정의 읽기 속도 · «천천히»는 0.6) */
+  rate?: number;
+  persona?: Persona;
+  custom?: { pitch: number; rate: number };
+  /** 사람이 고른 목소리 */
+  voiceURI?: string;
+  /** 같은 글을 몇 번(1–3) */
+  times?: number;
+}
+const asOpts = (o: number | SpeakOpts | undefined): SpeakOpts => (typeof o === 'number' ? { rate: o } : o ?? {});
+
+/** 지금 이 언어로 읽을 수 있나 — 'ok' 가 아니면 화면에 안내 */
+export function voiceStatus(tags: readonly string[], list: readonly SpeechSynthesisVoice[] | null = null): SpeakResult {
+  if (!hasTTS()) return 'no-tts';
+  const l = list ?? voices();
+  if (!l.length) return 'ok'; // 목록을 안 주는 브라우저(일부 iOS)도 lang 만으로 읽는다
+  return pickVoice(tags, l) ? 'ok' : 'no-voice';
+}
+
+/** 여러 줄을 차례로 읽는다. 맞는 목소리가 없으면 아무것도 읽지 않는다. */
+export function speakAll(texts: readonly string[], tags: readonly string[], o?: number | SpeakOpts): SpeakResult {
+  if (!hasTTS()) return 'no-tts';
+  const opts = asOpts(o);
+  try {
+    const synth = window.speechSynthesis;
+    const list = voices();
+    let voice: SpeechSynthesisVoice | null = null;
+    let matched: boolean | null = null;
+    if (list.length) {
+      const ch = chooseVoice(tags, list, { persona: opts.persona, voiceURI: opts.voiceURI });
+      if (!ch) { synth.cancel(); return 'no-voice'; } // 다른 언어 목소리로 읽지 않는다
+      voice = ch.voice;
+      matched = ch.genderMatched;
+    }
+    const tune = personaTune(opts.persona ?? 'auto', matched, opts.custom);
+    const rate = Math.min(1.6, Math.max(0.5, (opts.rate ?? 1) * tune.rate));
+    const times = Math.min(3, Math.max(1, Math.round(opts.times ?? 1)));
+    synth.cancel();
+    for (let k = 0; k < times; k++) {
+      for (const t of texts) {
+        const u = new SpeechSynthesisUtterance(t);
+        u.lang = voice?.lang ?? tags[0] ?? '';
+        if (voice) u.voice = voice;
+        u.rate = rate;
+        u.pitch = tune.pitch;
+        synth.speak(u);
+      }
+    }
+    return 'ok';
+  } catch {
+    return 'no-tts';
+  }
+}
+
+export function speak(text: string, tags: readonly string[], o?: number | SpeakOpts): SpeakResult {
+  return speakAll([text], tags, o);
+}
+
+export function stopSpeaking(): void {
+  try { if (hasTTS()) window.speechSynthesis.cancel(); } catch { /* 무시 */ }
 }
 
 /** 목소리 목록이 늦게 오는 브라우저(크롬)를 위해 한 번 기다린다. */
@@ -39,56 +236,23 @@ export function voicesReady(timeoutMs = 1500): Promise<void> {
   });
 }
 
-/** 지금 이 언어로 읽을 수 있나 — 'ok' 가 아니면 화면에 안내 */
-export function voiceStatus(tags: readonly string[]): SpeakResult {
-  if (!hasTTS()) return 'no-tts';
-  const list = voices();
-  if (!list.length) return 'ok'; // 목록을 안 주는 브라우저(일부 iOS)도 lang 만으로 읽는다
-  return pickVoice(tags, list) ? 'ok' : 'no-voice';
-}
-
-export function speak(text: string, tags: readonly string[], rate = 1): SpeakResult {
-  if (!hasTTS()) return 'no-tts';
+/** 목소리 목록이 바뀔 때(늦게 도착·언어 팩 설치) 알림 — 설정 화면이 다시 그린다 */
+export function onVoicesChanged(fn: () => void): () => void {
+  if (!hasTTS()) return () => undefined;
   try {
-    const synth = window.speechSynthesis;
-    synth.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    const v = pickVoice(tags);
-    u.lang = v?.lang ?? tags[0] ?? '';
-    if (v) u.voice = v;
-    u.rate = rate;
-    synth.speak(u);
-    return v || !voices().length ? 'ok' : 'no-voice';
-  } catch {
-    return 'no-tts';
-  }
-}
-
-/** 여러 줄을 차례로(대화 전체 듣기) */
-export function speakAll(texts: readonly string[], tags: readonly string[], rate = 1): SpeakResult {
-  if (!hasTTS()) return 'no-tts';
-  try {
-    const synth = window.speechSynthesis;
-    synth.cancel();
-    const v = pickVoice(tags);
-    for (const t of texts) {
-      const u = new SpeechSynthesisUtterance(t);
-      u.lang = v?.lang ?? tags[0] ?? '';
-      if (v) u.voice = v;
-      u.rate = rate;
-      synth.speak(u);
-    }
-    return v || !voices().length ? 'ok' : 'no-voice';
-  } catch {
-    return 'no-tts';
-  }
-}
-
-export function stopSpeaking(): void {
-  try { if (hasTTS()) window.speechSynthesis.cancel(); } catch { /* 무시 */ }
+    window.speechSynthesis.addEventListener('voiceschanged', fn);
+    return () => { try { window.speechSynthesis.removeEventListener('voiceschanged', fn); } catch { /* 무시 */ } };
+  } catch { return () => undefined; }
 }
 
 // ── 음성 인식(크롬·안드로이드·사파리 일부). 없으면 «스스로 확인».
+/** 음성 인식 언어 — 대만 zh-TW · 본토 zh-CN · 그 밖엔 과정의 첫 tts 태그 */
+export function recognitionLang(lang: string, tts: readonly string[]): string {
+  if (lang === 'zs') return 'zh-CN';
+  if (lang === 'zh') return 'zh-TW';
+  return tts[0] ?? lang;
+}
+
 interface RecResultEvent { results: ArrayLike<ArrayLike<{ transcript: string }>> }
 interface Recognizer {
   lang: string; interimResults: boolean; maxAlternatives: number; continuous: boolean;

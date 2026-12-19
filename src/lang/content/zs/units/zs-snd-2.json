@@ -1,0 +1,251 @@
+{
+  "id": "zs-snd-2",
+  "lang": "zs",
+  "stage": "zs-s1",
+  "title": "병음 성모 1 — 입술·혀끝·목 소리",
+  "goal": "b p m f · d t n l · g k h 를 소리 내고 구별한다",
+  "tags": [
+    "HSK-1"
+  ],
+  "lessons": [
+    {
+      "id": "zs-snd-2-0",
+      "title": "숨을 섞느냐 마느냐",
+      "items": [
+        {
+          "id": "zs-py-g-aspir",
+          "type": "grammar",
+          "title": "병음 b·d·g 는 «ㅃ·ㄸ·ㄲ», p·t·k 는 «ㅍ·ㅌ·ㅋ»",
+          "body": "병음 글자를 영어처럼 읽으면 틀리기 쉽다. 중국어에서 b/p, d/t, g/k 를 가르는 것은 목청 울림이 아니라 **숨(입김)** 이다.\n\n- **b d g** — 숨을 거의 섞지 않는다 → 한국어 **ㅃ ㄸ ㄲ** 에 가깝다(된소리만큼 힘주지는 않는다)\n- **p t k** — 숨을 세게 터뜨린다 → **ㅍ ㅌ ㅋ**\n\n입 앞에 휴지를 대고 pà(怕)를 말하면 휴지가 흔들리고, bà(爸)를 말하면 거의 안 흔들린다.\n\n성모만 따로 읽을 때는 본토 교실에서 **bo po mo fo · de te ne le · ge ke he** 처럼 모음을 붙여 외운다.",
+          "examples": [
+            {
+              "t": "爸爸怕狗。",
+              "r": "bàba pà gǒu.",
+              "ko": "아빠는 개를 무서워해요."
+            },
+            {
+              "t": "大哥喝可乐。",
+              "r": "dàgē hē kělè.",
+              "ko": "큰형이 콜라를 마셔요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "b 는 영어 b 아니에요?",
+              "a": "영어 b 처럼 목청을 울려도 알아듣기는 하지만, 중국 사람 귀에는 b 와 p 의 차이가 «숨»에 있다. 한국어 «빠»에서 힘을 조금 뺀 소리라고 생각하면 가장 가깝다."
+            },
+            {
+              "q": "f 는 한국어에 없는데 ㅍ 으로 내도 되나요?",
+              "a": "안 된다. f(发 fā)와 p(趴 pā)는 다른 소리다. 윗니를 아랫입술에 가볍게 대고 바람을 내보낸다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zs-snd-2-1",
+      "title": "b p m f",
+      "items": [
+        {
+          "id": "zs-py-b",
+          "type": "script",
+          "char": "b",
+          "answer": "ㅃ",
+          "ko": "ㅃ(숨을 거의 안 섞은 ㅂ)",
+          "mnemonic": "爸 bà 의 b — 입김 없이 «빠»",
+          "say": "玻",
+          "sayReading": "bō",
+          "set": "py-ini-1"
+        },
+        {
+          "id": "zs-py-p",
+          "type": "script",
+          "char": "p",
+          "answer": "ㅍ",
+          "ko": "ㅍ(숨을 세게)",
+          "mnemonic": "怕 pà 의 p — 휴지가 흔들릴 만큼 «파»",
+          "say": "坡",
+          "sayReading": "pō",
+          "set": "py-ini-1"
+        },
+        {
+          "id": "zs-py-m",
+          "type": "script",
+          "char": "m",
+          "answer": "ㅁ",
+          "ko": "ㅁ",
+          "mnemonic": "妈 mā 의 m — 입을 다물었다 떼며 «마»",
+          "say": "摸",
+          "sayReading": "mō",
+          "set": "py-ini-1"
+        },
+        {
+          "id": "zs-py-f",
+          "type": "script",
+          "char": "f",
+          "answer": "f(윗니+아랫입술)",
+          "ko": "f(윗니로 아랫입술을 살짝 물고 바람)",
+          "mnemonic": "饭 fàn(밥) 의 f — ㅍ 이 아니다",
+          "say": "佛",
+          "sayReading": "fó",
+          "set": "py-ini-1"
+        },
+        {
+          "id": "zs-py-l-pa",
+          "type": "listen",
+          "audio": "怕",
+          "q": "들린 소리는?",
+          "choices": [
+            "bà",
+            "pà",
+            "mà",
+            "fà"
+          ],
+          "answer": "pà",
+          "explain": "怕 pà(무서워하다) — 숨을 세게 내는 p."
+        }
+      ]
+    },
+    {
+      "id": "zs-snd-2-2",
+      "title": "d t n l",
+      "items": [
+        {
+          "id": "zs-py-d",
+          "type": "script",
+          "char": "d",
+          "answer": "ㄸ",
+          "ko": "ㄸ(숨 없는 ㄷ)",
+          "mnemonic": "大 dà 의 d — «따»",
+          "say": "得",
+          "sayReading": "dé",
+          "set": "py-ini-1"
+        },
+        {
+          "id": "zs-py-t",
+          "type": "script",
+          "char": "t",
+          "answer": "ㅌ",
+          "ko": "ㅌ(숨을 세게)",
+          "mnemonic": "他 tā 의 t — «타»",
+          "say": "特",
+          "sayReading": "tè",
+          "set": "py-ini-1"
+        },
+        {
+          "id": "zs-py-n",
+          "type": "script",
+          "char": "n",
+          "answer": "ㄴ",
+          "ko": "ㄴ",
+          "mnemonic": "你 nǐ 의 n",
+          "say": "那",
+          "sayReading": "nà",
+          "set": "py-ini-1"
+        },
+        {
+          "id": "zs-py-l",
+          "type": "script",
+          "char": "l",
+          "answer": "ㄹ",
+          "ko": "ㄹ(혀끝을 윗잇몸에 대는 L)",
+          "mnemonic": "来 lái 의 l",
+          "say": "乐",
+          "sayReading": "lè",
+          "set": "py-ini-1"
+        },
+        {
+          "id": "zs-py-l-ta",
+          "type": "listen",
+          "audio": "他",
+          "q": "들린 소리는?",
+          "choices": [
+            "tā",
+            "dā",
+            "nā",
+            "lā"
+          ],
+          "answer": "tā",
+          "explain": "他 tā — 숨을 세게 내는 t."
+        },
+        {
+          "id": "zs-py-l-lv",
+          "type": "listen",
+          "audio": "绿",
+          "q": "들린 소리는?",
+          "choices": [
+            "nǚ",
+            "lǜ"
+          ],
+          "answer": "lǜ",
+          "explain": "绿 lǜ(초록). 남방 출신 화자는 n 과 l 을 섞어 말하기도 하지만 보통화에서는 다른 소리다. 女 nǚ(여자)와 구별."
+        }
+      ]
+    },
+    {
+      "id": "zs-snd-2-3",
+      "title": "g k h",
+      "items": [
+        {
+          "id": "zs-py-g",
+          "type": "script",
+          "char": "g",
+          "answer": "ㄲ",
+          "ko": "ㄲ(숨 없는 ㄱ)",
+          "mnemonic": "哥 gē 의 g — «꺼»",
+          "say": "哥",
+          "sayReading": "gē",
+          "set": "py-ini-1"
+        },
+        {
+          "id": "zs-py-k",
+          "type": "script",
+          "char": "k",
+          "answer": "ㅋ",
+          "ko": "ㅋ(숨을 세게)",
+          "mnemonic": "可 kě 의 k",
+          "say": "科",
+          "sayReading": "kē",
+          "set": "py-ini-1"
+        },
+        {
+          "id": "zs-py-h",
+          "type": "script",
+          "char": "h",
+          "answer": "ㅎ(목 안쪽)",
+          "ko": "ㅎ(목 안쪽을 긁듯이)",
+          "mnemonic": "喝 hē 의 h — 한국어 ㅎ 보다 안쪽에서 거칠게",
+          "say": "喝",
+          "sayReading": "hē",
+          "set": "py-ini-1"
+        },
+        {
+          "id": "zs-py-l-ke",
+          "type": "listen",
+          "audio": "可",
+          "q": "들린 소리는?",
+          "choices": [
+            "gě",
+            "kě",
+            "hě"
+          ],
+          "answer": "kě",
+          "explain": "可 kě — 숨을 세게 내는 k."
+        },
+        {
+          "id": "zs-py-l-he",
+          "type": "listen",
+          "audio": "喝",
+          "q": "들린 소리는?",
+          "choices": [
+            "hē",
+            "kē",
+            "gē"
+          ],
+          "answer": "hē",
+          "explain": "喝 hē(마시다) — 목 안쪽에서 나는 h."
+        }
+      ]
+    }
+  ]
+}

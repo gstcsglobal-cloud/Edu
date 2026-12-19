@@ -1,0 +1,59 @@
+{
+  "lang": "zs",
+  "title": "중국어(간체·본토)",
+  "native": "普通话",
+  "tts": [
+    "zh-CN"
+  ],
+  "stages": [
+    {
+      "id": "zs-s1",
+      "title": "소리와 글자",
+      "goal": "성조·병음 성모·운모·성조 변화·경성·간체자",
+      "track": "main",
+      "units": ["zs-snd-1", "zs-snd-2", "zs-snd-3", "zs-snd-4", "zs-snd-5"]
+    },
+    {
+      "id": "zs-s2",
+      "title": "생존 표현",
+      "goal": "인사·감사·사과·물건 사기·되묻기(본토식)",
+      "track": "main",
+      "units": ["zs-surv-1", "zs-surv-2"]
+    },
+    {
+      "id": "zs-s3",
+      "title": "기초 문법",
+      "goal": "是·吗·의문사·숫자·양사",
+      "track": "main",
+      "units": ["zs-gram-1", "zs-gram-2"]
+    },
+    {
+      "id": "zs-s4",
+      "title": "일상 회화",
+      "goal": "식당·쇼핑·교통·숙소·약속·전화·병원·취미 이야기",
+      "track": "main",
+      "units": ["zs-daily-1", "zs-daily-2", "zs-daily-3", "zs-daily-4", "zs-daily-5", "zs-daily-6", "zs-daily-7"]
+    },
+    {
+      "id": "zs-s5",
+      "title": "업무 회화",
+      "goal": "자기소개·일정·점검 보고·견적·안전·전화·사과 — 본토 고객사 업무 중국어",
+      "track": "main",
+      "units": ["zs-biz-1", "zs-biz-2", "zs-biz-3", "zs-biz-4", "zs-biz-5", "zs-biz-6", "zs-biz-7"]
+    },
+    {
+      "id": "zs-s6",
+      "title": "시험 대비 (HSK)",
+      "goal": "HSK 2~4급 수준 낱말·문법·듣기·읽기 — HSK 문제 형식을 본뜬 연습",
+      "track": "exam",
+      "units": ["zs-hsk-1", "zs-hsk-2", "zs-hsk-3", "zs-hsk-4", "zs-hsk-5", "zs-hsk-6"]
+    },
+    {
+      "id": "zs-field",
+      "title": "현장 부록",
+      "goal": "본토 공장(팹)의 안전·설비 용어",
+      "track": "field",
+      "units": ["zs-field-1", "zs-field-2"]
+    }
+  ]
+}

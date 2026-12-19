@@ -1,0 +1,439 @@
+{
+  "id": "zs-biz-5",
+  "lang": "zs",
+  "stage": "zs-s5",
+  "title": "안전 브리핑·작업 허가",
+  "goal": "공장 안전 설명의 금지·의무를 알아듣고, 전원 차단·작업 시작 허가를 정중하게 요청한다",
+  "tags": [
+    "HSK-4"
+  ],
+  "lessons": [
+    {
+      "id": "zs-biz-5-1",
+      "title": "안전 교육 — 一定要 · 不可以 · 不用 · 禁止",
+      "items": [
+        {
+          "id": "zs-bz-gongan",
+          "type": "vocab",
+          "term": "安全生产",
+          "reading": "ānquán shēngchǎn",
+          "ko": "산업 안전(작업장 안전 관리)",
+          "note": "본토 공장 말. 안전 담당은 安全员(ānquányuán), 부서는 EHS·安全部. 대만에서는 工安이라고 한다"
+        },
+        {
+          "id": "zs-bz-fanghuju",
+          "type": "vocab",
+          "term": "防护用品",
+          "reading": "fánghù yòngpǐn",
+          "ko": "보호구"
+        },
+        {
+          "id": "zs-bz-ruchangzheng",
+          "type": "vocab",
+          "term": "出入证",
+          "reading": "chūrùzhèng",
+          "ko": "공장 출입증"
+        },
+        {
+          "id": "zs-bz-jiheidan",
+          "type": "vocab",
+          "term": "紧急集合点",
+          "reading": "jǐnjí jíhédiǎn",
+          "ko": "비상 집합 장소"
+        },
+        {
+          "id": "zs-bz-taosheng",
+          "type": "vocab",
+          "term": "逃生路线",
+          "reading": "táoshēng lùxiàn",
+          "ko": "대피 경로"
+        },
+        {
+          "id": "zs-bz-jinzhi",
+          "type": "vocab",
+          "term": "禁止",
+          "reading": "jìnzhǐ",
+          "ko": "금지하다"
+        },
+        {
+          "id": "zs-bz-peitong",
+          "type": "vocab",
+          "term": "陪同",
+          "reading": "péitóng",
+          "ko": "동행하다(안내하며 함께 다니다)"
+        },
+        {
+          "id": "zs-bz-wuchenyi",
+          "type": "vocab",
+          "term": "无尘服",
+          "reading": "wúchénfú",
+          "ko": "방진복"
+        },
+        {
+          "id": "zs-bz-g-yiding",
+          "type": "grammar",
+          "title": "의무·금지·불필요 — 一定要 · 不可以/禁止 · 不用",
+          "body": "- **의무**: **一定要** + 동사 — 进无尘室一定要穿无尘服。\n- **금지**: **不可以** + 동사(말) / **禁止** + 동사(표지·규칙) — 厂区内禁止拍照。\n- **불필요**: **不用** + 동사 — 办公室不用戴安全帽。\n\n표지판의 **请勿 + 동사**(~하지 마십시오)도 자주 본다: 请勿靠近(가까이 오지 마십시오).",
+          "examples": [
+            {
+              "t": "进无尘室一定要穿无尘服。",
+              "r": "jìn wúchénshì yídìng yào chuān wúchénfú.",
+              "ko": "클린룸에 들어갈 때는 반드시 방진복을 입어야 합니다."
+            },
+            {
+              "t": "厂区内禁止拍照，也不可以带纸进去。",
+              "r": "chǎngqū nèi jìnzhǐ pāizhào, yě bù kěyǐ dài zhǐ jìnqu.",
+              "ko": "공장 구역 안에서는 사진 촬영 금지이고, 종이를 가지고 들어가도 안 됩니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "不用 과 不可以 는 어떻게 달라요?",
+              "a": "**不用** = 할 필요 없다(해도 되고 안 해도 된다), **不可以** = 하면 안 된다. 办公室不用戴安全帽(사무실에서는 안전모를 안 써도 된다) / 无尘室不可以拍照(클린룸에서는 사진을 찍으면 안 된다). 안전 교육에서 둘을 바꿔 들으면 사고가 난다."
+            },
+            {
+              "q": "一定要 의 一 는 왜 yí 예요?",
+              "a": "一 뒤에 4성(定 dìng)이 오면 一 는 **2성 yí**로 바뀐다. 一下 yíxià, 一次 yí cì 도 같다. 1·2·3성 앞에서는 4성 yì: 一点 yìdiǎn."
+            }
+          ],
+          "tags": [
+            "HSK-4"
+          ]
+        },
+        {
+          "id": "zs-bz-f-yiding",
+          "type": "fill",
+          "text": "进无尘室___要穿无尘服。",
+          "answer": "一定",
+          "ko": "클린룸에 들어갈 때는 반드시 방진복을 입어야 합니다.",
+          "choices": [
+            "一定",
+            "不用",
+            "还没"
+          ],
+          "reading": "yídìng"
+        },
+        {
+          "id": "zs-bz-f-jinzhi",
+          "type": "fill",
+          "text": "厂区内___拍照。",
+          "answer": "禁止",
+          "ko": "공장 구역 안에서는 사진 촬영 금지입니다.",
+          "choices": [
+            "禁止",
+            "可以",
+            "需要"
+          ],
+          "reading": "jìnzhǐ"
+        },
+        {
+          "id": "zs-bz-b-jihe",
+          "type": "build",
+          "ko": "경보가 울리면 비상 집합 장소로 가야 합니다.",
+          "tiles": [
+            "警报响的时候",
+            "要到",
+            "紧急集合点",
+            "集合"
+          ],
+          "extra": [
+            "不用"
+          ],
+          "sep": "",
+          "answer": "警报响的时候要到紧急集合点集合",
+          "reading": "jǐngbào xiǎng de shíhou yào dào jǐnjí jíhédiǎn jíhé"
+        },
+        {
+          "id": "zs-bz-l-peitong",
+          "type": "listen",
+          "audio": "访客在厂区内一定要有人陪同。",
+          "q": "규칙은?",
+          "choices": [
+            "방문객은 공장 안에서 반드시 동행자가 있어야 한다",
+            "방문객은 혼자 다녀도 된다",
+            "방문객은 공장 안에 들어갈 수 없다"
+          ],
+          "answer": "방문객은 공장 안에서 반드시 동행자가 있어야 한다"
+        },
+        {
+          "id": "zs-bz-r-qingwu",
+          "type": "read",
+          "prompt": "动火作业区，请勿靠近。",
+          "reading": "dònghuǒ zuòyè qū, qǐng wù kàojìn.",
+          "q": "표지판의 뜻은?",
+          "choices": [
+            "화기 작업 구역이니 가까이 오지 마십시오",
+            "화기 작업 구역이니 들어오십시오",
+            "흡연 구역입니다"
+          ],
+          "answer": "화기 작업 구역이니 가까이 오지 마십시오"
+        },
+        {
+          "id": "zs-bz-d-gongan",
+          "type": "dialogue",
+          "title": "안전 교육",
+          "scene": "공장 안전 담당(安全员) 장 선생이 공장 출입 규칙을 설명한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "장 선생",
+              "t": "出入证一定要挂在看得到的地方。",
+              "r": "chūrùzhèng yídìng yào guà zài kàn de dào de dìfang.",
+              "ko": "출입증은 반드시 보이는 곳에 다세요."
+            },
+            {
+              "who": "장 선생",
+              "t": "无尘室里面不可以拍照。",
+              "r": "wúchénshì lǐmiàn bù kěyǐ pāizhào.",
+              "ko": "클린룸 안에서는 사진을 찍으면 안 됩니다."
+            },
+            {
+              "who": "나",
+              "t": "如果维修记录需要机台的照片，要怎么办？",
+              "r": "rúguǒ wéixiū jìlù xūyào jītái de zhàopiàn, yào zěnme bàn?",
+              "ko": "정비 기록에 장비 사진이 필요하면 어떻게 해야 하나요?"
+            },
+            {
+              "who": "장 선생",
+              "t": "要先申请，而且一定要有人陪同。",
+              "r": "yào xiān shēnqǐng, érqiě yídìng yào yǒu rén péitóng.",
+              "ko": "먼저 신청해야 하고, 반드시 동행자가 있어야 해요."
+            },
+            {
+              "who": "나",
+              "t": "了解。警报响的时候要去哪里集合？",
+              "r": "liǎojiě. jǐngbào xiǎng de shíhou yào qù nǎlǐ jíhé?",
+              "ko": "알겠습니다. 경보가 울리면 어디로 모여야 하나요?"
+            },
+            {
+              "who": "장 선생",
+              "t": "北边的停车场。逃生路线在这张图上。",
+              "r": "běibiān de tíngchēchǎng. táoshēng lùxiàn zài zhè zhāng tú shàng.",
+              "ko": "북쪽 주차장이요. 대피 경로는 이 그림에 있어요."
+            }
+          ]
+        },
+        {
+          "id": "zs-bz-s-yiding",
+          "type": "speak",
+          "text": "进无尘室一定要穿无尘服。",
+          "reading": "jìn wúchénshì yídìng yào chuān wúchénfú.",
+          "ko": "클린룸에 들어갈 때는 반드시 방진복을 입어야 합니다."
+        }
+      ]
+    },
+    {
+      "id": "zs-biz-5-2",
+      "title": "작업 허가 요청 — 把…关掉 · 可以…吗 · 需要…吗",
+      "items": [
+        {
+          "id": "zs-bz-xuke",
+          "type": "vocab",
+          "term": "工作许可",
+          "reading": "gōngzuò xǔkě",
+          "ko": "작업 허가"
+        },
+        {
+          "id": "zs-bz-shenqing",
+          "type": "vocab",
+          "term": "申请",
+          "reading": "shēnqǐng",
+          "ko": "신청하다"
+        },
+        {
+          "id": "zs-bz-duandian",
+          "type": "vocab",
+          "term": "断电",
+          "reading": "duàndiàn",
+          "ko": "전원을 차단하다"
+        },
+        {
+          "id": "zs-bz-shangsuo",
+          "type": "vocab",
+          "term": "上锁挂牌",
+          "reading": "shàngsuǒ guàpái",
+          "ko": "잠금·꼬리표 조치(LOTO)"
+        },
+        {
+          "id": "zs-bz-donghuo",
+          "type": "vocab",
+          "term": "动火",
+          "reading": "dònghuǒ",
+          "ko": "화기 작업(용접·절단 등)"
+        },
+        {
+          "id": "zs-bz-qianming",
+          "type": "vocab",
+          "term": "签名",
+          "reading": "qiānmíng",
+          "ko": "서명(하다)"
+        },
+        {
+          "id": "zs-bz-hezhun",
+          "type": "vocab",
+          "term": "批准",
+          "reading": "pīzhǔn",
+          "ko": "승인하다"
+        },
+        {
+          "id": "zs-bz-dianyuan",
+          "type": "vocab",
+          "term": "电源",
+          "reading": "diànyuán",
+          "ko": "전원"
+        },
+        {
+          "id": "zs-bz-g-keyi",
+          "type": "grammar",
+          "title": "허가 구하기 — 可以…吗 · 方便…吗 · 把…关掉",
+          "body": "- 기본: **可以**先把电源关掉**吗**？ 먼저 전원을 꺼도 될까요?\n- 더 부드럽게: 现在**方便**停机**吗**？ 지금 장비를 세워도 괜찮으세요?\n- 절차 묻기: 这张许可**需要**谁签名？ 이 허가서는 누구 서명이 필요해요?\n\n把 문장이 다시 나온다: 把 + 电源 + 关**掉**(꺼 버리다), 把 + 阀门 + 关**好**(잘 잠그다).",
+          "examples": [
+            {
+              "t": "可以先把机台的电源关掉吗？",
+              "r": "kěyǐ xiān bǎ jītái de diànyuán guāndiào ma?",
+              "ko": "먼저 장비 전원을 꺼도 될까요?"
+            },
+            {
+              "t": "我想申请明天的工作许可。",
+              "r": "wǒ xiǎng shēnqǐng míngtiān de gōngzuò xǔkě.",
+              "ko": "내일 작업 허가를 신청하고 싶습니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "可以吗 와 方便吗 는 어떻게 골라요?",
+              "a": "**可以吗**는 규칙상 되는지, **方便吗**는 상대 사정이 괜찮은지를 묻는다. 장비를 세우는 일처럼 상대 생산에 영향을 주는 부탁은 方便吗가 더 배려 있게 들린다."
+            },
+            {
+              "q": "上锁挂牌 는 꼭 해야 해요?",
+              "a": "본토 공장에서도 정비 전 **断电 + 上锁挂牌**(LOTO)는 기본 절차다. 자기 자물쇠를 자기가 걸고, 작업이 끝나면 자기가 푼다. 남의 자물쇠를 대신 풀어 달라고 하지 않는다. 세부 절차는 사이트 규정과 제조사 매뉴얼이 우선이다."
+            }
+          ],
+          "tags": [
+            "HSK-4"
+          ]
+        },
+        {
+          "id": "zs-bz-f-ba2",
+          "type": "fill",
+          "text": "可以先___机台的电源关掉吗？",
+          "answer": "把",
+          "ko": "먼저 장비 전원을 꺼도 될까요?",
+          "choices": [
+            "把",
+            "被",
+            "对"
+          ],
+          "reading": "bǎ"
+        },
+        {
+          "id": "zs-bz-f-qianming",
+          "type": "fill",
+          "text": "这张工作许可需要谁___？",
+          "answer": "签名",
+          "ko": "이 작업 허가서는 누구 서명이 필요해요?",
+          "choices": [
+            "签名",
+            "上锁",
+            "断电"
+          ],
+          "reading": "qiānmíng"
+        },
+        {
+          "id": "zs-bz-b-shenqing",
+          "type": "build",
+          "ko": "내일 작업 허가를 신청하고 싶습니다.",
+          "tiles": [
+            "我想",
+            "申请",
+            "明天的",
+            "工作许可"
+          ],
+          "extra": [
+            "把"
+          ],
+          "sep": "",
+          "answer": "我想申请明天的工作许可",
+          "reading": "wǒ xiǎng shēnqǐng míngtiān de gōngzuò xǔkě"
+        },
+        {
+          "id": "zs-bz-l-hezhun",
+          "type": "listen",
+          "audio": "许可还没批准，请先不要开始作业。",
+          "q": "들은 내용은?",
+          "choices": [
+            "허가가 아직 승인되지 않아 작업을 시작하면 안 된다",
+            "허가가 승인되어 작업을 시작해도 된다",
+            "허가 신청을 아직 안 했다"
+          ],
+          "answer": "허가가 아직 승인되지 않아 작업을 시작하면 안 된다"
+        },
+        {
+          "id": "zs-bz-r-shangsuo",
+          "type": "read",
+          "prompt": "断电以后，请在开关上上锁挂牌。",
+          "reading": "duàndiàn yǐhòu, qǐng zài kāiguān shàng shàngsuǒ guàpái.",
+          "q": "뜻은?",
+          "choices": [
+            "전원을 차단한 뒤 스위치에 잠금·꼬리표를 달아라",
+            "전원을 차단하기 전에 스위치를 확인하라",
+            "스위치의 잠금을 풀어라"
+          ],
+          "answer": "전원을 차단한 뒤 스위치에 잠금·꼬리표를 달아라"
+        },
+        {
+          "id": "zs-bz-d-xuke",
+          "type": "dialogue",
+          "title": "작업 허가 받기",
+          "scene": "정비 시작 전에 린 매니저에게 장비 정지와 전원 차단을 요청한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "나",
+              "t": "林经理，开始作业以前，想跟您确认几件事。",
+              "r": "Lín jīnglǐ, kāishǐ zuòyè yǐqián, xiǎng gēn nín quèrèn jǐ jiàn shì.",
+              "ko": "린 매니저님, 작업 시작 전에 몇 가지 확인드리고 싶습니다."
+            },
+            {
+              "who": "린 매니저",
+              "t": "好，请说。",
+              "r": "hǎo, qǐng shuō.",
+              "ko": "네, 말씀하세요."
+            },
+            {
+              "who": "나",
+              "t": "下午一点方便停机吗？我想先把三号机的电源关掉，然后上锁挂牌。",
+              "r": "xiàwǔ yì diǎn fāngbiàn tíngjī ma? wǒ xiǎng xiān bǎ sān hào jī de diànyuán guāndiào, ránhòu shàngsuǒ guàpái.",
+              "ko": "오후 1시에 장비를 세워도 괜찮으세요? 먼저 3호기 전원을 끄고 잠금·꼬리표 조치를 하려고 합니다."
+            },
+            {
+              "who": "린 매니저",
+              "t": "一点可以。工作许可批准了吗？",
+              "r": "yì diǎn kěyǐ. gōngzuò xǔkě pīzhǔn le ma?",
+              "ko": "1시는 괜찮아요. 작업 허가는 승인됐어요?"
+            },
+            {
+              "who": "나",
+              "t": "今天早上批准了。断电的时候，可以请您在旁边确认吗？",
+              "r": "jīntiān zǎoshang pīzhǔn le. duàndiàn de shíhou, kěyǐ qǐng nín zài pángbiān quèrèn ma?",
+              "ko": "오늘 아침 승인됐습니다. 전원 차단할 때 옆에서 확인해 주실 수 있을까요?"
+            },
+            {
+              "who": "린 매니저",
+              "t": "没问题，一点见。",
+              "r": "méi wèntí, yì diǎn jiàn.",
+              "ko": "그럼요, 1시에 봐요."
+            }
+          ]
+        },
+        {
+          "id": "zs-bz-s-guandiao",
+          "type": "speak",
+          "text": "可以先把机台的电源关掉吗？",
+          "reading": "kěyǐ xiān bǎ jītái de diànyuán guāndiào ma?",
+          "ko": "먼저 장비 전원을 꺼도 될까요?"
+        }
+      ]
+    }
+  ]
+}

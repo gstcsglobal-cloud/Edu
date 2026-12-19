@@ -182,3 +182,27 @@ export function hanCount(text: string): number {
 }
 
 export const TONE_NAME = ['', '1성(높고 평평)', '2성(올라감)', '3성(낮게 꺾임)', '4성(떨어짐)', '경성(가볍게)'];
+
+/**
+ * 본토 병음의 얼화(儿化) — «huìr»·«diǎnr»·«zhèr» 처럼 음절 끝에 r 이 붙고 글자 儿 하나가 따로 소리 나지 않는다.
+ * 낱말마다 읽어 보고, 못 읽으면 끝의 r 을 떼고 다시 읽는다. erhua = 그렇게 뗀 r 의 수(= 소리 없는 儿 의 수).
+ */
+export function parsePinyinErhua(text: string): { syllables: Syllable[]; erhua: number } | null {
+  const words = text.normalize('NFC').split(SPLIT).filter(Boolean);
+  if (!words.length) return null;
+  const out: Syllable[] = [];
+  let erhua = 0;
+  for (const w of words) {
+    let s = parsePinyin(w);
+    if (!s && /r$/i.test(w) && w.length > 1) {
+      s = parsePinyin(w.slice(0, -1));
+      if (s) erhua++;
+    }
+    if (!s) return null;
+    out.push(...s);
+  }
+  return { syllables: out, erhua };
+}
+
+/** 주음부호 글자(ㄅ–ㄩ · 확장 ㆠ–ㆿ · 성조 ˊˇˋ˙ 는 따로 보지 않는다) */
+export const BOPOMOFO = /[\u3100-\u312f\u31a0-\u31bf]/;

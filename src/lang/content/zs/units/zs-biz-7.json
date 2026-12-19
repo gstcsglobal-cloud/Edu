@@ -1,0 +1,437 @@
+{
+  "id": "zs-biz-7",
+  "lang": "zs",
+  "stage": "zs-s5",
+  "title": "문제 상황 — 사과와 설명",
+  "goal": "불편을 끼친 일은 정중히 사과하되, 원인·책임·비용은 확인 전에 단정하지 않고 다음 연락을 약속한다",
+  "tags": [
+    "HSK-4"
+  ],
+  "lessons": [
+    {
+      "id": "zs-biz-7-1",
+      "title": "사과하기 — 抱歉 · 造成您的不便 · 让您久等了",
+      "items": [
+        {
+          "id": "zs-bz-baoqian",
+          "type": "vocab",
+          "term": "抱歉",
+          "reading": "bàoqiàn",
+          "ko": "죄송하다(업무 사과)"
+        },
+        {
+          "id": "zs-bz-feichang",
+          "type": "vocab",
+          "term": "非常抱歉",
+          "reading": "fēicháng bàoqiàn",
+          "ko": "대단히 죄송합니다",
+          "phrase": true
+        },
+        {
+          "id": "zs-bz-buibian",
+          "type": "vocab",
+          "term": "造成您的不便",
+          "reading": "zàochéng nín de búbiàn",
+          "ko": "불편을 끼쳐 드려",
+          "phrase": true
+        },
+        {
+          "id": "zs-bz-jiudeng",
+          "type": "vocab",
+          "term": "让您久等了",
+          "reading": "ràng nín jiǔ děng le",
+          "ko": "오래 기다리시게 했습니다",
+          "phrase": true
+        },
+        {
+          "id": "zs-bz-yanwu",
+          "type": "vocab",
+          "term": "延误",
+          "reading": "yánwù",
+          "ko": "(일정이) 지연되다"
+        },
+        {
+          "id": "zs-bz-chuli",
+          "type": "vocab",
+          "term": "处理",
+          "reading": "chǔlǐ",
+          "ko": "처리하다"
+        },
+        {
+          "id": "zs-bz-jinkuai",
+          "type": "vocab",
+          "term": "尽快",
+          "reading": "jǐnkuài",
+          "ko": "되도록 빨리"
+        },
+        {
+          "id": "zs-bz-diaocha",
+          "type": "vocab",
+          "term": "调查",
+          "reading": "diàochá",
+          "ko": "조사하다"
+        },
+        {
+          "id": "zs-bz-g-baoqian",
+          "type": "grammar",
+          "title": "사과의 단계 — 不好意思 → 抱歉 → 非常抱歉",
+          "body": "- **不好意思**: 가벼운 실례·작은 부탁(길 막음, 되묻기).\n- **抱歉 / 很抱歉**: 업무상 사과의 기본.\n- **非常抱歉 / 真的很抱歉**: 고객에게 불편을 끼친 일.\n\n무엇에 대한 사과인지 붙인다: **造成您的不便**，非常抱歉 · **让您久等了**，真的很抱歉.\n\n**사과 ≠ 책임 인정.** 상대가 겪은 불편에는 바로 사과하고, 원인은 **正在调查**(조사 중)라고 말한다.",
+          "examples": [
+            {
+              "t": "造成您的不便，非常抱歉。",
+              "r": "zàochéng nín de búbiàn, fēicháng bàoqiàn.",
+              "ko": "불편을 끼쳐 드려 대단히 죄송합니다."
+            },
+            {
+              "t": "让您久等了，真的很抱歉。",
+              "r": "ràng nín jiǔ děng le, zhēn de hěn bàoqiàn.",
+              "ko": "오래 기다리시게 해서 정말 죄송합니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "对不起 는 업무에서 안 써요?",
+              "a": "써도 된다. 다만 **对不起**는 «내가 잘못했다»는 개인적인 사과 느낌이 강하다. 고객에게 회사로서 사과할 때는 **抱歉·非常抱歉**가 더 격식 있고, 메일·공지에서는 거의 이쪽만 쓴다."
+            },
+            {
+              "q": "抱歉 이라고 하면 우리 책임을 인정한 거예요?",
+              "a": "아니다. **造成您的不便，非常抱歉**은 «불편을 겪게 한 것»에 대한 사과다. «是我们的错»(저희 잘못입니다)는 책임 인정이라, 원인이 확인되기 전에는 하지 않는다."
+            }
+          ],
+          "tags": [
+            "HSK-4"
+          ]
+        },
+        {
+          "id": "zs-bz-f-jiudeng",
+          "type": "fill",
+          "text": "让您久___了，真的很抱歉。",
+          "answer": "等",
+          "ko": "오래 기다리시게 해서 정말 죄송합니다.",
+          "choices": [
+            "等",
+            "做",
+            "看"
+          ],
+          "reading": "děng"
+        },
+        {
+          "id": "zs-bz-f-bubian",
+          "type": "fill",
+          "text": "造成您的___，非常抱歉。",
+          "answer": "不便",
+          "ko": "불편을 끼쳐 드려 대단히 죄송합니다.",
+          "choices": [
+            "不便",
+            "方便",
+            "帮忙"
+          ],
+          "reading": "búbiàn"
+        },
+        {
+          "id": "zs-bz-b-jinkuai",
+          "type": "build",
+          "ko": "최대한 빨리 처리하겠습니다.",
+          "tiles": [
+            "我们",
+            "会",
+            "尽快",
+            "处理"
+          ],
+          "extra": [
+            "已经"
+          ],
+          "sep": "",
+          "answer": "我们会尽快处理",
+          "reading": "wǒmen huì jǐnkuài chǔlǐ"
+        },
+        {
+          "id": "zs-bz-l-banji",
+          "type": "listen",
+          "audio": "因为航班延误，我会晚一个小时到，非常抱歉。",
+          "q": "들은 내용은?",
+          "choices": [
+            "항공편 지연으로 한 시간 늦게 도착한다",
+            "항공편이 취소되어 내일 온다",
+            "한 시간 일찍 도착한다"
+          ],
+          "answer": "항공편 지연으로 한 시간 늦게 도착한다"
+        },
+        {
+          "id": "zs-bz-r-diaocha",
+          "type": "read",
+          "prompt": "目前我们正在调查原因。",
+          "reading": "mùqián wǒmen zhèngzài diàochá yuányīn.",
+          "q": "뜻은?",
+          "choices": [
+            "지금 원인을 조사하고 있다",
+            "원인을 이미 알아냈다",
+            "조사를 끝냈다"
+          ],
+          "answer": "지금 원인을 조사하고 있다"
+        },
+        {
+          "id": "zs-bz-d-chidao",
+          "type": "dialogue",
+          "title": "늦은 도착 사과",
+          "scene": "항공편 지연으로 약속보다 늦게 도착했다. 린 매니저에게 사과한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "나",
+              "t": "林经理，让您久等了，真的很抱歉。航班延误了一个小时。",
+              "r": "Lín jīnglǐ, ràng nín jiǔ děng le, zhēn de hěn bàoqiàn. hángbān yánwù le yí ge xiǎoshí.",
+              "ko": "린 매니저님, 오래 기다리시게 해서 정말 죄송합니다. 비행기가 한 시간 지연됐습니다."
+            },
+            {
+              "who": "린 매니저",
+              "t": "没关系，辛苦了。",
+              "r": "méi guānxi, xīnkǔ le.",
+              "ko": "괜찮아요, 고생하셨어요."
+            },
+            {
+              "who": "나",
+              "t": "造成您的不便，不好意思。今天我会尽快把保养做完。",
+              "r": "zàochéng nín de búbiàn, bù hǎoyìsi. jīntiān wǒ huì jǐnkuài bǎ bǎoyǎng zuòwán.",
+              "ko": "불편을 드려 죄송합니다. 오늘 최대한 빨리 정비를 끝내겠습니다."
+            },
+            {
+              "who": "린 매니저",
+              "t": "不用急，安全第一。我带您过去。",
+              "r": "bú yòng jí, ānquán dì yī. wǒ dài nín guòqu.",
+              "ko": "서두르지 마세요, 안전이 먼저예요. 모시고 갈게요."
+            },
+            {
+              "who": "나",
+              "t": "谢谢您。",
+              "r": "xièxie nín.",
+              "ko": "감사합니다."
+            }
+          ]
+        },
+        {
+          "id": "zs-bz-s-bubian",
+          "type": "speak",
+          "text": "造成您的不便，非常抱歉。",
+          "reading": "zàochéng nín de búbiàn, fēicháng bàoqiàn.",
+          "ko": "불편을 끼쳐 드려 대단히 죄송합니다."
+        }
+      ]
+    },
+    {
+      "id": "zs-biz-7-2",
+      "title": "설명하되 넘지 않기 — 目前 · 是不是 · 一…就…",
+      "items": [
+        {
+          "id": "zs-bz-muqian",
+          "type": "vocab",
+          "term": "目前",
+          "reading": "mùqián",
+          "ko": "현재·지금으로서는"
+        },
+        {
+          "id": "zs-bz-buneng",
+          "type": "vocab",
+          "term": "还不能确定",
+          "reading": "hái bù néng quèdìng",
+          "ko": "아직 확정할 수 없다",
+          "phrase": true
+        },
+        {
+          "id": "zs-bz-baogu",
+          "type": "vocab",
+          "term": "保修",
+          "reading": "bǎoxiū",
+          "ko": "보증(워런티)",
+          "note": "보증 기간은 保修期(bǎoxiūqī). 대만에서는 保固(bǎogù)라고 한다"
+        },
+        {
+          "id": "zs-bz-fanwei",
+          "type": "vocab",
+          "term": "范围",
+          "reading": "fànwéi",
+          "ko": "범위"
+        },
+        {
+          "id": "zs-bz-feiyong",
+          "type": "vocab",
+          "term": "费用",
+          "reading": "fèiyòng",
+          "ko": "비용"
+        },
+        {
+          "id": "zs-bz-huibao",
+          "type": "vocab",
+          "term": "反馈",
+          "reading": "fǎnkuì",
+          "ko": "(결과를) 알려 드리다·피드백하다"
+        },
+        {
+          "id": "zs-bz-zeren",
+          "type": "vocab",
+          "term": "责任",
+          "reading": "zérèn",
+          "ko": "책임"
+        },
+        {
+          "id": "zs-bz-panduan",
+          "type": "vocab",
+          "term": "判断",
+          "reading": "pànduàn",
+          "ko": "판단(하다)"
+        },
+        {
+          "id": "zs-bz-g-yijiu",
+          "type": "grammar",
+          "title": "아는 것과 모르는 것 — 目前还不能确定 · 是不是 · 一…就…",
+          "body": "현장 엔지니어 혼자 정할 수 없는 것(원인 확정·보증·비용)은 **«아직 모른다 + 누가 확인 + 언제 연락»**으로 말한다.\n\n- **目前还不能确定是不是**零件的问题。 현재로서는 부품 문제인지 아직 확정할 수 없습니다.\n- 是不是在保修范围内，我需要**跟总公司确认**。 보증 범위인지 본사와 확인해야 합니다.\n- 原因**一**确定，我**就**马上跟您反馈。 원인이 확정되는 대로 바로 알려 드리겠습니다.\n\n**一 A 就 B** = A 하자마자 B.",
+          "examples": [
+            {
+              "t": "目前还不能确定是不是零件的问题。",
+              "r": "mùqián hái bù néng quèdìng shì bú shì língjiàn de wèntí.",
+              "ko": "현재로서는 부품 문제인지 아직 확정할 수 없습니다."
+            },
+            {
+              "t": "原因一确定，我就马上跟您反馈。",
+              "r": "yuányīn yí quèdìng, wǒ jiù mǎshàng gēn nín fǎnkuì.",
+              "ko": "원인이 확정되는 대로 바로 알려 드리겠습니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "«저희 잘못입니다»라고 먼저 말하면 더 성의 있어 보이지 않아요?",
+              "a": "성의는 보이지만, 확인 전에 현장에서 책임을 인정하면 보증·비용·계약을 **개인이 약속한 셈**이 된다. 성의는 **빠른 사과 + 지금까지의 사실 + 다음 연락 시각**으로 보여 주자: 造成您的不便，非常抱歉。是不是在保修范围内，我今天跟总公司确认，明天上午回复您。"
+            },
+            {
+              "q": "是不是 질문은 어떻게 만들어요?",
+              "a": "**是不是 + 내용** = «~인지 아닌지». 문장 안에 넣으면 «~인지»가 된다: 是不是零件的问题, 我还不确定(부품 문제인지 아직 확실하지 않아요). 是不是의 不는 4성 是 앞이라 **bú**."
+            }
+          ],
+          "tags": [
+            "HSK-4"
+          ]
+        },
+        {
+          "id": "zs-bz-f-jiu2",
+          "type": "fill",
+          "text": "原因一确定，我___马上跟您反馈。",
+          "answer": "就",
+          "ko": "원인이 확정되는 대로 바로 알려 드리겠습니다.",
+          "choices": [
+            "就",
+            "才",
+            "再"
+          ],
+          "reading": "jiù"
+        },
+        {
+          "id": "zs-bz-f-wenti",
+          "type": "fill",
+          "text": "目前还不能确定是不是零件的___。",
+          "answer": "问题",
+          "ko": "현재로서는 부품 문제인지 아직 확정할 수 없습니다.",
+          "choices": [
+            "问题",
+            "保修",
+            "费用"
+          ],
+          "reading": "wèntí"
+        },
+        {
+          "id": "zs-bz-b-zonggongsi",
+          "type": "build",
+          "ko": "본사와 확인해야 합니다.",
+          "tiles": [
+            "我",
+            "需要",
+            "跟总公司",
+            "确认"
+          ],
+          "extra": [
+            "被"
+          ],
+          "sep": "",
+          "answer": "我需要跟总公司确认",
+          "reading": "wǒ xūyào gēn zǒnggōngsī quèrèn"
+        },
+        {
+          "id": "zs-bz-l-feiyong",
+          "type": "listen",
+          "audio": "费用的部分，我确认以后再回复您。",
+          "q": "비용에 대한 답은?",
+          "choices": [
+            "확인한 뒤 다시 답하겠다",
+            "비용은 무료라고 했다",
+            "비용은 고객이 낸다고 했다"
+          ],
+          "answer": "확인한 뒤 다시 답하겠다"
+        },
+        {
+          "id": "zs-bz-r-baogu",
+          "type": "read",
+          "prompt": "这次的更换在保修范围内。",
+          "reading": "zhè cì de gēnghuàn zài bǎoxiū fànwéi nèi.",
+          "q": "뜻은?",
+          "choices": [
+            "이번 교체는 보증 범위 안이다",
+            "이번 교체는 보증 범위 밖이다",
+            "보증 범위를 아직 모른다"
+          ],
+          "answer": "이번 교체는 보증 범위 안이다"
+        },
+        {
+          "id": "zs-bz-d-shuoming",
+          "type": "dialogue",
+          "title": "책임을 묻는 고객",
+          "scene": "교체한 지 한 달 된 부품이 또 고장 났다. 린 매니저가 비용을 묻는다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "린 매니저",
+              "t": "这个阀门上个月才换过，是不是你们零件的问题？",
+              "r": "zhège fámén shàng ge yuè cái huànguo, shì bú shì nǐmen língjiàn de wèntí?",
+              "ko": "이 밸브 지난달에 바꿨잖아요. 그쪽 부품 문제 아니에요?"
+            },
+            {
+              "who": "나",
+              "t": "造成您的不便，非常抱歉。目前还不能确定是不是零件的问题。",
+              "r": "zàochéng nín de búbiàn, fēicháng bàoqiàn. mùqián hái bù néng quèdìng shì bú shì língjiàn de wèntí.",
+              "ko": "불편을 끼쳐 드려 대단히 죄송합니다. 현재로서는 부품 문제인지 아직 확정할 수 없습니다."
+            },
+            {
+              "who": "린 매니저",
+              "t": "那费用谁负责？",
+              "r": "nà fèiyòng shéi fùzé?",
+              "ko": "그럼 비용은 누가 부담해요?"
+            },
+            {
+              "who": "나",
+              "t": "是不是在保修范围内，我需要跟总公司确认。拆下来的零件会送回总公司检查。",
+              "r": "shì bú shì zài bǎoxiū fànwéi nèi, wǒ xūyào gēn zǒnggōngsī quèrèn. chāi xiàlai de língjiàn huì sòng huí zǒnggōngsī jiǎnchá.",
+              "ko": "보증 범위인지는 본사와 확인해야 합니다. 떼어 낸 부품은 본사로 보내 검사하겠습니다."
+            },
+            {
+              "who": "린 매니저",
+              "t": "什么时候会知道？",
+              "r": "shénme shíhou huì zhīdao?",
+              "ko": "언제 알 수 있어요?"
+            },
+            {
+              "who": "나",
+              "t": "明天上午以前，我先跟您反馈一次。原因一确定，就马上发报告给您。",
+              "r": "míngtiān shàngwǔ yǐqián, wǒ xiān gēn nín fǎnkuì yí cì. yuányīn yí quèdìng, jiù mǎshàng fā bàogào gěi nín.",
+              "ko": "내일 오전 전에 우선 한 번 알려 드리겠습니다. 원인이 확정되는 대로 바로 보고서를 보내 드리겠습니다."
+            }
+          ]
+        },
+        {
+          "id": "zs-bz-s-queding",
+          "type": "speak",
+          "text": "目前还不能确定是不是零件的问题。",
+          "reading": "mùqián hái bù néng quèdìng shì bú shì língjiàn de wèntí.",
+          "ko": "현재로서는 부품 문제인지 아직 확정할 수 없습니다."
+        }
+      ]
+    }
+  ]
+}

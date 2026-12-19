@@ -1,9 +1,10 @@
 // 콘텐츠 검사 — 모든 JSON 이 스키마·읽기 규칙을 지키는지. 새 집필분도 이 검사를 통과해야 배포된다.
 import { describe, expect, it } from 'vitest';
 import { library, unitsOf } from './content';
-import { LANGS, isQuiz, type Example, type Item, type LangCode } from './schema';
-import { hanCount, hasToneMarks, parsePinyin, toZhuyin } from './engine/pinyin';
+import { EXAM_TAGS, LANGS, isChinese, isQuiz, type Example, type Item, type LangCode } from './schema';
+import { BOPOMOFO, toZhuyin } from './engine/pinyin';
 import { checkBuild, matchesAny } from './engine/check';
+import { chineseTextProblems } from './contentRules';
 
 const lib = library();
 /** 한국어(완성형·자모) — 숫자 뜻(1, 40)도 뜻으로 친다 */
@@ -11,24 +12,14 @@ const HANGUL = /[가-힣ㄱ-ㆎ0-9]/;
 const HAN = /\p{Script=Han}/u;
 /** 일본어 읽기: 가나·장음·문장부호·띄어쓰기만(한자 X) */
 const KANA_ONLY = /^[぀-ゟ゠-ヿ　-〿！-｠\s!?.,、。ー・]+$/u;
-/** 대만 글에 나오면 안 되는 간체자(번체와 모양이 다른 것만) */
-const SIMPLIFIED = '这们么说谢请问没关钱气检机时会对东车门个见习语话书买卖难题电脑号码几岁妈吗饭欢认识样还边过进远运动发现开长间给红绿网线经结组设备压务处员头实业产厂广应该让访讲记读写学汉闭阀测温两万与专护镜帮扫换复异报厕锁';
-
 interface Ctx { lang: LangCode; where: string }
 const errs: string[] = [];
 const bad = (c: Ctx, msg: string) => errs.push(`${c.where}: ${msg}`);
 
+/** 중국어(대만 zh · 본토 zs) 한 줄 — 규칙은 contentRules.ts 한 곳 */
 function checkZhText(c: Ctx, text: string, reading: string | undefined, need: boolean) {
-  const simp = [...text].filter((ch) => SIMPLIFIED.includes(ch));
-  if (simp.length) bad(c, `간체자 ${simp.join('')} — 번체로`);
-  if (!HAN.test(text)) return;
-  if (!reading) { if (need) bad(c, `병음 없음: ${text}`); return; }
-  const syl = parsePinyin(reading);
-  if (!syl) { bad(c, `병음을 못 읽음: ${reading}`); return; }
-  // 경성 한 글자(嗎 ma, 個 ge)만 부호 없이 허용
-  if (!hasToneMarks(reading) && !(syl.length === 1 && syl[0].tone === 5)) bad(c, `성조 부호 없음: ${reading}`);
-  if (syl.length !== hanCount(text)) bad(c, `글자 ${hanCount(text)}자 ≠ 음절 ${syl.length}개: ${text} / ${reading}`);
-  if (!toZhuyin(reading) || toZhuyin(reading)!.includes('?')) bad(c, `주음부호로 못 바꿈: ${reading}`);
+  if (c.lang !== 'zh' && c.lang !== 'zs') return;
+  for (const m of chineseTextProblems(c.lang, text, reading, need)) bad(c, m);
 }
 function checkJaText(c: Ctx, text: string, reading: string | undefined, need: boolean) {
   if (reading !== undefined && !KANA_ONLY.test(reading)) bad(c, `읽기는 가나로만: ${reading}`);
@@ -36,7 +27,7 @@ function checkJaText(c: Ctx, text: string, reading: string | undefined, need: bo
 }
 function checkText(c: Ctx, text: string, reading: string | undefined, need = true) {
   if (!text || !text.trim()) bad(c, '빈 글');
-  if (c.lang === 'zh') checkZhText(c, text, reading, need);
+  if (isChinese(c.lang)) checkZhText(c, text, reading, need);
   if (c.lang === 'ja') checkJaText(c, text, reading, need);
   if (c.lang === 'en' && reading !== undefined && !/^\/.+\/$/.test(reading)) bad(c, `영어 읽기는 /IPA/ 꼴로: ${reading}`);
 }
@@ -52,8 +43,13 @@ function checkChoices(c: Ctx, choices: string[], answer: string) {
 }
 const ko = (c: Ctx, s: string | undefined, what: string) => { if (!s || !HANGUL.test(s)) bad(c, `${what}: 한국어 없음`); };
 
+function checkTags(c: Ctx, tags: string[] | undefined) {
+  for (const t of tags ?? []) if (!(t in EXAM_TAGS)) bad(c, `모르는 시험 꼬리표 «${t}» — schema.ts EXAM_TAGS 에 있는 것만`);
+}
+
 function checkItem(c: Ctx, it: Item) {
   if (!it.id.startsWith(`${c.lang}-`)) bad(c, `id 는 «${c.lang}-» 로 시작`);
+  checkTags(c, it.tags);
   switch (it.type) {
     case 'script':
       if (!it.char || !it.answer) bad(c, '글자·정답 없음');
@@ -62,13 +58,18 @@ function checkItem(c: Ctx, it: Item) {
         if (!it.say || !it.sayReading) bad(c, '주음부호 문항은 대표 글자(say)·병음(sayReading) 필수');
         else checkZhText(c, it.say, it.sayReading, true);
       }
+      if (c.lang === 'zs') {
+        // 본토 소리 단위는 병음 글자(b·ang·zh…)로 — 주음부호 없이. 대표 글자를 달면 병음도 같이.
+        if (BOPOMOFO.test(it.char) || BOPOMOFO.test(it.answer)) bad(c, `본토 과정에 주음부호: ${it.char}`);
+        if (it.say && /\p{Script=Han}/u.test(it.say)) checkZhText(c, it.say, it.sayReading, true);
+      }
       if (c.lang === 'ja' && !/^[぀-ヿ]+$/.test(it.char)) bad(c, `가나 글자가 아님: ${it.char}`);
       break;
     case 'vocab':
       ko(c, it.ko, '뜻');
       checkText(c, it.term, it.reading);
       if (c.lang === 'ja' && !it.reading) bad(c, `일본어 낱말은 가나 읽기 필수: ${it.term}`);
-      if (c.lang === 'zh' && !it.reading) bad(c, `중국어 낱말은 병음 필수: ${it.term}`);
+      if (isChinese(c.lang) && !it.reading) bad(c, `중국어 낱말은 병음 필수: ${it.term}`);
       if (it.ex) checkEx(c, it.ex);
       break;
     case 'listen':
@@ -152,6 +153,7 @@ for (const lang of LANGS) {
     dup(u.id, `${u.id}`);
     if (!u.lessons.length) errs.push(`${u.id}: 레슨 없음`);
     ko({ lang, where: u.id }, u.goal, '단원 목표');
+    checkTags({ lang, where: u.id }, u.tags);
     for (const l of u.lessons) {
       dup(l.id, `${u.id}/${l.id}`);
       if (!l.items.length) errs.push(`${u.id}/${l.id}: 문항 없음`);
@@ -170,8 +172,24 @@ for (const f of lib.files.units) {
 }
 
 describe('외국어 콘텐츠', () => {
-  it('세 언어 과정이 있다', () => {
-    expect([...lib.courses.keys()].sort()).toEqual(['en', 'ja', 'zh']);
+  it('네 언어 과정이 있다(zs = 본토 간체 과정)', () => {
+    expect([...lib.courses.keys()].sort()).toEqual(['en', 'ja', 'zh', 'zs']);
+  });
+  it('중국어 음성 태그 — 대만은 zh-TW, 본토는 zh-CN 이 먼저', () => {
+    expect(lib.courses.get('zh')?.tts[0]).toBe('zh-TW');
+    expect(lib.courses.get('zs')?.tts[0]).toBe('zh-CN');
+  });
+  it('본토(zs) 과정에는 주음부호가 한 글자도 없다', () => {
+    const units = [...lib.units.values()].filter((u) => u.lang === 'zs');
+    expect(units.length).toBeGreaterThan(0);
+    const hits = units.filter((u) => BOPOMOFO.test(JSON.stringify(u))).map((u) => u.id);
+    expect(hits).toEqual([]);
+  });
+  it('본토(zs) 시험 대비는 HSK 꼬리표로', () => {
+    const tags = new Set<string>();
+    for (const u of lib.units.values()) if (u.lang === 'zs') { (u.tags ?? []).forEach((t) => tags.add(t)); u.lessons.forEach((l) => l.items.forEach((i) => (i.tags ?? []).forEach((t) => tags.add(t)))); }
+    expect([...tags].some((t) => t.startsWith('HSK-'))).toBe(true);
+    expect([...tags].filter((t) => t.startsWith('TOCFL-'))).toEqual([]);
   });
   it('스키마·읽기·번체·병음 규칙 위반 0건', () => {
     expect(errs).toEqual([]);

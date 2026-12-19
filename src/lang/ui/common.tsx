@@ -1,12 +1,18 @@
 // 외국어 화면 공용 조각 — 상단 막대, 소리 단추, 읽기 줄, 짧은 서식, «왜?» 목록.
-import { createContext, Fragment, useContext, useState, type ReactNode } from 'react';
+import { createContext, Fragment, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
 import type { Course, LangCode, LangWhy } from '../schema';
-import { speak, speakAll, voiceStatus, type SpeakResult } from '../audio';
+import { onVoicesChanged, speak, speakAll, voiceStatus, type SpeakResult } from '../audio';
 import { toZhuyin } from '../engine/pinyin';
 import { useLang } from '../store';
+import { useSettings } from '../settings';
 
-/** HTML lang 속성 — 한자 글꼴이 일본식/대만식으로 갈린다 */
-export const HTML_LANG: Record<LangCode, string> = { en: 'en', ja: 'ja', zh: 'zh-Hant-TW' };
+/** HTML lang 속성 — 한자 글꼴이 일본식/대만식/본토식으로 갈린다 */
+export const HTML_LANG: Record<LangCode, string> = { en: 'en', ja: 'ja', zh: 'zh-Hant-TW', zs: 'zh-Hans-CN' };
+
+/** «이 기기에 ○○ 목소리가 없습니다»의 ○○ */
+export const VOICE_LANG_NAME: Record<LangCode, string> = {
+  en: '영어', ja: '일본어', zh: '중국어(대만 또는 본토 표준어)', zs: '중국어(본토 보통화 또는 대만)',
+};
 
 export const href = (...parts: string[]) => '#/' + ['lang', ...parts].map(encodeURIComponent).join('/');
 export const go = (...parts: string[]) => { location.hash = href(...parts); };
@@ -32,49 +38,81 @@ export function TopBar({ back, title, right }: { back: string; title: string; ri
   );
 }
 
-const VOICE_MSG: Record<Exclude<SpeakResult, 'ok'>, string> = {
-  'no-tts': '이 브라우저는 음성 읽기를 지원하지 않아요. 글자와 읽기로 계속 공부할 수 있어요.',
-  'no-voice': '이 기기에 이 언어 음성이 없어요. 설정 → 손쉬운 사용(또는 언어) → 음성 읽기에서 음성을 내려받으면 들을 수 있어요.',
-};
-
-/** 소리 단추 — 누를 때 읽고, 음성이 없으면 한 번 알려 준다 */
-export function Say({ text, label = '듣기', slow = false, big = false }: { text: string; label?: string; slow?: boolean; big?: boolean }) {
+/** 목소리 설정(종류·빠르기·고른 목소리)을 얹어 읽는 함수 — 언어 앱의 모든 듣기 단추가 이것을 쓴다 */
+export function useSpeaker(): (text: string | readonly string[], o?: { slow?: boolean; times?: number }) => SpeakResult {
   const course = useCourse();
   const { rate } = useLang();
-  const [msg, setMsg] = useState<string | null>(null);
-  const play = () => {
-    const r = speak(text, course.tts, slow ? 0.6 : rate);
-    setMsg(r === 'ok' ? null : VOICE_MSG[r]);
-  };
+  const st = useSettings();
+  return useCallback((text, o = {}) => {
+    const opts = { rate: o.slow ? 0.6 : rate, persona: st.persona, custom: { pitch: st.pitch, rate: st.rate }, voiceURI: st.voices[course.lang], times: o.times };
+    return typeof text === 'string' ? speak(text, course.tts, opts) : speakAll(text, course.tts, opts);
+  }, [course.lang, course.tts, rate, st.persona, st.pitch, st.rate, st.voices]);
+}
+
+/** 목소리 목록이 바뀌면(늦게 도착·설치) 다시 그린다 */
+export function useVoicesTick(): number {
+  const [n, setN] = useState(0);
+  useEffect(() => onVoicesChanged(() => setN((x) => x + 1)), []);
+  return n;
+}
+
+/** 음성이 없을 때의 안내 — 다른 언어 목소리로 읽지 않는 대신, 설치하는 법을 알려 준다 */
+export function VoiceHelp({ result, lang }: { result: Exclude<SpeakResult, 'ok'>; lang: LangCode }) {
+  if (result === 'no-tts') {
+    return <p className="lg-note" role="status">이 브라우저는 음성 읽기를 지원하지 않아요. 글자와 읽기로 계속 공부할 수 있어요. (Chrome·Edge·Safari 에서는 들을 수 있어요)</p>;
+  }
+  return (
+    <div className="lg-note lg-voice-help" role="status">
+      <p><b>이 기기에 {VOICE_LANG_NAME[lang]} 목소리가 없습니다.</b> 한국어 목소리로 엉터리 발음을 들려주지 않도록 읽지 않았어요.</p>
+      <details>
+        <summary>설치 방법</summary>
+        <ul>
+          <li><b>안드로이드</b>: 설정 → 텍스트 음성 변환(TTS) 출력 → Google 음성 인식 및 합성 ⚙ → 음성 데이터 설치 → 언어 내려받기</li>
+          <li><b>iPhone·iPad</b>: 설정 → 손쉬운 사용 → 읽기 및 말하기 → 음성 → 언어 고르고 내려받기</li>
+          <li><b>PC</b>: Chrome 또는 Edge 로 열면 대부분 들어 있어요(Windows: 설정 → 시간 및 언어 → 음성 → 음성 추가)</li>
+        </ul>
+        <p className="small">설치한 뒤 이 화면을 다시 열면 들려요. 목소리는 «설정 → 목소리»에서 고를 수 있어요.</p>
+      </details>
+    </div>
+  );
+}
+
+/** 소리 단추 — 누를 때 읽고, 음성이 없으면 안내 */
+export function Say({ text, label = '듣기', slow = false, big = false }: { text: string; label?: string; slow?: boolean; big?: boolean }) {
+  const course = useCourse();
+  const say = useSpeaker();
+  const [msg, setMsg] = useState<SpeakResult>('ok');
+  const play = () => setMsg(say(text, { slow }));
   return (
     <>
       <button type="button" className={`lg-say${big ? ' lg-say-big' : ''}`} onClick={play} aria-label={`${label}: ${text}`}>
         <span aria-hidden="true">▶</span> {label}
       </button>
-      {msg && <p className="lg-note" role="status">{msg}</p>}
+      {msg !== 'ok' && <VoiceHelp result={msg} lang={course.lang} />}
     </>
   );
 }
 
 export function SayAll({ texts }: { texts: string[] }) {
   const course = useCourse();
-  const { rate } = useLang();
-  const [msg, setMsg] = useState<string | null>(null);
+  const say = useSpeaker();
+  const [msg, setMsg] = useState<SpeakResult>('ok');
   return (
     <>
-      <button type="button" className="lg-say" onClick={() => { const r = speakAll(texts, course.tts, rate); setMsg(r === 'ok' ? null : VOICE_MSG[r]); }}>
+      <button type="button" className="lg-say" onClick={() => setMsg(say(texts))}>
         <span aria-hidden="true">▶</span> 전체 듣기
       </button>
-      {msg && <p className="lg-note" role="status">{msg}</p>}
+      {msg !== 'ok' && <VoiceHelp result={msg} lang={course.lang} />}
     </>
   );
 }
 
 export function VoiceBanner() {
   const course = useCourse();
+  useVoicesTick();
   const st = voiceStatus(course.tts);
   if (st === 'ok') return null;
-  return <p className="lg-note" role="status">{VOICE_MSG[st]}</p>;
+  return <VoiceHelp result={st} lang={course.lang} />;
 }
 
 /** 외국어 글(글꼴용 lang 속성) */
@@ -83,12 +121,13 @@ export function T({ children, className }: { children: ReactNode; className?: st
   return <span lang={HTML_LANG[course.lang]} className={className}>{children}</span>;
 }
 
-/** 읽기 줄 — 중국어는 병음 아래 주음부호를 같이 */
+/** 읽기 줄 — 대만 중국어는 병음 아래 주음부호를 같이, 본토(zs)는 병음만. 설정에서 읽기·주음부호를 끌 수 있다. */
 export function Reading({ text }: { text?: string }) {
   const course = useCourse();
-  if (!text) return null;
-  if (course.lang === 'zh') {
-    const zy = toZhuyin(text);
+  const st = useSettings();
+  if (!text || !st.showReading) return null;
+  if (course.lang === 'zh' || course.lang === 'zs') {
+    const zy = course.lang === 'zh' && st.showZhuyin ? toZhuyin(text) : null;
     return (
       <span className="lg-reading">
         <span lang="zh-Latn-pinyin">{text}</span>

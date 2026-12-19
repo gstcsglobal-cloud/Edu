@@ -2,8 +2,28 @@
 // 계층: Course(언어) → Stage(단계: 소리와 글자 → 생존 표현 → … ) → Unit → Lesson → Item.
 // 검사: content.test.ts 가 모든 JSON 을 이 형식·읽기 규칙에 맞춰 대조한다. 자세한 집필 규칙은 README.md.
 
-export type LangCode = 'en' | 'ja' | 'zh';
-export const LANGS: readonly LangCode[] = ['en', 'ja', 'zh'];
+// zh = 대만 화어(번체자 · 주음부호 + 병음) · zs = 본토 보통화(간체자 · 병음만). 둘은 따로 과정이다 — 글자도 낱말도 다르다.
+export type LangCode = 'en' | 'ja' | 'zh' | 'zs';
+export const LANGS: readonly LangCode[] = ['en', 'ja', 'zh', 'zs'];
+
+/** 중국어 갈래(대만 zh · 본토 zs) — 병음 채점·한자 읽기 규칙을 같이 쓴다. 주음부호는 zh 에만. */
+export const isChinese = (lang: string): lang is 'zh' | 'zs' => lang === 'zh' || lang === 'zs';
+
+/** 과정 파일이 없어도(단어장·설정 화면) 쓸 언어 기본값. 과정(course.json)이 있으면 그쪽 tts 가 먼저다. */
+export const LANG_META: Record<LangCode, { title: string; native: string; tts: string[] }> = {
+  en: { title: '영어', native: 'English', tts: ['en-US', 'en-GB'] },
+  ja: { title: '일본어', native: '日本語', tts: ['ja-JP'] },
+  zh: { title: '중국어(대만)', native: '臺灣華語', tts: ['zh-TW', 'zh-CN'] },
+  zs: { title: '중국어(본토)', native: '普通话', tts: ['zh-CN'] },
+};
+
+/** 시험 꼬리표(이 목록 밖의 꼬리표는 검사가 잡는다) — 시험 대비 탭의 이름표. */
+export const EXAM_TAGS: Record<string, string> = {
+  'JLPT-N5': 'JLPT N5', 'JLPT-N4': 'JLPT N4', 'JLPT-N3': 'JLPT N3',
+  'TOCFL-A1': 'TOCFL A1', 'TOCFL-A2': 'TOCFL A2', 'TOCFL-B1': 'TOCFL B1',
+  'HSK-1': 'HSK 1급', 'HSK-2': 'HSK 2급', 'HSK-3': 'HSK 3급', 'HSK-4': 'HSK 4급',
+  'CEFR-A2': 'CEFR A2', 'CEFR-B1': 'CEFR B1', OPIc: 'OPIc', 'TOEIC-S': '토익 스피킹',
+};
 
 /** «왜 이렇게 말해요?» 꼬리물기 — src/content/schema.ts 의 Why 와 같은 모양({q,a,more}). */
 export interface LangWhy {
@@ -50,7 +70,7 @@ export interface Unit {
   title: string;
   /** 이 단원을 마치면 할 수 있는 것(한국어 한 문장) */
   goal: string;
-  /** 시험 꼬리표 — JLPT-N5 · TOCFL-A1 · OPIc 등 */
+  /** 시험 꼬리표 — JLPT-N5 · TOCFL-A1 · HSK-1 · OPIc 등(EXAM_TAGS) */
   tags?: string[];
   lessons: Lesson[];
 }
@@ -62,7 +82,7 @@ export interface Lesson {
 }
 
 interface Base {
-  /** 전역 유일 id. 언어 접두어로 시작(ja- / zh- / en-). */
+  /** 전역 유일 id. 언어 접두어로 시작(ja- / zh- / zs- / en-). */
   id: string;
   /** 시험 꼬리표(단원 tags 에 더해짐) */
   tags?: string[];
@@ -94,9 +114,9 @@ export interface ScriptItem extends Base {
 /** 단어·표현 카드 — 배우기 화면 + 복습 퀴즈(뜻 고르기·듣고 고르기)의 재료. */
 export interface VocabItem extends Base {
   type: 'vocab';
-  /** 외국어 표기(중국어는 번체자) */
+  /** 외국어 표기(zh 번체자 · zs 간체자) */
   term: string;
-  /** 읽기 — ja: 가나 · zh: 성조 부호 병음 · en: 생략 가능(발음 힌트) */
+  /** 읽기 — ja: 가나 · zh/zs: 성조 부호 병음 · en: 생략 가능(발음 힌트) */
   reading?: string;
   /** 한국어 뜻 — 퀴즈 정답 */
   ko: string;

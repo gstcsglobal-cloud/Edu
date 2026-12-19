@@ -1,0 +1,450 @@
+{
+  "id": "zs-biz-1",
+  "lang": "zs",
+  "stage": "zs-s5",
+  "title": "첫 방문 — 자기소개·명함·회의 시작",
+  "goal": "고객사 담당자에게 맡은 일을 넣어 자기소개하고, 명함을 주고받고, 회의를 연다",
+  "tags": [
+    "HSK-3"
+  ],
+  "lessons": [
+    {
+      "id": "zs-biz-1-1",
+      "title": "자기소개·명함 — 负责 · 请多指教",
+      "items": [
+        {
+          "id": "zs-bz-mingpian",
+          "type": "vocab",
+          "term": "名片",
+          "reading": "míngpiàn",
+          "ko": "명함"
+        },
+        {
+          "id": "zs-bz-fuze",
+          "type": "vocab",
+          "term": "负责",
+          "reading": "fùzé",
+          "ko": "맡다·담당하다",
+          "ex": {
+            "t": "我负责这台机台的维修。",
+            "r": "wǒ fùzé zhè tái jītái de wéixiū.",
+            "ko": "저는 이 장비의 수리를 맡고 있습니다."
+          }
+        },
+        {
+          "id": "zs-bz-weixiu",
+          "type": "vocab",
+          "term": "维修",
+          "reading": "wéixiū",
+          "ko": "수리·정비"
+        },
+        {
+          "id": "zs-bz-baoyang",
+          "type": "vocab",
+          "term": "保养",
+          "reading": "bǎoyǎng",
+          "ko": "(정기) 보수·유지보수",
+          "note": "본토 현장에서는 PM 을 保养 또는 维护(wéihù)라고 한다"
+        },
+        {
+          "id": "zs-bz-jitai",
+          "type": "vocab",
+          "term": "机台",
+          "reading": "jītái",
+          "ko": "(공장의) 장비·설비 한 대",
+          "note": "반도체 현장 말. 일반적으로는 设备(shèbèi). 세는 말은 台"
+        },
+        {
+          "id": "zs-bz-zonggongsi",
+          "type": "vocab",
+          "term": "总公司",
+          "reading": "zǒnggōngsī",
+          "ko": "본사"
+        },
+        {
+          "id": "zs-bz-chuchai",
+          "type": "vocab",
+          "term": "出差",
+          "reading": "chūchāi",
+          "ko": "출장(가다)"
+        },
+        {
+          "id": "zs-bz-xinghui",
+          "type": "vocab",
+          "term": "幸会",
+          "reading": "xìnghuì",
+          "ko": "만나 뵙게 되어 반갑습니다(격식)",
+          "phrase": true
+        },
+        {
+          "id": "zs-bz-zhijiao",
+          "type": "vocab",
+          "term": "请多指教",
+          "reading": "qǐng duō zhǐjiào",
+          "ko": "잘 부탁드립니다",
+          "phrase": true
+        },
+        {
+          "id": "zs-bz-g-fuze",
+          "type": "grammar",
+          "title": "업무 자기소개 — 我姓… · 是…的工程师 · 负责…",
+          "body": "업무 자리의 자기소개는 **성 → 소속 → 맡은 일** 순서면 충분하다.\n\n- 您好，我**姓**金，**是**韩国总公司派来的工程师。 안녕하세요, 김이라고 하고, 한국 본사에서 파견된 엔지니어입니다.\n- 这次主要**负责**三号机的保养。 이번에는 주로 3호기 정비를 맡습니다.\n\n명함은 두 손으로 건네며 **这是我的名片，请多指教。**\n\n상대는 **您**, 상대 회사는 **贵公司**(guì gōngsī)로 부르면 격식이 맞는다.",
+          "examples": [
+            {
+              "t": "您好，我姓金，是韩国总公司派来的工程师。",
+              "r": "nín hǎo, wǒ xìng Jīn, shì Hánguó zǒnggōngsī pài lái de gōngchéngshī.",
+              "ko": "안녕하세요, 김이라고 합니다. 한국 본사에서 파견된 엔지니어입니다."
+            },
+            {
+              "t": "这是我的名片，请多指教。",
+              "r": "zhè shì wǒ de míngpiàn, qǐng duō zhǐjiào.",
+              "ko": "제 명함입니다. 잘 부탁드립니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "你 대신 您 을 꼭 써야 해요?",
+              "a": "본토에서는 특히 북방에서 고객·윗사람·처음 보는 사람에게 您을 꼬박꼬박 쓴다. 동료끼리는 你가 보통이다. 하지만 **처음 만나는 고객**에게는 您이 안전하다. 몇 번 만나 편해지면 상대가 你로 바꾸는 것을 보고 따라가면 된다."
+            },
+            {
+              "q": "请多指教 는 진짜 «가르쳐 달라»는 뜻이에요?",
+              "a": "글자로는 «많이 지도해 주세요»지만 실제로는 한국어 «잘 부탁드립니다»와 같은 인사다. 상대도 **请多指教**나 **彼此彼此**(bǐcǐ bǐcǐ, 피차 마찬가지죠)로 받는다."
+            },
+            {
+              "q": "负责 와 工作 는 어떻게 달라요?",
+              "a": "**工作**는 «일하다» 자체, **负责**는 «그 일의 책임을 맡다». 我在总公司工作(본사에서 일해요) / 我负责保养(정비를 맡고 있어요). 고객은 «누구에게 물으면 되나»를 알고 싶어 하니 负责를 쓰는 편이 쓸모 있다."
+            }
+          ],
+          "tags": [
+            "HSK-3"
+          ]
+        },
+        {
+          "id": "zs-bz-f-fuze",
+          "type": "fill",
+          "text": "我___这台机台的维修。",
+          "answer": "负责",
+          "ko": "저는 이 장비의 수리를 맡고 있습니다.",
+          "choices": [
+            "负责",
+            "认识",
+            "出差"
+          ],
+          "reading": "fùzé"
+        },
+        {
+          "id": "zs-bz-f-mingpian",
+          "type": "fill",
+          "text": "这是我的___，请多指教。",
+          "answer": "名片",
+          "ko": "제 명함입니다. 잘 부탁드립니다.",
+          "choices": [
+            "名片",
+            "护照",
+            "手机"
+          ],
+          "reading": "míngpiàn"
+        },
+        {
+          "id": "zs-bz-b-pai",
+          "type": "build",
+          "ko": "저는 한국 본사에서 파견된 엔지니어입니다.",
+          "tiles": [
+            "我是",
+            "韩国总公司",
+            "派来的",
+            "工程师"
+          ],
+          "extra": [
+            "负责"
+          ],
+          "sep": "",
+          "answer": "我是韩国总公司派来的工程师",
+          "reading": "wǒ shì Hánguó zǒnggōngsī pài lái de gōngchéngshī"
+        },
+        {
+          "id": "zs-bz-l-lin",
+          "type": "listen",
+          "audio": "您好，我是设备部的林经理。",
+          "q": "상대는 누구?",
+          "choices": [
+            "설비부의 린 매니저",
+            "구매부의 린 매니저",
+            "설비부의 왕 매니저"
+          ],
+          "answer": "설비부의 린 매니저"
+        },
+        {
+          "id": "zs-bz-r-xinghui",
+          "type": "read",
+          "prompt": "幸会幸会！",
+          "reading": "xìnghuì xìnghuì!",
+          "q": "뜻은?",
+          "choices": [
+            "만나 뵙게 되어 반갑습니다(격식)",
+            "수고 많으셨습니다",
+            "실례합니다"
+          ],
+          "answer": "만나 뵙게 되어 반갑습니다(격식)"
+        },
+        {
+          "id": "zs-bz-d-jianmian",
+          "type": "dialogue",
+          "title": "처음 만나는 자리",
+          "scene": "고객사 로비에서 설비부 린 매니저을 처음 만난다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "린 매니저",
+              "t": "您好，请问是金先生吗？",
+              "r": "nín hǎo, qǐngwèn shì Jīn xiānsheng ma?",
+              "ko": "안녕하세요, 혹시 김 선생님이세요?"
+            },
+            {
+              "who": "나",
+              "t": "是的。您好，我姓金，是韩国总公司派来的工程师。",
+              "r": "shì de. nín hǎo, wǒ xìng Jīn, shì Hánguó zǒnggōngsī pài lái de gōngchéngshī.",
+              "ko": "네. 안녕하세요, 김이라고 합니다. 한국 본사에서 파견된 엔지니어입니다."
+            },
+            {
+              "who": "린 매니저",
+              "t": "幸会！我是设备部的林经理。",
+              "r": "xìnghuì! wǒ shì shèbèi bù de Lín jīnglǐ.",
+              "ko": "반갑습니다! 설비부 린 매니저입니다."
+            },
+            {
+              "who": "나",
+              "t": "这是我的名片，请多指教。这次我负责三号机的保养。",
+              "r": "zhè shì wǒ de míngpiàn, qǐng duō zhǐjiào. zhè cì wǒ fùzé sān hào jī de bǎoyǎng.",
+              "ko": "제 명함입니다. 잘 부탁드립니다. 이번에 3호기 정비를 맡았습니다."
+            },
+            {
+              "who": "린 매니저",
+              "t": "谢谢。辛苦了，请跟我来。",
+              "r": "xièxie. xīnkǔ le, qǐng gēn wǒ lái.",
+              "ko": "감사합니다. 오시느라 수고하셨어요. 따라오세요."
+            }
+          ]
+        },
+        {
+          "id": "zs-bz-s-intro",
+          "type": "speak",
+          "text": "我姓金，是韩国总公司派来的工程师。",
+          "reading": "wǒ xìng Jīn, shì Hánguó zǒnggōngsī pài lái de gōngchéngshī.",
+          "ko": "김이라고 합니다. 한국 본사에서 파견된 엔지니어입니다.",
+          "tip": "总公司 zǒnggōngsī — 3성 zǒng 을 낮게 눌렀다가 gōng 을 높고 평평하게."
+        }
+      ]
+    },
+    {
+      "id": "zs-biz-1-2",
+      "title": "회의 시작 — 先…再… · 麻烦您",
+      "items": [
+        {
+          "id": "zs-bz-kaihui",
+          "type": "vocab",
+          "term": "开会",
+          "reading": "kāihuì",
+          "ko": "회의하다"
+        },
+        {
+          "id": "zs-bz-yicheng",
+          "type": "vocab",
+          "term": "议程",
+          "reading": "yìchéng",
+          "ko": "안건·회의 순서"
+        },
+        {
+          "id": "zs-bz-ziliao",
+          "type": "vocab",
+          "term": "资料",
+          "reading": "zīliào",
+          "ko": "자료"
+        },
+        {
+          "id": "zs-bz-jianbao",
+          "type": "vocab",
+          "term": "幻灯片",
+          "reading": "huàndēngpiàn",
+          "ko": "슬라이드·발표 자료",
+          "note": "말로는 PPT 라고 더 많이 한다. 발표하다는 做汇报(zuò huìbào)"
+        },
+        {
+          "id": "zs-bz-bokong",
+          "type": "vocab",
+          "term": "抽空",
+          "reading": "chōukòng",
+          "ko": "(바쁜 중에) 시간을 내다"
+        },
+        {
+          "id": "zs-bz-taolun",
+          "type": "vocab",
+          "term": "讨论",
+          "reading": "tǎolùn",
+          "ko": "논의하다"
+        },
+        {
+          "id": "zs-bz-kaishiba",
+          "type": "vocab",
+          "term": "那我们开始吧",
+          "reading": "nà wǒmen kāishǐ ba",
+          "ko": "그럼 시작하죠",
+          "phrase": true
+        },
+        {
+          "id": "zs-bz-mafan",
+          "type": "vocab",
+          "term": "麻烦您",
+          "reading": "máfan nín",
+          "ko": "번거로우시겠지만 부탁드립니다",
+          "phrase": true
+        },
+        {
+          "id": "zs-bz-g-xianzai",
+          "type": "grammar",
+          "title": "先…再… · 麻烦您 + 동사",
+          "body": "회의 순서를 말할 때는 **先 A 再 B**(먼저 A 하고 그다음 B).\n\n- 我们**先**看一下资料，**再**讨论时间。 먼저 자료를 보고 나서 시간을 논의하죠.\n- **首先**…，**然后**…，**最后**… 처음에…, 그다음…, 마지막으로…(발표용)\n\n부탁은 **麻烦您 + 동사**: 麻烦您帮我们准备投影仪(프로젝터 준비 좀 부탁드립니다).\n\n감사 인사: **谢谢您今天抽空来开会**(오늘 시간 내서 회의에 와 주셔서 감사합니다).",
+          "examples": [
+            {
+              "t": "我们先看一下资料，再讨论时间。",
+              "r": "wǒmen xiān kàn yíxià zīliào, zài tǎolùn shíjiān.",
+              "ko": "먼저 자료를 보고 나서 시간을 논의하죠."
+            },
+            {
+              "t": "谢谢大家今天抽空来开会。",
+              "r": "xièxie dàjiā jīntiān chōukòng lái kāihuì.",
+              "ko": "오늘 시간 내서 회의에 와 주셔서 감사합니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "麻烦您 은 «귀찮게 해서»라는 뜻이에요?",
+              "a": "글자는 «당신을 번거롭게 한다»지만 실제로는 **공손한 부탁의 머리말**이다. 请(~해 주세요)보다 부드럽고, 본토 업무 대화에서도 아주 많이 쓴다. 받아 줄 때는 不麻烦(bù máfan)·没事(méi shì, 괜찮아요)."
+            },
+            {
+              "q": "先…再… 와 先…然后… 는 뭐가 달라요?",
+              "a": "뜻은 거의 같다. **再**는 바로 뒤 동사에 붙어 짧고 말에 많고, **然后**는 문장을 이어 순서를 길게 늘어놓을 때 편하다. 발표에서는 首先…然后…最后… 가 깔끔하다."
+            }
+          ],
+          "tags": [
+            "HSK-3"
+          ]
+        },
+        {
+          "id": "zs-bz-f-xian",
+          "type": "fill",
+          "text": "我们___看一下资料，再讨论时间。",
+          "answer": "先",
+          "ko": "먼저 자료를 보고 나서 시간을 논의하죠.",
+          "choices": [
+            "先",
+            "再",
+            "才"
+          ],
+          "reading": "xiān"
+        },
+        {
+          "id": "zs-bz-f-bokong",
+          "type": "fill",
+          "text": "谢谢您今天___来开会。",
+          "answer": "抽空",
+          "ko": "오늘 시간 내서 회의에 와 주셔서 감사합니다.",
+          "choices": [
+            "抽空",
+            "出差",
+            "负责"
+          ],
+          "reading": "chōukòng"
+        },
+        {
+          "id": "zs-bz-b-zhuyao",
+          "type": "build",
+          "ko": "오늘은 주로 정비 시간을 논의합니다.",
+          "tiles": [
+            "今天",
+            "主要是",
+            "讨论",
+            "保养的时间"
+          ],
+          "extra": [
+            "先"
+          ],
+          "sep": "",
+          "answer": "今天主要是讨论保养的时间",
+          "reading": "jīntiān zhǔyào shì tǎolùn bǎoyǎng de shíjiān"
+        },
+        {
+          "id": "zs-bz-l-kaishi",
+          "type": "listen",
+          "audio": "那我们开始吧。首先，请金工程师简单介绍一下。",
+          "q": "먼저 무엇을 하나?",
+          "choices": [
+            "김 엔지니어가 간단히 소개한다",
+            "자료를 나눠 준다",
+            "회의를 다음으로 미룬다"
+          ],
+          "answer": "김 엔지니어가 간단히 소개한다"
+        },
+        {
+          "id": "zs-bz-r-mafan",
+          "type": "read",
+          "prompt": "麻烦您帮我们准备投影仪。",
+          "reading": "máfan nín bāng wǒmen zhǔnbèi tóuyǐngyí.",
+          "q": "뜻은?",
+          "choices": [
+            "프로젝터 준비를 부탁드립니다",
+            "프로젝터가 고장 났습니다",
+            "프로젝터를 돌려 드립니다"
+          ],
+          "answer": "프로젝터 준비를 부탁드립니다"
+        },
+        {
+          "id": "zs-bz-d-kaihui",
+          "type": "dialogue",
+          "title": "회의를 열다",
+          "scene": "회의실에서 정비 계획 회의를 시작한다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "나",
+              "t": "谢谢各位今天抽空来开会。那我们开始吧。",
+              "r": "xièxie gèwèi jīntiān chōukòng lái kāihuì. nà wǒmen kāishǐ ba.",
+              "ko": "오늘 시간 내서 와 주셔서 감사합니다. 그럼 시작하죠."
+            },
+            {
+              "who": "나",
+              "t": "今天主要是讨论三号机的保养时间。我们先看一下资料，再决定日期。",
+              "r": "jīntiān zhǔyào shì tǎolùn sān hào jī de bǎoyǎng shíjiān. wǒmen xiān kàn yíxià zīliào, zài juédìng rìqī.",
+              "ko": "오늘은 주로 3호기 정비 시간을 논의합니다. 먼저 자료를 보고 나서 날짜를 정하죠."
+            },
+            {
+              "who": "린 매니저",
+              "t": "好。资料在这里吗？",
+              "r": "hǎo. zīliào zài zhèlǐ ma?",
+              "ko": "좋아요. 자료가 여기 있나요?"
+            },
+            {
+              "who": "나",
+              "t": "对，在第二页。麻烦您帮我把幻灯片打开。",
+              "r": "duì, zài dì èr yè. máfan nín bāng wǒ bǎ huàndēngpiàn dǎkāi.",
+              "ko": "네, 2쪽에 있습니다. 죄송하지만 발표 자료 좀 열어 주시겠어요?"
+            },
+            {
+              "who": "린 매니저",
+              "t": "没问题。",
+              "r": "méi wèntí.",
+              "ko": "그럼요."
+            }
+          ]
+        },
+        {
+          "id": "zs-bz-s-kaishi",
+          "type": "speak",
+          "text": "谢谢各位今天抽空来开会。",
+          "reading": "xièxie gèwèi jīntiān chōukòng lái kāihuì.",
+          "ko": "오늘 시간 내서 와 주셔서 감사합니다."
+        }
+      ]
+    }
+  ]
+}

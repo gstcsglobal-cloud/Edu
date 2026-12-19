@@ -1,0 +1,226 @@
+{
+  "id": "zs-surv-1",
+  "lang": "zs",
+  "stage": "zs-s2",
+  "title": "인사·감사·사과",
+  "goal": "본토에서 하루에 수십 번 쓰는 말을 한다",
+  "tags": [
+    "HSK-2"
+  ],
+  "lessons": [
+    {
+      "id": "zs-surv-1-1",
+      "title": "인사",
+      "items": [
+        {
+          "id": "zs-p-nihao",
+          "type": "vocab",
+          "term": "你好",
+          "reading": "nǐ hǎo",
+          "ko": "안녕하세요",
+          "phrase": true,
+          "tags": [
+            "HSK-2"
+          ]
+        },
+        {
+          "id": "zs-p-zaoan",
+          "type": "vocab",
+          "term": "早上好",
+          "reading": "zǎoshang hǎo",
+          "ko": "좋은 아침입니다(아침 인사)",
+          "phrase": true,
+          "note": "본토 아침 인사. 친한 사이는 짧게 早(zǎo)!"
+        },
+        {
+          "id": "zs-p-zaijian",
+          "type": "vocab",
+          "term": "再见",
+          "reading": "zàijiàn",
+          "ko": "안녕히 가세요/계세요",
+          "phrase": true,
+          "tags": [
+            "HSK-2"
+          ]
+        },
+        {
+          "id": "zs-p-qingwen",
+          "type": "vocab",
+          "term": "请问",
+          "reading": "qǐngwèn",
+          "ko": "실례지만, 여쭤볼게요",
+          "phrase": true,
+          "note": "질문 앞에 붙이는 공손한 말",
+          "tags": [
+            "HSK-2"
+          ]
+        },
+        {
+          "id": "zs-p-haojiubujian",
+          "type": "vocab",
+          "term": "好久不见",
+          "reading": "hǎojiǔ bú jiàn",
+          "ko": "오랜만입니다",
+          "phrase": true
+        },
+        {
+          "id": "zs-d-first",
+          "type": "dialogue",
+          "title": "처음 만났을 때",
+          "scene": "본토 공장의 설비 담당자를 처음 만난다.",
+          "role": "B",
+          "lines": [
+            {
+              "who": "A",
+              "t": "你好！我是设备部的陈先生。",
+              "r": "nǐ hǎo! wǒ shì shèbèi bù de Chén xiānsheng.",
+              "ko": "안녕하세요! 설비부의 천입니다."
+            },
+            {
+              "who": "B",
+              "t": "你好！我是韩国来的工程师，我姓金。",
+              "r": "nǐ hǎo! wǒ shì Hánguó lái de gōngchéngshī, wǒ xìng Jīn.",
+              "ko": "안녕하세요! 한국에서 온 엔지니어이고, 김씨입니다."
+            },
+            {
+              "who": "A",
+              "t": "欢迎欢迎！",
+              "r": "huānyíng huānyíng!",
+              "ko": "환영합니다!"
+            },
+            {
+              "who": "B",
+              "t": "谢谢！请多多指教。",
+              "r": "xièxie! qǐng duōduō zhǐjiào.",
+              "ko": "고맙습니다! 잘 부탁드립니다."
+            }
+          ]
+        },
+        {
+          "id": "zs-g-zhijiao",
+          "type": "grammar",
+          "title": "请多多指教 — «잘 부탁드립니다»",
+          "body": "처음 만나 인사할 때 **请多多指教**(qǐng duōduō zhǐjiào, 많이 가르쳐 주십시오)를 자주 쓴다. 한국어 «잘 부탁드립니다»와 쓰임이 같다. 본토 업무 자리에서는 **请多关照**(qǐng duō guānzhào)도 아주 흔하다.\n\n성을 말할 때는 **我姓金**(wǒ xìng Jīn, 저는 김씨입니다), 이름 전체는 **我叫**(wǒ jiào) 뒤에 이름을 붙인다(저는 ~라고 합니다).",
+          "examples": [
+            {
+              "t": "请多多指教。",
+              "r": "qǐng duōduō zhǐjiào.",
+              "ko": "잘 부탁드립니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zs-surv-1-2",
+      "title": "감사·사과",
+      "items": [
+        {
+          "id": "zs-p-xiexie",
+          "type": "vocab",
+          "term": "谢谢",
+          "reading": "xièxie",
+          "ko": "고맙습니다",
+          "phrase": true,
+          "tags": [
+            "HSK-2"
+          ]
+        },
+        {
+          "id": "zs-p-bukeqi",
+          "type": "vocab",
+          "term": "不客气",
+          "reading": "bú kèqi",
+          "ko": "천만에요",
+          "phrase": true,
+          "tags": [
+            "HSK-2"
+          ]
+        },
+        {
+          "id": "zs-p-buhaoyisi",
+          "type": "vocab",
+          "term": "不好意思",
+          "reading": "bù hǎoyìsi",
+          "ko": "죄송해요 / 실례합니다",
+          "phrase": true,
+          "note": "본토에서도 가장 많이 쓰는 가벼운 사과·부르기",
+          "tags": [
+            "HSK-3"
+          ]
+        },
+        {
+          "id": "zs-p-duibuqi",
+          "type": "vocab",
+          "term": "对不起",
+          "reading": "duìbuqǐ",
+          "ko": "죄송합니다(진지한 사과)",
+          "phrase": true,
+          "tags": [
+            "HSK-2"
+          ]
+        },
+        {
+          "id": "zs-p-meiguanxi",
+          "type": "vocab",
+          "term": "没关系",
+          "reading": "méi guānxi",
+          "ko": "괜찮아요",
+          "phrase": true,
+          "tags": [
+            "HSK-2"
+          ]
+        },
+        {
+          "id": "zs-g-buhaoyisi",
+          "type": "grammar",
+          "title": "不好意思 vs 对不起",
+          "body": "**不好意思**는 일본어 すみません처럼 두루 쓴다.\n\n- 사람을 부를 때: 不好意思，请问…(저기요, 실례지만…)\n- 길을 비켜 달라고 할 때, 부탁할 때\n- 가벼운 실수\n\n식당에서 직원을 부를 때는 **服务员**(fúwùyuán)! 이라고 한다.\n\n**对不起**는 잘못을 인정하는 진지한 사과다. 사과를 받으면 **没关系**(괜찮아요)로 답한다.",
+          "examples": [
+            {
+              "t": "不好意思，请问厕所在哪里？",
+              "r": "bù hǎoyìsi, qǐngwèn cèsuǒ zài nǎlǐ?",
+              "ko": "실례지만, 화장실이 어디인가요?"
+            }
+          ]
+        },
+        {
+          "id": "zs-b-xiexie",
+          "type": "build",
+          "ko": "고맙습니다! — 천만에요.",
+          "tiles": [
+            "谢谢！",
+            "不客气。"
+          ],
+          "sep": "",
+          "answer": "谢谢！不客气。",
+          "extra": [
+            "没关系。"
+          ],
+          "reading": "xièxie! bú kèqi."
+        },
+        {
+          "id": "zs-f-meiguanxi",
+          "type": "fill",
+          "text": "A：对不起！ B：___。",
+          "answer": "没关系",
+          "ko": "괜찮아요.",
+          "choices": [
+            "没关系",
+            "不客气",
+            "再见"
+          ],
+          "reading": "méi guānxi"
+        },
+        {
+          "id": "zs-s-buhaoyisi",
+          "type": "speak",
+          "text": "不好意思。",
+          "reading": "bù hǎoyìsi.",
+          "ko": "죄송해요/실례합니다.",
+          "tip": "不(4성) 好(낮게) 意(4성) 思(가볍게)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,481 @@
+{
+  "id": "zs-snd-4",
+  "lang": "zs",
+  "stage": "zs-s1",
+  "title": "병음 운모 — 모음·이중모음·비음",
+  "goal": "a o e i u ü 와 겹모음·비음 운모를 읽고, y·w·ü 표기 규칙을 안다",
+  "tags": [
+    "HSK-1"
+  ],
+  "lessons": [
+    {
+      "id": "zs-snd-4-1",
+      "title": "단운모 a o e i u ü",
+      "items": [
+        {
+          "id": "zs-py-g-finals",
+          "type": "grammar",
+          "title": "운모와 표기 약속 — y · w · ü",
+          "body": "운모는 음절에서 성모 뒤의 나머지다. 기본 모음은 **a o e i u ü** 여섯.\n\n성모 없이 i·u·ü 로 시작하면 철자를 바꾼다:\n- i → **yi**, ia → **ya**, ie → **ye**, ian → **yan**, in → **yin**, ing → **ying**\n- u → **wu**, ua → **wa**, uo → **wo**, uai → **wai**, uan → **wan**\n- ü → **yu**, üe → **yue**, üan → **yuan**, ün → **yun**\n\n줄여 쓰는 셋: **iu** = iou(六 liù), **ui** = uei(对 duì), **un** = uen(春 chūn). 글자는 줄었어도 가운데 소리는 살짝 난다.\n\n**e** 는 한국어 «에»가 아니다. 饿 è 는 목 안에서 나는 «으어». 다만 ie·üe·ei 안에서는 «에»로 난다(谢 xiè, 学 xué, 黑 hēi).",
+          "examples": [
+            {
+              "t": "我饿了。",
+              "r": "wǒ è le.",
+              "ko": "배고파요."
+            },
+            {
+              "t": "一二三四五。",
+              "r": "yī èr sān sì wǔ.",
+              "ko": "하나 둘 셋 넷 다섯."
+            }
+          ],
+          "whys": [
+            {
+              "q": "ü 는 키보드에 없는데 어떻게 쳐요?",
+              "a": "본토의 병음 입력기에서는 보통 **v** 키로 ü 를 친다(绿 = lv). 이 앱에서 병음을 쓸 때는 ü 를 그대로 쓰거나 성조 부호를 붙여 lǜ 처럼 적는다."
+            }
+          ]
+        },
+        {
+          "id": "zs-py-a",
+          "type": "script",
+          "char": "a",
+          "answer": "아",
+          "ko": "아(입을 크게)",
+          "mnemonic": "八 bā 의 a",
+          "say": "啊",
+          "sayReading": "ā",
+          "set": "py-fin-1"
+        },
+        {
+          "id": "zs-py-o",
+          "type": "script",
+          "char": "o",
+          "answer": "오→워",
+          "ko": "오(입술을 둥글게, 끝이 «워»처럼)",
+          "mnemonic": "b p m f 뒤에서: 波 bō «뽀어»",
+          "say": "波",
+          "sayReading": "bō",
+          "set": "py-fin-1"
+        },
+        {
+          "id": "zs-py-e",
+          "type": "script",
+          "char": "e",
+          "answer": "으어",
+          "ko": "으어(입술을 펴고 목 안에서)",
+          "mnemonic": "饿 è(배고프다) — «에»가 아니다",
+          "say": "饿",
+          "sayReading": "è",
+          "set": "py-fin-1"
+        },
+        {
+          "id": "zs-py-i",
+          "type": "script",
+          "char": "i",
+          "answer": "이",
+          "ko": "이",
+          "mnemonic": "衣 yī(옷) — 성모 없이 쓰면 yi",
+          "say": "衣",
+          "sayReading": "yī",
+          "set": "py-fin-1"
+        },
+        {
+          "id": "zs-py-u",
+          "type": "script",
+          "char": "u",
+          "answer": "우",
+          "ko": "우(입술을 둥글게 내밀고)",
+          "mnemonic": "五 wǔ(다섯) — 성모 없이 쓰면 wu",
+          "say": "五",
+          "sayReading": "wǔ",
+          "set": "py-fin-1"
+        },
+        {
+          "id": "zs-py-v",
+          "type": "script",
+          "char": "ü",
+          "answer": "위(입술 고정)",
+          "ko": "위(«이»를 내며 입술만 둥글게, 끝까지 입 모양 고정)",
+          "mnemonic": "女 nǚ(여자) — «뉘». 한국어 «위»처럼 입 모양이 바뀌면 안 된다",
+          "say": "女",
+          "sayReading": "nǚ",
+          "set": "py-fin-1"
+        }
+      ]
+    },
+    {
+      "id": "zs-snd-4-2",
+      "title": "겹운모 ai ei ao ou · ia ie ua uo üe",
+      "items": [
+        {
+          "id": "zs-py-ai",
+          "type": "script",
+          "char": "ai",
+          "answer": "아이",
+          "ko": "아이",
+          "mnemonic": "爱 ài(사랑하다)",
+          "say": "爱",
+          "sayReading": "ài",
+          "set": "py-fin-2"
+        },
+        {
+          "id": "zs-py-ei",
+          "type": "script",
+          "char": "ei",
+          "answer": "에이",
+          "ko": "에이",
+          "mnemonic": "黑 hēi(검다)",
+          "say": "黑",
+          "sayReading": "hēi",
+          "set": "py-fin-2"
+        },
+        {
+          "id": "zs-py-ao",
+          "type": "script",
+          "char": "ao",
+          "answer": "아오",
+          "ko": "아오(«아우»에 가깝게)",
+          "mnemonic": "好 hǎo(좋다)",
+          "say": "好",
+          "sayReading": "hǎo",
+          "set": "py-fin-2"
+        },
+        {
+          "id": "zs-py-ou",
+          "type": "script",
+          "char": "ou",
+          "answer": "어우",
+          "ko": "어우(«오우»가 아니다)",
+          "mnemonic": "走 zǒu(걷다·가다)",
+          "say": "走",
+          "sayReading": "zǒu",
+          "set": "py-fin-2"
+        },
+        {
+          "id": "zs-py-ia",
+          "type": "script",
+          "char": "ia",
+          "answer": "이아(야)",
+          "ko": "이아 → «야»",
+          "mnemonic": "家 jiā(집)",
+          "say": "家",
+          "sayReading": "jiā",
+          "set": "py-fin-2"
+        },
+        {
+          "id": "zs-py-ie",
+          "type": "script",
+          "char": "ie",
+          "answer": "이에(예)",
+          "ko": "이에 → «예»",
+          "mnemonic": "谢 xiè(고맙다)",
+          "say": "谢",
+          "sayReading": "xiè",
+          "set": "py-fin-2"
+        },
+        {
+          "id": "zs-py-ua",
+          "type": "script",
+          "char": "ua",
+          "answer": "우아(와)",
+          "ko": "우아 → «와»",
+          "mnemonic": "花 huā(꽃)",
+          "say": "花",
+          "sayReading": "huā",
+          "set": "py-fin-2"
+        },
+        {
+          "id": "zs-py-uo",
+          "type": "script",
+          "char": "uo",
+          "answer": "우오(워)",
+          "ko": "우오 → «워»",
+          "mnemonic": "国 guó(나라)",
+          "say": "国",
+          "sayReading": "guó",
+          "set": "py-fin-2"
+        },
+        {
+          "id": "zs-py-ve",
+          "type": "script",
+          "char": "üe",
+          "answer": "위에(웨)",
+          "ko": "ü + 에 → «위에»",
+          "mnemonic": "略 lüè 의 üe. j q x y 뒤에서는 점을 빼고 学 xué, 月 yuè 로 쓴다",
+          "say": "略",
+          "sayReading": "lüè",
+          "set": "py-fin-2"
+        },
+        {
+          "id": "zs-py-iao",
+          "type": "script",
+          "char": "iao",
+          "answer": "이아오(야오)",
+          "ko": "이아오 → «야오»",
+          "mnemonic": "小 xiǎo(작다)",
+          "say": "小",
+          "sayReading": "xiǎo",
+          "set": "py-fin-2"
+        },
+        {
+          "id": "zs-py-iu",
+          "type": "script",
+          "char": "iu",
+          "answer": "이어우(요우)",
+          "ko": "iou 를 줄인 표기 → «요우»",
+          "mnemonic": "六 liù(여섯)",
+          "say": "六",
+          "sayReading": "liù",
+          "set": "py-fin-2"
+        },
+        {
+          "id": "zs-py-uai",
+          "type": "script",
+          "char": "uai",
+          "answer": "우아이(와이)",
+          "ko": "우아이 → «와이»",
+          "mnemonic": "快 kuài(빠르다)",
+          "say": "快",
+          "sayReading": "kuài",
+          "set": "py-fin-2"
+        },
+        {
+          "id": "zs-py-ui",
+          "type": "script",
+          "char": "ui",
+          "answer": "우에이(웨이)",
+          "ko": "uei 를 줄인 표기 → «웨이»",
+          "mnemonic": "对 duì(맞다)",
+          "say": "对",
+          "sayReading": "duì",
+          "set": "py-fin-2"
+        }
+      ]
+    },
+    {
+      "id": "zs-snd-4-3",
+      "title": "비음 운모 -n · -ng · er",
+      "items": [
+        {
+          "id": "zs-py-an",
+          "type": "script",
+          "char": "an",
+          "answer": "안",
+          "ko": "안(혀끝을 윗잇몸에 붙이며 끝낸다)",
+          "mnemonic": "饭 fàn(밥)",
+          "say": "安",
+          "sayReading": "ān",
+          "set": "py-fin-3"
+        },
+        {
+          "id": "zs-py-en",
+          "type": "script",
+          "char": "en",
+          "answer": "언",
+          "ko": "언",
+          "mnemonic": "门 mén(문)",
+          "say": "门",
+          "sayReading": "mén",
+          "set": "py-fin-3"
+        },
+        {
+          "id": "zs-py-ang",
+          "type": "script",
+          "char": "ang",
+          "answer": "앙",
+          "ko": "앙(혀뿌리로 막으며 끝낸다)",
+          "mnemonic": "忙 máng(바쁘다)",
+          "say": "忙",
+          "sayReading": "máng",
+          "set": "py-fin-3"
+        },
+        {
+          "id": "zs-py-eng",
+          "type": "script",
+          "char": "eng",
+          "answer": "엉",
+          "ko": "엉",
+          "mnemonic": "冷 lěng(춥다)",
+          "say": "冷",
+          "sayReading": "lěng",
+          "set": "py-fin-3"
+        },
+        {
+          "id": "zs-py-ong",
+          "type": "script",
+          "char": "ong",
+          "answer": "옹(웅)",
+          "ko": "옹 → «웅»에 가깝게",
+          "mnemonic": "红 hóng(빨갛다)",
+          "say": "红",
+          "sayReading": "hóng",
+          "set": "py-fin-3"
+        },
+        {
+          "id": "zs-py-in",
+          "type": "script",
+          "char": "in",
+          "answer": "인",
+          "ko": "인",
+          "mnemonic": "心 xīn(마음)",
+          "say": "心",
+          "sayReading": "xīn",
+          "set": "py-fin-3"
+        },
+        {
+          "id": "zs-py-ing",
+          "type": "script",
+          "char": "ing",
+          "answer": "잉",
+          "ko": "잉",
+          "mnemonic": "名 míng(이름)",
+          "say": "名",
+          "sayReading": "míng",
+          "set": "py-fin-3"
+        },
+        {
+          "id": "zs-py-ian",
+          "type": "script",
+          "char": "ian",
+          "answer": "이엔(옌)",
+          "ko": "이안이 아니라 «이엔» → «옌»",
+          "mnemonic": "天 tiān(하늘·날) — «티엔»",
+          "say": "天",
+          "sayReading": "tiān",
+          "set": "py-fin-3"
+        },
+        {
+          "id": "zs-py-uan",
+          "type": "script",
+          "char": "uan",
+          "answer": "우안(완)",
+          "ko": "우안 → «완»",
+          "mnemonic": "关 guān(닫다·끄다)",
+          "say": "关",
+          "sayReading": "guān",
+          "set": "py-fin-3"
+        },
+        {
+          "id": "zs-py-un",
+          "type": "script",
+          "char": "un",
+          "answer": "우언(운)",
+          "ko": "uen 을 줄인 표기 → «운»",
+          "mnemonic": "春 chūn(봄)",
+          "say": "春",
+          "sayReading": "chūn",
+          "set": "py-fin-3"
+        },
+        {
+          "id": "zs-py-iang",
+          "type": "script",
+          "char": "iang",
+          "answer": "이앙(양)",
+          "ko": "이앙 → «양»",
+          "mnemonic": "想 xiǎng(생각하다)",
+          "say": "想",
+          "sayReading": "xiǎng",
+          "set": "py-fin-3"
+        },
+        {
+          "id": "zs-py-uang",
+          "type": "script",
+          "char": "uang",
+          "answer": "우앙(왕)",
+          "ko": "우앙 → «왕»",
+          "mnemonic": "光 guāng(빛)",
+          "say": "光",
+          "sayReading": "guāng",
+          "set": "py-fin-3"
+        },
+        {
+          "id": "zs-py-iong",
+          "type": "script",
+          "char": "iong",
+          "answer": "이옹(융)",
+          "ko": "이옹 → «융»",
+          "mnemonic": "穷 qióng(가난하다)",
+          "say": "穷",
+          "sayReading": "qióng",
+          "set": "py-fin-3"
+        },
+        {
+          "id": "zs-py-er",
+          "type": "script",
+          "char": "er",
+          "answer": "얼(혀를 말며)",
+          "ko": "«어»를 내며 혀끝을 말아 올린다",
+          "mnemonic": "二 èr(둘) — 혼자 음절이 되는 er",
+          "say": "二",
+          "sayReading": "èr",
+          "set": "py-fin-3"
+        },
+        {
+          "id": "zs-py-l-fan",
+          "type": "listen",
+          "audio": "饭",
+          "q": "들린 소리는?",
+          "choices": [
+            "fàn",
+            "fàng"
+          ],
+          "answer": "fàn",
+          "explain": "饭 fàn(밥) — -n 으로 끝난다. 放 fàng(놓다)과 구별."
+        },
+        {
+          "id": "zs-py-l-men",
+          "type": "listen",
+          "audio": "门",
+          "q": "들린 소리는?",
+          "choices": [
+            "mén",
+            "méng"
+          ],
+          "answer": "mén",
+          "explain": "门 mén(문) — -n."
+        },
+        {
+          "id": "zs-py-l-xing",
+          "type": "listen",
+          "audio": "星",
+          "q": "들린 소리는?",
+          "choices": [
+            "xīn",
+            "xīng"
+          ],
+          "answer": "xīng",
+          "explain": "星 xīng(별) — -ng. 心 xīn(마음)과 구별. 남방 화자는 -n/-ng 를 섞기도 한다."
+        },
+        {
+          "id": "zs-py-r-qu-v",
+          "type": "read",
+          "prompt": "qù",
+          "q": "qù 의 u 는 실제로 어떤 소리?",
+          "choices": [
+            "ü(위)",
+            "u(우)",
+            "i(이)",
+            "o(오)"
+          ],
+          "answer": "ü(위)",
+          "explain": "j q x y 뒤의 u 는 ü. 去 qù = «취»."
+        },
+        {
+          "id": "zs-py-r-yan",
+          "type": "read",
+          "prompt": "yán",
+          "q": "이 음절의 운모는?",
+          "choices": [
+            "ian",
+            "an",
+            "in",
+            "ang"
+          ],
+          "answer": "ian",
+          "explain": "성모 없이 ian 으로 시작하면 yan 으로 쓴다. 소리는 «옌»."
+        }
+      ]
+    }
+  ]
+}

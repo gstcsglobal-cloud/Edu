@@ -4,28 +4,30 @@ import type { BuildItem, DialogueItem, FillItem, GrammarItem, Item, ListenItem, 
 import type { ChoiceQ } from '../engine/quiz';
 import { shuffle } from '../engine/quiz';
 import { checkBuild, checkFill, similarity, speakVerdict } from '../engine/check';
-import { hasRecognition, listenOnce, speak } from '../audio';
-import { useLang } from '../store';
-import { HTML_LANG, Inline, Reading, Rich, Say, SayAll, T, Whys, useCourse } from './common';
+import { hasRecognition, listenOnce, recognitionLang } from '../audio';
+import { isChinese } from '../schema';
+import { useSettings } from '../settings';
+import { HTML_LANG, Inline, Reading, Rich, Say, SayAll, T, Whys, useCourse, useSpeaker } from './common';
 
 export interface Verdict { ok: boolean | null; answer?: string; explain?: string }
 type OnResult = (v: Verdict) => void;
 
 const HANGUL = /[가-힣]/;
 
-/** 화면에 들어오면 한 번 읽어 준다 */
-function useAutoSay(text: string | undefined, on = true) {
-  const course = useCourse();
-  const { rate } = useLang();
+/** 화면에 들어오면 읽어 준다(설정: 자동 듣기 끄기 · 1–3번 반복) */
+export function useAutoSay(text: string | undefined, on = true) {
+  const say = useSpeaker();
+  const { autoPlay, repeat } = useSettings();
   useEffect(() => {
-    if (!on || !text) return;
-    const t = setTimeout(() => speak(text, course.tts, rate), 250);
+    if (!on || !text || !autoPlay) return;
+    const t = setTimeout(() => say(text, { times: repeat }), 250);
     return () => clearTimeout(t);
-  }, [text, on, course.tts, rate]);
+  }, [text, on, say, autoPlay, repeat]);
 }
 
 // ── 배우기 카드
 export function LearnView({ item, onResult }: { item: ScriptItem | VocabItem; onResult: OnResult }) {
+  const { showKoSound } = useSettings();
   useAutoSay(item.type === 'script' ? item.say ?? item.char : item.term);
   return (
     <div className="lg-card">
@@ -33,7 +35,7 @@ export function LearnView({ item, onResult }: { item: ScriptItem | VocabItem; on
       {item.type === 'script' ? (
         <>
           <div className="lg-big"><T>{item.char}</T></div>
-          <p className="lg-answer-line"><b className="lg-roman">{item.answer}</b> <span className="lg-muted">· {item.ko}</span></p>
+          <p className="lg-answer-line"><b className="lg-roman">{item.answer}</b>{showKoSound && <span className="lg-muted"> · {item.ko}</span>}</p>
           {item.say && item.say !== item.char && <p className="lg-muted">대표 글자 <T>{item.say}</T> <Reading text={item.sayReading} /></p>}
           {item.mnemonic && <p className="lg-mnemonic"><Inline text={item.mnemonic} /></p>}
           <div className="lg-row"><Say text={item.say ?? item.char} big /><Say text={item.say ?? item.char} label="천천히" slow /></div>
@@ -63,14 +65,14 @@ export function LearnView({ item, onResult }: { item: ScriptItem | VocabItem; on
 // ── 고르기(카드 문제·듣고 고르기·읽고 고르기)
 export function ChoiceView({ q, onResult, locked }: { q: ChoiceQ; onResult: OnResult; locked: boolean }) {
   const course = useCourse();
-  const { rate } = useLang();
+  const say = useSpeaker();
   const [picked, setPicked] = useState<string | null>(null);
   // 글이 안 보이는 «듣고 고르기»만 자동으로 읽는다
   useAutoSay(q.audio, !!q.audio && !(q.prompt && q.promptTarget));
   const choose = (c: string) => {
     if (picked || locked) return;
     setPicked(c);
-    if (q.revealAudio) speak(q.revealAudio, course.tts, rate);
+    if (q.revealAudio) say(q.revealAudio);
     onResult({ ok: c === q.answer, answer: q.answer, explain: q.explain });
   };
   return (
@@ -108,10 +110,10 @@ function useCourseLang() { return useCourse().lang; }
 export function listenQ(it: ListenItem): ChoiceQ {
   return { itemId: it.id, audio: it.audio, promptTarget: true, q: it.q, choices: shuffle(it.choices, Math.random), answer: it.answer, choicesTarget: !HANGUL.test(it.answer), explain: it.explain };
 }
-/** 읽고 고르기 — 소리가 답을 알려 줄 수 있으니(강세·성조) 답한 뒤에만 읽어 준다. 중국어는 한자만 읽힌다. */
-function revealOf(prompt: string, lang: string): string | undefined {
+/** 읽고 고르기 — 소리가 답을 알려 줄 수 있으니(강세·성조) 답한 뒤에만 읽어 준다. 중국어(대만·본토)는 한자만 읽힌다. */
+export function revealOf(prompt: string, lang: string): string | undefined {
   if (HANGUL.test(prompt) || /[\u3100-\u312f]/.test(prompt)) return undefined;
-  if (lang !== 'zh') return prompt;
+  if (!isChinese(lang)) return prompt;
   const han = prompt.replace(/[^\p{Script=Han}，。！？]/gu, '');
   return han || undefined;
 }
@@ -181,7 +183,7 @@ export function FillView({ item, onResult, locked }: { item: FillItem; onResult:
       ) : (
         <form className="lg-type" onSubmit={(e) => { e.preventDefault(); if (val.trim()) submit(val); }}>
           <input value={val} onChange={(e) => setVal(e.target.value)} disabled={done} lang={HTML_LANG[lang]} autoCapitalize="off" autoCorrect="off" spellCheck={false} aria-label="답 입력"
-            placeholder={lang === 'zh' ? '한자 또는 병음(ni3 / nǐ)' : lang === 'ja' ? '가나 또는 한자' : '영어로'} />
+            placeholder={isChinese(lang) ? '한자 또는 병음(ni3 / nǐ)' : lang === 'ja' ? '가나 또는 한자' : '영어로'} />
           <button type="submit" className="lg-btn lg-primary" disabled={!val.trim() || done}>확인</button>
         </form>
       )}
@@ -199,7 +201,7 @@ export function SpeakView({ item, onResult }: { item: SpeakItem; onResult: OnRes
   useEffect(() => () => stopRef.current?.(), []);
   const rec = hasRecognition();
   const tryMic = async () => {
-    const l = listenOnce(course.tts[0]);
+    const l = listenOnce(recognitionLang(course.lang, course.tts));
     if (!l) return;
     stopRef.current = l.stop;
     setState('listening');

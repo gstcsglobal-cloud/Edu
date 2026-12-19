@@ -1,0 +1,487 @@
+{
+  "id": "zs-field-2",
+  "lang": "zs",
+  "stage": "zs-field",
+  "title": "현장 2 — 설비 용어",
+  "goal": "배기·관로·누기·정지·점검과 스크러버·인터록·작업지시·교대 인수인계를 말한다",
+  "lessons": [
+    {
+      "id": "zs-field-2-1",
+      "title": "설비와 관로",
+      "items": [
+        {
+          "id": "zs-f-jitai",
+          "type": "vocab",
+          "term": "机台",
+          "reading": "jītái",
+          "ko": "설비(한 대)",
+          "note": "반도체 현장 용어(본토 팹에서도 쓴다). 일반적으로는 设备"
+        },
+        {
+          "id": "zs-f-shebei",
+          "type": "vocab",
+          "term": "设备",
+          "reading": "shèbèi",
+          "ko": "설비",
+          "tags": [
+            "HSK-4"
+          ]
+        },
+        {
+          "id": "zs-f-paiqi",
+          "type": "vocab",
+          "term": "排气",
+          "reading": "páiqì",
+          "ko": "배기"
+        },
+        {
+          "id": "zs-f-guanlu",
+          "type": "vocab",
+          "term": "管路",
+          "reading": "guǎnlù",
+          "ko": "배관(관로)"
+        },
+        {
+          "id": "zs-f-louqi",
+          "type": "vocab",
+          "term": "漏气",
+          "reading": "lòuqì",
+          "ko": "가스가 새다(누기)"
+        },
+        {
+          "id": "zs-f-lengqueshui",
+          "type": "vocab",
+          "term": "冷却水",
+          "reading": "lěngquèshuǐ",
+          "ko": "냉각수"
+        },
+        {
+          "id": "zs-f-dianyuan",
+          "type": "vocab",
+          "term": "电源",
+          "reading": "diànyuán",
+          "ko": "전원"
+        },
+        {
+          "id": "zs-r-louqi",
+          "type": "read",
+          "prompt": "漏气",
+          "q": "뜻은?",
+          "choices": [
+            "가스가 샌다",
+            "배기",
+            "정지"
+          ],
+          "answer": "가스가 샌다",
+          "reading": "lòuqì"
+        },
+        {
+          "id": "zs-l-guanlu",
+          "type": "listen",
+          "audio": "管路",
+          "q": "들린 말의 뜻은?",
+          "choices": [
+            "배관",
+            "전원",
+            "설비"
+          ],
+          "answer": "배관"
+        }
+      ]
+    },
+    {
+      "id": "zs-field-2-2",
+      "title": "정지·점검·이상",
+      "items": [
+        {
+          "id": "zs-f-tingji",
+          "type": "vocab",
+          "term": "停机",
+          "reading": "tíngjī",
+          "ko": "설비 정지(가동 중단)"
+        },
+        {
+          "id": "zs-f-jiancha",
+          "type": "vocab",
+          "term": "检查",
+          "reading": "jiǎnchá",
+          "ko": "점검하다·검사하다",
+          "tags": [
+            "HSK-3"
+          ]
+        },
+        {
+          "id": "zs-f-genghuan",
+          "type": "vocab",
+          "term": "更换",
+          "reading": "gēnghuàn",
+          "ko": "교체하다"
+        },
+        {
+          "id": "zs-f-jingbao",
+          "type": "vocab",
+          "term": "警报",
+          "reading": "jǐngbào",
+          "ko": "경보(알람)"
+        },
+        {
+          "id": "zs-f-yali",
+          "type": "vocab",
+          "term": "压力",
+          "reading": "yālì",
+          "ko": "압력",
+          "tags": [
+            "HSK-4"
+          ]
+        },
+        {
+          "id": "zs-f-wendu",
+          "type": "vocab",
+          "term": "温度",
+          "reading": "wēndù",
+          "ko": "온도",
+          "tags": [
+            "HSK-3"
+          ]
+        },
+        {
+          "id": "zs-f-liuliang",
+          "type": "vocab",
+          "term": "流量",
+          "reading": "liúliàng",
+          "ko": "유량"
+        },
+        {
+          "id": "zs-f-yichang",
+          "type": "vocab",
+          "term": "异常",
+          "reading": "yìcháng",
+          "ko": "이상(문제)"
+        },
+        {
+          "id": "zs-f-huifu",
+          "type": "vocab",
+          "term": "恢复",
+          "reading": "huīfù",
+          "ko": "복구하다",
+          "tags": [
+            "HSK-4"
+          ]
+        },
+        {
+          "id": "zs-g-le",
+          "type": "grammar",
+          "title": "了 — «~했다 / ~하게 됐다»",
+          "body": "문장 끝의 **了**(le)는 «상황이 바뀌었다»를 알린다. 현장 보고에 아주 자주 나온다.\n\n- 机台停机**了**。 설비가 멈췄습니다.\n- 已经恢复**了**。 이미 복구됐습니다.\n- 压力太高**了**。 압력이 너무 높아졌습니다.\n\n**太…了** = «너무 ~하다».",
+          "examples": [
+            {
+              "t": "已经恢复了。",
+              "r": "yǐjīng huīfù le.",
+              "ko": "이미 복구됐습니다."
+            }
+          ]
+        },
+        {
+          "id": "zs-b-louqi",
+          "type": "build",
+          "ko": "여기서 가스가 샙니다.",
+          "tiles": [
+            "这里",
+            "有",
+            "漏气"
+          ],
+          "sep": "",
+          "answer": "这里有漏气",
+          "extra": [
+            "停机"
+          ],
+          "reading": "zhèlǐ yǒu lòuqì"
+        },
+        {
+          "id": "zs-b-tingji",
+          "type": "build",
+          "ko": "먼저 설비를 정지해 주세요.",
+          "tiles": [
+            "请",
+            "先",
+            "停机"
+          ],
+          "sep": "",
+          "answer": "请先停机",
+          "extra": [
+            "检查"
+          ],
+          "reading": "qǐng xiān tíngjī"
+        },
+        {
+          "id": "zs-b-jiancha",
+          "type": "build",
+          "ko": "저는 배관을 점검하려고 합니다.",
+          "tiles": [
+            "我",
+            "要",
+            "检查",
+            "管路"
+          ],
+          "sep": "",
+          "answer": "我要检查管路",
+          "extra": [
+            "更换"
+          ],
+          "reading": "wǒ yào jiǎnchá guǎnlù"
+        },
+        {
+          "id": "zs-f-yali2",
+          "type": "fill",
+          "text": "___太高了。(압력)",
+          "answer": "压力",
+          "ko": "압력이 너무 높습니다.",
+          "choices": [
+            "压力",
+            "温度",
+            "流量"
+          ],
+          "reading": "yālì"
+        },
+        {
+          "id": "zs-s-jingbao",
+          "type": "speak",
+          "text": "机台出现警报，压力太高了。",
+          "reading": "jītái chūxiàn jǐngbào, yālì tài gāo le.",
+          "ko": "설비에 경보가 떴습니다. 압력이 너무 높습니다."
+        },
+        {
+          "id": "zs-d-louqi",
+          "type": "dialogue",
+          "title": "누기 보고",
+          "scene": "배관 이음부에서 가스 냄새가 나서 현장 담당자에게 알린다. (실제 대응은 사이트 비상 절차를 따른다)",
+          "role": "B",
+          "lines": [
+            {
+              "who": "B",
+              "t": "不好意思，这里好像有漏气。",
+              "r": "bù hǎoyìsi, zhèlǐ hǎoxiàng yǒu lòuqì.",
+              "ko": "실례합니다, 여기서 가스가 새는 것 같습니다."
+            },
+            {
+              "who": "A",
+              "t": "真的吗？在哪里？",
+              "r": "zhēnde ma? zài nǎlǐ?",
+              "ko": "정말요? 어디요?"
+            },
+            {
+              "who": "B",
+              "t": "这个接头。请先停机。",
+              "r": "zhège jiētóu. qǐng xiān tíngjī.",
+              "ko": "이 이음부입니다. 먼저 설비를 멈춰 주세요."
+            },
+            {
+              "who": "A",
+              "t": "好，我马上停机。",
+              "r": "hǎo, wǒ mǎshàng tíngjī.",
+              "ko": "네, 바로 멈추겠습니다."
+            },
+            {
+              "who": "B",
+              "t": "停机以后，按现场的规定处理。我先通知值班主管。",
+              "r": "tíngjī yǐhòu, àn xiànchǎng de guīdìng chǔlǐ. wǒ xiān tōngzhī zhíbān zhǔguǎn.",
+              "ko": "정지한 뒤에는 현장 규정대로 처리하죠. 저는 먼저 당직 책임자에게 알리겠습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zs-field-2-3",
+      "title": "스크러버·인터록·작업지시·교대 — 洗涤塔 · 联锁 · 工单 · 交接班",
+      "items": [
+        {
+          "id": "zs-f-xiditai",
+          "type": "vocab",
+          "term": "洗涤塔",
+          "reading": "xǐdítǎ",
+          "ko": "스크러버(습식 세정탑)",
+          "note": "배기가스를 물로 씻어 내는 설비"
+        },
+        {
+          "id": "zs-f-weiqi",
+          "type": "vocab",
+          "term": "尾气处理",
+          "reading": "wěiqì chǔlǐ",
+          "ko": "배기가스 처리(장치)",
+          "note": "废气处理(fèiqì chǔlǐ)라고도 한다"
+        },
+        {
+          "id": "zs-f-liansuo",
+          "type": "vocab",
+          "term": "联锁",
+          "reading": "liánsuǒ",
+          "ko": "인터록",
+          "note": "안전을 위해 설비를 자동으로 멈추게 하는 장치. 임의로 해제하지 않는다"
+        },
+        {
+          "id": "zs-f-weihu",
+          "type": "vocab",
+          "term": "维护",
+          "reading": "wéihù",
+          "ko": "유지보수",
+          "note": "정기 유지보수는 定期维护·保养"
+        },
+        {
+          "id": "zs-f-beijian",
+          "type": "vocab",
+          "term": "备件",
+          "reading": "bèijiàn",
+          "ko": "예비 부품(스페어)"
+        },
+        {
+          "id": "zs-f-gongdan",
+          "type": "vocab",
+          "term": "工单",
+          "reading": "gōngdān",
+          "ko": "작업 지시서(워크오더)",
+          "note": "작업 지시서를 발행하다는 开工单"
+        },
+        {
+          "id": "zs-f-jiaojieban",
+          "type": "vocab",
+          "term": "交接班",
+          "reading": "jiāojiēbān",
+          "ko": "교대 인수인계",
+          "note": "주간조는 白班, 야간조는 夜班"
+        },
+        {
+          "id": "zs-f-xunhuanshui",
+          "type": "vocab",
+          "term": "循环水",
+          "reading": "xúnhuánshuǐ",
+          "ko": "순환수"
+        },
+        {
+          "id": "zs-f-g-liansuo",
+          "type": "grammar",
+          "title": "联锁动作了 — 인터록이 걸렸을 때의 말",
+          "body": "인터록·알람 이야기는 **동작했다 → 원인 확인 → 보고**의 순서로 말한다.\n\n- 联锁**动作了**。 인터록이 작동했습니다.\n- **先不要**复位，**要先**查原因。 리셋하지 말고 원인부터 확인해야 합니다.\n- 交接班的时候，要把工单和报警记录**交代清楚**。 교대 때 작업지시와 알람 기록을 분명히 넘겨야 합니다.\n\n인터록을 우회하거나 해제하는 판단은 현장 엔지니어 혼자 하지 않는다. **사이트 절차·제조사 매뉴얼이 우선**이다.",
+          "examples": [
+            {
+              "t": "联锁动作了，先不要复位，要先查原因。",
+              "r": "liánsuǒ dòngzuò le, xiān búyào fùwèi, yào xiān chá yuányīn.",
+              "ko": "인터록이 작동했으니, 리셋하지 말고 먼저 원인을 확인해야 합니다."
+            },
+            {
+              "t": "交接班的时候，要把工单和报警记录交代清楚。",
+              "r": "jiāojiēbān de shíhou, yào bǎ gōngdān hé bàojǐng jìlù jiāodài qīngchu.",
+              "ko": "교대 인수인계 때는 작업지시와 알람 기록을 분명히 넘겨야 합니다."
+            }
+          ],
+          "whys": [
+            {
+              "q": "复位 는 무슨 뜻이에요?",
+              "a": "**复位**(fùwèi)는 알람·인터록을 «리셋하다». 원인을 모른 채 复位부터 하면 같은 이상이 되풀이되거나 더 큰 사고로 이어질 수 있다. 그래서 현장에서는 **先查原因，再复位**(원인부터 확인하고 리셋)라고 말한다. 리셋 권한과 절차는 사이트마다 다르니 규정을 따른다."
+            }
+          ]
+        },
+        {
+          "id": "zs-f-f-gongdan",
+          "type": "fill",
+          "text": "我已经开了___，等备件到了就维护。",
+          "answer": "工单",
+          "ko": "작업 지시서는 이미 발행했고, 예비 부품이 오면 정비합니다.",
+          "choices": [
+            "工单",
+            "联锁",
+            "夜班"
+          ],
+          "reading": "gōngdān"
+        },
+        {
+          "id": "zs-f-b-xidi",
+          "type": "build",
+          "ko": "이 스크러버는 유지보수가 필요합니다.",
+          "tiles": [
+            "这台",
+            "洗涤塔",
+            "需要",
+            "维护"
+          ],
+          "extra": [
+            "报警"
+          ],
+          "sep": "",
+          "answer": "这台洗涤塔需要维护",
+          "reading": "zhè tái xǐdítǎ xūyào wéihù"
+        },
+        {
+          "id": "zs-f-r-liansuo",
+          "type": "read",
+          "prompt": "联锁动作了，先不要复位。",
+          "reading": "liánsuǒ dòngzuò le, xiān búyào fùwèi.",
+          "q": "뜻은?",
+          "choices": [
+            "인터록이 작동했으니 아직 리셋하지 마라",
+            "인터록을 해제하고 다시 가동하라",
+            "인터록이 고장 났으니 바꿔라"
+          ],
+          "answer": "인터록이 작동했으니 아직 리셋하지 마라"
+        },
+        {
+          "id": "zs-f-l-xunhuan",
+          "type": "listen",
+          "audio": "二号洗涤塔循环水流量低，已经报警了。",
+          "q": "들은 내용은?",
+          "choices": [
+            "2호 스크러버 순환수 유량이 낮아 알람이 떴다",
+            "2호 스크러버 온도가 높아 멈췄다",
+            "2호 스크러버 정비가 끝났다"
+          ],
+          "answer": "2호 스크러버 순환수 유량이 낮아 알람이 떴다"
+        },
+        {
+          "id": "zs-f-d-jiaojie",
+          "type": "dialogue",
+          "title": "교대 인수인계",
+          "scene": "아침 교대 시간, 야간조 동료에게서 스크러버 상황을 넘겨받는다.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "야간조 왕웨이",
+              "t": "昨天晚上二号洗涤塔报警了两次。",
+              "r": "zuótiān wǎnshang èr hào xǐdítǎ bàojǐng le liǎng cì.",
+              "ko": "어젯밤 2호 스크러버에서 알람이 두 번 떴어요."
+            },
+            {
+              "who": "나",
+              "t": "是什么报警？",
+              "r": "shì shénme bàojǐng?",
+              "ko": "무슨 알람이었어요?"
+            },
+            {
+              "who": "야간조 왕웨이",
+              "t": "循环水流量低。我已经开了工单。",
+              "r": "xúnhuánshuǐ liúliàng dī. wǒ yǐjīng kāi le gōngdān.",
+              "ko": "순환수 유량 저하요. 작업 지시서는 이미 발행했어요."
+            },
+            {
+              "who": "나",
+              "t": "联锁有没有动作？",
+              "r": "liánsuǒ yǒu méiyǒu dòngzuò?",
+              "ko": "인터록은 작동했어요?"
+            },
+            {
+              "who": "야간조 왕웨이",
+              "t": "没有。备件已经申请了，等厂家确认。",
+              "r": "méiyǒu. bèijiàn yǐjīng shēnqǐng le, děng chǎngjiā quèrèn.",
+              "ko": "아니요. 예비 부품은 신청해 놨고, 제조사 확인을 기다리는 중이에요."
+            },
+            {
+              "who": "나",
+              "t": "好，我先看一下流量的记录，有问题再跟主管报告。",
+              "r": "hǎo, wǒ xiān kàn yíxià liúliàng de jìlù, yǒu wèntí zài gēn zhǔguǎn bàogào.",
+              "ko": "네, 먼저 유량 기록을 보고, 문제가 있으면 책임자에게 보고할게요."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

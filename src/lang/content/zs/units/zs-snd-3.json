@@ -1,0 +1,232 @@
+{
+  "id": "zs-snd-3",
+  "lang": "zs",
+  "stage": "zs-s1",
+  "title": "병음 성모 2 — 혀 앞·혀 말기·잇소리",
+  "goal": "j q x · zh ch sh r · z c s 를 구별한다",
+  "tags": [
+    "HSK-1"
+  ],
+  "lessons": [
+    {
+      "id": "zs-snd-3-0",
+      "title": "세 가지 혀 자리",
+      "items": [
+        {
+          "id": "zs-py-g-tongue",
+          "type": "grammar",
+          "title": "혀를 어디에 두나 — j q x / zh ch sh r / z c s",
+          "body": "- **j q x** — 혀끝을 **아랫니 뒤**에 두고 혓바닥을 입천장 앞에 붙인다. 한국어 «지·치·시»에 가깝다.\n- **zh ch sh r** — 혀끝을 **말아 올려** 입천장 앞쪽(잇몸 뒤)에 댄다. 권설음.\n- **z c s** — 혀끝을 **윗니 뒤**에 댄다. «쯔·츠·쓰».\n\n두 가지 약속:\n- j q x (그리고 y) 뒤의 **u 는 사실 ü** 다. 去 qù 는 «취», «추»가 아니다.\n- zhi chi shi ri zi ci si 의 **i 는 «이»가 아니다** — 앞 자음 자리에서 혀를 그대로 둔 채 내는 «으»에 가까운 소리.\n\n남방 출신 화자는 zh·ch·sh 를 z·c·s 처럼 내기도 하지만, 보통화 표준은 둘을 구별한다.",
+          "examples": [
+            {
+              "t": "四是四，十是十。",
+              "r": "sì shì sì, shí shì shí.",
+              "ko": "4는 4, 10은 10."
+            },
+            {
+              "t": "我去吃饭。",
+              "r": "wǒ qù chī fàn.",
+              "ko": "밥 먹으러 가요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "qu 를 왜 «취»라고 읽어요?",
+              "a": "j·q·x 뒤에는 원래 u(우)가 올 수 없어서, ü 의 두 점을 생략해 u 로 적기로 했다. 그래서 ju qu xu yu 의 u 는 모두 ü(입술을 둥글게 오므린 «이»)다. lü·nü 는 u 와 헷갈리므로 점을 남긴다(绿 lǜ, 女 nǚ)."
+            },
+            {
+              "q": "혀를 마는 소리가 너무 어려운데 요령이 있나요?",
+              "a": "처음에는 혀끝을 «말기»보다 **조금 뒤로 당긴다**고 생각하자. 是 shì 와 四 sì 를 번갈아 말하며 혀 위치만 바꾸는 연습이 가장 빠르다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zs-snd-3-1",
+      "title": "j q x",
+      "items": [
+        {
+          "id": "zs-py-j",
+          "type": "script",
+          "char": "j",
+          "answer": "ㅈ(혀끝은 아랫니 뒤)",
+          "ko": "ㅈ·ㅉ(혀끝을 아랫니 뒤에, 숨 없이)",
+          "mnemonic": "鸡 jī(닭) — «지»",
+          "say": "鸡",
+          "sayReading": "jī",
+          "set": "py-ini-2"
+        },
+        {
+          "id": "zs-py-q",
+          "type": "script",
+          "char": "q",
+          "answer": "ㅊ(혀끝은 아랫니 뒤)",
+          "ko": "ㅊ(혀끝을 아랫니 뒤에, 숨을 세게)",
+          "mnemonic": "七 qī(일곱) — «치». 영어 q 가 아니다",
+          "say": "七",
+          "sayReading": "qī",
+          "set": "py-ini-2"
+        },
+        {
+          "id": "zs-py-x",
+          "type": "script",
+          "char": "x",
+          "answer": "ㅅ(혀끝은 아랫니 뒤)",
+          "ko": "ㅅ(«시»처럼, 혀끝을 아랫니 뒤에)",
+          "mnemonic": "西 xī(서쪽) — «시». 영어 x 가 아니다",
+          "say": "西",
+          "sayReading": "xī",
+          "set": "py-ini-2"
+        },
+        {
+          "id": "zs-py-l-qu",
+          "type": "listen",
+          "audio": "去",
+          "q": "들린 소리는?",
+          "choices": [
+            "qù",
+            "jù",
+            "xù"
+          ],
+          "answer": "qù",
+          "explain": "去 qù(가다) — q 에 ü(위). «취»."
+        }
+      ]
+    },
+    {
+      "id": "zs-snd-3-2",
+      "title": "zh ch sh r",
+      "items": [
+        {
+          "id": "zs-py-zh",
+          "type": "script",
+          "char": "zh",
+          "answer": "ㅈ(혀를 말아)",
+          "ko": "ㅈ(혀끝을 말아 올려, 숨 없이)",
+          "mnemonic": "知 zhī(알다) — 혀를 만 «즈»",
+          "say": "知",
+          "sayReading": "zhī",
+          "set": "py-ini-2"
+        },
+        {
+          "id": "zs-py-ch",
+          "type": "script",
+          "char": "ch",
+          "answer": "ㅊ(혀를 말아)",
+          "ko": "ㅊ(혀끝을 말아 올려, 숨을 세게)",
+          "mnemonic": "吃 chī(먹다) — 혀를 만 «츠»",
+          "say": "吃",
+          "sayReading": "chī",
+          "set": "py-ini-2"
+        },
+        {
+          "id": "zs-py-sh",
+          "type": "script",
+          "char": "sh",
+          "answer": "ㅅ(혀를 말아)",
+          "ko": "ㅅ(혀끝을 말아 올려)",
+          "mnemonic": "是 shì(이다) — 혀를 만 «스»",
+          "say": "诗",
+          "sayReading": "shī",
+          "set": "py-ini-2"
+        },
+        {
+          "id": "zs-py-r",
+          "type": "script",
+          "char": "r",
+          "answer": "r(혀를 말아 ㄹ·ㅈ 사이)",
+          "ko": "ㄹ과 ㅈ 사이(혀끝을 말아 올리고 울리며)",
+          "mnemonic": "日 rì(날) — 영어 r 도 ㄹ 도 아닌 소리",
+          "say": "日",
+          "sayReading": "rì",
+          "set": "py-ini-2"
+        },
+        {
+          "id": "zs-py-l-shi",
+          "type": "listen",
+          "audio": "是",
+          "q": "들린 소리는?",
+          "choices": [
+            "shì",
+            "sì"
+          ],
+          "answer": "shì",
+          "explain": "是 shì — 혀를 말아 올린 sh."
+        },
+        {
+          "id": "zs-py-l-si",
+          "type": "listen",
+          "audio": "四",
+          "q": "들린 소리는?",
+          "choices": [
+            "shì",
+            "sì"
+          ],
+          "answer": "sì",
+          "explain": "四 sì — 혀끝을 윗니 뒤에 둔 s."
+        }
+      ]
+    },
+    {
+      "id": "zs-snd-3-3",
+      "title": "z c s",
+      "items": [
+        {
+          "id": "zs-py-z",
+          "type": "script",
+          "char": "z",
+          "answer": "ㅉ(혀끝은 윗니 뒤)",
+          "ko": "ㅉ(«쯔», 혀끝을 윗니 뒤에)",
+          "mnemonic": "字 zì(글자) — «쯔»",
+          "say": "资",
+          "sayReading": "zī",
+          "set": "py-ini-2"
+        },
+        {
+          "id": "zs-py-c",
+          "type": "script",
+          "char": "c",
+          "answer": "ㅊ(혀끝은 윗니 뒤)",
+          "ko": "ㅊ(«츠», 혀끝을 윗니 뒤에, 숨을 세게)",
+          "mnemonic": "菜 cài(요리) — «차이». 영어 c 가 아니다",
+          "say": "次",
+          "sayReading": "cì",
+          "set": "py-ini-2"
+        },
+        {
+          "id": "zs-py-s",
+          "type": "script",
+          "char": "s",
+          "answer": "ㅆ(혀끝은 윗니 뒤)",
+          "ko": "ㅆ(«쓰», 혀끝을 윗니 뒤에)",
+          "mnemonic": "四 sì — «쓰»",
+          "say": "四",
+          "sayReading": "sì",
+          "set": "py-ini-2"
+        },
+        {
+          "id": "zs-py-l-cai",
+          "type": "listen",
+          "audio": "菜",
+          "q": "들린 소리는?",
+          "choices": [
+            "cài",
+            "zài",
+            "sài"
+          ],
+          "answer": "cài",
+          "explain": "菜 cài — 숨을 세게 내는 c."
+        },
+        {
+          "id": "zs-py-s-sishi",
+          "type": "speak",
+          "text": "四是四，十是十，十四是十四，四十是四十。",
+          "reading": "sì shì sì, shí shì shí, shísì shì shísì, sìshí shì sìshí.",
+          "ko": "4는 4, 10은 10, 14는 14, 40은 40.",
+          "tip": "sh(혀를 말아)와 s(혀끝을 윗니 뒤에)를 번갈아. 천천히 정확하게 → 빠르게."
+        }
+      ]
+    }
+  ]
+}

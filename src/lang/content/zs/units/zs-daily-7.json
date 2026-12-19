@@ -1,0 +1,427 @@
+{
+  "id": "zs-daily-7",
+  "lang": "zs",
+  "stage": "zs-s4",
+  "title": "취미·주말 이야기",
+  "goal": "주말에 한 일과 취미·경험을 말하고 묻는다",
+  "tags": [
+    "HSK-3"
+  ],
+  "lessons": [
+    {
+      "title": "주말에 뭐 했어요? — 了 ④ · 跟…一起",
+      "items": [
+        {
+          "id": "zs-dl-pashan",
+          "type": "vocab",
+          "term": "爬山",
+          "reading": "páshān",
+          "ko": "등산하다"
+        },
+        {
+          "id": "zs-dl-dianying",
+          "type": "vocab",
+          "term": "看电影",
+          "reading": "kàn diànyǐng",
+          "ko": "영화를 보다"
+        },
+        {
+          "id": "zs-dl-yeshi",
+          "type": "vocab",
+          "term": "逛夜市",
+          "reading": "guàng yèshì",
+          "ko": "야시장 구경하다"
+        },
+        {
+          "id": "zs-dl-gen",
+          "type": "vocab",
+          "term": "跟",
+          "reading": "gēn",
+          "ko": "~와(함께)"
+        },
+        {
+          "id": "zs-dl-pengyou",
+          "type": "vocab",
+          "term": "朋友",
+          "reading": "péngyou",
+          "ko": "친구"
+        },
+        {
+          "id": "zs-dl-haowan",
+          "type": "vocab",
+          "term": "好玩",
+          "reading": "hǎowán",
+          "ko": "재미있다(놀기에)"
+        },
+        {
+          "id": "zs-dl-lei",
+          "type": "vocab",
+          "term": "累",
+          "reading": "lèi",
+          "ko": "피곤하다"
+        },
+        {
+          "id": "zs-dl-zaijia",
+          "type": "vocab",
+          "term": "在家",
+          "reading": "zài jiā",
+          "ko": "집에서·집에 있다"
+        },
+        {
+          "id": "zs-dl-g-le4",
+          "type": "grammar",
+          "title": "了 ④ — 지난 일 말하기 · 跟…一起",
+          "body": "지난 주말 이야기는 **동사 + 了 + (수량) + 목적어**.\n\n- 我周末去**了**香山。 주말에 샹산(香山)에 갔어요.\n- 我看**了**一部电影。 영화를 한 편 봤어요.\n\n목적어가 맨 명사뿐이면 문장 끝에 **了**를 둔다: 我吃饭**了**.\n\n누구와: **跟 + 사람 + 一起 + 동사**: 我**跟**朋友**一起**爬山(친구랑 같이 등산했어요).\n\n질문: 你周末做了什么？ / 周末过得怎么样？(주말 어떻게 보냈어요?)",
+          "examples": [
+            {
+              "t": "我跟朋友一起去爬山了。",
+              "r": "wǒ gēn péngyou yìqǐ qù páshān le.",
+              "ko": "친구랑 같이 등산 갔어요."
+            },
+            {
+              "t": "你周末做了什么？",
+              "r": "nǐ zhōumò zuò le shénme?",
+              "ko": "주말에 뭐 했어요?"
+            }
+          ],
+          "whys": [
+            {
+              "q": "我看了电影 이라고 하면 왜 말이 덜 끝난 것 같아요?",
+              "a": "동사 뒤 了 다음에 **맨 명사**만 오면 듣는 사람은 «그래서?»라고 다음 말을 기다린다(我看了电影，就回家了 — 영화 보고 집에 갔다). 끝내려면 수량을 붙이거나(看了一部电影) 끝에 了를 둔다(我看电影了)."
+            },
+            {
+              "q": "跟 대신 和 를 써도 돼요?",
+              "a": "뜻은 같다. 본토에서는 둘 다 많이 쓴다 — 북방 구어는 **跟**, 글·공식 자리는 **和**가 조금 더 흔하다. 본토 표준음은 和 hé (대만에서는 hàn으로 읽는 사람도 있다)."
+            }
+          ]
+        },
+        {
+          "id": "zs-dl-f-gen",
+          "type": "fill",
+          "text": "我___朋友一起去爬山了。",
+          "answer": "跟",
+          "ko": "친구랑 같이 등산 갔어요.",
+          "choices": [
+            "跟",
+            "给",
+            "在"
+          ],
+          "reading": "gēn"
+        },
+        {
+          "id": "zs-dl-f-le4",
+          "type": "fill",
+          "text": "我看___一部电影。",
+          "answer": "了",
+          "ko": "영화 한 편 봤어요.",
+          "choices": [
+            "了",
+            "在",
+            "会"
+          ],
+          "reading": "le"
+        },
+        {
+          "id": "zs-dl-b-zuole",
+          "type": "build",
+          "ko": "주말에 뭐 했어요?",
+          "tiles": [
+            "你",
+            "周末",
+            "做了",
+            "什么"
+          ],
+          "extra": [
+            "吗"
+          ],
+          "sep": "",
+          "answer": "你周末做了什么",
+          "reading": "nǐ zhōumò zuò le shénme"
+        },
+        {
+          "id": "zs-dl-l-yeshi",
+          "type": "listen",
+          "audio": "我们昨天晚上去逛夜市了，很好玩！",
+          "q": "들은 내용은?",
+          "choices": [
+            "어젯밤 야시장 구경 갔는데 재미있었다",
+            "어젯밤 영화 봤는데 재미있었다",
+            "어젯밤 야시장에 가려다 못 갔다"
+          ],
+          "answer": "어젯밤 야시장 구경 갔는데 재미있었다"
+        },
+        {
+          "id": "zs-dl-r-lei",
+          "type": "read",
+          "prompt": "爬了一整天，好累啊。",
+          "reading": "pá le yì zhěng tiān, hǎo lèi a.",
+          "q": "뜻은?",
+          "choices": [
+            "하루 종일 (산을) 올라서 너무 피곤해요.",
+            "하루 종일 쉬어서 개운해요.",
+            "하루 종일 비가 와서 지루했어요."
+          ],
+          "answer": "하루 종일 (산을) 올라서 너무 피곤해요."
+        },
+        {
+          "id": "zs-dl-d-zhoumo",
+          "type": "dialogue",
+          "title": "월요일 아침",
+          "scene": "월요일 아침, 린 씨와 주말 이야기.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "린",
+              "t": "早上好！周末过得怎么样？",
+              "r": "zǎoshang hǎo! zhōumò guò de zěnmeyàng?",
+              "ko": "좋은 아침이에요! 주말 어떻게 보냈어요?"
+            },
+            {
+              "who": "나",
+              "t": "很好！我跟朋友去了香山。",
+              "r": "hěn hǎo! wǒ gēn péngyou qù le Xiāngshān.",
+              "ko": "좋았어요! 친구랑 샹산(香山)에 갔어요."
+            },
+            {
+              "who": "린",
+              "t": "哇，你们爬山了吗？",
+              "r": "wa, nǐmen páshān le ma?",
+              "ko": "와, 등산했어요?"
+            },
+            {
+              "who": "나",
+              "t": "对，爬了三个小时，好累啊。你呢？",
+              "r": "duì, pá le sān ge xiǎoshí, hǎo lèi a. nǐ ne?",
+              "ko": "네, 세 시간 올라서 엄청 피곤해요. 린 씨는요?"
+            },
+            {
+              "who": "린",
+              "t": "我在家看了两部电影。",
+              "r": "wǒ zài jiā kàn le liǎng bù diànyǐng.",
+              "ko": "저는 집에서 영화 두 편 봤어요."
+            }
+          ]
+        },
+        {
+          "id": "zs-dl-s-zhoumo",
+          "type": "speak",
+          "text": "我跟朋友一起去爬山了，很好玩！",
+          "reading": "wǒ gēn péngyou yìqǐ qù páshān le, hěn hǎowán!",
+          "ko": "친구랑 같이 등산 갔는데 정말 재미있었어요!"
+        }
+      ],
+      "id": "zs-daily-7-1"
+    },
+    {
+      "title": "취미와 경험 — 过 · 会 ②",
+      "items": [
+        {
+          "id": "zs-dl-xingqu",
+          "type": "vocab",
+          "term": "兴趣",
+          "reading": "xìngqù",
+          "ko": "취미·관심",
+          "note": "취미는 爱好(àihào)라고도 한다 — 본토에서 아주 흔하다"
+        },
+        {
+          "id": "zs-dl-xihuan",
+          "type": "vocab",
+          "term": "喜欢",
+          "reading": "xǐhuan",
+          "ko": "좋아하다"
+        },
+        {
+          "id": "zs-dl-changchang",
+          "type": "vocab",
+          "term": "常常",
+          "reading": "chángcháng",
+          "ko": "자주"
+        },
+        {
+          "id": "zs-dl-youyong",
+          "type": "vocab",
+          "term": "游泳",
+          "reading": "yóuyǒng",
+          "ko": "수영하다"
+        },
+        {
+          "id": "zs-dl-paizhao",
+          "type": "vocab",
+          "term": "拍照",
+          "reading": "pāizhào",
+          "ko": "사진 찍다"
+        },
+        {
+          "id": "zs-dl-lanqiu",
+          "type": "vocab",
+          "term": "打篮球",
+          "reading": "dǎ lánqiú",
+          "ko": "농구하다"
+        },
+        {
+          "id": "zs-dl-choudoufu",
+          "type": "vocab",
+          "term": "臭豆腐",
+          "reading": "chòudòufu",
+          "ko": "취두부"
+        },
+        {
+          "id": "zs-dl-haimei",
+          "type": "vocab",
+          "term": "还没",
+          "reading": "hái méi",
+          "ko": "아직 ~ 안 했다"
+        },
+        {
+          "id": "zs-dl-g-guo",
+          "type": "grammar",
+          "title": "过 — 해 본 적 있다 · 会 ② — 할 줄 안다",
+          "body": "경험은 **동사 + 过**.\n\n- 我去**过**乌镇。 우전(乌镇)에 가 본 적 있어요.\n- 你吃**过**臭豆腐吗？ 취두부 먹어 본 적 있어요?\n- 我**没**吃**过**。 먹어 본 적 없어요(没 + 동사 + 过).\n- **还没**去过。 아직 안 가 봤어요.\n\n배워서 할 줄 아는 것은 **会 + 동사**: 我**会**游泳(수영할 줄 알아요) · 我**不会**骑电动车(전동 스쿠터 탈 줄 몰라요).\n\n취미: 我的兴趣是拍照 · 我喜欢**爬山**(喜欢 + 동사도 된다).",
+          "examples": [
+            {
+              "t": "你去过乌镇吗？",
+              "r": "nǐ qùguo Wūzhèn ma?",
+              "ko": "우전(乌镇)에 가 본 적 있어요?"
+            },
+            {
+              "t": "我很喜欢打篮球，常常跟同事一起打。",
+              "r": "wǒ hěn xǐhuan dǎ lánqiú, chángcháng gēn tóngshì yìqǐ dǎ.",
+              "ko": "농구를 아주 좋아해서 동료들이랑 자주 해요."
+            }
+          ],
+          "whys": [
+            {
+              "q": "去过 와 去了 는 뭐가 달라요?",
+              "a": "**去了**는 «(그때) 갔다» — 특정한 한 번. **去过**는 «살면서 가 본 적이 있다» — 경험. 그래서 «어제 우전(乌镇)에 갔다»는 我昨天去了乌镇이 자연스럽고, «가 본 적 있어요?»는 꼭 去过吗."
+            },
+            {
+              "q": "会 와 可以 와 能 은 다 «할 수 있다» 아니에요?",
+              "a": "- **会**: 배워서 할 줄 안다 — 我会说中文\n- **能**: 능력·조건이 된다 — 我今天不能喝酒(오늘은 술 못 마셔요, 운전해야 해서)\n- **可以**: 허락 — 这里可以拍照吗？\n\n헷갈리면: 기술은 会, 허락은 可以."
+            }
+          ]
+        },
+        {
+          "id": "zs-dl-f-guo",
+          "type": "fill",
+          "text": "你吃___臭豆腐吗？",
+          "answer": "过",
+          "ko": "취두부 먹어 본 적 있어요?",
+          "choices": [
+            "过",
+            "了",
+            "在"
+          ],
+          "reading": "guò"
+        },
+        {
+          "id": "zs-dl-f-meiguo",
+          "type": "fill",
+          "text": "我还___去过乌镇。",
+          "answer": "没",
+          "ko": "아직 우전(乌镇)에 가 본 적 없어요.",
+          "choices": [
+            "没",
+            "不",
+            "会"
+          ],
+          "reading": "méi"
+        },
+        {
+          "id": "zs-dl-f-hui2",
+          "type": "fill",
+          "text": "我___游泳，可是游得不好。",
+          "answer": "会",
+          "ko": "수영할 줄은 아는데 잘 못해요.",
+          "choices": [
+            "会",
+            "可以",
+            "过"
+          ],
+          "reading": "huì"
+        },
+        {
+          "id": "zs-dl-b-xingqu",
+          "type": "build",
+          "ko": "제 취미는 사진 찍기예요.",
+          "tiles": [
+            "我的",
+            "兴趣",
+            "是",
+            "拍照"
+          ],
+          "extra": [
+            "过"
+          ],
+          "sep": "",
+          "answer": "我的兴趣是拍照",
+          "reading": "wǒ de xìngqù shì pāizhào"
+        },
+        {
+          "id": "zs-dl-l-guo",
+          "type": "listen",
+          "audio": "我没去过西安。",
+          "q": "들은 말은?",
+          "choices": [
+            "시안에 가 본 적 없어요.",
+            "시안에 갔다 왔어요.",
+            "시안에 갈 거예요."
+          ],
+          "answer": "시안에 가 본 적 없어요."
+        },
+        {
+          "id": "zs-dl-d-xingqu",
+          "type": "dialogue",
+          "title": "취미 이야기",
+          "scene": "점심시간, 린 씨와 취미 이야기.",
+          "role": "나",
+          "lines": [
+            {
+              "who": "린",
+              "t": "你周末喜欢做什么？",
+              "r": "nǐ zhōumò xǐhuan zuò shénme?",
+              "ko": "주말에 뭐 하는 거 좋아해요?"
+            },
+            {
+              "who": "나",
+              "t": "我喜欢拍照，常常去山上拍风景。",
+              "r": "wǒ xǐhuan pāizhào, chángcháng qù shān shàng pāi fēngjǐng.",
+              "ko": "사진 찍는 걸 좋아해서 자주 산에 풍경 찍으러 가요."
+            },
+            {
+              "who": "린",
+              "t": "那你去过乌镇吗？那里很漂亮。",
+              "r": "nà nǐ qùguo Wūzhèn ma? nàlǐ hěn piàoliang.",
+              "ko": "그럼 우전(乌镇) 가 봤어요? 거기 정말 예뻐요."
+            },
+            {
+              "who": "나",
+              "t": "还没去过。你会开车吗？",
+              "r": "hái méi qùguo. nǐ huì kāichē ma?",
+              "ko": "아직 못 가 봤어요. 운전할 줄 알아요?"
+            },
+            {
+              "who": "린",
+              "t": "会啊！下个周末我们一起去吧。",
+              "r": "huì a! xià ge zhōumò wǒmen yìqǐ qù ba.",
+              "ko": "할 줄 알죠! 다음 주말에 같이 가요."
+            },
+            {
+              "who": "나",
+              "t": "太好了！",
+              "r": "tài hǎo le!",
+              "ko": "정말 좋아요!"
+            }
+          ]
+        },
+        {
+          "id": "zs-dl-s-guo",
+          "type": "speak",
+          "text": "你去过乌镇吗？那里很漂亮。",
+          "reading": "nǐ qùguo Wūzhèn ma? nàlǐ hěn piàoliang.",
+          "ko": "우전(乌镇) 가 본 적 있어요? 거기 정말 예뻐요."
+        }
+      ],
+      "id": "zs-daily-7-2"
+    }
+  ]
+}

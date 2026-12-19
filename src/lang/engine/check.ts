@@ -1,6 +1,7 @@
 // 답 맞추기 — 사람이 «맞게 쓴» 답을 틀렸다고 하지 않는 것이 먼저다.
 // 대소문자 · 문장부호 · 전각/반각 · 가타카나/히라가나 · 병음 성조 숫자/부호 · 영어 축약형을 같게 본다.
 import type { LangCode, BuildItem, FillItem } from '../schema';
+import { isChinese } from '../schema';
 import { pinyinKey } from './pinyin';
 
 const CONTRACTIONS: Array<[RegExp, string]> = [
@@ -31,7 +32,7 @@ export function matchesAny(input: string, accepted: readonly string[], lang: Lan
   if (!n) return false;
   if (accepted.some((a) => normText(a, lang) === n)) return true;
   if (lang === 'ja' && readings.some((r) => normText(r, 'ja') === n)) return true;
-  if (lang === 'zh') {
+  if (isChinese(lang)) {
     const k = pinyinKey(input);
     if (k && [...readings, ...accepted].some((r) => pinyinKey(r) === k)) return true;
   }

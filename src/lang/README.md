@@ -1,6 +1,7 @@
 # 외국어 학습 (`#/lang`) — 콘텐츠 집필 안내
 
-영어(en) · 일본어(ja) · 중국어 대만(zh, 번체자 + 주음부호 + 한어병음). 화면 글은 한국어.
+영어(en) · 일본어(ja) · 중국어 대만(zh, 번체자 + 주음부호 + 한어병음) · 중국어 본토(zs, 간체자 + 한어병음, 주음부호 없음). 화면 글은 한국어.
+zh 와 zs 는 **따로 과정**이다(글자·낱말·발음 관례가 다르다). 채점(병음 숫자↔부호)과 읽기 규칙 일부만 같이 쓴다(`isChinese`).
 코드는 고치지 않고 **JSON 만 더하면** 새 단원이 화면에 나온다. 형식의 정본은 `schema.ts`, 검사는 `content.test.ts`.
 
 ## 폴더
@@ -11,9 +12,14 @@ src/lang/
   content/<lang>/course.json      단계(stage) 목록과 단계별 단원 id 순서
   content/<lang>/units/<id>.json  단원 하나 = 레슨 여러 개 = 문항 여러 개
   engine/              순수 TS: 채점(check) · 병음/주음(pinyin) · 간격 반복(srs) · XP/연속(stats) · 문항 만들기(quiz) · 배치 시험(placement)
-  store.ts             진도 저장(localStorage 'chemlab.lang.v1' — 깨져도 던지지 않음)
-  audio.ts             speechSynthesis(읽기) · SpeechRecognition(있을 때만, 선택)
-  ui/ · LangApp.tsx · lang.css
+  store.ts             진도 저장(localStorage 'chemlab.lang.v1' — 깨져도 던지지 않음). 단어장 상자는 vocab 칸(레슨 상자와 따로)
+  settings.ts          사용자 설정(localStorage 'chemlab.lang.settings.v1' — 진도와 다른 열쇠)
+  theme.ts             라이트·다크 × 강조색 5가지(대비 4.5:1 검사)
+  audio.ts             speechSynthesis(읽기 · 목소리 종류) · SpeechRecognition(있을 때만, 선택)
+  contentRules.ts      중국어 글 규칙(zh 번체 · zs 간체 · 병음 · 얼화) — 단원 검사와 단어장 검사가 같이 쓴다
+  engine/hanzi.ts      간체 전용·번체 전용 글자 표(OpenCC 에서 한 번 만들어 둔 고정 표)
+  vocab/words.json     단어장 1,000 낱말(네 언어 한 줄) · vocab/deck.ts 거르기·오늘 카드·퀴즈
+  ui/ · LangApp.tsx · lang.css   (ui/vocab.tsx 단어장 · ui/settings.tsx 설정)
 ```
 
 ## 계층
@@ -30,7 +36,7 @@ Course(언어) → Stage(단계) → Unit(단원) → Lesson(레슨) → Item(�
 
 ## id 규칙
 
-- 모든 id(단계·단원·레슨·문항)는 **전역 유일**, 언어 접두어로 시작(`ja-`, `zh-`, `en-`).
+- 모든 id(단계·단원·레슨·문항)는 **전역 유일**, 언어 접두어로 시작(`ja-`, `zh-`, `zs-`, `en-`).
 - 한 번 배포한 문항 id 는 바꾸지 않는다 — 학습자의 복습 상자가 id 로 기억한다.
 
 ## 문항 종류(`type`)
@@ -59,6 +65,9 @@ Course(언어) → Stage(단계) → Unit(단원) → Lesson(레슨) → Item(�
   a/o/e 로 시작하는 음절이 낱말 중간에 오면 격음 부호(`zǎo'ān`). **한자 수 = 음절 수**여야 한다.
   성조는 사전 성조로 적되 一·不 는 학습서 관례대로 바뀐 성조(`yí ge`, `bú shì`), 3+3 은 원래대로(`nǐ hǎo`).
   대만 발음을 따른다(예: 名字 `míngzì`). 주음부호는 적지 않는다 — 엔진이 병음에서 만든다(`engine/pinyin.ts`).
+- **중국어 본토(zs)**: 글자는 **간체자**(번체 전용 글자가 섞이면 실패 — `engine/hanzi.ts`). 병음은 본토 발음(예: 垃圾 `lājī`, 星期 `xīngqī`).
+  **주음부호는 한 글자도 쓰지 않는다**(글·읽기·설명 모두). 소리 단원(`script`)은 병음 글자(b·ang·zh…)로 만들고 `say`·`sayReading` 은 있으면 검사한다.
+  얼화(儿化): `一点儿` = `yìdiǎnr` — 음절 끝 r 하나가 儿 한 글자를 대신한다(한자 수 = 음절 수 + 얼화 수). 과정 `tts` 는 `["zh-CN"]`.
 - **영어**: `reading` 은 넣는다면 `/IPA/` 꼴.
 - 한국어 뜻(`ko`)은 비우지 않는다. 실존 회사·고객사·사람 이름을 쓰지 않는다(예시 이름은 흔한 가상 이름).
 
@@ -69,4 +78,29 @@ Course(언어) → Stage(단계) → Unit(단원) → Lesson(레슨) → Item(�
 
 ## 시험 꼬리표
 
-`JLPT-N5`·`JLPT-N4`·`JLPT-N3` · `TOCFL-A1`·`TOCFL-A2`·`TOCFL-B1` · `CEFR-A2`·`CEFR-B1`(영어 일상 회화) · `OPIc` · `TOEIC-S`(토익 스피킹). 시험 대비 탭에서 꼬리표별 15문제 연습이 생긴다.
+`JLPT-N5`·`JLPT-N4`·`JLPT-N3` · `TOCFL-A1`·`TOCFL-A2`·`TOCFL-B1`(대만) · `HSK-1`~`HSK-4`(본토) · `CEFR-A2`·`CEFR-B1`(영어 일상 회화) · `OPIc` · `TOEIC-S`(토익 스피킹).
+목록과 화면 이름표는 `schema.ts` 의 `EXAM_TAGS` 한 곳 — 목록 밖 꼬리표는 검사가 잡는다. 시험 대비 탭에서 꼬리표별 연습(기본 15문제, 설정에서 10–30)이 생긴다.
+
+## 소리(audio.ts) — 다른 언어 목소리로 읽지 않는다
+
+- 맞는 언어 목소리가 없으면 **읽지 않고** `'no-voice'` → 화면에 «이 기기에 ○○ 목소리가 없습니다 — 설치 방법»(안드로이드·iPhone·PC).
+  예전처럼 lang 만 정해 읽으면 많은 휴대폰이 한국어 목소리로 외국어를 읽었다(«한국인 발음»). 목록을 아예 안 주는 브라우저(일부 iOS)만 lang 으로 읽는다.
+- 중국어: zh 는 zh-TW → zh-CN → zh, zs 는 zh-CN·zh-Hans → zh → zh-TW. 광둥어(zh-HK·yue)는 어느 쪽에도 쓰지 않는다.
+- 목소리 종류: 자동·남자·여자·노인·아가씨·학생·직접 조절. 성별은 목소리 이름으로 짐작(모르면 «모름»), 나이는 높낮이·빠르기로 흉내.
+  언어 갈래가 성별보다 먼저 — 바라는 성별이 없으면 기본 목소리로 높낮이만 바꾸고, 설정 화면이 그렇다고 말한다. 언어마다 목소리를 직접 고를 수 있다.
+- 모든 듣기 단추는 `ui/common.tsx` 의 `useSpeaker()` 를 거친다(설정의 종류·속도·고른 목소리·자동 듣기 반복).
+
+## 단어장(`#/lang/<언어>/words`)
+
+- `vocab/words.json` 1,000 낱말 × 네 언어: `zh`(대만 번체)+`p`, `zs`(본토 간체)+`ps`(병음이 다를 때만), `ja`+`jk`(가나)+`jr`(헵번식 로마자), `en`. 주제 21개(`t`), 급 `lv` 1 기초 · 2 일상 · 3 현장.
+- **낱말 id(v0001…)는 바꾸지 않는다** — 진도 열쇠 «언어:id»(ja:v0001). 레슨 문항 상자(`deck`)와 따로 `vocab.deck` 에 쌓인다.
+- 카드(뒤집기 → 알았어요/다시, 간격 반복) · 하루 새 낱말 한도(기본 10) · 4지선다(뜻 고르기·듣고 고르기, 같은 주제에서 보기). 맞히면 XP 는 하루 목표에 같이 쌓인다.
+- 검사 `vocab/vocab.test.ts`: 1,000개·id/영어 겹침 없음·가나만·로마자 글자·병음 글자·zh 번체/zs 간체·음절 수.
+
+## 설정(`#/lang/settings`)
+
+화면(테마 라이트/다크/기기 · 글자 4단 · 강조색 5) · 표시(병음·가나, 주음부호(zh), 한글 근사음, 카드 방향, 자동 듣기·반복) ·
+학습(보이는 언어 — 앱 첫 화면 카드도 거른다, 하루 목표, 하루 새 낱말, 퀴즈 문항 수, 관심 주제) · 목소리 · 관리(내보내기/가져오기 JSON, 초기화).
+- 기본값 = 설정 화면이 생기기 전 화면 그대로(라이트·파랑·보통 글자). 다크·글자 크기는 언어 화면에 있을 때만 걸린다(다른 과목은 라이트 그대로).
+- 가져오기는 아는 열쇠만·허용값 안으로(`sanitizeSettings`). **초기화·가져오기는 학습 기록을 건드리지 않는다**(검사 `settings.test.ts`).
+- 화면 연기 검사: `npm run build && npx vite preview --port 4174 --strictPort` 를 띄운 뒤 `node scripts/lang-smoke.mjs`(390px · 콘솔 오류 0 · 가로 넘침 0 · «목소리 없음» 안내).
